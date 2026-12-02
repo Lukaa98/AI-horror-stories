@@ -1,0 +1,3210 @@
+{
+  "car": {
+    "make": "Mazda",
+    "model": "Mx 5 Miata Rf Club",
+    "trim": null
+  },
+  "build_inputs": {
+    "make": "Mazda",
+    "model": "Mx 5 Miata Rf Club",
+    "script_style": "classic",
+    "query": "",
+    "start_year": 2024,
+    "end_year": "",
+    "voice": "onyx",
+    "auction_url": "https://carsandbids.com/auctions/9QMe8lOE/2018-mazda-mx-5-miata-rf-club?ss_id=6ca335ad-d66b-4a65-b7e7-c8d54625d3b9&ref=pr_1_26",
+    "photo_front": "https://media.carsandbids.com/cdn-cgi/image/width=2080,quality=70/d9b636c2ec84ddc3bc7f2eb32861b39bdd5f9683/photos/KV02b8ax.DZvlPLCWR-(edit).jpg?t=162431110410",
+    "photo_side": "https://media.carsandbids.com/cdn-cgi/image/width=2080,quality=70/d9b636c2ec84ddc3bc7f2eb32861b39bdd5f9683/photos/KV02b8ax.8MTovN8Nv-(edit).jpg?t=162431171332",
+    "photo_rear": "https://media.carsandbids.com/cdn-cgi/image/width=2080,quality=70/d9b636c2ec84ddc3bc7f2eb32861b39bdd5f9683/photos/KV02b8ax.GdYmqiCcs-(edit).jpg?t=162431097952",
+    "photo_engine": "https://media.carsandbids.com/cdn-cgi/image/width=2080,quality=70/df6aee6c30c3e2cc81046faa1752bb92e2eb5ba0/photos/s-gHg1Z58Lw.jpg?t=162380933629",
+    "photo_interior": "https://media.carsandbids.com/cdn-cgi/image/width=2080,quality=70/d9b636c2ec84ddc3bc7f2eb32861b39bdd5f9683/photos/KV02b8ax.i4kt55ql7-(edit).jpg?t=162431203539",
+    "photo_rival": "",
+    "rival_car": "",
+    "photo_race": "",
+    "photo_race_flip": "",
+    "photo_rival_flip": "",
+    "disable_comparison": "true",
+    "angles": "",
+    "notes_count": 0,
+    "current_price": "",
+    "extra_photos": "[{\"id\":\"closeup-1796241461580-0\",\"label\":\"\",\"url\":\"https://media.carsandbids.com/cdn-cgi/image/width=2080,quality=70/d9b636c2ec84ddc3bc7f2eb32861b39bdd5f9683/photos/KV02b8ax.B_cCkU1y1-(edit).jpg?t=162431180824\",\"slot\":\"rear\",\"note\":\"\",\"describe\":false},{\"id\":\"closeup-1796241465881-1\",\"label\":\"\",\"url\":\"https://media.carsandbids.com/cdn-cgi/image/width=2080,quality=70/df6aee6c30c3e2cc81046faa1752bb92e2eb5ba0/photos/s-vzAVWgyWT.jpg?t=162380933629\",\"slot\":\"front\",\"note\":\"\",\"describe\":false},{\"id\":\"closeup-1796241478650-3\",\"label\":\"\",\"url\":\"https://media.carsandbids.com/cdn-cgi/image/width=2080,quality=70/df6aee6c30c3e2cc81046faa1752bb92e2eb5ba0/photos/s-YtfowIfhJz.jpg?t=162380933629\",\"slot\":\"front\",\"note\":\"\",\"describe\":false},{\"id\":\"closeup-1796241485702-4\",\"label\":\"\",\"url\":\"https://media.carsandbids.com/cdn-cgi/image/width=2080,quality=70/df6aee6c30c3e2cc81046faa1752bb92e2eb5ba0/photos/s-bRbjiw9Zj.jpg?t=162380933629\",\"slot\":\"side\",\"note\":\"\",\"describe\":false},{\"id\":\"closeup-1796241493325-5\",\"label\":\"\",\"url\":\"https://media.carsandbids.com/cdn-cgi/image/width=2080,quality=70/df6aee6c30c3e2cc81046faa1752bb92e2eb5ba0/photos/s-FImEsvew_Z.jpg?t=162380933629\",\"slot\":\"side\",\"note\":\"\",\"describe\":false},{\"id\":\"closeup-1796241502810-6\",\"label\":\"\",\"url\":\"https://media.carsandbids.com/cdn-cgi/image/width=2080,quality=70/df6aee6c30c3e2cc81046faa1752bb92e2eb5ba0/photos/s-rl6k_6y8O.jpg?t=162380933629\",\"slot\":\"side\",\"note\":\"\",\"describe\":false},{\"id\":\"closeup-1796241515934-7\",\"label\":\"\",\"url\":\"https://media.carsandbids.com/cdn-cgi/image/width=2080,quality=70/df6aee6c30c3e2cc81046faa1752bb92e2eb5ba0/photos/s-5YMdTS3Tl.jpg?t=162380933629\",\"slot\":\"engine\",\"note\":\"\",\"describe\":false},{\"id\":\"closeup-1796241518774-8\",\"label\":\"\",\"url\":\"https://media.carsandbids.com/cdn-cgi/image/width=2080,quality=70/d9b636c2ec84ddc3bc7f2eb32861b39bdd5f9683/photos/KV02b8ax.miesb3G_M-(edit).jpg?t=162431194425\",\"slot\":\"interior\",\"note\":\"\",\"describe\":false},{\"id\":\"closeup-1796241527152-9\",\"label\":\"\",\"url\":\"https://media.carsandbids.com/cdn-cgi/image/width=2080,quality=70/d9b636c2ec84ddc3bc7f2eb32861b39bdd5f9683/photos/KV02b8ax.ecxrWfICr-(edit).jpg?t=162431229110\",\"slot\":\"interior\",\"note\":\"\",\"describe\":false},{\"id\":\"closeup-1796241538355-10\",\"label\":\"\",\"url\":\"https://media.carsandbids.com/cdn-cgi/image/width=2080,quality=70/df6aee6c30c3e2cc81046faa1752bb92e2eb5ba0/photos/s-9312khXeh.jpg?t=162380933629\",\"slot\":\"interior\",\"note\":\"\",\"describe\":false}]",
+    "engine_clip": null
+  },
+  "title": "Mazda MX-5 Miata RF Club",
+  "youtube_title": "Does the Hardtop Slow It Down? \ud83d\udd25",
+  "youtube_title_options": [
+    "Hardtop Weight, Soft Top Pace \ud83d\udd25",
+    "Does the Hardtop Slow It Down? \ud83d\udd25",
+    "Six Seconds With 155 Horsepower \ud83d\udd25",
+    "The Hardtop Lost No Time \ud83d\udd25"
+  ],
+  "key_specs": {
+    "horsepower": "182 whp",
+    "torque": "178 lb-ft (wheels)",
+    "zero_to_sixty": "6.1 sec (stock)",
+    "redline": "6,800 rpm (stock)",
+    "engine": "2.0L supercharged inline-four",
+    "price": "$36K new, ~$34K today"
+  },
+  "history": {
+    "year": 2016,
+    "fact": "The Mazda MX-5 Miata RF Club goes back to 2016, when Mazda fired up fastback production at its Ujina plant in Hiroshima."
+  },
+  "start_year": 2017,
+  "end_year": 2027,
+  "scenes": [
+    {
+      "media_type": "exterior",
+      "headline": "Soft Top Pace",
+      "photo_label": null,
+      "narration": "With just 155 horsepower and 148 pound-feet, this early hardtop tied a lighter soft top to sixty in 6.1 seconds.",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null,
+      "stat_label": "Stock Output",
+      "stat_value": "155 hp / 148 lb-ft",
+      "stat_label_2": "0 - 60",
+      "stat_value_2": "6.1 sec"
+    },
+    {
+      "media_type": "exterior",
+      "headline": "Built in Hiroshima",
+      "photo_label": null,
+      "narration": "The Mazda MX-5 Miata RF Club goes back to 2016, when Mazda fired up fastback production at its Ujina plant in Hiroshima.",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null,
+      "stat_label": "Production Start",
+      "stat_value": "2016",
+      "stat_label_2": null,
+      "stat_value_2": null
+    },
+    {
+      "media_type": "exterior",
+      "headline": "Standard Club Air Dam",
+      "photo_label": "exterior front",
+      "narration": "That air dam you see here came standard.",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null,
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null
+    },
+    {
+      "media_type": "exterior",
+      "headline": "Brembos Up Front",
+      "photo_label": "exterior side",
+      "narration": "The optional forged BBS wheels come with Brembos up front, but the rear brakes keep the stock hardware.",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null,
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null
+    },
+    {
+      "media_type": "exterior",
+      "headline": "13-Second Hardtop",
+      "photo_label": "exterior rear",
+      "narration": "The power hardtop folds in 13 seconds without eating into the trunk. The rear window disappears too.",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null,
+      "stat_label": "Roof Cycle",
+      "stat_value": "13 sec",
+      "stat_label_2": null,
+      "stat_value_2": null
+    },
+    {
+      "media_type": "engine",
+      "headline": "Edelbrock Supercharger",
+      "photo_label": "engine bay",
+      "narration": "That Edelbrock supercharger runs a water-cooled intercooler, and this setup puts 182 horsepower and 178 pound-feet to the wheels.",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null,
+      "stat_label": "Wheel Power",
+      "stat_value": "182 whp",
+      "stat_label_2": "Wheel Torque",
+      "stat_value_2": "178 lb-ft"
+    },
+    {
+      "media_type": "interior",
+      "headline": "Short-Throw Manual",
+      "photo_label": "interior",
+      "narration": "The short-throw six-speed drives the rear wheels through a limited-slip diff that helps them hook up out of tight corners.",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null,
+      "stat_label": "Gearbox",
+      "stat_value": "6-speed manual",
+      "stat_label_2": null,
+      "stat_value_2": null
+    },
+    {
+      "media_type": "exterior",
+      "headline": "$36K \u2192 $34K",
+      "photo_label": null,
+      "narration": "These were about $36,000 new with the Brembo package, and now they\u2019re going for about $34,000. Would you go hardtop? Or the lighter soft top?",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null,
+      "stat_label": "Value",
+      "stat_value": "$36K new \u2192 ~$34K",
+      "stat_label_2": null,
+      "stat_value_2": null
+    }
+  ],
+  "sources": [
+    "https://www.caranddriver.com/reviews/a15093074/2017-mazda-mx-5-miata-rf-manual-test-review/",
+    "https://news.mazdausa.com/2016-10-05-mazda-starts-production-2017-mazda-mx-5-miata-rf",
+    "https://news.mazdausa.com/2018-02-08-2018-mazda-mx-5-rf-rolls-into-the-windy-city",
+    "https://news.mazdausa.com/download/2018-Mazda-MX-5-Press-Kit_Version-1.pdf",
+    "https://www.mazdausa.com/siteassets/pdf/features--specs/2018/mx5-rf/2018_mazda_mx5_features_specs.pdf",
+    "https://newsroom.mazda.com/en/publicity/release/2016/201603/160323b.html",
+    "https://www.edelbrock.com/mazda-miata-superchargers",
+    "https://carsandbids.com/auctions/9QMe8lOE/2018-mazda-mx-5-miata-rf-club",
+    "https://news.mazdausa.com/vehicles-2027-mx-5"
+  ],
+  "script": "With just 155 horsepower and 148 pound-feet, this early hardtop tied a lighter soft top to sixty in 6.1 seconds. The Mazda MX-5 Miata RF Club goes back to 2016, when Mazda fired up fastback production at its Ujina plant in Hiroshima. That air dam you see here came standard. The optional forged BBS wheels come with Brembos up front, but the rear brakes keep the stock hardware. The power hardtop folds in 13 seconds without eating into the trunk. The rear window disappears too. That Edelbrock supercharger runs a water-cooled intercooler, and this setup puts 182 horsepower and 178 pound-feet to the wheels. The short-throw six-speed drives the rear wheels through a limited-slip diff that helps them hook up out of tight corners. These were about $36,000 new with the Brembo package, and now they\u2019re going for about $34,000. Would you go hardtop? Or the lighter soft top?",
+  "word_count": 153,
+  "_engine_clip": false,
+  "repair_log": [
+    {
+      "what": "1 scene(s) are too short to see -- scene 3 is \"The air dam came standard.\", about 1.8 seconds on screen. Each scene is o",
+      "outcome": "applied",
+      "scene": 3,
+      "returned": "That air dam you see here came standard."
+    },
+    {
+      "what": "every sentence is about the same length (5-29 words) and it reads flat. Break at least two of them into something short ",
+      "outcome": "applied",
+      "scene": 8,
+      "returned": "These were about $36,000 new with the Brembo package, and now they\u2019re going for about $34,000. Would you go hardtop? Or the lighter soft top?"
+    }
+  ],
+  "voice_preset": "onyx",
+  "tts_speed": null,
+  "narration": {
+    "engine": "gpt-audio",
+    "model": "gpt-audio",
+    "voice": "echo",
+    "pitch": {
+      "measured_hz": 153.84615384615384,
+      "result_hz": 153.84615384615384
+    },
+    "tts_speed": null
+  },
+  "target_duration_seconds": 55.0,
+  "normalized_audio_duration_seconds": 54.29,
+  "audio_path": "/home/runner/work/AI-horror-stories/AI-horror-stories/cars/single-car-shorts/single-mazda-mx-5-miata-rf-club-20261202195937/narration.mp3",
+  "duration_seconds": 54.36,
+  "mouth_timeline": [
+    {
+      "start": 0.0,
+      "end": 0.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.36,
+      "end": 0.63,
+      "mouth": "small"
+    },
+    {
+      "start": 0.63,
+      "end": 0.72,
+      "mouth": "wide"
+    },
+    {
+      "start": 0.72,
+      "end": 0.81,
+      "mouth": "small"
+    },
+    {
+      "start": 0.81,
+      "end": 0.9,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.9,
+      "end": 0.99,
+      "mouth": "small"
+    },
+    {
+      "start": 0.99,
+      "end": 1.08,
+      "mouth": "wide"
+    },
+    {
+      "start": 1.08,
+      "end": 1.35,
+      "mouth": "small"
+    },
+    {
+      "start": 1.35,
+      "end": 1.44,
+      "mouth": "closed"
+    },
+    {
+      "start": 1.44,
+      "end": 2.52,
+      "mouth": "small"
+    },
+    {
+      "start": 2.52,
+      "end": 2.7,
+      "mouth": "closed"
+    },
+    {
+      "start": 2.7,
+      "end": 3.06,
+      "mouth": "small"
+    },
+    {
+      "start": 3.06,
+      "end": 3.15,
+      "mouth": "closed"
+    },
+    {
+      "start": 3.15,
+      "end": 3.51,
+      "mouth": "small"
+    },
+    {
+      "start": 3.51,
+      "end": 3.6,
+      "mouth": "closed"
+    },
+    {
+      "start": 3.6,
+      "end": 3.96,
+      "mouth": "small"
+    },
+    {
+      "start": 3.96,
+      "end": 4.32,
+      "mouth": "closed"
+    },
+    {
+      "start": 4.32,
+      "end": 4.41,
+      "mouth": "wide"
+    },
+    {
+      "start": 4.41,
+      "end": 4.59,
+      "mouth": "small"
+    },
+    {
+      "start": 4.59,
+      "end": 4.68,
+      "mouth": "wide"
+    },
+    {
+      "start": 4.68,
+      "end": 4.86,
+      "mouth": "small"
+    },
+    {
+      "start": 4.86,
+      "end": 4.95,
+      "mouth": "wide"
+    },
+    {
+      "start": 4.95,
+      "end": 5.13,
+      "mouth": "small"
+    },
+    {
+      "start": 5.13,
+      "end": 5.22,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.22,
+      "end": 5.4,
+      "mouth": "closed"
+    },
+    {
+      "start": 5.4,
+      "end": 5.58,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.58,
+      "end": 5.76,
+      "mouth": "small"
+    },
+    {
+      "start": 5.76,
+      "end": 5.94,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.94,
+      "end": 6.03,
+      "mouth": "small"
+    },
+    {
+      "start": 6.03,
+      "end": 6.21,
+      "mouth": "wide"
+    },
+    {
+      "start": 6.21,
+      "end": 6.3,
+      "mouth": "closed"
+    },
+    {
+      "start": 6.3,
+      "end": 7.02,
+      "mouth": "small"
+    },
+    {
+      "start": 7.02,
+      "end": 7.2,
+      "mouth": "closed"
+    },
+    {
+      "start": 7.2,
+      "end": 7.74,
+      "mouth": "small"
+    },
+    {
+      "start": 7.74,
+      "end": 7.83,
+      "mouth": "wide"
+    },
+    {
+      "start": 7.83,
+      "end": 7.92,
+      "mouth": "closed"
+    },
+    {
+      "start": 7.92,
+      "end": 8.01,
+      "mouth": "wide"
+    },
+    {
+      "start": 8.01,
+      "end": 8.19,
+      "mouth": "small"
+    },
+    {
+      "start": 8.19,
+      "end": 8.28,
+      "mouth": "wide"
+    },
+    {
+      "start": 8.28,
+      "end": 8.37,
+      "mouth": "closed"
+    },
+    {
+      "start": 8.37,
+      "end": 8.46,
+      "mouth": "small"
+    },
+    {
+      "start": 8.46,
+      "end": 8.73,
+      "mouth": "closed"
+    },
+    {
+      "start": 8.73,
+      "end": 8.91,
+      "mouth": "small"
+    },
+    {
+      "start": 8.91,
+      "end": 9.09,
+      "mouth": "wide"
+    },
+    {
+      "start": 9.09,
+      "end": 9.18,
+      "mouth": "small"
+    },
+    {
+      "start": 9.18,
+      "end": 9.27,
+      "mouth": "wide"
+    },
+    {
+      "start": 9.27,
+      "end": 9.36,
+      "mouth": "small"
+    },
+    {
+      "start": 9.36,
+      "end": 9.45,
+      "mouth": "wide"
+    },
+    {
+      "start": 9.45,
+      "end": 9.63,
+      "mouth": "small"
+    },
+    {
+      "start": 9.63,
+      "end": 9.72,
+      "mouth": "wide"
+    },
+    {
+      "start": 9.72,
+      "end": 9.9,
+      "mouth": "small"
+    },
+    {
+      "start": 9.9,
+      "end": 10.08,
+      "mouth": "wide"
+    },
+    {
+      "start": 10.08,
+      "end": 10.17,
+      "mouth": "small"
+    },
+    {
+      "start": 10.17,
+      "end": 10.35,
+      "mouth": "wide"
+    },
+    {
+      "start": 10.35,
+      "end": 10.53,
+      "mouth": "closed"
+    },
+    {
+      "start": 10.53,
+      "end": 10.71,
+      "mouth": "small"
+    },
+    {
+      "start": 10.71,
+      "end": 10.89,
+      "mouth": "closed"
+    },
+    {
+      "start": 10.89,
+      "end": 10.98,
+      "mouth": "small"
+    },
+    {
+      "start": 10.98,
+      "end": 11.07,
+      "mouth": "wide"
+    },
+    {
+      "start": 11.07,
+      "end": 11.16,
+      "mouth": "small"
+    },
+    {
+      "start": 11.16,
+      "end": 11.25,
+      "mouth": "wide"
+    },
+    {
+      "start": 11.25,
+      "end": 11.34,
+      "mouth": "closed"
+    },
+    {
+      "start": 11.34,
+      "end": 11.43,
+      "mouth": "small"
+    },
+    {
+      "start": 11.43,
+      "end": 11.52,
+      "mouth": "closed"
+    },
+    {
+      "start": 11.52,
+      "end": 12.15,
+      "mouth": "small"
+    },
+    {
+      "start": 12.15,
+      "end": 12.42,
+      "mouth": "closed"
+    },
+    {
+      "start": 12.42,
+      "end": 12.69,
+      "mouth": "small"
+    },
+    {
+      "start": 12.69,
+      "end": 12.78,
+      "mouth": "wide"
+    },
+    {
+      "start": 12.78,
+      "end": 12.96,
+      "mouth": "small"
+    },
+    {
+      "start": 12.96,
+      "end": 13.05,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.05,
+      "end": 13.14,
+      "mouth": "small"
+    },
+    {
+      "start": 13.14,
+      "end": 13.32,
+      "mouth": "wide"
+    },
+    {
+      "start": 13.32,
+      "end": 13.41,
+      "mouth": "small"
+    },
+    {
+      "start": 13.41,
+      "end": 13.5,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.5,
+      "end": 13.59,
+      "mouth": "small"
+    },
+    {
+      "start": 13.59,
+      "end": 13.68,
+      "mouth": "wide"
+    },
+    {
+      "start": 13.68,
+      "end": 13.77,
+      "mouth": "small"
+    },
+    {
+      "start": 13.77,
+      "end": 13.86,
+      "mouth": "wide"
+    },
+    {
+      "start": 13.86,
+      "end": 14.4,
+      "mouth": "small"
+    },
+    {
+      "start": 14.4,
+      "end": 14.58,
+      "mouth": "closed"
+    },
+    {
+      "start": 14.58,
+      "end": 14.76,
+      "mouth": "small"
+    },
+    {
+      "start": 14.76,
+      "end": 14.85,
+      "mouth": "closed"
+    },
+    {
+      "start": 14.85,
+      "end": 15.03,
+      "mouth": "wide"
+    },
+    {
+      "start": 15.03,
+      "end": 15.21,
+      "mouth": "small"
+    },
+    {
+      "start": 15.21,
+      "end": 15.3,
+      "mouth": "closed"
+    },
+    {
+      "start": 15.3,
+      "end": 15.48,
+      "mouth": "small"
+    },
+    {
+      "start": 15.48,
+      "end": 15.66,
+      "mouth": "closed"
+    },
+    {
+      "start": 15.66,
+      "end": 15.93,
+      "mouth": "small"
+    },
+    {
+      "start": 15.93,
+      "end": 16.02,
+      "mouth": "wide"
+    },
+    {
+      "start": 16.02,
+      "end": 16.2,
+      "mouth": "small"
+    },
+    {
+      "start": 16.2,
+      "end": 16.65,
+      "mouth": "closed"
+    },
+    {
+      "start": 16.65,
+      "end": 16.74,
+      "mouth": "wide"
+    },
+    {
+      "start": 16.74,
+      "end": 16.83,
+      "mouth": "closed"
+    },
+    {
+      "start": 16.83,
+      "end": 16.92,
+      "mouth": "small"
+    },
+    {
+      "start": 16.92,
+      "end": 17.19,
+      "mouth": "wide"
+    },
+    {
+      "start": 17.19,
+      "end": 17.82,
+      "mouth": "small"
+    },
+    {
+      "start": 17.82,
+      "end": 18.09,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.09,
+      "end": 18.63,
+      "mouth": "small"
+    },
+    {
+      "start": 18.63,
+      "end": 18.99,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.99,
+      "end": 19.08,
+      "mouth": "small"
+    },
+    {
+      "start": 19.08,
+      "end": 19.26,
+      "mouth": "wide"
+    },
+    {
+      "start": 19.26,
+      "end": 19.53,
+      "mouth": "small"
+    },
+    {
+      "start": 19.53,
+      "end": 19.62,
+      "mouth": "closed"
+    },
+    {
+      "start": 19.62,
+      "end": 19.71,
+      "mouth": "wide"
+    },
+    {
+      "start": 19.71,
+      "end": 19.89,
+      "mouth": "small"
+    },
+    {
+      "start": 19.89,
+      "end": 19.98,
+      "mouth": "closed"
+    },
+    {
+      "start": 19.98,
+      "end": 20.07,
+      "mouth": "wide"
+    },
+    {
+      "start": 20.07,
+      "end": 20.16,
+      "mouth": "small"
+    },
+    {
+      "start": 20.16,
+      "end": 20.25,
+      "mouth": "wide"
+    },
+    {
+      "start": 20.25,
+      "end": 20.52,
+      "mouth": "small"
+    },
+    {
+      "start": 20.52,
+      "end": 20.61,
+      "mouth": "wide"
+    },
+    {
+      "start": 20.61,
+      "end": 20.7,
+      "mouth": "small"
+    },
+    {
+      "start": 20.7,
+      "end": 20.88,
+      "mouth": "closed"
+    },
+    {
+      "start": 20.88,
+      "end": 21.15,
+      "mouth": "small"
+    },
+    {
+      "start": 21.15,
+      "end": 21.24,
+      "mouth": "closed"
+    },
+    {
+      "start": 21.24,
+      "end": 21.69,
+      "mouth": "wide"
+    },
+    {
+      "start": 21.69,
+      "end": 21.78,
+      "mouth": "small"
+    },
+    {
+      "start": 21.78,
+      "end": 21.87,
+      "mouth": "closed"
+    },
+    {
+      "start": 21.87,
+      "end": 21.96,
+      "mouth": "wide"
+    },
+    {
+      "start": 21.96,
+      "end": 22.05,
+      "mouth": "small"
+    },
+    {
+      "start": 22.05,
+      "end": 22.23,
+      "mouth": "closed"
+    },
+    {
+      "start": 22.23,
+      "end": 22.59,
+      "mouth": "small"
+    },
+    {
+      "start": 22.59,
+      "end": 22.68,
+      "mouth": "wide"
+    },
+    {
+      "start": 22.68,
+      "end": 22.77,
+      "mouth": "small"
+    },
+    {
+      "start": 22.77,
+      "end": 22.86,
+      "mouth": "wide"
+    },
+    {
+      "start": 22.86,
+      "end": 23.04,
+      "mouth": "small"
+    },
+    {
+      "start": 23.04,
+      "end": 23.22,
+      "mouth": "closed"
+    },
+    {
+      "start": 23.22,
+      "end": 23.31,
+      "mouth": "small"
+    },
+    {
+      "start": 23.31,
+      "end": 23.4,
+      "mouth": "closed"
+    },
+    {
+      "start": 23.4,
+      "end": 23.58,
+      "mouth": "small"
+    },
+    {
+      "start": 23.58,
+      "end": 23.67,
+      "mouth": "wide"
+    },
+    {
+      "start": 23.67,
+      "end": 23.76,
+      "mouth": "small"
+    },
+    {
+      "start": 23.76,
+      "end": 23.85,
+      "mouth": "closed"
+    },
+    {
+      "start": 23.85,
+      "end": 24.12,
+      "mouth": "small"
+    },
+    {
+      "start": 24.12,
+      "end": 24.48,
+      "mouth": "closed"
+    },
+    {
+      "start": 24.48,
+      "end": 24.66,
+      "mouth": "small"
+    },
+    {
+      "start": 24.66,
+      "end": 24.84,
+      "mouth": "wide"
+    },
+    {
+      "start": 24.84,
+      "end": 24.93,
+      "mouth": "small"
+    },
+    {
+      "start": 24.93,
+      "end": 25.02,
+      "mouth": "wide"
+    },
+    {
+      "start": 25.02,
+      "end": 25.11,
+      "mouth": "closed"
+    },
+    {
+      "start": 25.11,
+      "end": 25.2,
+      "mouth": "wide"
+    },
+    {
+      "start": 25.2,
+      "end": 25.29,
+      "mouth": "closed"
+    },
+    {
+      "start": 25.29,
+      "end": 25.38,
+      "mouth": "small"
+    },
+    {
+      "start": 25.38,
+      "end": 25.47,
+      "mouth": "wide"
+    },
+    {
+      "start": 25.47,
+      "end": 25.65,
+      "mouth": "small"
+    },
+    {
+      "start": 25.65,
+      "end": 25.74,
+      "mouth": "closed"
+    },
+    {
+      "start": 25.74,
+      "end": 25.83,
+      "mouth": "small"
+    },
+    {
+      "start": 25.83,
+      "end": 25.92,
+      "mouth": "wide"
+    },
+    {
+      "start": 25.92,
+      "end": 26.01,
+      "mouth": "closed"
+    },
+    {
+      "start": 26.01,
+      "end": 26.55,
+      "mouth": "small"
+    },
+    {
+      "start": 26.55,
+      "end": 26.73,
+      "mouth": "closed"
+    },
+    {
+      "start": 26.73,
+      "end": 26.91,
+      "mouth": "small"
+    },
+    {
+      "start": 26.91,
+      "end": 27.0,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.0,
+      "end": 27.72,
+      "mouth": "small"
+    },
+    {
+      "start": 27.72,
+      "end": 28.08,
+      "mouth": "closed"
+    },
+    {
+      "start": 28.08,
+      "end": 28.26,
+      "mouth": "small"
+    },
+    {
+      "start": 28.26,
+      "end": 28.71,
+      "mouth": "wide"
+    },
+    {
+      "start": 28.71,
+      "end": 28.8,
+      "mouth": "small"
+    },
+    {
+      "start": 28.8,
+      "end": 28.89,
+      "mouth": "wide"
+    },
+    {
+      "start": 28.89,
+      "end": 29.52,
+      "mouth": "small"
+    },
+    {
+      "start": 29.52,
+      "end": 29.79,
+      "mouth": "closed"
+    },
+    {
+      "start": 29.79,
+      "end": 29.88,
+      "mouth": "small"
+    },
+    {
+      "start": 29.88,
+      "end": 29.97,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.97,
+      "end": 30.06,
+      "mouth": "closed"
+    },
+    {
+      "start": 30.06,
+      "end": 30.24,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.24,
+      "end": 30.33,
+      "mouth": "small"
+    },
+    {
+      "start": 30.33,
+      "end": 30.42,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.42,
+      "end": 30.87,
+      "mouth": "small"
+    },
+    {
+      "start": 30.87,
+      "end": 30.96,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.96,
+      "end": 31.05,
+      "mouth": "small"
+    },
+    {
+      "start": 31.05,
+      "end": 31.14,
+      "mouth": "wide"
+    },
+    {
+      "start": 31.14,
+      "end": 31.32,
+      "mouth": "closed"
+    },
+    {
+      "start": 31.32,
+      "end": 31.41,
+      "mouth": "small"
+    },
+    {
+      "start": 31.41,
+      "end": 31.5,
+      "mouth": "wide"
+    },
+    {
+      "start": 31.5,
+      "end": 31.77,
+      "mouth": "small"
+    },
+    {
+      "start": 31.77,
+      "end": 31.95,
+      "mouth": "wide"
+    },
+    {
+      "start": 31.95,
+      "end": 32.13,
+      "mouth": "small"
+    },
+    {
+      "start": 32.13,
+      "end": 32.22,
+      "mouth": "wide"
+    },
+    {
+      "start": 32.22,
+      "end": 32.67,
+      "mouth": "small"
+    },
+    {
+      "start": 32.67,
+      "end": 32.85,
+      "mouth": "wide"
+    },
+    {
+      "start": 32.85,
+      "end": 32.94,
+      "mouth": "small"
+    },
+    {
+      "start": 32.94,
+      "end": 33.03,
+      "mouth": "closed"
+    },
+    {
+      "start": 33.03,
+      "end": 33.21,
+      "mouth": "small"
+    },
+    {
+      "start": 33.21,
+      "end": 33.39,
+      "mouth": "wide"
+    },
+    {
+      "start": 33.39,
+      "end": 33.48,
+      "mouth": "small"
+    },
+    {
+      "start": 33.48,
+      "end": 33.66,
+      "mouth": "wide"
+    },
+    {
+      "start": 33.66,
+      "end": 33.93,
+      "mouth": "closed"
+    },
+    {
+      "start": 33.93,
+      "end": 34.11,
+      "mouth": "small"
+    },
+    {
+      "start": 34.11,
+      "end": 34.2,
+      "mouth": "closed"
+    },
+    {
+      "start": 34.2,
+      "end": 34.29,
+      "mouth": "small"
+    },
+    {
+      "start": 34.29,
+      "end": 34.38,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.38,
+      "end": 35.01,
+      "mouth": "small"
+    },
+    {
+      "start": 35.01,
+      "end": 35.19,
+      "mouth": "wide"
+    },
+    {
+      "start": 35.19,
+      "end": 35.37,
+      "mouth": "small"
+    },
+    {
+      "start": 35.37,
+      "end": 35.55,
+      "mouth": "wide"
+    },
+    {
+      "start": 35.55,
+      "end": 35.64,
+      "mouth": "small"
+    },
+    {
+      "start": 35.64,
+      "end": 35.82,
+      "mouth": "closed"
+    },
+    {
+      "start": 35.82,
+      "end": 36.0,
+      "mouth": "small"
+    },
+    {
+      "start": 36.0,
+      "end": 36.27,
+      "mouth": "wide"
+    },
+    {
+      "start": 36.27,
+      "end": 36.54,
+      "mouth": "small"
+    },
+    {
+      "start": 36.54,
+      "end": 36.63,
+      "mouth": "wide"
+    },
+    {
+      "start": 36.63,
+      "end": 37.17,
+      "mouth": "small"
+    },
+    {
+      "start": 37.17,
+      "end": 37.26,
+      "mouth": "closed"
+    },
+    {
+      "start": 37.26,
+      "end": 37.35,
+      "mouth": "small"
+    },
+    {
+      "start": 37.35,
+      "end": 37.44,
+      "mouth": "closed"
+    },
+    {
+      "start": 37.44,
+      "end": 37.89,
+      "mouth": "small"
+    },
+    {
+      "start": 37.89,
+      "end": 38.25,
+      "mouth": "closed"
+    },
+    {
+      "start": 38.25,
+      "end": 38.52,
+      "mouth": "small"
+    },
+    {
+      "start": 38.52,
+      "end": 38.7,
+      "mouth": "wide"
+    },
+    {
+      "start": 38.7,
+      "end": 38.79,
+      "mouth": "closed"
+    },
+    {
+      "start": 38.79,
+      "end": 38.88,
+      "mouth": "small"
+    },
+    {
+      "start": 38.88,
+      "end": 38.97,
+      "mouth": "wide"
+    },
+    {
+      "start": 38.97,
+      "end": 39.51,
+      "mouth": "small"
+    },
+    {
+      "start": 39.51,
+      "end": 39.78,
+      "mouth": "closed"
+    },
+    {
+      "start": 39.78,
+      "end": 40.05,
+      "mouth": "wide"
+    },
+    {
+      "start": 40.05,
+      "end": 40.32,
+      "mouth": "small"
+    },
+    {
+      "start": 40.32,
+      "end": 40.41,
+      "mouth": "wide"
+    },
+    {
+      "start": 40.41,
+      "end": 40.5,
+      "mouth": "small"
+    },
+    {
+      "start": 40.5,
+      "end": 40.68,
+      "mouth": "wide"
+    },
+    {
+      "start": 40.68,
+      "end": 40.77,
+      "mouth": "small"
+    },
+    {
+      "start": 40.77,
+      "end": 40.95,
+      "mouth": "closed"
+    },
+    {
+      "start": 40.95,
+      "end": 41.04,
+      "mouth": "small"
+    },
+    {
+      "start": 41.04,
+      "end": 41.13,
+      "mouth": "wide"
+    },
+    {
+      "start": 41.13,
+      "end": 41.4,
+      "mouth": "small"
+    },
+    {
+      "start": 41.4,
+      "end": 41.49,
+      "mouth": "wide"
+    },
+    {
+      "start": 41.49,
+      "end": 41.67,
+      "mouth": "small"
+    },
+    {
+      "start": 41.67,
+      "end": 41.76,
+      "mouth": "wide"
+    },
+    {
+      "start": 41.76,
+      "end": 41.85,
+      "mouth": "small"
+    },
+    {
+      "start": 41.85,
+      "end": 41.94,
+      "mouth": "closed"
+    },
+    {
+      "start": 41.94,
+      "end": 42.03,
+      "mouth": "wide"
+    },
+    {
+      "start": 42.03,
+      "end": 42.12,
+      "mouth": "small"
+    },
+    {
+      "start": 42.12,
+      "end": 42.3,
+      "mouth": "closed"
+    },
+    {
+      "start": 42.3,
+      "end": 42.66,
+      "mouth": "small"
+    },
+    {
+      "start": 42.66,
+      "end": 42.75,
+      "mouth": "closed"
+    },
+    {
+      "start": 42.75,
+      "end": 42.84,
+      "mouth": "small"
+    },
+    {
+      "start": 42.84,
+      "end": 42.93,
+      "mouth": "closed"
+    },
+    {
+      "start": 42.93,
+      "end": 43.02,
+      "mouth": "small"
+    },
+    {
+      "start": 43.02,
+      "end": 43.2,
+      "mouth": "wide"
+    },
+    {
+      "start": 43.2,
+      "end": 43.29,
+      "mouth": "small"
+    },
+    {
+      "start": 43.29,
+      "end": 43.38,
+      "mouth": "closed"
+    },
+    {
+      "start": 43.38,
+      "end": 43.56,
+      "mouth": "small"
+    },
+    {
+      "start": 43.56,
+      "end": 43.65,
+      "mouth": "closed"
+    },
+    {
+      "start": 43.65,
+      "end": 43.74,
+      "mouth": "small"
+    },
+    {
+      "start": 43.74,
+      "end": 43.83,
+      "mouth": "wide"
+    },
+    {
+      "start": 43.83,
+      "end": 43.92,
+      "mouth": "closed"
+    },
+    {
+      "start": 43.92,
+      "end": 44.01,
+      "mouth": "small"
+    },
+    {
+      "start": 44.01,
+      "end": 44.1,
+      "mouth": "wide"
+    },
+    {
+      "start": 44.1,
+      "end": 44.19,
+      "mouth": "small"
+    },
+    {
+      "start": 44.19,
+      "end": 44.91,
+      "mouth": "closed"
+    },
+    {
+      "start": 44.91,
+      "end": 45.36,
+      "mouth": "wide"
+    },
+    {
+      "start": 45.36,
+      "end": 45.45,
+      "mouth": "small"
+    },
+    {
+      "start": 45.45,
+      "end": 45.54,
+      "mouth": "closed"
+    },
+    {
+      "start": 45.54,
+      "end": 45.63,
+      "mouth": "small"
+    },
+    {
+      "start": 45.63,
+      "end": 45.72,
+      "mouth": "wide"
+    },
+    {
+      "start": 45.72,
+      "end": 46.17,
+      "mouth": "small"
+    },
+    {
+      "start": 46.17,
+      "end": 46.35,
+      "mouth": "wide"
+    },
+    {
+      "start": 46.35,
+      "end": 46.53,
+      "mouth": "small"
+    },
+    {
+      "start": 46.53,
+      "end": 46.71,
+      "mouth": "wide"
+    },
+    {
+      "start": 46.71,
+      "end": 46.89,
+      "mouth": "small"
+    },
+    {
+      "start": 46.89,
+      "end": 46.98,
+      "mouth": "wide"
+    },
+    {
+      "start": 46.98,
+      "end": 47.07,
+      "mouth": "small"
+    },
+    {
+      "start": 47.07,
+      "end": 47.25,
+      "mouth": "closed"
+    },
+    {
+      "start": 47.25,
+      "end": 47.61,
+      "mouth": "small"
+    },
+    {
+      "start": 47.61,
+      "end": 47.79,
+      "mouth": "wide"
+    },
+    {
+      "start": 47.79,
+      "end": 48.24,
+      "mouth": "small"
+    },
+    {
+      "start": 48.24,
+      "end": 48.6,
+      "mouth": "closed"
+    },
+    {
+      "start": 48.6,
+      "end": 48.78,
+      "mouth": "small"
+    },
+    {
+      "start": 48.78,
+      "end": 48.96,
+      "mouth": "wide"
+    },
+    {
+      "start": 48.96,
+      "end": 49.05,
+      "mouth": "small"
+    },
+    {
+      "start": 49.05,
+      "end": 49.14,
+      "mouth": "closed"
+    },
+    {
+      "start": 49.14,
+      "end": 49.23,
+      "mouth": "small"
+    },
+    {
+      "start": 49.23,
+      "end": 49.5,
+      "mouth": "wide"
+    },
+    {
+      "start": 49.5,
+      "end": 49.86,
+      "mouth": "small"
+    },
+    {
+      "start": 49.86,
+      "end": 49.95,
+      "mouth": "closed"
+    },
+    {
+      "start": 49.95,
+      "end": 50.04,
+      "mouth": "small"
+    },
+    {
+      "start": 50.04,
+      "end": 50.22,
+      "mouth": "wide"
+    },
+    {
+      "start": 50.22,
+      "end": 50.31,
+      "mouth": "closed"
+    },
+    {
+      "start": 50.31,
+      "end": 50.67,
+      "mouth": "wide"
+    },
+    {
+      "start": 50.67,
+      "end": 51.03,
+      "mouth": "small"
+    },
+    {
+      "start": 51.03,
+      "end": 51.57,
+      "mouth": "closed"
+    },
+    {
+      "start": 51.57,
+      "end": 51.75,
+      "mouth": "small"
+    },
+    {
+      "start": 51.75,
+      "end": 51.84,
+      "mouth": "wide"
+    },
+    {
+      "start": 51.84,
+      "end": 51.93,
+      "mouth": "small"
+    },
+    {
+      "start": 51.93,
+      "end": 52.02,
+      "mouth": "wide"
+    },
+    {
+      "start": 52.02,
+      "end": 52.11,
+      "mouth": "small"
+    },
+    {
+      "start": 52.11,
+      "end": 52.2,
+      "mouth": "wide"
+    },
+    {
+      "start": 52.2,
+      "end": 52.29,
+      "mouth": "small"
+    },
+    {
+      "start": 52.29,
+      "end": 52.38,
+      "mouth": "wide"
+    },
+    {
+      "start": 52.38,
+      "end": 52.47,
+      "mouth": "small"
+    },
+    {
+      "start": 52.47,
+      "end": 52.83,
+      "mouth": "closed"
+    },
+    {
+      "start": 52.83,
+      "end": 53.01,
+      "mouth": "wide"
+    },
+    {
+      "start": 53.01,
+      "end": 53.1,
+      "mouth": "small"
+    },
+    {
+      "start": 53.1,
+      "end": 53.55,
+      "mouth": "wide"
+    },
+    {
+      "start": 53.55,
+      "end": 53.64,
+      "mouth": "closed"
+    },
+    {
+      "start": 53.64,
+      "end": 53.82,
+      "mouth": "small"
+    },
+    {
+      "start": 53.82,
+      "end": 54.36,
+      "mouth": "closed"
+    }
+  ],
+  "word_timeline": [
+    {
+      "word": "With",
+      "start": 0.0,
+      "end": 0.5199999809265137
+    },
+    {
+      "word": "just",
+      "start": 0.5199999809265137,
+      "end": 0.8799999952316284
+    },
+    {
+      "word": "155",
+      "start": 0.8799999952316284,
+      "end": 1.9800000190734863
+    },
+    {
+      "word": "horsepower",
+      "start": 1.9800000190734863,
+      "end": 2.4000000953674316
+    },
+    {
+      "word": "and",
+      "start": 2.4000000953674316,
+      "end": 2.8399999141693115
+    },
+    {
+      "word": "148",
+      "start": 2.8399999141693115,
+      "end": 3.5999999046325684
+    },
+    {
+      "word": "pound",
+      "start": 3.5999999046325684,
+      "end": 3.940000057220459
+    },
+    {
+      "word": "feet",
+      "start": 3.940000057220459,
+      "end": 4.019999980926514
+    },
+    {
+      "word": "this",
+      "start": 4.480000019073486,
+      "end": 4.480000019073486
+    },
+    {
+      "word": "early",
+      "start": 4.480000019073486,
+      "end": 4.900000095367432
+    },
+    {
+      "word": "hardtop",
+      "start": 4.900000095367432,
+      "end": 5.260000228881836
+    },
+    {
+      "word": "tied",
+      "start": 5.260000228881836,
+      "end": 5.559999942779541
+    },
+    {
+      "word": "a",
+      "start": 5.559999942779541,
+      "end": 5.840000152587891
+    },
+    {
+      "word": "lighter",
+      "start": 5.840000152587891,
+      "end": 6.019999980926514
+    },
+    {
+      "word": "softtop",
+      "start": 6.019999980926514,
+      "end": 6.440000057220459
+    },
+    {
+      "word": "to",
+      "start": 6.440000057220459,
+      "end": 6.639999866485596
+    },
+    {
+      "word": "60",
+      "start": 6.639999866485596,
+      "end": 6.980000019073486
+    },
+    {
+      "word": "in",
+      "start": 6.980000019073486,
+      "end": 7.260000228881836
+    },
+    {
+      "word": "6",
+      "start": 7.260000228881836,
+      "end": 7.699999809265137
+    },
+    {
+      "word": "1",
+      "start": 7.699999809265137,
+      "end": 8.180000305175781
+    },
+    {
+      "word": "seconds",
+      "start": 8.180000305175781,
+      "end": 8.4399995803833
+    },
+    {
+      "word": "The",
+      "start": 8.859999656677246,
+      "end": 8.960000038146973
+    },
+    {
+      "word": "Mazda",
+      "start": 8.960000038146973,
+      "end": 9.239999771118164
+    },
+    {
+      "word": "MX",
+      "start": 9.239999771118164,
+      "end": 9.5600004196167
+    },
+    {
+      "word": "5",
+      "start": 9.5600004196167,
+      "end": 9.819999694824219
+    },
+    {
+      "word": "Miata",
+      "start": 9.819999694824219,
+      "end": 10.039999961853027
+    },
+    {
+      "word": "RF",
+      "start": 10.039999961853027,
+      "end": 10.4399995803833
+    },
+    {
+      "word": "Club",
+      "start": 10.4399995803833,
+      "end": 10.699999809265137
+    },
+    {
+      "word": "goes",
+      "start": 10.699999809265137,
+      "end": 11.100000381469727
+    },
+    {
+      "word": "back",
+      "start": 11.100000381469727,
+      "end": 11.300000190734863
+    },
+    {
+      "word": "to",
+      "start": 11.300000190734863,
+      "end": 11.520000457763672
+    },
+    {
+      "word": "2016",
+      "start": 11.520000457763672,
+      "end": 12.0600004196167
+    },
+    {
+      "word": "when",
+      "start": 12.479999542236328,
+      "end": 12.65999984741211
+    },
+    {
+      "word": "Mazda",
+      "start": 12.65999984741211,
+      "end": 13.0
+    },
+    {
+      "word": "fired",
+      "start": 13.0,
+      "end": 13.319999694824219
+    },
+    {
+      "word": "up",
+      "start": 13.319999694824219,
+      "end": 13.619999885559082
+    },
+    {
+      "word": "fastback",
+      "start": 13.619999885559082,
+      "end": 13.979999542236328
+    },
+    {
+      "word": "production",
+      "start": 13.979999542236328,
+      "end": 14.319999694824219
+    },
+    {
+      "word": "at",
+      "start": 14.319999694824219,
+      "end": 14.680000305175781
+    },
+    {
+      "word": "its",
+      "start": 14.680000305175781,
+      "end": 14.899999618530273
+    },
+    {
+      "word": "Ujina",
+      "start": 14.899999618530273,
+      "end": 15.199999809265137
+    },
+    {
+      "word": "plant",
+      "start": 15.199999809265137,
+      "end": 15.5
+    },
+    {
+      "word": "in",
+      "start": 15.5,
+      "end": 15.859999656677246
+    },
+    {
+      "word": "Hiroshima",
+      "start": 15.859999656677246,
+      "end": 16.200000762939453
+    },
+    {
+      "word": "That",
+      "start": 16.639999389648438,
+      "end": 16.84000015258789
+    },
+    {
+      "word": "air",
+      "start": 16.84000015258789,
+      "end": 17.15999984741211
+    },
+    {
+      "word": "dam",
+      "start": 17.15999984741211,
+      "end": 17.260000228881836
+    },
+    {
+      "word": "you",
+      "start": 17.260000228881836,
+      "end": 17.459999084472656
+    },
+    {
+      "word": "see",
+      "start": 17.459999084472656,
+      "end": 17.600000381469727
+    },
+    {
+      "word": "here",
+      "start": 17.600000381469727,
+      "end": 18.020000457763672
+    },
+    {
+      "word": "came",
+      "start": 18.020000457763672,
+      "end": 18.260000228881836
+    },
+    {
+      "word": "standard",
+      "start": 18.260000228881836,
+      "end": 18.6200008392334
+    },
+    {
+      "word": "The",
+      "start": 18.979999542236328,
+      "end": 19.15999984741211
+    },
+    {
+      "word": "optional",
+      "start": 19.15999984741211,
+      "end": 19.520000457763672
+    },
+    {
+      "word": "forged",
+      "start": 19.520000457763672,
+      "end": 19.899999618530273
+    },
+    {
+      "word": "BBS",
+      "start": 19.899999618530273,
+      "end": 20.399999618530273
+    },
+    {
+      "word": "wheels",
+      "start": 20.399999618530273,
+      "end": 20.68000030517578
+    },
+    {
+      "word": "come",
+      "start": 20.68000030517578,
+      "end": 21.059999465942383
+    },
+    {
+      "word": "with",
+      "start": 21.059999465942383,
+      "end": 21.34000015258789
+    },
+    {
+      "word": "Brembos",
+      "start": 21.34000015258789,
+      "end": 21.579999923706055
+    },
+    {
+      "word": "up",
+      "start": 21.579999923706055,
+      "end": 22.040000915527344
+    },
+    {
+      "word": "front",
+      "start": 22.040000915527344,
+      "end": 22.040000915527344
+    },
+    {
+      "word": "but",
+      "start": 22.15999984741211,
+      "end": 22.3799991607666
+    },
+    {
+      "word": "the",
+      "start": 22.3799991607666,
+      "end": 22.600000381469727
+    },
+    {
+      "word": "rear",
+      "start": 22.600000381469727,
+      "end": 22.780000686645508
+    },
+    {
+      "word": "brakes",
+      "start": 22.780000686645508,
+      "end": 23.0
+    },
+    {
+      "word": "keep",
+      "start": 23.0,
+      "end": 23.360000610351562
+    },
+    {
+      "word": "the",
+      "start": 23.360000610351562,
+      "end": 23.579999923706055
+    },
+    {
+      "word": "stock",
+      "start": 23.579999923706055,
+      "end": 23.84000015258789
+    },
+    {
+      "word": "hardware",
+      "start": 23.84000015258789,
+      "end": 24.100000381469727
+    },
+    {
+      "word": "The",
+      "start": 24.399999618530273,
+      "end": 24.600000381469727
+    },
+    {
+      "word": "power",
+      "start": 24.600000381469727,
+      "end": 24.940000534057617
+    },
+    {
+      "word": "hardtop",
+      "start": 24.940000534057617,
+      "end": 25.239999771118164
+    },
+    {
+      "word": "folds",
+      "start": 25.239999771118164,
+      "end": 25.520000457763672
+    },
+    {
+      "word": "in",
+      "start": 25.520000457763672,
+      "end": 25.780000686645508
+    },
+    {
+      "word": "13",
+      "start": 25.780000686645508,
+      "end": 26.200000762939453
+    },
+    {
+      "word": "seconds",
+      "start": 26.200000762939453,
+      "end": 26.520000457763672
+    },
+    {
+      "word": "without",
+      "start": 26.520000457763672,
+      "end": 27.020000457763672
+    },
+    {
+      "word": "eating",
+      "start": 27.020000457763672,
+      "end": 27.239999771118164
+    },
+    {
+      "word": "into",
+      "start": 27.239999771118164,
+      "end": 27.420000076293945
+    },
+    {
+      "word": "the",
+      "start": 27.420000076293945,
+      "end": 27.760000228881836
+    },
+    {
+      "word": "trunk",
+      "start": 27.760000228881836,
+      "end": 27.780000686645508
+    },
+    {
+      "word": "The",
+      "start": 28.079999923706055,
+      "end": 28.299999237060547
+    },
+    {
+      "word": "rear",
+      "start": 28.299999237060547,
+      "end": 28.520000457763672
+    },
+    {
+      "word": "window",
+      "start": 28.520000457763672,
+      "end": 28.760000228881836
+    },
+    {
+      "word": "disappears",
+      "start": 28.760000228881836,
+      "end": 29.18000030517578
+    },
+    {
+      "word": "too",
+      "start": 29.18000030517578,
+      "end": 29.520000457763672
+    },
+    {
+      "word": "That",
+      "start": 29.520000457763672,
+      "end": 30.040000915527344
+    },
+    {
+      "word": "Edelbrock",
+      "start": 30.040000915527344,
+      "end": 30.5
+    },
+    {
+      "word": "supercharger",
+      "start": 30.5,
+      "end": 31.100000381469727
+    },
+    {
+      "word": "runs",
+      "start": 31.100000381469727,
+      "end": 31.559999465942383
+    },
+    {
+      "word": "our",
+      "start": 31.559999465942383,
+      "end": 31.780000686645508
+    },
+    {
+      "word": "water",
+      "start": 31.780000686645508,
+      "end": 32.13999938964844
+    },
+    {
+      "word": "cooled",
+      "start": 32.13999938964844,
+      "end": 32.400001525878906
+    },
+    {
+      "word": "intercooler",
+      "start": 32.400001525878906,
+      "end": 32.900001525878906
+    },
+    {
+      "word": "and",
+      "start": 33.13999938964844,
+      "end": 33.220001220703125
+    },
+    {
+      "word": "this",
+      "start": 33.220001220703125,
+      "end": 33.47999954223633
+    },
+    {
+      "word": "setup",
+      "start": 33.47999954223633,
+      "end": 33.720001220703125
+    },
+    {
+      "word": "puts",
+      "start": 33.720001220703125,
+      "end": 34.119998931884766
+    },
+    {
+      "word": "182",
+      "start": 34.119998931884766,
+      "end": 35.119998931884766
+    },
+    {
+      "word": "horsepower",
+      "start": 35.119998931884766,
+      "end": 35.52000045776367
+    },
+    {
+      "word": "and",
+      "start": 35.86000061035156,
+      "end": 36.41999816894531
+    },
+    {
+      "word": "178",
+      "start": 36.41999816894531,
+      "end": 36.97999954223633
+    },
+    {
+      "word": "pound",
+      "start": 36.97999954223633,
+      "end": 37.29999923706055
+    },
+    {
+      "word": "feet",
+      "start": 37.29999923706055,
+      "end": 37.34000015258789
+    },
+    {
+      "word": "to",
+      "start": 37.34000015258789,
+      "end": 37.52000045776367
+    },
+    {
+      "word": "the",
+      "start": 37.52000045776367,
+      "end": 37.900001525878906
+    },
+    {
+      "word": "wheels",
+      "start": 37.900001525878906,
+      "end": 37.900001525878906
+    },
+    {
+      "word": "The",
+      "start": 38.29999923706055,
+      "end": 38.52000045776367
+    },
+    {
+      "word": "short",
+      "start": 38.52000045776367,
+      "end": 38.79999923706055
+    },
+    {
+      "word": "throw",
+      "start": 38.79999923706055,
+      "end": 38.959999084472656
+    },
+    {
+      "word": "6",
+      "start": 38.959999084472656,
+      "end": 39.31999969482422
+    },
+    {
+      "word": "speed",
+      "start": 39.31999969482422,
+      "end": 39.5
+    },
+    {
+      "word": "drives",
+      "start": 39.5,
+      "end": 40.099998474121094
+    },
+    {
+      "word": "the",
+      "start": 40.099998474121094,
+      "end": 40.36000061035156
+    },
+    {
+      "word": "rear",
+      "start": 40.36000061035156,
+      "end": 40.52000045776367
+    },
+    {
+      "word": "wheels",
+      "start": 40.52000045776367,
+      "end": 40.7400016784668
+    },
+    {
+      "word": "through",
+      "start": 40.7400016784668,
+      "end": 41.099998474121094
+    },
+    {
+      "word": "a",
+      "start": 41.099998474121094,
+      "end": 41.34000015258789
+    },
+    {
+      "word": "limited",
+      "start": 41.34000015258789,
+      "end": 41.599998474121094
+    },
+    {
+      "word": "slick",
+      "start": 41.599998474121094,
+      "end": 41.880001068115234
+    },
+    {
+      "word": "diff",
+      "start": 41.880001068115234,
+      "end": 42.13999938964844
+    },
+    {
+      "word": "that",
+      "start": 42.13999938964844,
+      "end": 42.540000915527344
+    },
+    {
+      "word": "helps",
+      "start": 42.540000915527344,
+      "end": 42.70000076293945
+    },
+    {
+      "word": "them",
+      "start": 42.70000076293945,
+      "end": 43.0
+    },
+    {
+      "word": "hook",
+      "start": 43.0,
+      "end": 43.15999984741211
+    },
+    {
+      "word": "up",
+      "start": 43.15999984741211,
+      "end": 43.380001068115234
+    },
+    {
+      "word": "out",
+      "start": 43.380001068115234,
+      "end": 43.560001373291016
+    },
+    {
+      "word": "of",
+      "start": 43.560001373291016,
+      "end": 43.79999923706055
+    },
+    {
+      "word": "tight",
+      "start": 43.79999923706055,
+      "end": 43.939998626708984
+    },
+    {
+      "word": "corners",
+      "start": 43.939998626708984,
+      "end": 44.220001220703125
+    },
+    {
+      "word": "These",
+      "start": 44.880001068115234,
+      "end": 45.099998474121094
+    },
+    {
+      "word": "were",
+      "start": 45.099998474121094,
+      "end": 45.2400016784668
+    },
+    {
+      "word": "about",
+      "start": 45.2400016784668,
+      "end": 45.540000915527344
+    },
+    {
+      "word": "36",
+      "start": 45.540000915527344,
+      "end": 46.119998931884766
+    },
+    {
+      "word": "000",
+      "start": 46.119998931884766,
+      "end": 46.400001525878906
+    },
+    {
+      "word": "new",
+      "start": 46.400001525878906,
+      "end": 47.08000183105469
+    },
+    {
+      "word": "with",
+      "start": 47.08000183105469,
+      "end": 47.459999084472656
+    },
+    {
+      "word": "the",
+      "start": 47.459999084472656,
+      "end": 47.7400016784668
+    },
+    {
+      "word": "Brembo",
+      "start": 47.7400016784668,
+      "end": 47.84000015258789
+    },
+    {
+      "word": "package",
+      "start": 47.84000015258789,
+      "end": 48.2400016784668
+    },
+    {
+      "word": "and",
+      "start": 48.34000015258789,
+      "end": 48.720001220703125
+    },
+    {
+      "word": "now",
+      "start": 48.720001220703125,
+      "end": 49.02000045776367
+    },
+    {
+      "word": "they're",
+      "start": 49.02000045776367,
+      "end": 49.31999969482422
+    },
+    {
+      "word": "going",
+      "start": 49.31999969482422,
+      "end": 49.540000915527344
+    },
+    {
+      "word": "for",
+      "start": 49.540000915527344,
+      "end": 49.720001220703125
+    },
+    {
+      "word": "about",
+      "start": 49.720001220703125,
+      "end": 49.97999954223633
+    },
+    {
+      "word": "34",
+      "start": 49.97999954223633,
+      "end": 50.52000045776367
+    },
+    {
+      "word": "000",
+      "start": 50.52000045776367,
+      "end": 50.79999923706055
+    },
+    {
+      "word": "Would",
+      "start": 51.400001525878906,
+      "end": 51.7599983215332
+    },
+    {
+      "word": "you",
+      "start": 51.7599983215332,
+      "end": 51.900001525878906
+    },
+    {
+      "word": "go",
+      "start": 51.900001525878906,
+      "end": 52.08000183105469
+    },
+    {
+      "word": "hardtop",
+      "start": 52.08000183105469,
+      "end": 52.459999084472656
+    },
+    {
+      "word": "or",
+      "start": 52.459999084472656,
+      "end": 52.91999816894531
+    },
+    {
+      "word": "the",
+      "start": 52.91999816894531,
+      "end": 53.2400016784668
+    },
+    {
+      "word": "lighter",
+      "start": 53.2400016784668,
+      "end": 53.34000015258789
+    },
+    {
+      "word": "softtop",
+      "start": 53.34000015258789,
+      "end": 53.84000015258789
+    }
+  ],
+  "word_alignment_failed": null,
+  "media": [
+    {
+      "path": "images/manual/front-nobg.png",
+      "type": "exterior",
+      "category": "exterior_front",
+      "facing_direction": "left"
+    },
+    {
+      "path": "images/manual/front-nobg.png",
+      "type": "exterior",
+      "category": "exterior_front",
+      "facing_direction": "left"
+    },
+    {
+      "path": "images/manual/front-nobg.png",
+      "type": "exterior",
+      "category": "exterior_front",
+      "facing_direction": "left"
+    },
+    {
+      "path": "images/manual/side-nobg.png",
+      "type": "exterior",
+      "category": "exterior_side",
+      "facing_direction": "left"
+    },
+    {
+      "path": "images/manual/rear-nobg.png",
+      "type": "exterior",
+      "category": "exterior_rear",
+      "facing_direction": "right"
+    },
+    {
+      "path": "images/manual/engine.jpg",
+      "type": "engine",
+      "category": "engine_bay",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/manual/interior.jpg",
+      "type": "interior",
+      "category": "interior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/manual/front-nobg.png",
+      "type": "exterior",
+      "category": "exterior_front",
+      "facing_direction": "left"
+    }
+  ],
+  "photo_sections": [
+    {
+      "id": "front",
+      "label": "Front",
+      "hero": {
+        "path": "images/manual/front-nobg.png",
+        "type": "exterior",
+        "category": "exterior_front",
+        "facing_direction": "left"
+      },
+      "photos": [
+        {
+          "path": "images/manual-extra/1-photo.jpg",
+          "type": "detail",
+          "category": "other_detail",
+          "facing_direction": "unclear",
+          "label": "Front close-up",
+          "slot": "front",
+          "role": "detail",
+          "photo_id": "front-closeup-1796241465881-1-1",
+          "cue_label": "[front-closeup-1796241465881-1-1] Front close-up",
+          "note": ""
+        },
+        {
+          "path": "images/manual-extra/2-photo.jpg",
+          "type": "detail",
+          "category": "other_detail",
+          "facing_direction": "unclear",
+          "label": "Front close-up",
+          "slot": "front",
+          "role": "detail",
+          "photo_id": "front-closeup-1796241478650-3-2",
+          "cue_label": "[front-closeup-1796241478650-3-2] Front close-up",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "side",
+      "label": "Side",
+      "hero": {
+        "path": "images/manual/side-nobg.png",
+        "type": "exterior",
+        "category": "exterior_side",
+        "facing_direction": "left"
+      },
+      "photos": [
+        {
+          "path": "images/manual-extra/3-photo.jpg",
+          "type": "detail",
+          "category": "other_detail",
+          "facing_direction": "unclear",
+          "label": "Side close-up",
+          "slot": "side",
+          "role": "detail",
+          "photo_id": "side-closeup-1796241485702-4-3",
+          "cue_label": "[side-closeup-1796241485702-4-3] Side close-up",
+          "note": ""
+        },
+        {
+          "path": "images/manual-extra/4-photo.jpg",
+          "type": "detail",
+          "category": "other_detail",
+          "facing_direction": "unclear",
+          "label": "Side close-up",
+          "slot": "side",
+          "role": "detail",
+          "photo_id": "side-closeup-1796241493325-5-4",
+          "cue_label": "[side-closeup-1796241493325-5-4] Side close-up",
+          "note": ""
+        },
+        {
+          "path": "images/manual-extra/5-photo.jpg",
+          "type": "detail",
+          "category": "other_detail",
+          "facing_direction": "unclear",
+          "label": "Side close-up",
+          "slot": "side",
+          "role": "detail",
+          "photo_id": "side-closeup-1796241502810-6-5",
+          "cue_label": "[side-closeup-1796241502810-6-5] Side close-up",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "rear",
+      "label": "Rear",
+      "hero": {
+        "path": "images/manual/rear-nobg.png",
+        "type": "exterior",
+        "category": "exterior_rear",
+        "facing_direction": "right"
+      },
+      "photos": [
+        {
+          "path": "images/manual-extra/0-photo.jpg",
+          "type": "detail",
+          "category": "other_detail",
+          "facing_direction": "unclear",
+          "label": "Rear close-up",
+          "slot": "rear",
+          "role": "detail",
+          "photo_id": "rear-closeup-1796241461580-0-0",
+          "cue_label": "[rear-closeup-1796241461580-0-0] Rear close-up",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "engine",
+      "label": "Engine bay",
+      "hero": {
+        "path": "images/manual/engine.jpg",
+        "type": "engine",
+        "category": "engine_bay",
+        "facing_direction": "unclear"
+      },
+      "photos": [
+        {
+          "path": "images/manual-extra/6-photo.jpg",
+          "type": "detail",
+          "category": "other_detail",
+          "facing_direction": "unclear",
+          "label": "Engine bay close-up",
+          "slot": "engine",
+          "role": "detail",
+          "photo_id": "engine-closeup-1796241515934-7-6",
+          "cue_label": "[engine-closeup-1796241515934-7-6] Engine bay close-up",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "interior",
+      "label": "Interior",
+      "hero": {
+        "path": "images/manual/interior.jpg",
+        "type": "interior",
+        "category": "interior",
+        "facing_direction": "unclear"
+      },
+      "photos": [
+        {
+          "path": "images/manual-extra/7-photo.jpg",
+          "type": "detail",
+          "category": "other_detail",
+          "facing_direction": "unclear",
+          "label": "Interior close-up",
+          "slot": "interior",
+          "role": "detail",
+          "photo_id": "interior-closeup-1796241518774-8-7",
+          "cue_label": "[interior-closeup-1796241518774-8-7] Interior close-up",
+          "note": ""
+        },
+        {
+          "path": "images/manual-extra/8-photo.jpg",
+          "type": "detail",
+          "category": "other_detail",
+          "facing_direction": "unclear",
+          "label": "Interior close-up",
+          "slot": "interior",
+          "role": "detail",
+          "photo_id": "interior-closeup-1796241527152-9-8",
+          "cue_label": "[interior-closeup-1796241527152-9-8] Interior close-up",
+          "note": ""
+        },
+        {
+          "path": "images/manual-extra/9-photo.jpg",
+          "type": "detail",
+          "category": "other_detail",
+          "facing_direction": "unclear",
+          "label": "Interior close-up",
+          "slot": "interior",
+          "role": "detail",
+          "photo_id": "interior-closeup-1796241538355-10-9",
+          "cue_label": "[interior-closeup-1796241538355-10-9] Interior close-up",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "selected_auction": {},
+  "listing_facts": {
+    "auction_url": "https://carsandbids.com/auctions/9QMe8lOE/2018-mazda-mx-5-miata-rf-club?ss_id=6ca335ad-d66b-4a65-b7e7-c8d54625d3b9&ref=pr_1_26",
+    "title": "2018 Mazda MX-5 Miata RF Club",
+    "price_text": "Sold for $33,500",
+    "auction_state": "sold",
+    "facts": {
+      "Make": "Mazda",
+      "Engine": "2.0L I-4",
+      "Model": "ND Miata",
+      "Drivetrain": "Rear-wheel drive",
+      "Transmission": "Manual (6-Speed)",
+      "Body Style": "Convertible"
+    },
+    "sections": {
+      "Highlights": "THIS\u2026 is a 2018 Mazda MX-5 Miata RF Club, finished in Soul Red Crystal with a black leather-trimmed interior. This MX-5 is equipped with the desirable 6-speed manual transmission. The attached Carfax vehicle history report shows no accidents or damage in this Mazda\u2019s past. It also shows it's been registered by one owner in Arizona since new. This MX-5 is an \"RF\" model, which stands for \"Retractable Fastback\" - a reference to the car's power-retractable roof - and comes in the \u201cClub\u201d trim, which adds upgrades such as a limited-slip differential, Bilstein shock absorbers with sport suspension, a Bose sound system, and Mazda Connect infotainment system. This Miata RF Club was also comes with the Brembo/BBS Package, which adds 17-inch BBS wheels and Brembo front brakes. The \"ND\" Miata debuted for the 2016 model year, and it strikes a balance as a modern, nicely-appointed roadster that still maintains the intended nature of a Miata as a fun, uncomplicated, lightweight sports car at an accessible price. Power comes from a 2.0-liter inline-4, rated at 155 horsepower and 148 lb-ft of torque in stock form. According to a dyno sheet shown in the photo gallery below, this Miata produces about 182 horsepower and 178 lb-ft of torque at the wheels. Output is sent to the rear wheels via a 6-speed manual transmission.",
+      "Equipment": "Brembo/BBS Package (17-inch BBS forged-aluminum wheels, Brembo front brakes) 6-speed manual transmission with short-throw shifter Limited slip differential Bilstein shock absorbers with sport suspension Power retractable fastback roof Leather trimmed heated bucket seats Leather-wrapped steering wheel, shift knob, and parking brake handle Mazda Connect infotainment system with 7-inch display Mazda Navigation system 9-speaker Bose sound system with headrest speakers Blind spot monitoring Rear cross traffic alert Tire pressure monitoring system Rubber floor mats and trunk liner",
+      "Seller Notes": "There is a loan on this vehicle. Sale proceeds will be used to satisfy the loan and allow the seller to transfer the title to the winning bidder. Please contact the seller directly with any questions."
+    }
+  },
+  "market_value": {
+    "count": 1,
+    "median": 33500,
+    "low": 33500,
+    "high": 33500,
+    "examples": [],
+    "source": "sale"
+  },
+  "voice_auditions": {
+    "onyx": "single-mazda-mx-5-miata-rf-club-20261202195937/voice_auditions/onyx.mp3",
+    "british_narrator": "single-mazda-mx-5-miata-rf-club-20261202195937/voice_auditions/british_narrator.mp3",
+    "british_dry_wit": "single-mazda-mx-5-miata-rf-club-20261202195937/voice_auditions/british_dry_wit.mp3",
+    "british_energetic": "single-mazda-mx-5-miata-rf-club-20261202195937/voice_auditions/british_energetic.mp3",
+    "british_deep_narrator": "single-mazda-mx-5-miata-rf-club-20261202195937/voice_auditions/british_deep_narrator.mp3"
+  },
+  "side_profile_media_path": "/home/runner/work/AI-horror-stories/AI-horror-stories/cars/single-car-shorts/single-mazda-mx-5-miata-rf-club-20261202195937/images/manual/side-nobg.png",
+  "side_profile_facing_direction": "left",
+  "narrator_render": {
+    "version": "v21",
+    "fps": 24,
+    "shots": [
+      {
+        "start": 0.0,
+        "layout": "bottom-right",
+        "framing": "full"
+      },
+      {
+        "start": 8.519999980926514,
+        "layout": "bottom-center",
+        "framing": "half"
+      },
+      {
+        "start": 16.249999523162842,
+        "layout": "close-right",
+        "framing": "bust"
+      },
+      {
+        "start": 24.25,
+        "layout": "bottom-right",
+        "framing": "half"
+      },
+      {
+        "start": 37.52000045776367,
+        "layout": "bottom-center",
+        "framing": "half"
+      }
+    ],
+    "gestures": [
+      {
+        "start": 0.65,
+        "pose": "leftTalk"
+      },
+      {
+        "start": 2.1,
+        "pose": "rest"
+      },
+      {
+        "start": 4.05,
+        "pose": "rightTalk"
+      },
+      {
+        "start": 5.5,
+        "pose": "rest"
+      },
+      {
+        "start": 7.45,
+        "pose": "open"
+      },
+      {
+        "start": 8.9,
+        "pose": "rest"
+      },
+      {
+        "start": 10.85,
+        "pose": "chest"
+      },
+      {
+        "start": 12.3,
+        "pose": "rest"
+      },
+      {
+        "start": 14.25,
+        "pose": "leftTalk"
+      },
+      {
+        "start": 15.7,
+        "pose": "rest"
+      },
+      {
+        "start": 17.65,
+        "pose": "rightTalk"
+      },
+      {
+        "start": 19.1,
+        "pose": "rest"
+      },
+      {
+        "start": 21.05,
+        "pose": "open"
+      },
+      {
+        "start": 22.5,
+        "pose": "rest"
+      },
+      {
+        "start": 25.4,
+        "pose": "chest"
+      },
+      {
+        "start": 26.85,
+        "pose": "rest"
+      },
+      {
+        "start": 28.8,
+        "pose": "leftTalk"
+      },
+      {
+        "start": 30.25,
+        "pose": "rest"
+      },
+      {
+        "start": 32.2,
+        "pose": "rightTalk"
+      },
+      {
+        "start": 33.65,
+        "pose": "rest"
+      },
+      {
+        "start": 35.6,
+        "pose": "open"
+      },
+      {
+        "start": 37.05,
+        "pose": "rest"
+      },
+      {
+        "start": 39.0,
+        "pose": "chest"
+      },
+      {
+        "start": 40.45,
+        "pose": "rest"
+      },
+      {
+        "start": 42.4,
+        "pose": "leftTalk"
+      },
+      {
+        "start": 43.85,
+        "pose": "rest"
+      },
+      {
+        "start": 45.8,
+        "pose": "rightTalk"
+      },
+      {
+        "start": 47.25,
+        "pose": "rest"
+      },
+      {
+        "start": 49.2,
+        "pose": "open"
+      },
+      {
+        "start": 50.65,
+        "pose": "rest"
+      },
+      {
+        "start": 52.6,
+        "pose": "chest"
+      },
+      {
+        "start": 54.05,
+        "pose": "rest"
+      }
+    ],
+    "safe_top": 0.65,
+    "continuous_motion": true
+  },
+  "photo_presentation": {
+    "version": 2,
+    "cues": [
+      {
+        "start": 0.0,
+        "end": 8.519999980926514,
+        "slot": "front",
+        "label": "Front",
+        "hero": "images/manual/front-nobg.png",
+        "closeups": [
+          {
+            "path": "images/manual-extra/1-photo.jpg",
+            "label": "Front close-up",
+            "photo_id": "front-closeup-1796241465881-1-1"
+          },
+          {
+            "path": "images/manual-extra/2-photo.jpg",
+            "label": "Front close-up",
+            "photo_id": "front-closeup-1796241478650-3-2"
+          }
+        ],
+        "active": null,
+        "active_index": null,
+        "chapter_start": 0.0,
+        "chapter_end": 16.249999523162842
+      },
+      {
+        "start": 8.519999980926514,
+        "end": 16.249999523162842,
+        "slot": "front",
+        "label": "Front",
+        "hero": "images/manual/front-nobg.png",
+        "closeups": [
+          {
+            "path": "images/manual-extra/1-photo.jpg",
+            "label": "Front close-up",
+            "photo_id": "front-closeup-1796241465881-1-1"
+          },
+          {
+            "path": "images/manual-extra/2-photo.jpg",
+            "label": "Front close-up",
+            "photo_id": "front-closeup-1796241478650-3-2"
+          }
+        ],
+        "active": null,
+        "active_index": null,
+        "chapter_start": 0.0,
+        "chapter_end": 16.249999523162842
+      },
+      {
+        "start": 16.249999523162842,
+        "end": 18.800000190734863,
+        "slot": "side",
+        "label": "Side",
+        "hero": "images/manual/side-nobg.png",
+        "closeups": [
+          {
+            "path": "images/manual-extra/3-photo.jpg",
+            "label": "Side close-up",
+            "photo_id": "side-closeup-1796241485702-4-3"
+          },
+          {
+            "path": "images/manual-extra/4-photo.jpg",
+            "label": "Side close-up",
+            "photo_id": "side-closeup-1796241493325-5-4"
+          },
+          {
+            "path": "images/manual-extra/5-photo.jpg",
+            "label": "Side close-up",
+            "photo_id": "side-closeup-1796241502810-6-5"
+          }
+        ],
+        "active": null,
+        "active_index": null,
+        "chapter_start": 16.249999523162842,
+        "chapter_end": 24.25
+      },
+      {
+        "start": 18.800000190734863,
+        "end": 24.25,
+        "slot": "side",
+        "label": "Side",
+        "hero": "images/manual/side-nobg.png",
+        "closeups": [
+          {
+            "path": "images/manual-extra/3-photo.jpg",
+            "label": "Side close-up",
+            "photo_id": "side-closeup-1796241485702-4-3"
+          },
+          {
+            "path": "images/manual-extra/4-photo.jpg",
+            "label": "Side close-up",
+            "photo_id": "side-closeup-1796241493325-5-4"
+          },
+          {
+            "path": "images/manual-extra/5-photo.jpg",
+            "label": "Side close-up",
+            "photo_id": "side-closeup-1796241502810-6-5"
+          }
+        ],
+        "active": null,
+        "active_index": null,
+        "chapter_start": 16.249999523162842,
+        "chapter_end": 24.25
+      },
+      {
+        "start": 24.25,
+        "end": 29.520000457763672,
+        "slot": "rear",
+        "label": "Rear",
+        "hero": "images/manual/rear-nobg.png",
+        "closeups": [
+          {
+            "path": "images/manual-extra/0-photo.jpg",
+            "label": "Rear close-up",
+            "photo_id": "rear-closeup-1796241461580-0-0"
+          }
+        ],
+        "active": null,
+        "active_index": null,
+        "chapter_start": 24.25,
+        "chapter_end": 29.520000457763672
+      },
+      {
+        "start": 29.520000457763672,
+        "end": 37.52000045776367,
+        "slot": "engine",
+        "label": "Engine bay",
+        "hero": "images/manual/engine.jpg",
+        "closeups": [
+          {
+            "path": "images/manual-extra/6-photo.jpg",
+            "label": "Engine bay close-up",
+            "photo_id": "engine-closeup-1796241515934-7-6"
+          }
+        ],
+        "active": null,
+        "active_index": null,
+        "chapter_start": 29.520000457763672,
+        "chapter_end": 37.52000045776367
+      },
+      {
+        "start": 37.52000045776367,
+        "end": 44.02000045776367,
+        "slot": "interior",
+        "label": "Interior",
+        "hero": "images/manual/interior.jpg",
+        "closeups": [
+          {
+            "path": "images/manual-extra/7-photo.jpg",
+            "label": "Interior close-up",
+            "photo_id": "interior-closeup-1796241518774-8-7"
+          },
+          {
+            "path": "images/manual-extra/8-photo.jpg",
+            "label": "Interior close-up",
+            "photo_id": "interior-closeup-1796241527152-9-8"
+          },
+          {
+            "path": "images/manual-extra/9-photo.jpg",
+            "label": "Interior close-up",
+            "photo_id": "interior-closeup-1796241538355-10-9"
+          }
+        ],
+        "active": null,
+        "active_index": null,
+        "chapter_start": 37.52000045776367,
+        "chapter_end": 44.02000045776367
+      },
+      {
+        "start": 44.02000045776367,
+        "end": 54.37,
+        "slot": "front",
+        "label": "Front",
+        "hero": "images/manual/front-nobg.png",
+        "closeups": [
+          {
+            "path": "images/manual-extra/1-photo.jpg",
+            "label": "Front close-up",
+            "photo_id": "front-closeup-1796241465881-1-1"
+          },
+          {
+            "path": "images/manual-extra/2-photo.jpg",
+            "label": "Front close-up",
+            "photo_id": "front-closeup-1796241478650-3-2"
+          }
+        ],
+        "active": null,
+        "active_index": null,
+        "chapter_start": 44.02000045776367,
+        "chapter_end": 54.37
+      }
+    ],
+    "chapters": [
+      {
+        "scene": 0,
+        "start": 0.0,
+        "slot": "front",
+        "closeups": [
+          "front-closeup-1796241465881-1-1",
+          "front-closeup-1796241478650-3-2"
+        ],
+        "active": null
+      },
+      {
+        "scene": 1,
+        "start": 8.519999980926514,
+        "slot": "front",
+        "closeups": [
+          "front-closeup-1796241465881-1-1",
+          "front-closeup-1796241478650-3-2"
+        ],
+        "active": null
+      },
+      {
+        "scene": 2,
+        "start": 16.249999523162842,
+        "slot": "side",
+        "closeups": [
+          "side-closeup-1796241485702-4-3",
+          "side-closeup-1796241493325-5-4",
+          "side-closeup-1796241502810-6-5"
+        ],
+        "active": null
+      },
+      {
+        "scene": 3,
+        "start": 18.800000190734863,
+        "slot": "side",
+        "closeups": [
+          "side-closeup-1796241485702-4-3",
+          "side-closeup-1796241493325-5-4",
+          "side-closeup-1796241502810-6-5"
+        ],
+        "active": null
+      },
+      {
+        "scene": 4,
+        "start": 24.25,
+        "slot": "rear",
+        "closeups": [
+          "rear-closeup-1796241461580-0-0"
+        ],
+        "active": null
+      },
+      {
+        "scene": 5,
+        "start": 29.520000457763672,
+        "slot": "engine",
+        "closeups": [
+          "engine-closeup-1796241515934-7-6"
+        ],
+        "active": null
+      },
+      {
+        "scene": 6,
+        "start": 37.52000045776367,
+        "slot": "interior",
+        "closeups": [
+          "interior-closeup-1796241518774-8-7",
+          "interior-closeup-1796241527152-9-8",
+          "interior-closeup-1796241538355-10-9"
+        ],
+        "active": null
+      },
+      {
+        "scene": 7,
+        "start": 44.02000045776367,
+        "slot": "front",
+        "closeups": [
+          "front-closeup-1796241465881-1-1",
+          "front-closeup-1796241478650-3-2"
+        ],
+        "active": null
+      }
+    ],
+    "layout": "main-photo-over-closeup-tiles"
+  },
+  "video": "single_car_short.mp4"
+}
