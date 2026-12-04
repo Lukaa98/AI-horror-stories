@@ -95,6 +95,7 @@ jobs:
         run: npm ci
 
       - name: Install Puppeteer Linux deps
+        working-directory: scraper/car-source-scraper
         run: bash scripts/install-linux-deps.sh
 
       # What has already been made, so the same car is never posted twice.
@@ -179,6 +180,7 @@ jobs:
         run: npm ci
 
       - name: Install Puppeteer Linux deps
+        working-directory: scraper/car-source-scraper
         run: bash scripts/install-linux-deps.sh
 
       - name: Install yt-dlp

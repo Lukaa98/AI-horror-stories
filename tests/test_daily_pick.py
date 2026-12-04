@@ -398,3 +398,37 @@ def test_a_built_car_is_recognised_whichever_spelling_the_build_id_used():
     listings = [{"url": "https://carsandbids.com/auctions/x/2016-volkswagen-golf-r",
                  "text": "Sold for $21,750"}]
     assert daily_pick.choose_auctions(listings, covered, count=1) == []
+
+
+def test_every_script_a_workflow_runs_actually_exists():
+    """The first automated run died on its sixth step, on a path copied
+    out of another workflow without the working-directory line that made
+    it resolve. It cost a dispatch and told us nothing about the build.
+
+    Checked across every workflow, not just this one, because the mistake
+    is copying a step between them -- which is how it happened.
+    """
+    import re
+
+    import yaml
+
+    workflows = sorted((ROOT / ".github" / "workflows").glob("*.yml"))
+    assert workflows, "no workflows found"
+    missing = []
+    for path in workflows:
+        data = yaml.safe_load(path.read_text())
+        for job_name, job in (data.get("jobs") or {}).items():
+            job_dir = job.get("defaults", {}).get("run", {}).get("working-directory", "")
+            for step in job.get("steps") or []:
+                run = step.get("run")
+                if not run:
+                    continue
+                where = step.get("working-directory", job_dir) or ""
+                for script in re.findall(r"(?:^|\s)bash\s+([\w./-]+\.sh)", run):
+                    if script.startswith("/") or "$" in script:
+                        continue
+                    resolved = ROOT / where / script
+                    if not resolved.exists():
+                        missing.append(f"{path.name}:{job_name}:{step.get('name')} -> {script}"
+                                       f" (working-directory: {where or '<repo root>'})")
+    assert not missing, "workflow steps run scripts that are not there:\n" + "\n".join(missing)
