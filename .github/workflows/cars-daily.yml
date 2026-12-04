@@ -31,7 +31,9 @@ on:
         description: "How many cars to build today"
         required: false
         type: string
-        default: "2"
+        # One, until a build has said what it costs. The usage table every
+        # build now prints is the thing to read before raising this.
+        default: "1"
       page:
         description: "Which Cars & Bids index page to pick from"
         required: false
@@ -48,6 +50,13 @@ on:
         type: string
       max_price:
         description: "Skip anything that sold over this, e.g. 60000 (blank for no ceiling)"
+        required: false
+        type: string
+      text_model:
+        description: >-
+          Pin the research model, e.g. gpt-6-luna. Blank uses the ladder, which
+          deliberately picks the newest and largest model on the account -- read a build's
+          usage table before changing this, not before
         required: false
         type: string
       publish:
@@ -199,6 +208,9 @@ jobs:
           AUCTION_URL: ${{ matrix.car.url }}
           YEAR: ${{ matrix.car.year }}
           NARRATOR_RENDERER: v21
+          # Blank leaves the ladder alone. Set it and every model call in
+          # the build uses that id instead of the newest one available.
+          CARS_TEXT_MODEL: ${{ inputs.text_model }}
         run: |
           set -euo pipefail
           # The listing is passed through, not just the name: it carries

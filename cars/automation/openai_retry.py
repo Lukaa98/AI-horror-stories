@@ -10,6 +10,8 @@ over what is usually a sub-second wait.
 """
 import time
 
+import openai_usage
+
 # A 429 that waiting cannot clear. An exhausted balance and a spent quota
 # are the same status code as being briefly over the per-minute budget, so
 # matching on 429 alone retried them too: a build that ran out of credits
@@ -31,10 +33,20 @@ def is_permanent(message):
 
 
 def with_openai_retry(call, max_retries=4, initial_delay=1.0, backoff=2.0):
+    """Run one OpenAI call, retrying what is worth retrying.
+
+    Also the one place a build's spend is counted. Every paid call in this
+    pipeline comes through here -- research, repairs, classification, the
+    photo review, the narration -- so metering here cannot drift out of
+    date when a new call site is added, and no call site has to remember
+    to do anything. See openai_usage.
+    """
     delay = initial_delay
     for attempt in range(max_retries + 1):
         try:
-            return call()
+            response = call()
+            openai_usage.record(response)
+            return response
         except Exception as exc:
             message = str(exc)
             retryable = ("rate_limit" in message or "429" in message) and not is_permanent(message)

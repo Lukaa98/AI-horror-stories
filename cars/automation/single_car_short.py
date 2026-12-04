@@ -40,6 +40,7 @@ from narrator_script import (_extract_wav, build_mouth_timeline, narration_setti
 from narrator_video import (render_narrator_video, _scene_time_boundaries,
                             _media_zone_geometry)
 from openai_retry import credits_available, with_openai_retry
+import openai_usage
 from openai_models import text_model, with_text_model
 from plate_blur import blur_box, blur_license_plates
 from photo_story import SLOTS, SLOT_LABELS, photo_metadata, collect_photo_sections
@@ -5406,6 +5407,10 @@ def build_short(args):
     }, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"[single-car] Wrote {upload_path.name}"
           + (f" and {thumbnail_name}" if thumbnail_name else ""))
+    # What this build actually spent, per model. Nothing had ever counted,
+    # which is how an afternoon nearly went into making the cheapest stage
+    # cheaper while the expensive one ran three times beside it.
+    openai_usage.print_summary()
     return manifest
 
 
