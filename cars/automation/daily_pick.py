@@ -118,6 +118,22 @@ def fetch_feed(url, timeout=20):
         return response.read()
 
 
+def normalize_car(text):
+    """One spelling of a car name, whatever it arrived as.
+
+    Both ends of the dedupe go through here, which is the point. They did
+    not at first: car_slug folded volkswagen to vw and covered_cars only
+    stripped the prefix and the timestamp, so a build id carrying
+    "volkswagen-golf-r" never matched a slug reading "vw-golf-r" and the
+    Golf R came back as new. Every Mercedes-Benz would have done the same.
+    Caught by running the picker against a car that was already built and
+    watching it get chosen anyway.
+    """
+    text = (text or "").lower()
+    text = text.replace("mercedes-benz", "mercedes").replace("volkswagen", "vw")
+    return "-".join(word for word in re.split(r"[^a-z0-9]+", text) if word)
+
+
 def car_slug(make, model=""):
     """A comparable name for one car.
 
@@ -127,9 +143,7 @@ def car_slug(make, model=""):
     the one mistake an unattended pipeline can make that a person would
     never make.
     """
-    text = f"{make} {model}".lower()
-    text = text.replace("mercedes-benz", "mercedes").replace("volkswagen", "vw")
-    return "-".join(word for word in re.split(r"[^a-z0-9]+", text) if word)
+    return normalize_car(f"{make} {model}")
 
 
 def covered_cars(build_ids):
@@ -143,6 +157,9 @@ def covered_cars(build_ids):
     for build_id in build_ids or []:
         name = re.sub(r"-\d{8,}$", "", str(build_id).strip())
         name = re.sub(r"^(single|compare)-", "", name)
+        # Through the same normaliser the other side uses, or the two
+        # spellings never meet. See normalize_car.
+        name = normalize_car(name)
         if name:
             covered.add(name)
     return covered
@@ -224,6 +241,92 @@ def choose(entries, covered, identify=identify_car, max_candidates=MAX_CANDIDATE
     return None
 
 
+# --------------------------------------------------------------------------
+# Picking from Cars & Bids instead of from another channel's uploads.
+#
+# Better on every axis that matters. The listing brings its own gallery, so
+# the photos exist by construction rather than being searched for; it brings
+# a dated sold price, which is the one hook on this channel that cannot be
+# argued with; and it does not depend on somebody else posting that morning.
+# --------------------------------------------------------------------------
+
+# "https://carsandbids.com/auctions/3qlExmmn/1991-lamborghini-diablo"
+#                                              ^^^^ ^^^^^^^^^^^^^^^^
+# Read off the URL rather than the card, because the slug is the one part
+# of that page that is not markup somebody can redesign on a Tuesday.
+AUCTION_URL = re.compile(
+    r"^https://carsandbids\.com/auctions/[^/]+/((?:19|20)\d{2})-([a-z0-9-]+)/?$", re.I)
+
+# "Sold for $18,500", "Bid to $12,000", "Sold for USD $44,000"
+PRICE_IN_TEXT = re.compile(r"(sold for|bid to)[^$]{0,12}\$\s?([\d,]+)", re.I)
+
+# Multi-word makes, which a naive "first token is the make" split gets
+# wrong -- and getting it wrong means searching for photos of "Benz".
+TWO_WORD_MAKES = {
+    "mercedes-benz": "Mercedes-Benz", "aston-martin": "Aston Martin",
+    "land-rover": "Land Rover", "alfa-romeo": "Alfa Romeo",
+    "rolls-royce": "Rolls-Royce",
+}
+
+
+def parse_listing(entry):
+    """One index-page card as {url, year, make, model, price}, or None.
+
+    None for anything whose URL is not a dated listing: these pages carry
+    navigation and promo links to /auctions/ too, and a build started on
+    one of those would research a car that does not exist.
+    """
+    url = (entry.get("url") or "").strip()
+    found = AUCTION_URL.match(url)
+    if not found:
+        return None
+    year, slug = int(found.group(1)), found.group(2).lower()
+    make, model = "", ""
+    for prefix, proper in TWO_WORD_MAKES.items():
+        if slug.startswith(prefix + "-"):
+            make, model = proper, slug[len(prefix) + 1:].replace("-", " ")
+            break
+    if not make:
+        head, _, rest = slug.partition("-")
+        make, model = head.replace("-", " ").title(), rest.replace("-", " ")
+    if not model:
+        return None
+    price = None
+    in_text = PRICE_IN_TEXT.search(entry.get("text") or "")
+    if in_text:
+        try:
+            price = int(in_text.group(2).replace(",", ""))
+        except ValueError:
+            price = None
+    return {"url": url, "year": year, "make": make, "model": model.strip(), "price": price}
+
+
+def choose_auctions(listings, covered, count=1, min_price=0, max_price=0):
+    """Up to `count` listings worth building, newest page order first.
+
+    Deduped against what has been built AND against each other, because a
+    single page routinely carries three of the same car and a day that
+    posted all three would be worse than a day that posted nothing.
+    """
+    picked, taken = [], set(covered)
+    for entry in listings:
+        if len(picked) >= count:
+            break
+        parsed = parse_listing(entry)
+        if not parsed:
+            continue
+        price = parsed["price"]
+        if min_price and (price is None or price < min_price):
+            continue
+        if max_price and price is not None and price > max_price:
+            continue
+        if already_covered(parsed["make"], parsed["model"], taken):
+            continue
+        taken.add(car_slug(parsed["make"], parsed["model"]))
+        picked.append(parsed)
+    return picked
+
+
 def load_feeds(path):
     path = Path(path)
     if not path.exists():
@@ -237,8 +340,35 @@ def load_feeds(path):
     return channels
 
 
+def pick_from_auctions(listings_path, covered, count, min_price, max_price):
+    """Today's cars, from a scraped index page."""
+    payload = json.loads(Path(listings_path).read_text(encoding="utf-8"))
+    listings = payload.get("listings") or []
+    if not listings:
+        raise SystemExit(
+            f"[pick] {payload.get('page', 'that page')} returned no listings"
+            + (f" ({payload['error']})" if payload.get("error") else "")
+            + ". Nothing to build today.")
+    print(f"[pick] {len(listings)} listing(s) on {payload.get('page')}.")
+    picked = choose_auctions(listings, covered, count=count,
+                             min_price=min_price, max_price=max_price)
+    if not picked:
+        raise SystemExit(
+            "[pick] Every car on that page is already built, or none is inside the price "
+            "band. Nothing to build today.")
+    return picked
+
+
 def main():
     parser = argparse.ArgumentParser(description="Choose today's car, without a person.")
+    parser.add_argument("--source", choices=("auctions", "feed"), default="auctions",
+                        help="Where the car comes from. Cars & Bids by default: the listing "
+                             "brings its own gallery and its own sold price.")
+    parser.add_argument("--listings", default="",
+                        help="auctions mode: the JSON written by scrape-carsandbids-list.js.")
+    parser.add_argument("--count", type=int, default=1, help="How many cars to pick.")
+    parser.add_argument("--min-price", type=int, default=0)
+    parser.add_argument("--max-price", type=int, default=0)
     parser.add_argument("--feeds", default=str(DEFAULT_FEEDS_PATH))
     parser.add_argument("--covered", default="",
                         help="Newline- or comma-separated build ids already made.")
@@ -247,6 +377,18 @@ def main():
 
     covered = covered_cars(re.split(r"[\s,]+", args.covered) if args.covered else [])
     print(f"[pick] {len(covered)} car(s) already built.")
+
+    if args.source == "auctions":
+        if not args.listings:
+            raise SystemExit("[pick] auctions mode needs --listings.")
+        picked = pick_from_auctions(args.listings, covered, args.count,
+                                    args.min_price, args.max_price)
+        for entry in picked:
+            price = f"${entry['price']:,}" if entry["price"] else "price not stated"
+            print(f"[pick] {entry['year']} {entry['make']} {entry['model']} -- {price}")
+        payload = json.dumps(picked, indent=2)
+        Path(args.out).write_text(payload, encoding="utf-8") if args.out else print(payload)
+        return 0
 
     entries = []
     for channel in load_feeds(args.feeds):

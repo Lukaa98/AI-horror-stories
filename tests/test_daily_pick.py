@@ -237,7 +237,7 @@ def test_the_daily_workflow_checks_the_video_before_it_publishes():
     import yaml
 
     workflow = yaml.safe_load((ROOT / ".github" / "workflows" / "cars-daily.yml").read_text())
-    steps = workflow["jobs"]["daily"]["steps"]
+    steps = workflow["jobs"]["build"]["steps"]
     names = [step.get("name") or step.get("uses") for step in steps]
 
     gate_at = names.index("Check the finished video")
@@ -260,6 +260,21 @@ def test_the_daily_workflow_checks_the_video_before_it_publishes():
     assert steps[commit_at].get("if") is None, "a held build must still be committed"
 
 
+def test_one_bad_car_costs_one_video_not_the_day():
+    """Each car is built in its own matrix job. fail-fast would cancel the
+    rest the moment one car's research failed, which on a two-car day is
+    one bad listing throwing away a good one."""
+    import yaml
+
+    workflow = yaml.safe_load((ROOT / ".github" / "workflows" / "cars-daily.yml").read_text())
+    strategy = workflow["jobs"]["build"]["strategy"]
+    assert strategy["fail-fast"] is False
+    # And one at a time: these are twenty minutes of CPU and a real bill
+    # each, so running them together only makes the day's spend arrive
+    # faster.
+    assert strategy["max-parallel"] == 1
+
+
 def test_the_daily_workflow_cannot_run_twice_at_once():
     """Two builds racing would both scrape, both research and both push,
     and the loser has spent a build's worth of credits on a file nobody
@@ -270,3 +285,116 @@ def test_the_daily_workflow_cannot_run_twice_at_once():
     concurrency = workflow["concurrency"]
     assert concurrency["group"] == "cars-daily"
     assert concurrency["cancel-in-progress"] is False
+
+
+# Index-page cards in the shape the scraper returns them. The URLs are the
+# real format; the text is what a card's innerText looks like.
+LISTINGS = [
+    {"url": "https://carsandbids.com/auctions/3qlExmmn/1991-lamborghini-diablo",
+     "title": "1991 Lamborghini Diablo", "text": "1991 Lamborghini Diablo Sold for $214,000"},
+    {"url": "https://carsandbids.com/auctions/abc123/2008-mercedes-benz-e55-amg",
+     "title": "2008 Mercedes-Benz E55 AMG", "text": "Sold for $18,500 · 92,000 miles"},
+    {"url": "https://carsandbids.com/auctions/def456/2016-volkswagen-golf-r",
+     "title": "2016 Volkswagen Golf R", "text": "Bid to $21,750 Reserve not met"},
+    {"url": "https://carsandbids.com/auctions/ghi789/2008-mercedes-benz-e55-amg-wagon",
+     "title": "2008 Mercedes-Benz E55 AMG Wagon", "text": "Sold for $26,000"},
+    {"url": "https://carsandbids.com/auctions/how-it-works", "title": "How it works", "text": ""},
+    {"url": "https://carsandbids.com/auctions/jkl012/2004-aston-martin-db9",
+     "title": "2004 Aston Martin DB9", "text": "Sold for $31,000"},
+]
+
+
+def test_a_listing_is_read_off_its_url_not_its_markup():
+    """The slug is the one part of that page nobody redesigns on a Tuesday."""
+    parsed = daily_pick.parse_listing(LISTINGS[0])
+    assert parsed == {"url": LISTINGS[0]["url"], "year": 1991, "make": "Lamborghini",
+                      "model": "diablo", "price": 214000}
+
+
+def test_a_two_word_make_is_not_split_down_the_middle():
+    """"Mercedes" and "Benz" as make and model would send the photo search
+    looking for a car called a Benz."""
+    parsed = daily_pick.parse_listing(LISTINGS[1])
+    assert parsed["make"] == "Mercedes-Benz"
+    assert parsed["model"] == "e55 amg"
+    parsed = daily_pick.parse_listing(LISTINGS[5])
+    assert parsed["make"] == "Aston Martin"
+    assert parsed["model"] == "db9"
+
+
+def test_a_link_that_is_not_a_listing_is_not_a_car():
+    """These pages carry navigation and promo links to /auctions/ too, and
+    a build started on one would research a car that does not exist."""
+    assert daily_pick.parse_listing(LISTINGS[4]) is None
+    assert daily_pick.parse_listing({"url": "https://carsandbids.com/past-auctions/"}) is None
+    assert daily_pick.parse_listing({"url": ""}) is None
+
+
+def test_both_ways_of_saying_a_price_are_read():
+    assert daily_pick.parse_listing(LISTINGS[1])["price"] == 18500
+    assert daily_pick.parse_listing(LISTINGS[2])["price"] == 21750
+    # A card with no price at all is still a usable car.
+    assert daily_pick.parse_listing(
+        {"url": LISTINGS[0]["url"], "text": "no price here"})["price"] is None
+
+
+def test_the_same_car_twice_on_one_page_is_taken_once():
+    """A single index page routinely carries three of the same car, and a
+    day that posted all three would be worse than a day that posted
+    nothing."""
+    picked = daily_pick.choose_auctions(LISTINGS, set(), count=3)
+    models = [f"{p['make']} {p['model']}" for p in picked]
+    assert len(picked) == 3
+    assert len({daily_pick.car_slug(p["make"], p["model"]) for p in picked}) == 3, models
+    # The E55 appears twice on the page; only one of them is taken.
+    assert sum(1 for m in models if "e55" in m.lower()) == 1
+
+
+def test_cars_already_built_are_skipped():
+    covered = daily_pick.covered_cars(["single-lamborghini-diablo-20261121222617"])
+    picked = daily_pick.choose_auctions(LISTINGS, covered, count=5)
+    assert all("diablo" not in p["model"].lower() for p in picked), picked
+
+
+def test_a_price_band_filters_what_gets_built():
+    cheap = daily_pick.choose_auctions(LISTINGS, set(), count=5, max_price=40000)
+    assert all(p["price"] <= 40000 for p in cheap), cheap
+    assert not any("diablo" in p["model"].lower() for p in cheap)
+
+    dear = daily_pick.choose_auctions(LISTINGS, set(), count=5, min_price=100000)
+    assert [p["model"] for p in dear] == ["diablo"]
+
+
+def test_a_car_with_no_price_is_dropped_only_when_a_floor_is_set():
+    no_price = [{"url": LISTINGS[0]["url"], "text": "no price"}]
+    assert daily_pick.choose_auctions(no_price, set(), count=1)
+    assert daily_pick.choose_auctions(no_price, set(), count=1, min_price=5000) == []
+
+
+def test_asking_for_more_than_the_page_holds_returns_what_there_is():
+    picked = daily_pick.choose_auctions(LISTINGS, set(), count=99)
+    assert 0 < len(picked) <= len(LISTINGS)
+
+
+def test_a_built_car_is_recognised_whichever_spelling_the_build_id_used():
+    """The bug this exists for, found by running the picker against a car
+    that was already built and watching it get chosen anyway.
+
+    car_slug folds volkswagen to vw; covered_cars only stripped the prefix
+    and the timestamp. So "volkswagen-golf-r" from a build id never met
+    "vw-golf-r" from a listing, and the Golf R came back as new. Every
+    Mercedes-Benz would have done the same, which is most of this niche.
+    """
+    covered = daily_pick.covered_cars([
+        "single-volkswagen-golf-r-20261101120000",
+        "single-mercedes-benz-e55-amg-20261102120000",
+    ])
+    assert daily_pick.already_covered("Volkswagen", "Golf R", covered) is True
+    assert daily_pick.already_covered("VW", "Golf R", covered) is True
+    assert daily_pick.already_covered("Mercedes-Benz", "E55 AMG", covered) is True
+    assert daily_pick.already_covered("Mercedes", "E55 AMG", covered) is True
+
+    # And through the real picking path, which is where it was missed.
+    listings = [{"url": "https://carsandbids.com/auctions/x/2016-volkswagen-golf-r",
+                 "text": "Sold for $21,750"}]
+    assert daily_pick.choose_auctions(listings, covered, count=1) == []

@@ -1,48 +1,65 @@
-name: Cars - Daily short (Automatic)
+name: Cars - Daily shorts (Automatic)
 
-run-name: "daily: ${{ inputs.make && format('{0} {1}', inputs.make, inputs.model) || 'pick a car and build it' }}"
+run-name: "daily: ${{ inputs.count || 2 }} car(s) from ${{ inputs.page || 'past-auctions' }}"
 
-# One car story a day, start to finish, with nobody in the room.
+# A few car stories a day, start to finish, with nobody in the room.
 #
-# Pick a car that has not been covered, research and render it the way
-# every other build is rendered, check the finished file, and publish it
-# only if it passes. A build that fails the check is still committed, so
-# it can be looked at -- it simply does not go to the channel.
+# The cars come from a Cars & Bids index page rather than from anybody
+# else's uploads, because a listing brings what a build needs with it: a
+# complete gallery, so the photos exist by construction instead of being
+# searched for, and a dated sold price, which is the one hook on this
+# channel that cannot be argued with.
 #
-# The order matters. The gate runs on the rendered file BEFORE the upload
-# step and before anything is public, because the four defects this
-# channel has shipped were all invisible in the logs and obvious in the
-# file: a picture shorter than its sound, a two-second drift, a start-up
-# clip that never arrived, captions on guessed timing. With a person
-# pressing upload those were bad days; unattended they are the normal
-# case.
+# Two jobs on purpose. The pick happens once -- one page load, one dedupe
+# against everything ever built, and the cars chosen are deduped against
+# each other, because a single index page routinely carries three of the
+# same model. Then each car is built in its own job, so one bad car
+# costs one video instead of the day.
+#
+# The gate runs on the rendered file BEFORE the upload step and before
+# anything is public. The four defects this channel has shipped were all
+# invisible in the logs and obvious in the file.
 on:
   schedule:
     # 19:47 UTC: lunchtime on the US west coast, afternoon on the east.
-    # Deliberately not on the hour -- that is when every other scheduled
-    # job on the platform starts and runs queue -- and deliberately
-    # outside 14:00-17:00 UTC, where Actions is slowest.
+    # Off the hour, where every other scheduled job on the platform
+    # starts, and outside 14:00-17:00 UTC where Actions is slowest.
     - cron: "47 19 * * *"
   workflow_dispatch:
     inputs:
-      make:
-        description: "Skip the pick and build this make instead"
+      count:
+        description: "How many cars to build today"
         required: false
         type: string
-      model:
-        description: "Skip the pick and build this model instead"
+        default: "2"
+      page:
+        description: "Which Cars & Bids index page to pick from"
+        required: false
+        type: choice
+        default: past-auctions
+        options:
+          - past-auctions
+          - trending-auctions
+          - featured-auctions
+          - notable-results
+      min_price:
+        description: "Skip anything that sold under this, e.g. 8000 (blank for no floor)"
+        required: false
+        type: string
+      max_price:
+        description: "Skip anything that sold over this, e.g. 60000 (blank for no ceiling)"
         required: false
         type: string
       publish:
-        description: "Send it to the channel if it passes the check"
+        description: "Send each one to the channel if it passes the check"
         required: false
         type: boolean
         default: true
 
 concurrency:
-  # One a day, and never two at once. Two builds racing would both scrape,
-  # both research and both push to cars-output, and the loser of that race
-  # has spent a build's worth of credits on a file nobody keeps.
+  # Never two days at once. Two runs would both scrape, both research and
+  # both push to cars-output, and the loser of that race has spent real
+  # credits on files nobody keeps.
   group: cars-daily
   cancel-in-progress: false
 
@@ -50,15 +67,93 @@ permissions:
   contents: write
 
 jobs:
-  daily:
+  pick:
     runs-on: ubuntu-latest
+    outputs:
+      cars: ${{ steps.choose.outputs.cars }}
+      found: ${{ steps.choose.outputs.found }}
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
 
+      - name: Install scraper dependencies
+        working-directory: scraper/car-source-scraper
+        run: npm ci
+
+      - name: Install Puppeteer Linux deps
+        run: bash scripts/install-linux-deps.sh
+
+      # What has already been made, so the same car is never posted twice.
+      # Read from the output branch's listing rather than by cloning it:
+      # cars-output is gigabytes of rendered video and this needs only the
+      # folder names.
+      - name: List the cars already built
+        id: covered
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          names="$(gh api "repos/${GITHUB_REPOSITORY}/contents/cars/single-car-shorts?ref=cars-output" \
+                    --jq '.[].name' 2>/dev/null || true)"
+          echo "Found $(printf '%s\n' "$names" | grep -c . || true) existing build(s)."
+          {
+            echo "ids<<COVERED_EOF"
+            printf '%s\n' "$names"
+            echo "COVERED_EOF"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Read the index page
+        working-directory: scraper/car-source-scraper
+        run: |
+          set -euo pipefail
+          node src/scrape-carsandbids-list.js \
+            --page="${{ inputs.page || 'past-auctions' }}" \
+            --out-json="${GITHUB_WORKSPACE}/listings.json"
+
+      - name: Choose today's cars
+        id: choose
+        env:
+          COVERED: ${{ steps.covered.outputs.ids }}
+          MIN_PRICE: ${{ inputs.min_price }}
+          MAX_PRICE: ${{ inputs.max_price }}
+        run: |
+          set -euo pipefail
+          ARGS=()
+          if [ -n "${MIN_PRICE}" ]; then ARGS+=(--min-price "${MIN_PRICE}"); fi
+          if [ -n "${MAX_PRICE}" ]; then ARGS+=(--max-price "${MAX_PRICE}"); fi
+          python cars/automation/daily_pick.py \
+            --source auctions \
+            --listings listings.json \
+            --count "${{ inputs.count || 2 }}" \
+            --covered "$COVERED" \
+            --out picks.json "${ARGS[@]}"
+          # Compact, because a matrix is read out of one line of JSON.
+          echo "cars=$(python -c 'import json;print(json.dumps(json.load(open("picks.json"))))')" >> "$GITHUB_OUTPUT"
+          echo "found=$(python -c 'import json;print(len(json.load(open("picks.json"))))')" >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: pick
+    if: ${{ needs.pick.outputs.found != '0' }}
+    runs-on: ubuntu-latest
+    strategy:
+      # One at a time. These builds are twenty minutes of CPU and a real
+      # bill each, and running them together only makes the day's spend
+      # arrive faster.
+      max-parallel: 1
+      # One bad car must cost one video, not the day.
+      fail-fast: false
+      matrix:
+        car: ${{ fromJSON(needs.pick.outputs.cars) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
@@ -85,84 +180,42 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ffmpeg
 
-      # What has already been made, so the same car is not posted twice.
-      # Read from the output branch's listing rather than by cloning it:
-      # cars-output is gigabytes of rendered video and this only needs the
-      # folder names.
-      - name: List the cars already built
-        id: covered
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          set -euo pipefail
-          names="$(gh api "repos/${GITHUB_REPOSITORY}/contents/cars/single-car-shorts?ref=cars-output" \
-                    --jq '.[].name' 2>/dev/null || true)"
-          count="$(printf '%s\n' "$names" | grep -c . || true)"
-          echo "Found ${count} existing build(s)."
-          {
-            echo "ids<<COVERED_EOF"
-            printf '%s\n' "$names"
-            echo "COVERED_EOF"
-          } >> "$GITHUB_OUTPUT"
-
-      - name: Choose today's car
-        id: pick
-        if: ${{ !inputs.make }}
-        env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          COVERED: ${{ steps.covered.outputs.ids }}
-        run: |
-          set -euo pipefail
-          python cars/automation/daily_pick.py \
-            --covered "$COVERED" \
-            --out pick.json
-          python - <<'PY' >> "$GITHUB_OUTPUT"
-          import json
-          pick = json.load(open("pick.json"))
-          for key in ("make", "model", "start_year", "end_year"):
-              print(f"{key}={pick.get(key) or ''}")
-          PY
-
       - name: Name the build
         id: name
         env:
-          MAKE: ${{ inputs.make || steps.pick.outputs.make }}
-          MODEL: ${{ inputs.model || steps.pick.outputs.model }}
+          MAKE: ${{ matrix.car.make }}
+          MODEL: ${{ matrix.car.model }}
         run: |
           set -euo pipefail
-          if [ -z "$MAKE" ] || [ -z "$MODEL" ]; then
-            echo "::error::No car to build."
-            exit 1
-          fi
           slug="$(printf '%s %s' "$MAKE" "$MODEL" | tr '[:upper:]' '[:lower:]' \
                   | sed -E 's/[^a-z0-9]+/-/g; s/^-+//; s/-+$//' | cut -c1-40)"
           echo "build_id=single-${slug}-$(date -u +%Y%m%d%H%M%S)" >> "$GITHUB_OUTPUT"
-          echo "make=$MAKE" >> "$GITHUB_OUTPUT"
-          echo "model=$MODEL" >> "$GITHUB_OUTPUT"
 
       - name: Build the short
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          MAKE: ${{ steps.name.outputs.make }}
-          MODEL: ${{ steps.name.outputs.model }}
-          START_YEAR: ${{ steps.pick.outputs.start_year }}
-          END_YEAR: ${{ steps.pick.outputs.end_year }}
+          MAKE: ${{ matrix.car.make }}
+          MODEL: ${{ matrix.car.model }}
+          AUCTION_URL: ${{ matrix.car.url }}
+          YEAR: ${{ matrix.car.year }}
           NARRATOR_RENDERER: v21
         run: |
           set -euo pipefail
-          ARGS=()
-          if [ -n "${START_YEAR}" ]; then ARGS+=(--start-year "${START_YEAR}"); fi
-          if [ -n "${END_YEAR}" ]; then ARGS+=(--end-year "${END_YEAR}"); fi
+          # The listing is passed through, not just the name: it carries
+          # this car's own gallery and its own stated figures, which is
+          # what makes "it sold for..." a fact rather than an estimate.
           python cars/automation/single_car_short.py \
             --make "$MAKE" \
             --model "$MODEL" \
             --short-id "${{ steps.name.outputs.build_id }}" \
             --voice onyx \
-            "${ARGS[@]}"
+            --auction-url "$AUCTION_URL" \
+            --start-year "$YEAR" \
+            --end-year "$YEAR"
 
-      # Before anything is public, and on the file rather than the log.
-      # Non-zero here does not fail the run: the build is still worth
-      # keeping and looking at, it simply is not worth publishing.
+      # On the file, before anything is public. Non-zero does not fail the
+      # run: the build is still worth keeping and looking at, it simply is
+      # not worth publishing.
       - name: Check the finished video
         id: gate
         continue-on-error: true
@@ -213,7 +266,7 @@ jobs:
           pip install --quiet google-api-python-client google-auth google-auth-oauthlib
           python -m youtube_tools.upload_build \
             --build-id "${{ steps.name.outputs.build_id }}" \
-            --publish-at "$(date -u -d '+2 hours' +%Y-%m-%dT%H:%M:%S+00:00)"
+            --publish-at "$(date -u -d '+3 hours' +%Y-%m-%dT%H:%M:%S+00:00)"
 
       - name: Say what happened
         if: always()
@@ -223,6 +276,6 @@ jobs:
             echo "### Published ${build_id}" >> "$GITHUB_STEP_SUMMARY"
           else
             echo "### Held ${build_id}" >> "$GITHUB_STEP_SUMMARY"
-            echo "The finished video did not pass the check, so it was committed but not uploaded." >> "$GITHUB_STEP_SUMMARY"
+            echo "It did not pass the check, so it was committed but not uploaded." >> "$GITHUB_STEP_SUMMARY"
             echo "See the \"Check the finished video\" step for what was wrong." >> "$GITHUB_STEP_SUMMARY"
           fi
