@@ -27,11 +27,6 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-from openai import OpenAI
-
-from openai_models import with_text_model
-from openai_retry import with_openai_retry
-
 ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_FEEDS_PATH = ROOT / "automation" / "channels" / "cars" / "signal_feeds.json"
 
@@ -198,7 +193,20 @@ IDENTIFY_SCHEMA = {
 
 
 def identify_car(entry):
-    """Which car one video is about, or None when it cannot be told."""
+    """Which car one video is about, or None when it cannot be told.
+
+    OpenAI is imported here rather than at the top of the file, because
+    this is the only thing in this module that needs it. Picking from
+    Cars & Bids is a page scrape and a regex -- no model, no key, no cost
+    -- and the pick job installs no Python dependencies for exactly that
+    reason. An eager import made the free path fail on a missing module
+    it was never going to call.
+    """
+    from openai import OpenAI
+
+    from openai_models import with_text_model
+    from openai_retry import with_openai_retry
+
     prompt = (
         "Which specific car is this short video about? Use web search if the title alone "
         "does not say -- these titles withhold the car's name on purpose.\n\n"

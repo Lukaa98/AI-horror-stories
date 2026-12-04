@@ -432,3 +432,41 @@ def test_every_script_a_workflow_runs_actually_exists():
                         missing.append(f"{path.name}:{job_name}:{step.get('name')} -> {script}"
                                        f" (working-directory: {where or '<repo root>'})")
     assert not missing, "workflow steps run scripts that are not there:\n" + "\n".join(missing)
+
+
+def test_picking_from_cars_and_bids_needs_no_openai_at_all(tmp_path):
+    """The second automated run died here. Picking from Cars & Bids is a
+    page scrape and a regex -- no model, no key, no cost -- so the pick
+    job installs no Python dependencies. An eager `from openai import
+    OpenAI` at the top of the module made that free path fail on a module
+    it was never going to call.
+
+    Proved by running it for real with openai shadowed by something that
+    raises on import, rather than by reading the source, because an
+    import can come back through any transitive one.
+    """
+    import os
+    import subprocess
+    import sys
+
+    blocked = tmp_path / "blocked"
+    blocked.mkdir()
+    (blocked / "openai.py").write_text('raise ImportError("openai is not installed")\n')
+
+    listings = tmp_path / "listings.json"
+    listings.write_text(json.dumps({"page": "past-auctions", "ok": True, "listings": [
+        {"url": "https://carsandbids.com/auctions/abc/2008-mercedes-benz-e55-amg",
+         "text": "Sold for $18,500"}]}), encoding="utf-8")
+    out = tmp_path / "pick.json"
+
+    env = dict(os.environ)
+    env["PYTHONPATH"] = str(blocked)
+    env.pop("OPENAI_API_KEY", None)
+    done = subprocess.run(
+        [sys.executable, str(ROOT / "cars" / "automation" / "daily_pick.py"),
+         "--source", "auctions", "--listings", str(listings), "--count", "1",
+         "--out", str(out)],
+        capture_output=True, text=True, env=env)
+    assert done.returncode == 0, done.stderr
+    picked = json.loads(out.read_text())
+    assert picked[0]["make"] == "Mercedes-Benz"
