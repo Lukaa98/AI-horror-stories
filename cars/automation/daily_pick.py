@@ -277,6 +277,28 @@ TWO_WORD_MAKES = {
 }
 
 
+def pretty_model(slug_words):
+    """A model name a viewer can read, from a URL's lowercase slug.
+
+    The first automated video went out describing a "911 targa 4 GTS",
+    because a slug is lowercase and only the make was being capitalised.
+    That string is not internal -- it is read out in the description and
+    welded into the hashtags.
+
+    Short tokens and anything carrying a digit are model codes and stay
+    upper (GTS, AMG, E55, Z06, DB9, 911, GT); real words are capitalised
+    (Targa, Coupe, Sportback). Plain .title() would have given "Gts" and
+    "Amg", which is worse than leaving it alone.
+    """
+    out = []
+    for word in str(slug_words).split():
+        if any(ch.isdigit() for ch in word) or len(word) <= 3:
+            out.append(word.upper())
+        else:
+            out.append(word[:1].upper() + word[1:])
+    return " ".join(out)
+
+
 def parse_listing(entry):
     """One index-page card as {url, year, make, model, price}, or None.
 
@@ -299,6 +321,7 @@ def parse_listing(entry):
         make, model = head.replace("-", " ").title(), rest.replace("-", " ")
     if not model:
         return None
+    model = pretty_model(model)
     price = None
     in_text = PRICE_IN_TEXT.search(entry.get("text") or "")
     if in_text:

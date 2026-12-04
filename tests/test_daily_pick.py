@@ -308,7 +308,7 @@ def test_a_listing_is_read_off_its_url_not_its_markup():
     """The slug is the one part of that page nobody redesigns on a Tuesday."""
     parsed = daily_pick.parse_listing(LISTINGS[0])
     assert parsed == {"url": LISTINGS[0]["url"], "year": 1991, "make": "Lamborghini",
-                      "model": "diablo", "price": 214000}
+                      "model": "Diablo", "price": 214000}
 
 
 def test_a_two_word_make_is_not_split_down_the_middle():
@@ -316,10 +316,10 @@ def test_a_two_word_make_is_not_split_down_the_middle():
     looking for a car called a Benz."""
     parsed = daily_pick.parse_listing(LISTINGS[1])
     assert parsed["make"] == "Mercedes-Benz"
-    assert parsed["model"] == "e55 amg"
+    assert parsed["model"] == "E55 AMG"
     parsed = daily_pick.parse_listing(LISTINGS[5])
     assert parsed["make"] == "Aston Martin"
-    assert parsed["model"] == "db9"
+    assert parsed["model"] == "DB9"
 
 
 def test_a_link_that_is_not_a_listing_is_not_a_car():
@@ -362,7 +362,7 @@ def test_a_price_band_filters_what_gets_built():
     assert not any("diablo" in p["model"].lower() for p in cheap)
 
     dear = daily_pick.choose_auctions(LISTINGS, set(), count=5, min_price=100000)
-    assert [p["model"] for p in dear] == ["diablo"]
+    assert [p["model"] for p in dear] == ["Diablo"]
 
 
 def test_a_car_with_no_price_is_dropped_only_when_a_floor_is_set():
@@ -499,3 +499,32 @@ def test_committing_the_build_leaves_the_checkout_where_it_found_it():
     publish = steps[names.index("Publish it")]["run"]
     assert "youtube_tools" in publish
     assert (ROOT / "youtube_tools").is_dir(), "youtube_tools is not on this branch"
+
+
+def test_a_model_name_comes_out_readable_not_as_a_url_slug():
+    """The first automated video went out describing a "911 targa 4 GTS".
+    A slug is lowercase and only the make was being capitalised, and that
+    string is not internal -- it is read out in the description and welded
+    into the hashtags.
+
+    Plain .title() is not the fix: it gives "Gts" and "Amg", which is
+    worse than leaving it alone.
+    """
+    assert daily_pick.pretty_model("targa 4 gts") == "Targa 4 GTS"
+    assert daily_pick.pretty_model("e55 amg") == "E55 AMG"
+    assert daily_pick.pretty_model("911 carrera t coupe") == "911 Carrera T Coupe"
+    assert daily_pick.pretty_model("corvette z06 carbon") == "Corvette Z06 Carbon"
+    assert daily_pick.pretty_model("golf r") == "Golf R"
+    assert daily_pick.pretty_model("sls amg roadster") == "SLS AMG Roadster"
+    # And through the real path.
+    parsed = daily_pick.parse_listing(
+        {"url": "https://carsandbids.com/auctions/x/2022-porsche-911-targa-4-gts", "text": ""})
+    assert parsed["model"] == "911 Targa 4 GTS"
+    assert parsed["make"] == "Porsche"
+
+
+def test_prettier_names_still_dedupe_against_older_build_ids():
+    """Capitalising must not break the dedupe -- every build id already on
+    the output branch was written from a lowercase slug."""
+    covered = daily_pick.covered_cars(["single-porsche-911-targa-4-gts-20261204230453"])
+    assert daily_pick.already_covered("Porsche", "911 Targa 4 GTS", covered) is True
