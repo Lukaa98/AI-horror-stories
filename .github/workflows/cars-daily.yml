@@ -241,6 +241,14 @@ jobs:
       - name: Commit the build
         run: |
           set -euo pipefail
+          # Switching to cars-output switches the whole working tree to a
+          # branch that holds rendered video and nothing else -- no
+          # youtube_tools, no cars/automation. The publish step that runs
+          # after this one then has no code to run, which is exactly how
+          # the first successful build failed to upload. Whatever happens
+          # below, come back to the commit this job checked out.
+          start_ref="$(git rev-parse HEAD)"
+          trap 'git switch --detach "$start_ref" >/dev/null 2>&1 || true' EXIT
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           build_id="${{ steps.name.outputs.build_id }}"

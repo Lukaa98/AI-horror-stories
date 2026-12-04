@@ -470,3 +470,32 @@ def test_picking_from_cars_and_bids_needs_no_openai_at_all(tmp_path):
     assert done.returncode == 0, done.stderr
     picked = json.loads(out.read_text())
     assert picked[0]["make"] == "Mercedes-Benz"
+
+
+def test_committing_the_build_leaves_the_checkout_where_it_found_it():
+    """The first build that actually rendered failed to upload because of
+    this. Committing switches the working tree to cars-output, which holds
+    rendered video and nothing else -- no youtube_tools, no cars/automation
+    -- so the publish step that runs next had no code to run and died on
+    ModuleNotFoundError.
+
+    Non-obvious from reading the file, because the step that breaks the
+    next one looks completely correct on its own.
+    """
+    import yaml
+
+    workflow = yaml.safe_load((ROOT / ".github" / "workflows" / "cars-daily.yml").read_text())
+    steps = workflow["jobs"]["build"]["steps"]
+    names = [step.get("name") or step.get("uses") for step in steps]
+    commit = steps[names.index("Commit the build")]["run"]
+
+    assert "git switch" in commit, "the commit step no longer switches branches"
+    # If it switches, it has to come back, and unconditionally -- the
+    # publish step runs after it whether the push succeeded or not.
+    assert "trap" in commit and "start_ref" in commit, commit
+    assert names.index("Commit the build") < names.index("Publish it")
+
+    # The publish step runs module code that only exists on this branch.
+    publish = steps[names.index("Publish it")]["run"]
+    assert "youtube_tools" in publish
+    assert (ROOT / "youtube_tools").is_dir(), "youtube_tools is not on this branch"
