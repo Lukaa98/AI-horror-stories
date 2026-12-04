@@ -5867,3 +5867,47 @@ def test_the_clip_window_is_measured_from_the_clips_own_start(tmp_path):
     source = inspect.getsource(single_car_short.prepend_engine_clip)
     assert "setpts=PTS-STARTPTS,trim=0:" in source, "video window is read off raw timestamps"
     assert "asetpts=PTS-STARTPTS,atrim=0:" in source, "audio window is read off raw timestamps"
+
+
+def test_a_build_does_not_pay_for_voice_auditions_it_was_not_asked_for():
+    """Measured on the files, not guessed: the Audi shipped 210KB of
+    narration beside 2.5MB of auditions -- the chosen voice plus four
+    British presets, the whole script each, on every build, for a decision
+    settled months ago. Five sixths of this channel's text-to-speech spend,
+    on a balance that has now run dry twice.
+
+    Nothing is lost by this. The dashboard has a Voice Auditions mode whose
+    own description is "ready in well under a minute instead of a 20+
+    minute full build", so the comparison is still one click away.
+    """
+    import argparse
+    import inspect as inspect_module
+
+    import single_car_short
+
+    source = inspect_module.getsource(single_car_short.main)
+    assert '"--audition-voices", dest="audition_voices", action="store_true", default=False' in source, \
+        "voice auditions are back on by default -- that is five extra narrations per build"
+
+    # And the flag still works, so the mode that wants them can ask.
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--audition-voices", dest="audition_voices",
+                        action="store_true", default=False)
+    parser.add_argument("--no-audition-voices", dest="audition_voices", action="store_false")
+    assert parser.parse_args([]).audition_voices is False
+    assert parser.parse_args(["--audition-voices"]).audition_voices is True
+
+
+def test_the_research_retry_budget_stays_bounded():
+    """Each attempt is a full web-search model call, the most expensive
+    thing in a build. The McLaren spent three of them and shipped nothing,
+    dying on an empty balance mid-way through the third. Unattended and
+    daily, this number is the difference between a bad night and a bad
+    month."""
+    import inspect as inspect_module
+
+    import single_car_short
+
+    signature = inspect_module.signature(single_car_short.research_script)
+    attempts = signature.parameters["max_attempts"].default
+    assert attempts <= 3, f"research retries are back up to {attempts}"

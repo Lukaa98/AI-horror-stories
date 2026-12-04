@@ -3298,7 +3298,7 @@ def script_package_from_build(build_id, repository=None, branch="cars-output"):
     return package
 
 
-def research_script(make, model, trim="", start_year=None, end_year=None, max_attempts=4, photo_hints=None, forced_rival=None, disable_comparison=False, listing_facts=None, market=None, angles=None, pasted_slots=(), style="classic", engine_clip=False):
+def research_script(make, model, trim="", start_year=None, end_year=None, max_attempts=3, photo_hints=None, forced_rival=None, disable_comparison=False, listing_facts=None, market=None, angles=None, pasted_slots=(), style="classic", engine_clip=False):
     label = " ".join(value for value in [make, model, trim] if value).strip()
     one_off = is_one_off(label)
     print("[single-car] Subject: " + ("this exact car, which is a build rather than a model."
@@ -5469,8 +5469,23 @@ def main():
              '\'[{"label": "Gauge Cluster", "url": "https://..."}]\'. Always additions, filed as detail shots.',
     )
     parser.add_argument(
-        "--audition-voices", dest="audition_voices", action="store_true", default=True,
-        help="Also synthesize the script in a few other voice presets (British included) to compare. On by default.",
+        # Off by default since it was measured. Every build was synthesizing
+        # the whole script five extra times -- the chosen voice plus four
+        # British presets -- and the files prove how much that is: the Audi
+        # shipped 210KB of narration beside 2.5MB of auditions nobody has
+        # opened since the voice was settled. Five sixths of this channel's
+        # text-to-speech spend was going to alternates for a decision made
+        # months ago, on a balance that has now run dry twice.
+        #
+        # Nothing is lost. There is a whole Voice Auditions mode on the
+        # dashboard for exactly this, whose own description is "ready in
+        # well under a minute instead of a 20+ minute full build" -- so the
+        # comparison is still one click away, it simply is not attached to
+        # every car story any more. Pass --audition-voices to get them.
+        "--audition-voices", dest="audition_voices", action="store_true", default=False,
+        help="Also synthesize the script in a few other voice presets (British included) to "
+             "compare. Off by default -- the Voice Auditions mode does this for a fraction "
+             "of the cost.",
     )
     parser.add_argument(
         # The "+story" variants are listed because argparse validates this
