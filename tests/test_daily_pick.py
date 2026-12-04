@@ -1,0 +1,272 @@
+import json
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path[:0] = [str(ROOT / "cars" / "automation")]
+
+import daily_pick  # noqa: E402
+
+
+# A YouTube channel feed, in the shape YouTube actually serves: Atom, with
+# the description inside a media:group and the id in its own namespace.
+# The titles are written the way that niche writes them -- naming no car
+# at all -- because that is exactly what the picker has to cope with.
+FEED = """<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015"
+      xmlns:media="http://search.yahoo.com/mrss/"
+      xmlns="http://www.w3.org/2005/Atom">
+  <title>Some Channel</title>
+  <entry>
+    <id>yt:video:AAA</id>
+    <yt:videoId>AAA</yt:videoId>
+    <title>THE BABY M THAT HITS LIKE A BEAST! 💀🔥</title>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=AAA"/>
+    <published>2026-12-03T18:00:00+00:00</published>
+    <media:group>
+      <media:description>The 1M Coupe is the one everybody forgot about.</media:description>
+    </media:group>
+  </entry>
+  <entry>
+    <id>yt:video:BBB</id>
+    <yt:videoId>BBB</yt:videoId>
+    <title>400 HP FOR LESS THAN $17K?! 💀🔥</title>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=BBB"/>
+    <published>2026-12-02T18:00:00+00:00</published>
+    <media:group>
+      <media:description>Mercedes E55 AMG W211, supercharged V8.</media:description>
+    </media:group>
+  </entry>
+  <entry>
+    <id>yt:video:CCC</id>
+    <yt:videoId>CCC</yt:videoId>
+    <title>THE HOT HATCH THAT DOES IT ALL! 💀🔥</title>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=CCC"/>
+    <published>2026-12-01T18:00:00+00:00</published>
+    <media:group>
+      <media:description>Golf R Mk7.</media:description>
+    </media:group>
+  </entry>
+</feed>
+"""
+
+# RSS 2.0, which is what discover_topics' reader understands and what
+# YouTube does not serve.
+RSS = """<?xml version="1.0"?><rss version="2.0"><channel>
+  <item><title>A car</title><link>https://example.com/1</link></item>
+</channel></rss>"""
+
+
+def test_a_youtube_feed_parses_title_description_and_id():
+    entries = daily_pick.parse_feed(FEED)
+    assert len(entries) == 3
+    first = entries[0]
+    assert first["video_id"] == "AAA"
+    assert "BABY M" in first["title"]
+    # The description is the part that carries the car. The title names none.
+    assert "1M Coupe" in first["description"]
+    assert first["link"] == "https://www.youtube.com/watch?v=AAA"
+    assert first["published"].startswith("2026-12-03")
+
+
+def test_an_rss_feed_yields_nothing_which_is_why_this_parser_exists():
+    """discover_topics walks `item` elements. A YouTube feed has none, so
+    reusing that reader would have returned an empty list every day and
+    looked exactly like a channel that had not posted."""
+    assert daily_pick.parse_feed(RSS) == []
+
+
+def test_a_channel_id_becomes_a_feed_url():
+    url = daily_pick.feed_url("UC1234567890abcdefghijkl")
+    assert url == "https://www.youtube.com/feeds/videos.xml?channel_id=UC1234567890abcdefghijkl"
+
+
+def test_a_handle_is_resolved_through_the_channel_page():
+    page = '...,"externalId":"UCabcdefghijklmnopqrstuv","foo":1,...'
+    calls = []
+
+    def fake_fetch(url):
+        calls.append(url)
+        return page
+
+    url = daily_pick.feed_url("@Some_Channel", fetch=fake_fetch)
+    assert calls == ["https://www.youtube.com/@Some_Channel"]
+    assert url.endswith("channel_id=UCabcdefghijklmnopqrstuv")
+
+
+def test_a_handle_that_cannot_be_resolved_says_what_to_do_instead():
+    with pytest.raises(ValueError) as error:
+        daily_pick.feed_url("@Some_Channel", fetch=lambda url: "<html>nothing useful</html>")
+    assert "About page" in str(error.value)
+
+
+@pytest.mark.parametrize("html,expected", [
+    ('"externalId":"UCaaaaaaaaaaaaaaaaaaaaaa"', "UCaaaaaaaaaaaaaaaaaaaaaa"),
+    ('"channelId":"UCbbbbbbbbbbbbbbbbbbbbbb"', "UCbbbbbbbbbbbbbbbbbbbbbb"),
+    ('href="/feeds/videos.xml?channel_id=UCcccccccccccccccccccccc"', "UCcccccccccccccccccccccc"),
+    ("<html>no id here</html>", None),
+])
+def test_the_channel_id_is_found_however_the_page_spells_it(html, expected):
+    assert daily_pick.channel_id_in(html) == expected
+
+
+def test_the_same_car_spelled_two_ways_is_one_car():
+    """The one mistake an unattended pipeline can make that a person never
+    would: posting the same car twice in a fortnight because the names did
+    not match character for character."""
+    assert daily_pick.car_slug("Mercedes-Benz", "E55 AMG") == daily_pick.car_slug("Mercedes", "E55 AMG")
+    assert daily_pick.car_slug("Volkswagen", "Golf R") == daily_pick.car_slug("VW", "Golf R")
+
+
+def test_build_ids_become_the_cars_already_made():
+    covered = daily_pick.covered_cars([
+        "single-audi-rs6-avant-20261123214857",
+        "single-porsche-911-carrera-t-coupe-20261122234806",
+        "compare-mercedes-e55-amg-20261201120000",
+    ])
+    assert "audi-rs6-avant" in covered
+    assert "porsche-911-carrera-t-coupe" in covered
+    assert "mercedes-e55-amg" in covered
+
+
+def test_a_car_already_built_is_recognised_even_when_the_names_differ():
+    covered = daily_pick.covered_cars(["single-porsche-911-carrera-t-coupe-20261122234806"])
+    # The pipeline's own slug is longer than what an identification returns.
+    assert daily_pick.already_covered("Porsche", "911 Carrera T", covered) is True
+    assert daily_pick.already_covered("Porsche", "911 GT3", covered) is False
+
+
+def test_the_newest_car_not_yet_built_is_the_one_chosen():
+    entries = daily_pick.parse_feed(FEED)
+    covered = daily_pick.covered_cars(["single-bmw-1m-coupe-20261101120000"])
+    identified = {
+        "AAA": {"make": "BMW", "model": "1M Coupe", "start_year": 2011, "end_year": 2012,
+                "confident": True},
+        "BBB": {"make": "Mercedes", "model": "E55 AMG W211", "start_year": 2003,
+                "end_year": 2006, "confident": True},
+    }
+    picked = daily_pick.choose(entries, covered, identify=lambda e: identified.get(e["video_id"]))
+    # The 1M is already built, so it moves on rather than repeating it.
+    assert picked["model"] == "E55 AMG W211"
+    assert picked["seen_in"] == "BBB"
+
+
+def test_a_video_whose_car_cannot_be_told_is_skipped_not_guessed():
+    """A confident wrong answer spends a whole build on the wrong car, and
+    nobody is watching to catch it."""
+    entries = daily_pick.parse_feed(FEED)
+    seen = []
+
+    def identify(entry):
+        seen.append(entry["video_id"])
+        return None if entry["video_id"] in ("AAA", "BBB") else {
+            "make": "VW", "model": "Golf R Mk7", "start_year": 2015, "end_year": 2019,
+            "confident": True}
+
+    picked = daily_pick.choose(entries, set(), identify=identify)
+    assert seen == ["AAA", "BBB", "CCC"]
+    assert picked["model"] == "Golf R Mk7"
+
+
+def test_nothing_new_returns_nothing_rather_than_repeating_a_car():
+    entries = daily_pick.parse_feed(FEED)
+    covered = daily_pick.covered_cars([
+        "single-bmw-1m-coupe-1", "single-mercedes-e55-amg-w211-2", "single-vw-golf-r-mk7-3"])
+    identified = {
+        "AAA": {"make": "BMW", "model": "1M Coupe", "confident": True,
+                "start_year": None, "end_year": None},
+        "BBB": {"make": "Mercedes", "model": "E55 AMG W211", "confident": True,
+                "start_year": None, "end_year": None},
+        "CCC": {"make": "VW", "model": "Golf R Mk7", "confident": True,
+                "start_year": None, "end_year": None},
+    }
+    assert daily_pick.choose(entries, covered, identify=lambda e: identified[e["video_id"]]) is None
+
+
+def test_only_a_few_candidates_are_ever_identified():
+    """Each identification is a model call. Without a cap, a day where
+    every recent car is already built would walk a whole feed paying for
+    each one."""
+    entries = daily_pick.parse_feed(FEED)
+    tried = []
+
+    def identify(entry):
+        tried.append(entry["video_id"])
+        return None
+
+    daily_pick.choose(entries, set(), identify=identify, max_candidates=2)
+    assert tried == ["AAA", "BBB"]
+
+
+def test_an_unconfident_identification_is_treated_as_no_answer():
+    assert daily_pick.IDENTIFY_SCHEMA["required"] == [
+        "make", "model", "start_year", "end_year", "confident"]
+    # The schema forces the model to commit, so "confident" is never absent
+    # and a missing answer cannot read as a quiet yes.
+    assert daily_pick.IDENTIFY_SCHEMA["properties"]["confident"]["type"] == "boolean"
+
+
+def test_a_missing_feed_config_says_how_to_make_one(tmp_path):
+    with pytest.raises(SystemExit) as error:
+        daily_pick.load_feeds(tmp_path / "nope.json")
+    assert "channel ids" in str(error.value)
+
+
+def test_a_feed_config_with_no_channels_is_refused(tmp_path):
+    path = tmp_path / "feeds.json"
+    path.write_text(json.dumps({"channels": []}), encoding="utf-8")
+    with pytest.raises(SystemExit):
+        daily_pick.load_feeds(path)
+
+
+def test_a_feed_config_is_read(tmp_path):
+    path = tmp_path / "feeds.json"
+    path.write_text(json.dumps({"channels": ["UCaaaaaaaaaaaaaaaaaaaaaa", "@other"]}),
+                    encoding="utf-8")
+    assert daily_pick.load_feeds(path) == ["UCaaaaaaaaaaaaaaaaaaaaaa", "@other"]
+
+
+def test_the_daily_workflow_checks_the_video_before_it_publishes():
+    """The order is the whole safety property. Four defects have shipped
+    from this pipeline and every one was invisible in the logs and obvious
+    in the finished file, so the check has to run on the file and the
+    upload has to be conditional on it -- not the other way round, and not
+    both unconditionally."""
+    import yaml
+
+    workflow = yaml.safe_load((ROOT / ".github" / "workflows" / "cars-daily.yml").read_text())
+    steps = workflow["jobs"]["daily"]["steps"]
+    names = [step.get("name") or step.get("uses") for step in steps]
+
+    gate_at = names.index("Check the finished video")
+    publish_at = names.index("Publish it")
+    build_at = names.index("Build the short")
+    assert build_at < gate_at < publish_at, names
+
+    gate = steps[gate_at]
+    # It must not fail the run: a held build is still worth committing and
+    # looking at, it simply does not go to the channel.
+    assert gate.get("continue-on-error") is True
+    assert gate.get("id") == "gate"
+
+    publish = steps[publish_at]
+    assert "steps.gate.outcome == 'success'" in publish["if"], publish["if"]
+
+    # And a held build still reaches the output branch.
+    commit_at = names.index("Commit the build")
+    assert commit_at < publish_at
+    assert steps[commit_at].get("if") is None, "a held build must still be committed"
+
+
+def test_the_daily_workflow_cannot_run_twice_at_once():
+    """Two builds racing would both scrape, both research and both push,
+    and the loser has spent a build's worth of credits on a file nobody
+    keeps."""
+    import yaml
+
+    workflow = yaml.safe_load((ROOT / ".github" / "workflows" / "cars-daily.yml").read_text())
+    concurrency = workflow["concurrency"]
+    assert concurrency["group"] == "cars-daily"
+    assert concurrency["cancel-in-progress"] is False

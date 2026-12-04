@@ -1,0 +1,18 @@
+{
+  "_comment": [
+    "Channels whose uploads are used only as a signal for which car to cover next.",
+    "Nothing from them is copied: the research, the photos, the script and the",
+    "listing are all written from scratch by the usual pipeline, and no published",
+    "title, description or comment ever names a channel listed here.",
+    "",
+    "An @handle works but costs a page fetch to turn into an id, and that fetch",
+    "breaks whenever YouTube changes its markup. A UC... id, from the channel's",
+    "About page, never changes and is the better thing to store.",
+    "",
+    "More than one channel is better than one: a single feed is a single point of",
+    "failure, and a broader signal is less likely to shadow one person's schedule."
+  ],
+  "channels": [
+    "@Driving_lab"
+  ]
+}

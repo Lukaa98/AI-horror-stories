@@ -1,0 +1,228 @@
+name: Cars - Daily short (Automatic)
+
+run-name: "daily: ${{ inputs.make && format('{0} {1}', inputs.make, inputs.model) || 'pick a car and build it' }}"
+
+# One car story a day, start to finish, with nobody in the room.
+#
+# Pick a car that has not been covered, research and render it the way
+# every other build is rendered, check the finished file, and publish it
+# only if it passes. A build that fails the check is still committed, so
+# it can be looked at -- it simply does not go to the channel.
+#
+# The order matters. The gate runs on the rendered file BEFORE the upload
+# step and before anything is public, because the four defects this
+# channel has shipped were all invisible in the logs and obvious in the
+# file: a picture shorter than its sound, a two-second drift, a start-up
+# clip that never arrived, captions on guessed timing. With a person
+# pressing upload those were bad days; unattended they are the normal
+# case.
+on:
+  schedule:
+    # 19:47 UTC: lunchtime on the US west coast, afternoon on the east.
+    # Deliberately not on the hour -- that is when every other scheduled
+    # job on the platform starts and runs queue -- and deliberately
+    # outside 14:00-17:00 UTC, where Actions is slowest.
+    - cron: "47 19 * * *"
+  workflow_dispatch:
+    inputs:
+      make:
+        description: "Skip the pick and build this make instead"
+        required: false
+        type: string
+      model:
+        description: "Skip the pick and build this model instead"
+        required: false
+        type: string
+      publish:
+        description: "Send it to the channel if it passes the check"
+        required: false
+        type: boolean
+        default: true
+
+concurrency:
+  # One a day, and never two at once. Two builds racing would both scrape,
+  # both research and both push to cars-output, and the loser of that race
+  # has spent a build's worth of credits on a file nobody keeps.
+  group: cars-daily
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Install scraper dependencies
+        working-directory: scraper/car-source-scraper
+        run: npm ci
+
+      - name: Install narrator renderer
+        working-directory: narrator/render
+        run: npm ci
+
+      - name: Install Puppeteer Linux deps
+        run: bash scripts/install-linux-deps.sh
+
+      - name: Install yt-dlp
+        run: pip install --quiet --upgrade yt-dlp
+
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      # What has already been made, so the same car is not posted twice.
+      # Read from the output branch's listing rather than by cloning it:
+      # cars-output is gigabytes of rendered video and this only needs the
+      # folder names.
+      - name: List the cars already built
+        id: covered
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          names="$(gh api "repos/${GITHUB_REPOSITORY}/contents/cars/single-car-shorts?ref=cars-output" \
+                    --jq '.[].name' 2>/dev/null || true)"
+          count="$(printf '%s\n' "$names" | grep -c . || true)"
+          echo "Found ${count} existing build(s)."
+          {
+            echo "ids<<COVERED_EOF"
+            printf '%s\n' "$names"
+            echo "COVERED_EOF"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Choose today's car
+        id: pick
+        if: ${{ !inputs.make }}
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          COVERED: ${{ steps.covered.outputs.ids }}
+        run: |
+          set -euo pipefail
+          python cars/automation/daily_pick.py \
+            --covered "$COVERED" \
+            --out pick.json
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          pick = json.load(open("pick.json"))
+          for key in ("make", "model", "start_year", "end_year"):
+              print(f"{key}={pick.get(key) or ''}")
+          PY
+
+      - name: Name the build
+        id: name
+        env:
+          MAKE: ${{ inputs.make || steps.pick.outputs.make }}
+          MODEL: ${{ inputs.model || steps.pick.outputs.model }}
+        run: |
+          set -euo pipefail
+          if [ -z "$MAKE" ] || [ -z "$MODEL" ]; then
+            echo "::error::No car to build."
+            exit 1
+          fi
+          slug="$(printf '%s %s' "$MAKE" "$MODEL" | tr '[:upper:]' '[:lower:]' \
+                  | sed -E 's/[^a-z0-9]+/-/g; s/^-+//; s/-+$//' | cut -c1-40)"
+          echo "build_id=single-${slug}-$(date -u +%Y%m%d%H%M%S)" >> "$GITHUB_OUTPUT"
+          echo "make=$MAKE" >> "$GITHUB_OUTPUT"
+          echo "model=$MODEL" >> "$GITHUB_OUTPUT"
+
+      - name: Build the short
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          MAKE: ${{ steps.name.outputs.make }}
+          MODEL: ${{ steps.name.outputs.model }}
+          START_YEAR: ${{ steps.pick.outputs.start_year }}
+          END_YEAR: ${{ steps.pick.outputs.end_year }}
+          NARRATOR_RENDERER: v21
+        run: |
+          set -euo pipefail
+          ARGS=()
+          if [ -n "${START_YEAR}" ]; then ARGS+=(--start-year "${START_YEAR}"); fi
+          if [ -n "${END_YEAR}" ]; then ARGS+=(--end-year "${END_YEAR}"); fi
+          python cars/automation/single_car_short.py \
+            --make "$MAKE" \
+            --model "$MODEL" \
+            --short-id "${{ steps.name.outputs.build_id }}" \
+            --voice onyx \
+            "${ARGS[@]}"
+
+      # Before anything is public, and on the file rather than the log.
+      # Non-zero here does not fail the run: the build is still worth
+      # keeping and looking at, it simply is not worth publishing.
+      - name: Check the finished video
+        id: gate
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          python cars/automation/video_gate.py \
+            "cars/single-car-shorts/${{ steps.name.outputs.build_id }}"
+
+      - name: Commit the build
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          build_id="${{ steps.name.outputs.build_id }}"
+          tmp_dir="$(mktemp -d)"
+          mkdir -p "$tmp_dir/cars/single-car-shorts"
+          cp -R "cars/single-car-shorts/${build_id}" "$tmp_dir/cars/single-car-shorts/${build_id}"
+          find "$tmp_dir" -type d -name _frames -prune -exec rm -rf {} +
+          git fetch origin cars-output || true
+          if git show-ref --verify --quiet refs/remotes/origin/cars-output; then
+            git switch -C cars-output --track origin/cars-output || git switch cars-output
+          else
+            git switch -c cars-output
+          fi
+          mkdir -p cars/single-car-shorts
+          rm -rf "cars/single-car-shorts/${build_id}"
+          cp -R "$tmp_dir/cars/single-car-shorts/${build_id}" "cars/single-car-shorts/${build_id}"
+          git add "cars/single-car-shorts/${build_id}"
+          git commit -m "cars: daily short ${build_id}" || exit 0
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin cars-output || true
+            if git push origin cars-output; then exit 0; fi
+            echo "push failed (attempt ${attempt}); retrying in $((attempt * 5))s"
+            sleep $((attempt * 5))
+          done
+          echo "::error::Could not push cars-output after 5 attempts; the build is lost."
+          exit 1
+
+      - name: Publish it
+        if: ${{ steps.gate.outcome == 'success' && (inputs.publish == null || inputs.publish) }}
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+        run: |
+          set -euo pipefail
+          pip install --quiet google-api-python-client google-auth google-auth-oauthlib
+          python -m youtube_tools.upload_build \
+            --build-id "${{ steps.name.outputs.build_id }}" \
+            --publish-at "$(date -u -d '+2 hours' +%Y-%m-%dT%H:%M:%S+00:00)"
+
+      - name: Say what happened
+        if: always()
+        run: |
+          build_id="${{ steps.name.outputs.build_id }}"
+          if [ "${{ steps.gate.outcome }}" = "success" ]; then
+            echo "### Published ${build_id}" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "### Held ${build_id}" >> "$GITHUB_STEP_SUMMARY"
+            echo "The finished video did not pass the check, so it was committed but not uploaded." >> "$GITHUB_STEP_SUMMARY"
+            echo "See the \"Check the finished video\" step for what was wrong." >> "$GITHUB_STEP_SUMMARY"
+          fi
