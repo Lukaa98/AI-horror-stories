@@ -1,0 +1,518 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-04T23:15:05.798Z",
+  "query": "Chevrolet Corvette Stingray Z51",
+  "visual_highlight": null,
+  "search_url": "https://carsandbids.com/search/chevrolet/corvette?start_year=2022&end_year=2022&csort=10",
+  "search_result_count": 6,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/Km2mPl7m/2022-chevrolet-corvette-stingray-coupe-c8r-championship-edition",
+      "title": "2022 Chevrolet Corvette Stingray Coupe C8r Championship Edition",
+      "text": "Sold for $109,000",
+      "titleYear": 2022,
+      "score": 88
+    },
+    {
+      "url": "https://carsandbids.com/auctions/3pYByWQe/2022-chevrolet-corvette-stingray-coupe",
+      "title": "2022 Chevrolet Corvette Stingray Coupe",
+      "text": "Sold for $100,500",
+      "titleYear": 2022,
+      "score": 88
+    },
+    {
+      "url": "https://carsandbids.com/auctions/rkGQwxqO/2022-chevrolet-corvette-stingray-coupe-c8r-championship-edition",
+      "title": "2022 Chevrolet Corvette Stingray Coupe C8r Championship Edition",
+      "text": "Bid to $92,000",
+      "titleYear": 2022,
+      "score": 88
+    },
+    {
+      "url": "https://carsandbids.com/auctions/3qLzag55/2022-chevrolet-corvette-stingray-coupe",
+      "title": "2022 Chevrolet Corvette Stingray Coupe",
+      "text": "Bid to $90,000",
+      "titleYear": 2022,
+      "score": 88
+    },
+    {
+      "url": "https://carsandbids.com/auctions/rxP7R7dz/2022-chevrolet-corvette-stingray-coupe",
+      "title": "2022 Chevrolet Corvette Stingray Coupe",
+      "text": "Bid to $85,500",
+      "titleYear": 2022,
+      "score": 88
+    },
+    {
+      "url": "https://carsandbids.com/auctions/rMLLEdvo/2022-chevrolet-corvette-stingray-coupe",
+      "title": "2022 Chevrolet Corvette Stingray Coupe",
+      "text": "Sold for $84,000",
+      "titleYear": 2022,
+      "score": 88
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/Km2mPl7m/2022-chevrolet-corvette-stingray-coupe-c8r-championship-edition",
+      "title": "2022 Chevrolet Corvette Stingray Coupe C8r Championship Edition",
+      "text": "Sold for $109,000",
+      "titleYear": 2022,
+      "score": 88,
+      "usable_image_count": 23,
+      "sale_price": 109000,
+      "sale_type": "sold",
+      "page_title": "2022 Chevrolet Corvette Stingray Coupe C8.R Championship Edition"
+    },
+    {
+      "url": "https://carsandbids.com/auctions/3pYByWQe/2022-chevrolet-corvette-stingray-coupe",
+      "title": "2022 Chevrolet Corvette Stingray Coupe",
+      "text": "Sold for $100,500",
+      "titleYear": 2022,
+      "score": 88,
+      "usable_image_count": 34,
+      "sale_price": 100500,
+      "sale_type": "sold",
+      "page_title": "2022 Chevrolet Corvette Stingray Coupe"
+    },
+    {
+      "url": "https://carsandbids.com/auctions/rkGQwxqO/2022-chevrolet-corvette-stingray-coupe-c8r-championship-edition",
+      "title": "2022 Chevrolet Corvette Stingray Coupe C8r Championship Edition",
+      "text": "Bid to $92,000",
+      "titleYear": 2022,
+      "score": 88,
+      "usable_image_count": 17,
+      "sale_price": 92000,
+      "sale_type": "sold",
+      "page_title": "2022 Chevrolet Corvette Stingray Coupe C8.R Championship Edition"
+    },
+    {
+      "url": "https://carsandbids.com/auctions/3qLzag55/2022-chevrolet-corvette-stingray-coupe",
+      "title": "2022 Chevrolet Corvette Stingray Coupe",
+      "text": "Bid to $90,000",
+      "titleYear": 2022,
+      "score": 88,
+      "usable_image_count": 36,
+      "sale_price": 90000,
+      "sale_type": "sold",
+      "page_title": "2022 Chevrolet Corvette Stingray Coupe"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/3qLzag55/2022-chevrolet-corvette-stingray-coupe",
+    "title": "2022 Chevrolet Corvette Stingray Coupe",
+    "text": "Bid to $90,000",
+    "titleYear": 2022,
+    "score": 88,
+    "sale_price": 90000,
+    "sale_type": "sold",
+    "page_title": "2022 Chevrolet Corvette Stingray Coupe",
+    "year": 2022,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/59339d5e07287c702e69307de910cceaa69c1d04/photos/9AJawR1j-An9RN2-qx9-(edit).jpg?t=165349540059",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2022 Chevrolet Corvette Stingray Coupe",
+      "width": 1506,
+      "height": 1004,
+      "bytes": 250039
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/59339d5e07287c702e69307de910cceaa69c1d04/photos/9AJawR1j-x-zD17WeIk-(edit).jpg?t=165349567173",
+      "labels": [
+        "interior"
+      ],
+      "section": "2022 Chevrolet Corvette Stingray Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 251530
+    },
+    {
+      "path": "interior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/59339d5e07287c702e69307de910cceaa69c1d04/photos/9AJawR1j-9NzwjtMCbK-(edit).jpg?t=165349570943",
+      "labels": [
+        "interior"
+      ],
+      "section": "2022 Chevrolet Corvette Stingray Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 278264
+    },
+    {
+      "path": "interior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/59339d5e07287c702e69307de910cceaa69c1d04/photos/9AJawR1j-ggvi4O5cMi-(edit).jpg?t=165349583506",
+      "labels": [
+        "interior"
+      ],
+      "section": "2022 Chevrolet Corvette Stingray Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 211886
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/d9b636c2ec84ddc3bc7f2eb32861b39bdd5f9683/photos/9AJawR1j-oWir1TirRi-(edit).jpg?t=165351729829",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2022 Chevrolet Corvette Stingray Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 290017
+    },
+    {
+      "path": "exterior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/59339d5e07287c702e69307de910cceaa69c1d04/photos/9AJawR1j-kcvd5ptWV9-(edit).jpg?t=165349530664",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2022 Chevrolet Corvette Stingray Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 193231
+    },
+    {
+      "path": "exterior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/59339d5e07287c702e69307de910cceaa69c1d04/photos/9AJawR1j-2BQSZfLkeW-(edit).jpg?t=165349548479",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2022 Chevrolet Corvette Stingray Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 439577
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/59339d5e07287c702e69307de910cceaa69c1d04/photos/9AJawR1j-R0tugq_ymt-(edit).jpg?t=165349535267",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2022 Chevrolet Corvette Stingray Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 314951
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/c1ff14eb095924f5e358aca887a0b79dded95714/photos/3BB4yqYV-Oi8a4L3CO.jpeg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 5794 bytes"
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c1ff14eb095924f5e358aca887a0b79dded95714/attachments/3qLzag55-B9URtD4Ijb.jpg?t=165470606421",
+      "labels": [
+        "exterior"
+      ],
+      "section": "Comments & Bids",
+      "width": 180,
+      "height": 240,
+      "bytes": 338871
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/c80a186b7e0428e3038ffe3ae1963c4db75b5205/photos/jvMdufgok.jpg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 10527 bytes"
+    },
+    {
+      "path": "exterior-12.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/acce872c8967beb7703807428acaea2e0317c014/photos/9QkgODxK-TkzJ4xPnjKU.jpeg",
+      "labels": [
+        "exterior"
+      ],
+      "section": "Comments & Bids",
+      "width": 80,
+      "height": 80,
+      "bytes": 25663
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/83bf67c80af1c807e17bb8b8053337a2e52bca2b/photos/KtKwqw8cq.jpg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 8066 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/a0112452a7b9eb08a55ec0c4a3a459c5a073aff1/photos/3q4eYwd5--ajtlo0Eo.jpeg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 11359 bytes"
+    }
+  ],
+  "videos": [],
+  "ai_review": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "review_count": 10,
+    "reviews": [
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Chevrolet",
+        "detected_model": "Corvette",
+        "detected_generation_or_year": "2022",
+        "detected_variant_or_engine": "Stingray Z51",
+        "visible_match_evidence": [
+          "distinctive bodywork",
+          "headlight design",
+          "overall proportions",
+          "styling cues specific to 2022 model"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "front_3q",
+        "scene_fit_tags": [
+          "hero",
+          "exterior"
+        ],
+        "quality_score": 9,
+        "composition_score": 8,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "exterior-01.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "chevrolet",
+        "detected_model": "corvette",
+        "detected_generation_or_year": "2022",
+        "detected_variant_or_engine": "Stingray Z51",
+        "visible_match_evidence": [
+          "bodywork design",
+          "front fascia contours",
+          "distinctive headlights",
+          "overall proportions"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "front_3q",
+        "scene_fit_tags": [
+          "exterior",
+          "front",
+          "hero"
+        ],
+        "quality_score": 9,
+        "composition_score": 8,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": null,
+        "path": "exterior-05.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Chevrolet",
+        "detected_model": "Corvette",
+        "detected_generation_or_year": "2022",
+        "detected_variant_or_engine": "Stingray Z51",
+        "visible_match_evidence": [
+          "bodywork design",
+          "headlight shape",
+          "front bumper design"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "front",
+        "scene_fit_tags": [
+          "exterior",
+          "front"
+        ],
+        "quality_score": 9,
+        "composition_score": 8,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "exterior-06.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "chevrolet",
+        "detected_model": "corvette",
+        "detected_generation_or_year": "2022",
+        "detected_variant_or_engine": "Stingray Z51",
+        "visible_match_evidence": [
+          "yellow color",
+          "distinctive bodywork",
+          "rear design and lights",
+          "spoiler presence"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "rear_3q",
+        "scene_fit_tags": [
+          "exterior",
+          "hero",
+          "rear"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "exterior-07.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Chevrolet",
+        "detected_model": "Corvette",
+        "detected_generation_or_year": "2022",
+        "detected_variant_or_engine": "Stingray Z51",
+        "visible_match_evidence": [
+          "distinctive rear fascia",
+          "taillight design",
+          "Corvette badging",
+          "color and body design"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "rear_3q",
+        "scene_fit_tags": [
+          "exterior",
+          "hero",
+          "rear"
+        ],
+        "quality_score": 9,
+        "composition_score": 8,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "exterior-08.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": null,
+        "detected_model": null,
+        "detected_generation_or_year": null,
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [],
+        "generation_match_confidence": 1,
+        "variant_match_confidence": 1,
+        "shot_type": "other",
+        "scene_fit_tags": [],
+        "quality_score": 3,
+        "composition_score": 2,
+        "target_match_confidence": 1,
+        "reject": true,
+        "reason": "The image does not show the target vehicle, only a detail of a car part.",
+        "path": "exterior-10.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": null,
+        "detected_model": null,
+        "detected_generation_or_year": null,
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [],
+        "generation_match_confidence": 1,
+        "variant_match_confidence": 1,
+        "shot_type": "other",
+        "scene_fit_tags": [],
+        "quality_score": 2,
+        "composition_score": 3,
+        "target_match_confidence": 1,
+        "reject": true,
+        "reason": "The target vehicle is not the main subject, and the photo does not provide enough visual identifiers.",
+        "path": "exterior-12.jpeg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Chevrolet",
+        "detected_model": "Corvette",
+        "detected_generation_or_year": "2022",
+        "detected_variant_or_engine": "Stingray Z51",
+        "visible_match_evidence": [
+          "interior design",
+          "dashboard layout",
+          "seating style",
+          "material quality"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "detail"
+        ],
+        "quality_score": 9,
+        "composition_score": 8,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "interior-02.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Chevrolet",
+        "detected_model": "Corvette",
+        "detected_generation_or_year": "2022",
+        "detected_variant_or_engine": "Stingray Z51",
+        "visible_match_evidence": [
+          "interior design",
+          "dashboard layout",
+          "badging"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "hero"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "interior-03.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Chevrolet",
+        "detected_model": "Corvette",
+        "detected_generation_or_year": "2022",
+        "detected_variant_or_engine": "Stingray Z51",
+        "visible_match_evidence": [
+          "interior design",
+          "seating style",
+          "dashboard layout"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "detail"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "interior-04.jpg",
+        "provider": "openai"
+      }
+    ]
+  }
+}

@@ -1,0 +1,524 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-04T23:09:33.591Z",
+  "query": "Porsche 911 targa 4 gts",
+  "visual_highlight": "engine bay turbo horsepower wheel brake exhaust tailpipe detail",
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/36edwb6A/2022-porsche-911-targa-4-gts",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/36edwb6A/2022-porsche-911-targa-4-gts",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 20,
+      "sale_price": 95000,
+      "sale_type": "sold",
+      "page_title": "2022 Porsche 911 Targa 4 GTS"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/36edwb6A/2022-porsche-911-targa-4-gts",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 95000,
+    "sale_type": "sold",
+    "page_title": "2022 Porsche 911 Targa 4 GTS",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "downloaded_images": [
+    {
+      "path": "engine-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c90d8216a8bf103048db7cf88cd07946ede17b22/photos/rJNqPPzX-SghtKaQ/edit/mS4Ux.jpg?t=179493626634",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2022 Porsche 911 Targa 4 GTS",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 329123
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c90d8216a8bf103048db7cf88cd07946ede17b22/photos/rJNqPPzX-a9yxM5o/edit/EAnHa.jpg?t=179493635468",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2022 Porsche 911 Targa 4 GTS",
+      "width": 512,
+      "height": 341,
+      "bytes": 207299
+    },
+    {
+      "path": "highlight-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c90d8216a8bf103048db7cf88cd07946ede17b22/photos/rJNqPPzX-0pphhSQ/edit/odlYm.jpg?t=179493636398",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2022 Porsche 911 Targa 4 GTS",
+      "width": 512,
+      "height": 341,
+      "bytes": 214336
+    },
+    {
+      "path": "detail-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c90d8216a8bf103048db7cf88cd07946ede17b22/photos/rJNqPPzX-HjftjdY/edit/EhQCU.jpg?t=179493658102",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2022 Porsche 911 Targa 4 GTS",
+      "width": 512,
+      "height": 341,
+      "bytes": 108132
+    },
+    {
+      "path": "interior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c90d8216a8bf103048db7cf88cd07946ede17b22/photos/rJNqPPzX-1SATKGQ/edit/W63LT.jpg?t=179493640367",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2022 Porsche 911 Targa 4 GTS",
+      "width": 512,
+      "height": 341,
+      "bytes": 133771
+    },
+    {
+      "path": "engine-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c90d8216a8bf103048db7cf88cd07946ede17b22/photos/rJNqPPzX-0Ln6qpw/edit/lEt3E.jpg?t=179493619045",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2022 Porsche 911 Targa 4 GTS",
+      "width": 512,
+      "height": 341,
+      "bytes": 266582
+    },
+    {
+      "path": "engine-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c90d8216a8bf103048db7cf88cd07946ede17b22/photos/rJNqPPzX-tWK_q23/edit/edY5N.jpg?t=179493629278",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2022 Porsche 911 Targa 4 GTS",
+      "width": 512,
+      "height": 341,
+      "bytes": 349198
+    },
+    {
+      "path": "engine-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c90d8216a8bf103048db7cf88cd07946ede17b22/photos/rJNqPPzX-COnnEg_/edit/A_WgT.jpg?t=179493631390",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2022 Porsche 911 Targa 4 GTS",
+      "width": 512,
+      "height": 341,
+      "bytes": 359971
+    },
+    {
+      "path": "engine-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c90d8216a8bf103048db7cf88cd07946ede17b22/photos/rJNqPPzX-Xptfmdz/edit/AWhD3.jpg?t=179493632940",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2022 Porsche 911 Targa 4 GTS",
+      "width": 512,
+      "height": 341,
+      "bytes": 267346
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/ef18f28c3072bec0a34fe7e51bb41f1cb80b8c99/photos/mpY9Qcesn.jpeg",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "error": "Too small: 4518 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/b328eca6954b5690e3951bdcbb7d679f8e1d7c16/photos/35Mza8BY-Bnw7a1P.jpeg",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "error": "Too small: 7020 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/6d9662a71f78ff036cc135c1c9c52c34b9eeb7d5/photos/3vqNJXym-24JMcvx.jpeg",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "error": "Too small: 15982 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/0211f71d1c315482777208284e906870a77609bd/photos/35M4ANmZ--3t1CQ6.jpeg",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "error": "Too small: 12931 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/photos/9AM7lVl8-mJGOmjW.jpeg",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "error": "Too small: 2787 bytes"
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/01de30e323cad146b3bd6a64d045932a/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/01de30e323cad146b3bd6a64d045932a/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2022 Porsche 911 Targa 4 GTS",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/01de30e323cad146b3bd6a64d045932a/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/36edwb6A/2022-porsche-911-targa-4-gts",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/01de30e323cad146b3bd6a64d045932a/manifest/video.m3u8",
+      "auction_title": "2022 Porsche 911 Targa 4 GTS",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/f45033bcf630bc8db811dd77b8e0e8ae/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/f45033bcf630bc8db811dd77b8e0e8ae/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2022 Porsche 911 Targa 4 GTS",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/f45033bcf630bc8db811dd77b8e0e8ae/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/36edwb6A/2022-porsche-911-targa-4-gts",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/f45033bcf630bc8db811dd77b8e0e8ae/manifest/video.m3u8",
+      "auction_title": "2022 Porsche 911 Targa 4 GTS",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/a3f36bdeb4a6b4fb70ce47bcd02d93f2/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/a3f36bdeb4a6b4fb70ce47bcd02d93f2/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2022 Porsche 911 Targa 4 GTS",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/a3f36bdeb4a6b4fb70ce47bcd02d93f2/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/36edwb6A/2022-porsche-911-targa-4-gts",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/a3f36bdeb4a6b4fb70ce47bcd02d93f2/manifest/video.m3u8",
+      "auction_title": "2022 Porsche 911 Targa 4 GTS",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/407db30ff47ba259edcaaf508926eb23/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/407db30ff47ba259edcaaf508926eb23/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2022 Porsche 911 Targa 4 GTS",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/407db30ff47ba259edcaaf508926eb23/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/36edwb6A/2022-porsche-911-targa-4-gts",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/407db30ff47ba259edcaaf508926eb23/manifest/video.m3u8",
+      "auction_title": "2022 Porsche 911 Targa 4 GTS",
+      "auction_year": null,
+      "search_score": 100
+    }
+  ],
+  "ai_review": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "review_count": 9,
+    "reviews": [
+      {
+        "is_target_vehicle": false,
+        "detected_make": null,
+        "detected_model": null,
+        "detected_generation_or_year": null,
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [],
+        "generation_match_confidence": 1,
+        "variant_match_confidence": 1,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior"
+        ],
+        "quality_score": 3,
+        "composition_score": 2,
+        "target_match_confidence": 1,
+        "reject": true,
+        "reason": "Image is of an interior, not a target vehicle.",
+        "path": "detail-04.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Porsche",
+        "detected_model": "911",
+        "detected_generation_or_year": "2022",
+        "detected_variant_or_engine": "GTS",
+        "visible_match_evidence": [
+          "Porsche badge",
+          "911 body shape",
+          "GTS wheels"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "front_3q",
+        "scene_fit_tags": [
+          "exterior",
+          "hero"
+        ],
+        "quality_score": 9,
+        "composition_score": 8,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "engine-01.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Porsche",
+        "detected_model": "911",
+        "detected_generation_or_year": "2022",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "Porsche badge",
+          "911 headlights",
+          "body proportions"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 5,
+        "shot_type": "front",
+        "scene_fit_tags": [
+          "exterior",
+          "front"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "engine-06.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Porsche",
+        "detected_model": "911",
+        "detected_generation_or_year": "2022",
+        "detected_variant_or_engine": "GTS",
+        "visible_match_evidence": [
+          "Porsche badge",
+          "911 body shape",
+          "GTS badge",
+          "2022 design elements"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "side",
+        "scene_fit_tags": [
+          "exterior",
+          "hero"
+        ],
+        "quality_score": 9,
+        "composition_score": 8,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "engine-07.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Porsche",
+        "detected_model": "911",
+        "detected_generation_or_year": "2022",
+        "detected_variant_or_engine": "GTS",
+        "visible_match_evidence": [
+          "Porsche badge",
+          "911 rear lights",
+          "GTS badge",
+          "Targa roof design"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "rear_3q",
+        "scene_fit_tags": [
+          "exterior",
+          "rear"
+        ],
+        "quality_score": 9,
+        "composition_score": 8,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "engine-08.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Porsche",
+        "detected_model": "911",
+        "detected_generation_or_year": "2022",
+        "detected_variant_or_engine": "Targa 4 GTS",
+        "visible_match_evidence": [
+          "Porsche badging",
+          "911 body design",
+          "2022 styling cues"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 7,
+        "shot_type": "rear",
+        "scene_fit_tags": [
+          "exterior",
+          "rear"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "engine-09.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Porsche",
+        "detected_model": "911",
+        "detected_generation_or_year": "2022",
+        "detected_variant_or_engine": "Targa 4 GTS",
+        "visible_match_evidence": [
+          "interior design matching 911 Targa",
+          "Porsche logo on seat",
+          "Porsche badge on door",
+          "layout of seats matches",
+          "2022 design elements"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "detail"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "highlight-03.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Porsche",
+        "detected_model": "911",
+        "detected_generation_or_year": "2022",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "Porsche logo",
+          "911 interior design"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 5,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "detail"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "interior-02.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Porsche",
+        "detected_model": "911",
+        "detected_generation_or_year": "2022",
+        "detected_variant_or_engine": "GTS",
+        "visible_match_evidence": [
+          "GTS badge",
+          "modern digital dashboard",
+          "interior features consistent with 2022 model"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "detail"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "interior-05.jpg",
+        "provider": "openai"
+      }
+    ]
+  }
+}
