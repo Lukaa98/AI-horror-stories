@@ -21,10 +21,17 @@ run-name: "daily: ${{ inputs.count || 2 }} car(s) from ${{ inputs.page || 'past-
 # invisible in the logs and obvious in the file.
 on:
   schedule:
-    # 19:47 UTC: lunchtime on the US west coast, afternoon on the east.
-    # Off the hour, where every other scheduled job on the platform
-    # starts, and outside 14:00-17:00 UTC where Actions is slowest.
-    - cron: "47 19 * * *"
+    # Twice a day, timed so the VIDEO is live around noon and around 7pm
+    # Eastern -- not so the run starts then. A build is about 25 minutes
+    # and the upload waits another 30 before going public, so each run
+    # starts just under an hour ahead of where it should land.
+    #
+    # Cron is UTC and has no idea about daylight saving, so these drift an
+    # hour later in summer: 16:05 UTC is 11:05 Eastern in winter and 12:05
+    # in summer. Close enough to "around", and the alternative is a second
+    # schedule nobody remembers to switch.
+    - cron: "5 16 * * *"   # video lands about 12:00 Eastern
+    - cron: "5 23 * * *"   # video lands about 19:00 Eastern
   workflow_dispatch:
     inputs:
       count:
@@ -288,7 +295,7 @@ jobs:
           pip install --quiet google-api-python-client google-auth google-auth-oauthlib
           python -m youtube_tools.upload_build \
             --build-id "${{ steps.name.outputs.build_id }}" \
-            --publish-at "$(date -u -d '+3 hours' +%Y-%m-%dT%H:%M:%S+00:00)"
+            --publish-at "$(date -u -d '+30 minutes' +%Y-%m-%dT%H:%M:%S+00:00)"
 
       - name: Say what happened
         if: always()

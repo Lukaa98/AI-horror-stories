@@ -528,3 +528,43 @@ def test_prettier_names_still_dedupe_against_older_build_ids():
     the output branch was written from a lowercase slug."""
     covered = daily_pick.covered_cars(["single-porsche-911-targa-4-gts-20261204230453"])
     assert daily_pick.already_covered("Porsche", "911 Targa 4 GTS", covered) is True
+
+
+def test_the_schedule_is_twice_a_day_and_off_the_hour():
+    """Two videos a day, timed so the video is live around noon and around
+    seven Eastern -- not so the run starts then. A build is about 25
+    minutes and the upload waits another 30, so each run starts just under
+    an hour ahead of where it should land.
+
+    Off the hour on purpose: minute zero is when every other scheduled job
+    on the platform starts, and the queue shows it.
+    """
+    import yaml
+
+    workflow = yaml.safe_load((ROOT / ".github" / "workflows" / "cars-daily.yml").read_text())
+    crons = [entry["cron"] for entry in workflow[True]["schedule"]]
+    assert len(crons) == 2, crons
+    for cron in crons:
+        minute, hour = cron.split()[0], cron.split()[1]
+        assert minute not in ("0", "00", "30"), f"{cron} lands on the hour or half hour"
+        assert hour.isdigit(), f"{cron} should fire once a day, not on a range"
+    # Far enough apart that two builds can never overlap.
+    hours = sorted(int(cron.split()[1]) for cron in crons)
+    assert hours[1] - hours[0] >= 4, crons
+
+
+def test_the_upload_waits_long_enough_to_be_stopped_but_not_so_long_it_misses_the_slot():
+    """The window exists so a bad video can be killed before anybody sees
+    it. Three hours made the publish time unrelated to the schedule; zero
+    would mean the gate is the only thing between a build and the public.
+    """
+    import re
+
+    import yaml
+
+    workflow = yaml.safe_load((ROOT / ".github" / "workflows" / "cars-daily.yml").read_text())
+    steps = workflow["jobs"]["build"]["steps"]
+    publish = [s for s in steps if s.get("name") == "Publish it"][0]["run"]
+    found = re.search(r"\+(\d+) minutes", publish)
+    assert found, f"the publish delay is not in minutes any more:\n{publish}"
+    assert 10 <= int(found.group(1)) <= 60, found.group(1)
