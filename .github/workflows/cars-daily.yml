@@ -143,13 +143,12 @@ jobs:
           ARGS=()
           if [ -n "${MIN_PRICE}" ]; then ARGS+=(--min-price "${MIN_PRICE}"); fi
           if [ -n "${MAX_PRICE}" ]; then ARGS+=(--max-price "${MAX_PRICE}"); fi
+          # --count takes the fallback, not the input's default: a schedule
+          # event carries no inputs at all, so `default: "1"` never applies
+          # to a scheduled run and the `|| n` here is what decides.
           python cars/automation/daily_pick.py \
             --source auctions \
             --listings listings.json \
-            # The fallback, not the input's default. A schedule event
-            # carries no inputs at all, so `default: "1"` never applies to
-            # a scheduled run and this number is the one that decides --
-            # it read 2, which across two schedules is four videos a day.
             --count "${{ inputs.count || 1 }}" \
             --covered "$COVERED" \
             --out picks.json "${ARGS[@]}"

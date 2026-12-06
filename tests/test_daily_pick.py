@@ -623,3 +623,36 @@ def test_bmw_keeps_its_lowercase_letter():
         {"url": "https://carsandbids.com/auctions/x/1989-bmw-325i-coupe", "text": ""})
     assert parsed["make"] == "BMW"
     assert parsed["model"] == "325i Coupe"
+
+
+def test_no_workflow_hides_a_comment_inside_a_continued_command():
+    """A `#` line in the middle of a backslash-continued command ends that
+    command at the comment. The shell then tries to run the next line as a
+    command of its own, which is an exit 127 naming a flag.
+
+    It cost a dispatch and did something worse than fail: the truncated
+    command had already dropped --covered, so the pick ran with no dedupe
+    at all and chose a car that was published the day before. The file
+    reads perfectly well by eye, which is the point of checking it here.
+    """
+    import yaml
+
+    offenders = []
+    for path in sorted((ROOT / ".github" / "workflows").glob("*.yml")):
+        data = yaml.safe_load(path.read_text())
+        for job_name, job in (data.get("jobs") or {}).items():
+            for step in job.get("steps") or []:
+                run = step.get("run")
+                if not run:
+                    continue
+                lines = run.split("\n")
+                for index, line in enumerate(lines[:-1]):
+                    if not line.rstrip().endswith("\\"):
+                        continue
+                    following = lines[index + 1].strip()
+                    if following.startswith("#"):
+                        offenders.append(
+                            f"{path.name}:{job_name}:{step.get('name')} line {index + 2}: "
+                            f"{following[:60]}")
+    assert not offenders, (
+        "a comment inside a continued command truncates it:\n" + "\n".join(offenders))
