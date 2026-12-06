@@ -1,0 +1,251 @@
+{
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "review_count": 10,
+  "reviews": [
+    {
+      "is_target_vehicle": true,
+      "detected_make": "BMW",
+      "detected_model": "325i",
+      "detected_generation_or_year": "1989",
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [
+        "BMW badge",
+        "E30 body style",
+        "Coupe shape",
+        "Proportions matching 325i"
+      ],
+      "generation_match_confidence": 9,
+      "variant_match_confidence": 5,
+      "shot_type": "front_3q",
+      "scene_fit_tags": [
+        "hero",
+        "exterior",
+        "front"
+      ],
+      "quality_score": 8,
+      "composition_score": 9,
+      "target_match_confidence": 8,
+      "reject": false,
+      "reason": "",
+      "path": "engine-01.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "BMW",
+      "detected_model": "325i",
+      "detected_generation_or_year": "1989",
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [
+        "bodywork",
+        "proportions",
+        "design elements"
+      ],
+      "generation_match_confidence": 9,
+      "variant_match_confidence": 5,
+      "shot_type": "side",
+      "scene_fit_tags": [
+        "exterior",
+        "hero"
+      ],
+      "quality_score": 9,
+      "composition_score": 8,
+      "target_match_confidence": 9,
+      "reject": false,
+      "reason": "",
+      "path": "highlight-03.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "BMW",
+      "detected_model": "325i",
+      "detected_generation_or_year": "1989",
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [
+        "BMW badge",
+        "E30 body style",
+        "specific headlights"
+      ],
+      "generation_match_confidence": 9,
+      "variant_match_confidence": 5,
+      "shot_type": "front",
+      "scene_fit_tags": [
+        "hero",
+        "exterior",
+        "front"
+      ],
+      "quality_score": 9,
+      "composition_score": 8,
+      "target_match_confidence": 8,
+      "reject": false,
+      "reason": "",
+      "path": "interior-02.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "BMW",
+      "detected_model": "325i",
+      "detected_generation_or_year": "1989",
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [
+        "BMW badge",
+        "325i badge",
+        "generation-specific bodywork",
+        "rear design proportions"
+      ],
+      "generation_match_confidence": 9,
+      "variant_match_confidence": 5,
+      "shot_type": "rear_3q",
+      "scene_fit_tags": [
+        "exterior",
+        "rear"
+      ],
+      "quality_score": 8,
+      "composition_score": 7,
+      "target_match_confidence": 9,
+      "reject": false,
+      "reason": "",
+      "path": "interior-05.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "BMW",
+      "detected_model": "325i",
+      "detected_generation_or_year": "1989",
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [
+        "BMW badge",
+        "325i badge",
+        "rear design consistent with 1989 model"
+      ],
+      "generation_match_confidence": 10,
+      "variant_match_confidence": 5,
+      "shot_type": "rear",
+      "scene_fit_tags": [
+        "exterior",
+        "rear"
+      ],
+      "quality_score": 9,
+      "composition_score": 8,
+      "target_match_confidence": 10,
+      "reject": false,
+      "reason": "",
+      "path": "interior-06.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "BMW",
+      "detected_model": "325i",
+      "detected_generation_or_year": "1989",
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [
+        "BMW badge on the steering wheel",
+        "dashboard design consistent with BMW from 1989",
+        "red leather interior"
+      ],
+      "generation_match_confidence": 10,
+      "variant_match_confidence": 5,
+      "shot_type": "interior",
+      "scene_fit_tags": [
+        "interior",
+        "detail"
+      ],
+      "quality_score": 8,
+      "composition_score": 7,
+      "target_match_confidence": 9,
+      "reject": false,
+      "reason": "",
+      "path": "interior-07.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "bmw",
+      "detected_model": "325i",
+      "detected_generation_or_year": "1989",
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [
+        "interior design matches 1989 BMW",
+        "distinctive seating style",
+        "dashboard layout characteristic of BMW"
+      ],
+      "generation_match_confidence": 9,
+      "variant_match_confidence": 5,
+      "shot_type": "interior",
+      "scene_fit_tags": [
+        "interior"
+      ],
+      "quality_score": 8,
+      "composition_score": 7,
+      "target_match_confidence": 9,
+      "reject": false,
+      "reason": "",
+      "path": "interior-08.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": false,
+      "detected_make": null,
+      "detected_model": null,
+      "detected_generation_or_year": null,
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [],
+      "generation_match_confidence": 1,
+      "variant_match_confidence": 1,
+      "shot_type": "interior",
+      "scene_fit_tags": [],
+      "quality_score": 5,
+      "composition_score": 4,
+      "target_match_confidence": 1,
+      "reject": true,
+      "reason": "Image does not show the target vehicle; it is a shot of the interior details",
+      "path": "interior-09.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": false,
+      "detected_make": null,
+      "detected_model": null,
+      "detected_generation_or_year": null,
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [],
+      "generation_match_confidence": 0,
+      "variant_match_confidence": 0,
+      "shot_type": "interior",
+      "scene_fit_tags": [
+        "interior"
+      ],
+      "quality_score": 4,
+      "composition_score": 5,
+      "target_match_confidence": 0,
+      "reject": true,
+      "reason": "Image does not show the target vehicle; it focuses on the dashboard.",
+      "path": "interior-10.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": false,
+      "detected_make": null,
+      "detected_model": null,
+      "detected_generation_or_year": null,
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [],
+      "generation_match_confidence": 1,
+      "variant_match_confidence": 1,
+      "shot_type": "other",
+      "scene_fit_tags": [],
+      "quality_score": 2,
+      "composition_score": 3,
+      "target_match_confidence": 1,
+      "reject": true,
+      "reason": "Image does not show the target vehicle.",
+      "path": "interior-14.jpeg",
+      "provider": "openai"
+    }
+  ]
+}

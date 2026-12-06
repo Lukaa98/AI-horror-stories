@@ -1,0 +1,498 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-06T00:25:10.158Z",
+  "query": "Nissan 240SX SE",
+  "visual_highlight": null,
+  "search_url": "https://carsandbids.com/search/nissan/240sx?start_year=1989&end_year=1989&csort=10",
+  "search_result_count": 6,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/3B55O71d/1989-nissan-240sx-se",
+      "title": "1989 Nissan 240sx Se",
+      "text": "Sold for $16,750",
+      "titleYear": 1989,
+      "score": 78
+    },
+    {
+      "url": "https://carsandbids.com/auctions/9X5kmNx3/1989-nissan-240sx-se",
+      "title": "1989 Nissan 240sx Se",
+      "text": "Sold for $11,225",
+      "titleYear": 1989,
+      "score": 78
+    },
+    {
+      "url": "https://carsandbids.com/auctions/KV21Medk/1989-nissan-240sx-se",
+      "title": "1989 Nissan 240sx Se",
+      "text": "Sold for $11,000",
+      "titleYear": 1989,
+      "score": 78
+    },
+    {
+      "url": "https://carsandbids.com/auctions/98MlkVBd/1989-nissan-240sx-se",
+      "title": "1989 Nissan 240sx Se",
+      "text": "Sold for $7,300",
+      "titleYear": 1989,
+      "score": 78
+    },
+    {
+      "url": "https://carsandbids.com/auctions/3y7vDlNo/1989-nissan-240sx",
+      "title": "1989 Nissan 240sx",
+      "text": "Sold for $24,250",
+      "titleYear": 1989,
+      "score": 70
+    },
+    {
+      "url": "https://carsandbids.com/auctions/rEGyBPn8/1989-nissan-240sx",
+      "title": "1989 Nissan 240sx",
+      "text": "Sold for $12,700",
+      "titleYear": 1989,
+      "score": 70
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/3B55O71d/1989-nissan-240sx-se",
+      "title": "1989 Nissan 240sx Se",
+      "text": "Sold for $16,750",
+      "titleYear": 1989,
+      "score": 78,
+      "usable_image_count": 34,
+      "sale_price": 16750,
+      "sale_type": "sold",
+      "page_title": "1989 Nissan 240SX SE"
+    },
+    {
+      "url": "https://carsandbids.com/auctions/9X5kmNx3/1989-nissan-240sx-se",
+      "title": "1989 Nissan 240sx Se",
+      "text": "Sold for $11,225",
+      "titleYear": 1989,
+      "score": 78,
+      "usable_image_count": 18,
+      "sale_price": 11225,
+      "sale_type": "sold",
+      "page_title": "1989 Nissan 240SX SE"
+    },
+    {
+      "url": "https://carsandbids.com/auctions/KV21Medk/1989-nissan-240sx-se",
+      "title": "1989 Nissan 240sx Se",
+      "text": "Sold for $11,000",
+      "titleYear": 1989,
+      "score": 78,
+      "usable_image_count": 22,
+      "sale_price": 11000,
+      "sale_type": "sold",
+      "page_title": "1989 Nissan 240SX SE"
+    },
+    {
+      "url": "https://carsandbids.com/auctions/98MlkVBd/1989-nissan-240sx-se",
+      "title": "1989 Nissan 240sx Se",
+      "text": "Sold for $7,300",
+      "titleYear": 1989,
+      "score": 78,
+      "usable_image_count": 30,
+      "sale_price": 7300,
+      "sale_type": "sold",
+      "page_title": "1989 Nissan 240SX SE"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/3B55O71d/1989-nissan-240sx-se",
+    "title": "1989 Nissan 240sx Se",
+    "text": "Sold for $16,750",
+    "titleYear": 1989,
+    "score": 78,
+    "sale_price": 16750,
+    "sale_type": "sold",
+    "page_title": "1989 Nissan 240SX SE",
+    "year": 1989,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/7a0a3c6148108c9c64425dd85e0181fa3cccb652/photos/9nGpDRwv-v3UZpFNDm0-(edit).jpg?t=167919260895",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1989 Nissan 240SX SE",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 244135
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/1477bbe21e8d6b5e719c7c3ccab577fd47dd8cc3/photos/9nGpDRwv-saP0DZFQwd-(edit).jpg?t=167900022318",
+      "labels": [
+        "interior"
+      ],
+      "section": "1989 Nissan 240SX SE",
+      "width": 512,
+      "height": 341,
+      "bytes": 339479
+    },
+    {
+      "path": "interior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/1477bbe21e8d6b5e719c7c3ccab577fd47dd8cc3/photos/9nGpDRwv-_mi1Yq8_0p-(edit).jpg?t=167900029570",
+      "labels": [
+        "interior"
+      ],
+      "section": "1989 Nissan 240SX SE",
+      "width": 512,
+      "height": 341,
+      "bytes": 514960
+    },
+    {
+      "path": "interior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/1477bbe21e8d6b5e719c7c3ccab577fd47dd8cc3/photos/9nGpDRwv-WEKsfPwM92-(edit).jpg?t=167900032461",
+      "labels": [
+        "interior"
+      ],
+      "section": "1989 Nissan 240SX SE",
+      "width": 512,
+      "height": 341,
+      "bytes": 529204
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/1477bbe21e8d6b5e719c7c3ccab577fd47dd8cc3/photos/9nGpDRwv-GaMnBcLixH-(edit).jpg?t=167899996974",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1989 Nissan 240SX SE",
+      "width": 512,
+      "height": 341,
+      "bytes": 227737
+    },
+    {
+      "path": "exterior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/7a0a3c6148108c9c64425dd85e0181fa3cccb652/photos/9nGpDRwv-OylP1nQAGp-(edit).jpg?t=167919264790",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1989 Nissan 240SX SE",
+      "width": 512,
+      "height": 341,
+      "bytes": 248542
+    },
+    {
+      "path": "exterior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/1477bbe21e8d6b5e719c7c3ccab577fd47dd8cc3/photos/9nGpDRwv-EXQtf-LS-3-(edit).jpg?t=167900014151",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1989 Nissan 240SX SE",
+      "width": 512,
+      "height": 341,
+      "bytes": 341076
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/1477bbe21e8d6b5e719c7c3ccab577fd47dd8cc3/photos/9nGpDRwv-0vYVa4QWTE-(edit).jpg?t=167900018815",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1989 Nissan 240SX SE",
+      "width": 512,
+      "height": 341,
+      "bytes": 296986
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/7283c7954f885f6ffc496c9702a6c36f57f2eab7/photos/Kmlew7Ye-S8oluFq0SBN.jpg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 13163 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/20a2e51552a6d0c0eedef15e3a31d853646c5dbc/photos/4zL2nYGQ9.jpg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 5523 bytes"
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/c99e176a174f3c1de22d1959f46a75224b338f9a/photos/rG5Xo0bX-KxWa_kJ1vW.jpg",
+      "labels": [
+        "exterior"
+      ],
+      "section": "Comments & Bids",
+      "width": 80,
+      "height": 80,
+      "bytes": 24173
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/254f4775b270eb468e7ca4b1ac17868a20787097/photos/9lZXBMBO-9ZJa7rqQ5LR.jpg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 15649 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/9b3cdacbd1f919ea056da5c279b43b75332a4723/photos/3RnqR0WN-69GiDjIHTo5.jpeg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 15588 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/b47ccce841ca942a3da393082b8e85c5b82ce584/photos/KDgkmZBp-9jU9rDYc1Z4.jpeg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 13452 bytes"
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/66e9c8a172136f6c8b56d428a623666a/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/66e9c8a172136f6c8b56d428a623666a/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "1989 Nissan 240SX SE",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/66e9c8a172136f6c8b56d428a623666a/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/9X5kmNx3/1989-nissan-240sx-se",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/66e9c8a172136f6c8b56d428a623666a/manifest/video.m3u8",
+      "auction_title": "1989 Nissan 240SX SE",
+      "auction_year": 1989,
+      "search_score": 78
+    }
+  ],
+  "ai_review": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "review_count": 9,
+    "reviews": [
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Nissan",
+        "detected_model": "240SX",
+        "detected_generation_or_year": "1989",
+        "detected_variant_or_engine": "SE",
+        "visible_match_evidence": [
+          "Nissan branding",
+          "240SX body style",
+          "specific headlights and proportions"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 7,
+        "shot_type": "front_3q",
+        "scene_fit_tags": [
+          "hero",
+          "exterior",
+          "front"
+        ],
+        "quality_score": 9,
+        "composition_score": 8,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "exterior-01.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Nissan",
+        "detected_model": "240SX",
+        "detected_generation_or_year": "1989",
+        "detected_variant_or_engine": "SE",
+        "visible_match_evidence": [
+          "front view",
+          "Nissan badge",
+          "240SX body style"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 7,
+        "shot_type": "front",
+        "scene_fit_tags": [
+          "hero",
+          "exterior",
+          "front"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "exterior-05.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Nissan",
+        "detected_model": "240SX",
+        "detected_generation_or_year": "1989",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "240SX badge on side",
+          "body proportions consistent with 240SX",
+          "classic Nissan design cues"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 5,
+        "shot_type": "side",
+        "scene_fit_tags": [
+          "exterior",
+          "hero",
+          "side"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "exterior-06.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Nissan",
+        "detected_model": "240SX",
+        "detected_generation_or_year": "1989",
+        "detected_variant_or_engine": "SE",
+        "visible_match_evidence": [
+          "rear design",
+          "tail lights",
+          "badges"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 7,
+        "shot_type": "rear_3q",
+        "scene_fit_tags": [
+          "exterior",
+          "rear"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "exterior-07.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Nissan",
+        "detected_model": "240SX",
+        "detected_generation_or_year": "1989",
+        "detected_variant_or_engine": "SE",
+        "visible_match_evidence": [
+          "Nissan badge",
+          "240SX taillights",
+          "1989 bodywork"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 7,
+        "shot_type": "rear",
+        "scene_fit_tags": [
+          "exterior",
+          "rear"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "exterior-08.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": null,
+        "detected_model": null,
+        "detected_generation_or_year": null,
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [],
+        "generation_match_confidence": 1,
+        "variant_match_confidence": 1,
+        "shot_type": "other",
+        "scene_fit_tags": [],
+        "quality_score": 2,
+        "composition_score": 2,
+        "target_match_confidence": 1,
+        "reject": true,
+        "reason": "Image does not clearly show the target vehicle.",
+        "path": "exterior-11.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Nissan",
+        "detected_model": "240SX",
+        "detected_generation_or_year": "1989",
+        "detected_variant_or_engine": "SE",
+        "visible_match_evidence": [
+          "interior design matches 240SX",
+          "240SX floor mat",
+          "dashboard layout consistent with 1989 model"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "detail"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "interior-02.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "nissan",
+        "detected_model": "240sx",
+        "detected_generation_or_year": "1989",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "interior design",
+          "seating configuration"
+        ],
+        "generation_match_confidence": 8,
+        "variant_match_confidence": 5,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior"
+        ],
+        "quality_score": 7,
+        "composition_score": 6,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "interior-03.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": null,
+        "detected_model": null,
+        "detected_generation_or_year": null,
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [],
+        "generation_match_confidence": 1,
+        "variant_match_confidence": 1,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior"
+        ],
+        "quality_score": 4,
+        "composition_score": 5,
+        "target_match_confidence": 1,
+        "reject": true,
+        "reason": "Not a relevant image of the target vehicle.",
+        "path": "interior-04.jpg",
+        "provider": "openai"
+      }
+    ]
+  }
+}

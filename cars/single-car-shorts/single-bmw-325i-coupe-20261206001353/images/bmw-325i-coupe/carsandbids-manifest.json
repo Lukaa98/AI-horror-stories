@@ -1,0 +1,483 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-06T00:20:19.588Z",
+  "query": "BMW 325i Coupe",
+  "visual_highlight": "interior dashboard steering wheel cabin engine bay turbo horsepower",
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/rjvQYoDl/1989-bmw-325i-coupe",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/rjvQYoDl/1989-bmw-325i-coupe",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 77,
+      "sale_price": 18500,
+      "sale_type": "sold",
+      "page_title": "1989 BMW 325i Coupe"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/rjvQYoDl/1989-bmw-325i-coupe",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 18500,
+    "sale_type": "sold",
+    "page_title": "1989 BMW 325i Coupe",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "downloaded_images": [
+    {
+      "path": "engine-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/exterior/rklzAP8g-3SoZtaF/edit/Q94sf.jpg?t=179506178221",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "highlight"
+      ],
+      "section": "1989 BMW 325i Coupe",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 152745
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/exterior/rklzAP8g-Y_Lwo8b/edit/8wopG.jpg?t=179506179745",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "highlight"
+      ],
+      "section": "1989 BMW 325i Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 159122
+    },
+    {
+      "path": "highlight-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/exterior/rklzAP8g-OcUQPOU/edit/3DaY-.jpg?t=179506181579",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "highlight"
+      ],
+      "section": "1989 BMW 325i Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 146080
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/07754c8d70b501b8d5d5bb58864cd6e8c439f010/photos/rkVEb1gK-4y-1WSq.jpeg",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "error": "Too small: 11438 bytes"
+    },
+    {
+      "path": "interior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/exterior/rklzAP8g-BVB-v2Z/edit/uC44J.jpg?t=179506183178",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "highlight"
+      ],
+      "section": "1989 BMW 325i Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 148512
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/exterior/rklzAP8g-S7pGt-J/edit/hz1E0.jpg?t=179506184856",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "highlight"
+      ],
+      "section": "1989 BMW 325i Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 152447
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/interior/rklzAP8g-rKdFv4O/edit/x6DA7.jpg?t=179506202623",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "highlight"
+      ],
+      "section": "1989 BMW 325i Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 195581
+    },
+    {
+      "path": "interior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/interior/rklzAP8g-UCAtKhX/edit/-roTG.jpg?t=179506203687",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "highlight"
+      ],
+      "section": "1989 BMW 325i Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 205241
+    },
+    {
+      "path": "interior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/interior/rklzAP8g-ILSpczw/edit/wK6IO.jpg?t=179506204858",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "highlight"
+      ],
+      "section": "1989 BMW 325i Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 119352
+    },
+    {
+      "path": "interior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/interior/rklzAP8g-pI22d8H/edit/mLlxX.jpg?t=179506206314",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "highlight"
+      ],
+      "section": "1989 BMW 325i Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 140536
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/61209a45c081958a39732b0d9f1b593dc954d9ff/photos/r4o0Ndmy-IWJZLAn.jpeg",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "highlight"
+      ],
+      "error": "Too small: 15765 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/85e3c7c3cf580f3b2207cf5f9175c02ec6f96c04/photos/rbYdDooD-IhJA5en.jpg",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "highlight"
+      ],
+      "error": "Too small: 8163 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/7ed43567400c5f7c1bc1e4b2f3e3190e4745b35e/photos/Kctak0-1a.jpeg",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "highlight"
+      ],
+      "error": "Too small: 10291 bytes"
+    },
+    {
+      "path": "interior-14.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/07754c8d70b501b8d5d5bb58864cd6e8c439f010/attachments/rjvQYoDl-jmB7uh_.jpeg?t=179624045452",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "highlight"
+      ],
+      "section": "Comments & Bids",
+      "width": 180,
+      "height": 391,
+      "bytes": 296470
+    }
+  ],
+  "videos": [],
+  "ai_review": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "review_count": 10,
+    "reviews": [
+      {
+        "is_target_vehicle": true,
+        "detected_make": "BMW",
+        "detected_model": "325i",
+        "detected_generation_or_year": "1989",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "BMW badge",
+          "E30 body style",
+          "Coupe shape",
+          "Proportions matching 325i"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 5,
+        "shot_type": "front_3q",
+        "scene_fit_tags": [
+          "hero",
+          "exterior",
+          "front"
+        ],
+        "quality_score": 8,
+        "composition_score": 9,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "engine-01.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "BMW",
+        "detected_model": "325i",
+        "detected_generation_or_year": "1989",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "bodywork",
+          "proportions",
+          "design elements"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 5,
+        "shot_type": "side",
+        "scene_fit_tags": [
+          "exterior",
+          "hero"
+        ],
+        "quality_score": 9,
+        "composition_score": 8,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "highlight-03.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "BMW",
+        "detected_model": "325i",
+        "detected_generation_or_year": "1989",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "BMW badge",
+          "E30 body style",
+          "specific headlights"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 5,
+        "shot_type": "front",
+        "scene_fit_tags": [
+          "hero",
+          "exterior",
+          "front"
+        ],
+        "quality_score": 9,
+        "composition_score": 8,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "interior-02.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "BMW",
+        "detected_model": "325i",
+        "detected_generation_or_year": "1989",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "BMW badge",
+          "325i badge",
+          "generation-specific bodywork",
+          "rear design proportions"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 5,
+        "shot_type": "rear_3q",
+        "scene_fit_tags": [
+          "exterior",
+          "rear"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "interior-05.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "BMW",
+        "detected_model": "325i",
+        "detected_generation_or_year": "1989",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "BMW badge",
+          "325i badge",
+          "rear design consistent with 1989 model"
+        ],
+        "generation_match_confidence": 10,
+        "variant_match_confidence": 5,
+        "shot_type": "rear",
+        "scene_fit_tags": [
+          "exterior",
+          "rear"
+        ],
+        "quality_score": 9,
+        "composition_score": 8,
+        "target_match_confidence": 10,
+        "reject": false,
+        "reason": "",
+        "path": "interior-06.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "BMW",
+        "detected_model": "325i",
+        "detected_generation_or_year": "1989",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "BMW badge on the steering wheel",
+          "dashboard design consistent with BMW from 1989",
+          "red leather interior"
+        ],
+        "generation_match_confidence": 10,
+        "variant_match_confidence": 5,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "detail"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "interior-07.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "bmw",
+        "detected_model": "325i",
+        "detected_generation_or_year": "1989",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "interior design matches 1989 BMW",
+          "distinctive seating style",
+          "dashboard layout characteristic of BMW"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 5,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "interior-08.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": null,
+        "detected_model": null,
+        "detected_generation_or_year": null,
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [],
+        "generation_match_confidence": 1,
+        "variant_match_confidence": 1,
+        "shot_type": "interior",
+        "scene_fit_tags": [],
+        "quality_score": 5,
+        "composition_score": 4,
+        "target_match_confidence": 1,
+        "reject": true,
+        "reason": "Image does not show the target vehicle; it is a shot of the interior details",
+        "path": "interior-09.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": null,
+        "detected_model": null,
+        "detected_generation_or_year": null,
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [],
+        "generation_match_confidence": 0,
+        "variant_match_confidence": 0,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior"
+        ],
+        "quality_score": 4,
+        "composition_score": 5,
+        "target_match_confidence": 0,
+        "reject": true,
+        "reason": "Image does not show the target vehicle; it focuses on the dashboard.",
+        "path": "interior-10.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": null,
+        "detected_model": null,
+        "detected_generation_or_year": null,
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [],
+        "generation_match_confidence": 1,
+        "variant_match_confidence": 1,
+        "shot_type": "other",
+        "scene_fit_tags": [],
+        "quality_score": 2,
+        "composition_score": 3,
+        "target_match_confidence": 1,
+        "reject": true,
+        "reason": "Image does not show the target vehicle.",
+        "path": "interior-14.jpeg",
+        "provider": "openai"
+      }
+    ]
+  }
+}
