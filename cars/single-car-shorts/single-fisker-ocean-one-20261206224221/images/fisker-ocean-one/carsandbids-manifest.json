@@ -1,0 +1,504 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-06T22:45:06.286Z",
+  "query": "Fisker Ocean ONE",
+  "visual_highlight": "engine bay turbo horsepower wheel brake exhaust tailpipe detail",
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/rED7PeRd/2023-fisker-ocean-one",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/rED7PeRd/2023-fisker-ocean-one",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 19,
+      "sale_price": 15500,
+      "sale_type": "sold",
+      "page_title": "2023 Fisker Ocean One"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/rED7PeRd/2023-fisker-ocean-one",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 15500,
+    "sale_type": "sold",
+    "page_title": "2023 Fisker Ocean One",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "downloaded_images": [
+    {
+      "path": "engine-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/application/s-GRZNylT/edit/bks5E.jpg?t=179519367085",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2023 Fisker Ocean One",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 339686
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/application/s-BfFBmLA/edit/wkOEo.jpg?t=179519410864",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2023 Fisker Ocean One",
+      "width": 512,
+      "height": 341,
+      "bytes": 197641
+    },
+    {
+      "path": "highlight-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/37y2VLqp-x8zUptM/edit/SpInA.jpg?t=179519413426",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2023 Fisker Ocean One",
+      "width": 512,
+      "height": 341,
+      "bytes": 176748
+    },
+    {
+      "path": "detail-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/interior/37y2VLqp-cy-L8lq/edit/nwz5u.jpg?t=179519415679",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2023 Fisker Ocean One",
+      "width": 512,
+      "height": 341,
+      "bytes": 188924
+    },
+    {
+      "path": "interior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/other/37y2VLqp-cimlRxE/edit/z5s5B.jpg?t=179519408583",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2023 Fisker Ocean One",
+      "width": 512,
+      "height": 341,
+      "bytes": 233379
+    },
+    {
+      "path": "engine-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/exterior/37y2VLqp-4xWE8r_/edit/SkM5Z.jpg?t=179519371284",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2023 Fisker Ocean One",
+      "width": 512,
+      "height": 341,
+      "bytes": 256240
+    },
+    {
+      "path": "engine-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/exterior/37y2VLqp-tdwAb_0/edit/94Jlm.jpg?t=179519377040",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2023 Fisker Ocean One",
+      "width": 512,
+      "height": 341,
+      "bytes": 310716
+    },
+    {
+      "path": "engine-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/exterior/37y2VLqp-8hYuBn1/edit/OIZi9.jpg?t=179519382539",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2023 Fisker Ocean One",
+      "width": 512,
+      "height": 341,
+      "bytes": 283845
+    },
+    {
+      "path": "engine-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/exterior/37y2VLqp-drpYPTh/edit/piLJu.jpg?t=179519385643",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2023 Fisker Ocean One",
+      "width": 512,
+      "height": 341,
+      "bytes": 273677
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/eec88d9c91db0c1b9766518a329d2e767ff81276/photos/3zqB7BkL-1XNhmKo.jpeg",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "error": "Too small: 19101 bytes"
+    },
+    {
+      "path": "engine-11.png",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/91d03efce3930c0454b4e4c512dca600dde0db3c/photos/3p6wwpGB-8pluKjBXiOm.png",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "Comments & Bids",
+      "width": 80,
+      "height": 80,
+      "bytes": 85127
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/85640c28f34bd3713819a3fde68cc80c1532ec31/photos/3LYGZ41V-w2mu5L4UzE.jpeg",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "error": "Too small: 15662 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/42735b385bc93b632c8cb77ba77fb8764e53439a/photos/rNbXy5oX-FxtI4bT.jpg",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "error": "Too small: 14921 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/60d7aa864062be3c7b604eaa3b7c643c5796e065/photos/3vQRqzm9-mua3RGC.jpeg",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "error": "Too small: 8289 bytes"
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/3b8cfec750430e43986bbc304815a70b/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/3b8cfec750430e43986bbc304815a70b/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2023 Fisker Ocean One",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/3b8cfec750430e43986bbc304815a70b/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/rED7PeRd/2023-fisker-ocean-one",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/3b8cfec750430e43986bbc304815a70b/manifest/video.m3u8",
+      "auction_title": "2023 Fisker Ocean One",
+      "auction_year": null,
+      "search_score": 100
+    }
+  ],
+  "ai_review": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "review_count": 10,
+    "reviews": [
+      {
+        "is_target_vehicle": true,
+        "detected_make": "fisker",
+        "detected_model": "ocean",
+        "detected_generation_or_year": "2023",
+        "detected_variant_or_engine": "Ocean ONE",
+        "visible_match_evidence": [
+          "interior seating design",
+          "design elements consistent with Fisker Ocean"
+        ],
+        "generation_match_confidence": 8,
+        "variant_match_confidence": 7,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "detail"
+        ],
+        "quality_score": 7,
+        "composition_score": 6,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "detail-04.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Fisker",
+        "detected_model": "Ocean",
+        "detected_generation_or_year": "2023",
+        "detected_variant_or_engine": "Ocean ONE",
+        "visible_match_evidence": [
+          "Fisker branding on the front",
+          "Distinctive body shape and design",
+          "Headlight style characteristic of Fisker Ocean",
+          "Wheel design specific to higher trims"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "front_3q",
+        "scene_fit_tags": [
+          "exterior",
+          "front"
+        ],
+        "quality_score": 9,
+        "composition_score": 8,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "engine-01.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "fisker",
+        "detected_model": "ocean",
+        "detected_generation_or_year": "2023",
+        "detected_variant_or_engine": "ONE",
+        "visible_match_evidence": [
+          "unique front design",
+          "hexagonal grille",
+          "specific headlight shape"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "front",
+        "scene_fit_tags": [
+          "hero",
+          "exterior",
+          "front"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "engine-06.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Fisker",
+        "detected_model": "Ocean",
+        "detected_generation_or_year": "2023",
+        "detected_variant_or_engine": "Ocean ONE",
+        "visible_match_evidence": [
+          "body shape",
+          "wheel design",
+          "profile features"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 7,
+        "shot_type": "side",
+        "scene_fit_tags": [
+          "exterior",
+          "hero"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "engine-07.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "fisker",
+        "detected_model": "ocean",
+        "detected_generation_or_year": "2023",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "badging on rear indicates model",
+          "overall design aligns with Ocean",
+          "specific bodywork and lights match"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 5,
+        "shot_type": "rear_3q",
+        "scene_fit_tags": [
+          "exterior",
+          "rear"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "engine-08.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Fisker",
+        "detected_model": "Ocean",
+        "detected_generation_or_year": "2023",
+        "detected_variant_or_engine": "ONE",
+        "visible_match_evidence": [
+          "Fisker logo",
+          "OCEAN badging",
+          "ONE badge",
+          "unique rear light design"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "rear",
+        "scene_fit_tags": [
+          "exterior",
+          "rear"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "engine-09.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": null,
+        "detected_model": null,
+        "detected_generation_or_year": null,
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [],
+        "generation_match_confidence": 1,
+        "variant_match_confidence": 1,
+        "shot_type": "other",
+        "scene_fit_tags": [],
+        "quality_score": 1,
+        "composition_score": 1,
+        "target_match_confidence": 1,
+        "reject": true,
+        "reason": "Image does not clearly show the target vehicle.",
+        "path": "engine-11.png",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "fisker",
+        "detected_model": "ocean",
+        "detected_generation_or_year": "2023",
+        "detected_variant_or_engine": "Fisker Ocean ONE",
+        "visible_match_evidence": [
+          "interior design aligns with Fisker Ocean",
+          "console and seat layout",
+          "material patterns consistent with Fisker branding"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "detail"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "highlight-03.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "fisker",
+        "detected_model": "ocean",
+        "detected_generation_or_year": "2023",
+        "detected_variant_or_engine": "ONE",
+        "visible_match_evidence": [
+          "interior design",
+          "unique dashboard layout",
+          "steering wheel with logo"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "detail"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "interior-02.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": null,
+        "detected_model": null,
+        "detected_generation_or_year": null,
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [],
+        "generation_match_confidence": 1,
+        "variant_match_confidence": 1,
+        "shot_type": "other",
+        "scene_fit_tags": [],
+        "quality_score": 3,
+        "composition_score": 2,
+        "target_match_confidence": 1,
+        "reject": true,
+        "reason": "Image does not show the target vehicle; it shows a screen with odometer readings.",
+        "path": "interior-05.jpg",
+        "provider": "openai"
+      }
+    ]
+  }
+}
