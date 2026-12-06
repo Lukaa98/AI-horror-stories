@@ -568,3 +568,58 @@ def test_the_upload_waits_long_enough_to_be_stopped_but_not_so_long_it_misses_th
     found = re.search(r"\+(\d+) minutes", publish)
     assert found, f"the publish delay is not in minutes any more:\n{publish}"
     assert 10 <= int(found.group(1)) <= 60, found.group(1)
+
+
+def test_a_scheduled_run_builds_what_the_input_default_says():
+    """A schedule event carries no inputs, so `default:` on a
+    workflow_dispatch input never applies to it -- the `|| n` fallback in
+    the expression is the number that decides.
+
+    The two disagreed: the input said 1 and the fallback said 2, so the
+    first scheduled run picked two cars, and across two schedules that is
+    four videos a day instead of two. Nothing warned, because on a manual
+    run the input default hides the fallback completely.
+    """
+    import re
+
+    import yaml
+
+    text = (ROOT / ".github" / "workflows" / "cars-daily.yml").read_text()
+    workflow = yaml.safe_load(text)
+    declared = workflow[True]["workflow_dispatch"]["inputs"]["count"]["default"]
+    fallbacks = set(re.findall(r"inputs\.count \|\| (\d+)", text))
+    assert fallbacks, "the count fallback disappeared"
+    assert fallbacks == {str(declared)}, (
+        f"input default is {declared!r} but scheduled runs use {fallbacks} -- "
+        "a scheduled run never sees the input default")
+
+
+def test_a_make_that_is_initials_is_not_title_cased():
+    """The first scheduled run called it a "Bmw 325I Coupe". Both halves
+    wrong, and both in the description and the hashtags of every video
+    about that car."""
+    assert daily_pick.pretty_make("bmw") == "BMW"
+    assert daily_pick.pretty_make("gmc") == "GMC"
+    assert daily_pick.pretty_make("mg") == "MG"
+    # And ordinary makes are still ordinary.
+    assert daily_pick.pretty_make("porsche") == "Porsche"
+    assert daily_pick.pretty_make("honda") == "Honda"
+
+
+def test_bmw_keeps_its_lowercase_letter():
+    """325i, 330d, M235i -- BMW hangs a lowercase letter off a three-digit
+    number and it stays lowercase. Everything else carrying digits is a
+    model code that goes upper, and that rule had been turning 325i into
+    325I."""
+    assert daily_pick.pretty_model("325i coupe") == "325i Coupe"
+    assert daily_pick.pretty_model("m235i") == "M235i"
+    assert daily_pick.pretty_model("330d touring") == "330d Touring"
+    # Not everything with a digit and a trailing letter is a BMW.
+    assert daily_pick.pretty_model("570s") == "570S"
+    assert daily_pick.pretty_model("z06") == "Z06"
+    assert daily_pick.pretty_model("e55 amg") == "E55 AMG"
+
+    parsed = daily_pick.parse_listing(
+        {"url": "https://carsandbids.com/auctions/x/1989-bmw-325i-coupe", "text": ""})
+    assert parsed["make"] == "BMW"
+    assert parsed["model"] == "325i Coupe"

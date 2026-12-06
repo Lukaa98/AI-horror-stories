@@ -277,6 +277,22 @@ TWO_WORD_MAKES = {
 }
 
 
+# Makes that are initials, not words. .title() turns these into "Bmw",
+# which is in the description and the hashtags of every video about one.
+ACRONYM_MAKES = {"bmw": "BMW", "gmc": "GMC", "mg": "MG", "vw": "VW", "bmw-alpina": "BMW Alpina"}
+
+# BMW hangs a lowercase letter off a three-digit number -- 325i, 330d,
+# M235i -- and it stays lowercase. Everything else with digits in it is a
+# model code that goes upper: E55, Z06, GT3, 570S.
+BMW_STYLE = re.compile(r"^(m?)(\d{3})([id])$", re.I)
+
+
+def pretty_make(slug_head):
+    """A make a viewer can read, from a URL's lowercase slug."""
+    word = slug_head.replace("-", " ")
+    return ACRONYM_MAKES.get(word.lower(), word.title())
+
+
 def pretty_model(slug_words):
     """A model name a viewer can read, from a URL's lowercase slug.
 
@@ -292,7 +308,10 @@ def pretty_model(slug_words):
     """
     out = []
     for word in str(slug_words).split():
-        if any(ch.isdigit() for ch in word) or len(word) <= 3:
+        bmw = BMW_STYLE.match(word)
+        if bmw:
+            out.append(bmw.group(1).upper() + bmw.group(2) + bmw.group(3).lower())
+        elif any(ch.isdigit() for ch in word) or len(word) <= 3:
             out.append(word.upper())
         else:
             out.append(word[:1].upper() + word[1:])
@@ -318,7 +337,7 @@ def parse_listing(entry):
             break
     if not make:
         head, _, rest = slug.partition("-")
-        make, model = head.replace("-", " ").title(), rest.replace("-", " ")
+        make, model = pretty_make(head), rest.replace("-", " ")
     if not model:
         return None
     model = pretty_model(model)

@@ -1,6 +1,6 @@
 name: Cars - Daily shorts (Automatic)
 
-run-name: "daily: ${{ inputs.count || 2 }} car(s) from ${{ inputs.page || 'past-auctions' }}"
+run-name: "daily: ${{ inputs.count || 1 }} car(s) from ${{ inputs.page || 'past-auctions' }}"
 
 # A few car stories a day, start to finish, with nobody in the room.
 #
@@ -146,7 +146,11 @@ jobs:
           python cars/automation/daily_pick.py \
             --source auctions \
             --listings listings.json \
-            --count "${{ inputs.count || 2 }}" \
+            # The fallback, not the input's default. A schedule event
+            # carries no inputs at all, so `default: "1"` never applies to
+            # a scheduled run and this number is the one that decides --
+            # it read 2, which across two schedules is four videos a day.
+            --count "${{ inputs.count || 1 }}" \
             --covered "$COVERED" \
             --out picks.json "${ARGS[@]}"
           # Compact, because a matrix is read out of one line of JSON.
