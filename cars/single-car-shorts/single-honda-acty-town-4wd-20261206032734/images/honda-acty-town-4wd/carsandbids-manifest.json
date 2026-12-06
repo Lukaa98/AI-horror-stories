@@ -1,0 +1,489 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-06T03:31:27.357Z",
+  "query": "Honda Acty Town 4WD",
+  "visual_highlight": "engine bay turbo horsepower wheel brake exhaust tailpipe detail",
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/3q1XlN75/1998-honda-acty-town-4wd",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/3q1XlN75/1998-honda-acty-town-4wd",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 17,
+      "sale_price": 8420,
+      "sale_type": "sold",
+      "page_title": "1998 Honda Acty Town 4WD"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/3q1XlN75/1998-honda-acty-town-4wd",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 8420,
+    "sale_type": "sold",
+    "page_title": "1998 Honda Acty Town 4WD",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "downloaded_images": [
+    {
+      "path": "engine-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/exterior/3gqwgREe-re1vnch/edit/gzIe3.jpg?t=179554890779",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "1998 Honda Acty Town 4WD",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 203832
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/interior/3gqwgREe-EA0L_6k/edit/OvY9l.jpg?t=179554942302",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "1998 Honda Acty Town 4WD",
+      "width": 512,
+      "height": 341,
+      "bytes": 160426
+    },
+    {
+      "path": "highlight-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/d905191e0f38e8541d23da2e510d8270ee701c1c/photos/interior/3gqwgREe-aJu_g1Y.JPG?t=179502009610",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "1998 Honda Acty Town 4WD",
+      "width": 512,
+      "height": 340,
+      "bytes": 162082
+    },
+    {
+      "path": "detail-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/d905191e0f38e8541d23da2e510d8270ee701c1c/photos/3gqwgREe-wcWHrBv.JPG?t=179546988971",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "1998 Honda Acty Town 4WD",
+      "width": 512,
+      "height": 340,
+      "bytes": 237507
+    },
+    {
+      "path": "interior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/d905191e0f38e8541d23da2e510d8270ee701c1c/photos/interior/3gqwgREe-WNgKFWg.JPG?t=179502009610",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "1998 Honda Acty Town 4WD",
+      "width": 512,
+      "height": 340,
+      "bytes": 71237
+    },
+    {
+      "path": "engine-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/3gqwgREe-i6wwjjZ/edit/QqnCT.jpg?t=179554892291",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "1998 Honda Acty Town 4WD",
+      "width": 512,
+      "height": 341,
+      "bytes": 200901
+    },
+    {
+      "path": "engine-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/exterior/3gqwgREe-Mx5Jwxk/edit/1jNl3.jpg?t=179554898561",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "1998 Honda Acty Town 4WD",
+      "width": 512,
+      "height": 341,
+      "bytes": 258826
+    },
+    {
+      "path": "engine-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/d905191e0f38e8541d23da2e510d8270ee701c1c/photos/exterior/3gqwgREe-NPBm6lp.JPG?t=179486631876",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "1998 Honda Acty Town 4WD",
+      "width": 512,
+      "height": 340,
+      "bytes": 128249
+    },
+    {
+      "path": "engine-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/d905191e0f38e8541d23da2e510d8270ee701c1c/photos/exterior/3gqwgREe-tTE10yF.JPG?t=179486631876",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "1998 Honda Acty Town 4WD",
+      "width": 512,
+      "height": 340,
+      "bytes": 328093
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/d905191e0f38e8541d23da2e510d8270ee701c1c/attachments/3q1XlN75-qTCAOnI.jpeg?t=179618188474",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "error": "Too small: 10988 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/e0d1916f98917cd200d5cc7a9b85aa9b78a3c07e/photos/92qOEz0E-xeFs7eC.jpeg",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "error": "Too small: 15094 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/e00ce4e5fb2e50108e384e6e0dde0dffb767b2c3/photos/35W8XwAZ-FfzuDIp.jpeg",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "error": "Too small: 5630 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/0ec09ef9836da03f1add21e3ef607627e687e790/photos/KYz4EBkL-NJn2TzO.jpeg",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "error": "Too small: 12043 bytes"
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/4ed0ae3a378245db01fb17c97b5587ab/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/4ed0ae3a378245db01fb17c97b5587ab/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "1998 Honda Acty Town 4WD",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/4ed0ae3a378245db01fb17c97b5587ab/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/3q1XlN75/1998-honda-acty-town-4wd",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/4ed0ae3a378245db01fb17c97b5587ab/manifest/video.m3u8",
+      "auction_title": "1998 Honda Acty Town 4WD",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/616f7f7e588f26ee885c813b0383be38/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/616f7f7e588f26ee885c813b0383be38/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "1998 Honda Acty Town 4WD",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/616f7f7e588f26ee885c813b0383be38/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/3q1XlN75/1998-honda-acty-town-4wd",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/616f7f7e588f26ee885c813b0383be38/manifest/video.m3u8",
+      "auction_title": "1998 Honda Acty Town 4WD",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/69c529ddf8cb87c375f1338464d4c958/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/69c529ddf8cb87c375f1338464d4c958/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "1998 Honda Acty Town 4WD",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/69c529ddf8cb87c375f1338464d4c958/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/3q1XlN75/1998-honda-acty-town-4wd",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/69c529ddf8cb87c375f1338464d4c958/manifest/video.m3u8",
+      "auction_title": "1998 Honda Acty Town 4WD",
+      "auction_year": null,
+      "search_score": 100
+    }
+  ],
+  "ai_review": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "review_count": 9,
+    "reviews": [
+      {
+        "is_target_vehicle": true,
+        "detected_make": "honda",
+        "detected_model": "acty",
+        "detected_generation_or_year": "1998",
+        "detected_variant_or_engine": "Honda Acty Town 4WD",
+        "visible_match_evidence": [
+          "Interior layout consistent with Honda Acty",
+          "Distinctive seating arrangement",
+          "Year-specific dashboard design"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "detail"
+        ],
+        "quality_score": 7,
+        "composition_score": 6,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "detail-04.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "honda",
+        "detected_model": "acty",
+        "detected_generation_or_year": "1998",
+        "detected_variant_or_engine": "Town 4WD",
+        "visible_match_evidence": [
+          "bodywork matches",
+          "4WD badge",
+          "Acty Town badge"
+        ],
+        "generation_match_confidence": 10,
+        "variant_match_confidence": 9,
+        "shot_type": "front_3q",
+        "scene_fit_tags": [
+          "exterior",
+          "hero"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 10,
+        "reject": false,
+        "reason": "",
+        "path": "engine-01.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "honda",
+        "detected_model": "acty",
+        "detected_generation_or_year": "1998",
+        "detected_variant_or_engine": "Town 4WD",
+        "visible_match_evidence": [
+          "Honda badge",
+          "4WD emblem",
+          "Acty Town badge"
+        ],
+        "generation_match_confidence": 10,
+        "variant_match_confidence": 8,
+        "shot_type": "front",
+        "scene_fit_tags": [
+          "exterior",
+          "front"
+        ],
+        "quality_score": 9,
+        "composition_score": 8,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "engine-06.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "honda",
+        "detected_model": "acty",
+        "detected_generation_or_year": "1998",
+        "detected_variant_or_engine": "Town 4WD",
+        "visible_match_evidence": [
+          "Honda badge",
+          "ACTY branding",
+          "Rear design consistent with 1998 model"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "rear",
+        "scene_fit_tags": [
+          "exterior",
+          "rear"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "engine-07.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "honda",
+        "detected_model": "acty",
+        "detected_generation_or_year": "1998",
+        "detected_variant_or_engine": "Town 4WD",
+        "visible_match_evidence": [
+          "body style",
+          "proportions",
+          "design elements"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "side",
+        "scene_fit_tags": [
+          "exterior",
+          "front"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "engine-08.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Honda",
+        "detected_model": "Acty",
+        "detected_generation_or_year": "1998",
+        "detected_variant_or_engine": "Town 4WD",
+        "visible_match_evidence": [
+          "Honda badge",
+          "Acty badge",
+          "body shape"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 7,
+        "shot_type": "rear_3q",
+        "scene_fit_tags": [
+          "exterior",
+          "rear"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "engine-09.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "honda",
+        "detected_model": "acty",
+        "detected_generation_or_year": "1998",
+        "detected_variant_or_engine": "Town 4WD",
+        "visible_match_evidence": [
+          "Honda badge",
+          "dashboard design",
+          "interior layout"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 7,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "highlight-03.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": null,
+        "detected_model": null,
+        "detected_generation_or_year": null,
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [],
+        "generation_match_confidence": 1,
+        "variant_match_confidence": 1,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior"
+        ],
+        "quality_score": 3,
+        "composition_score": 2,
+        "target_match_confidence": 1,
+        "reject": true,
+        "reason": "Image does not feature the target vehicle; it is a gauge cluster.",
+        "path": "interior-02.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": null,
+        "detected_model": null,
+        "detected_generation_or_year": null,
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [],
+        "generation_match_confidence": 0,
+        "variant_match_confidence": 0,
+        "shot_type": "interior",
+        "scene_fit_tags": [],
+        "quality_score": 5,
+        "composition_score": 4,
+        "target_match_confidence": 0,
+        "reject": true,
+        "reason": "Image does not contain the target vehicle.",
+        "path": "interior-05.jpg",
+        "provider": "openai"
+      }
+    ]
+  }
+}

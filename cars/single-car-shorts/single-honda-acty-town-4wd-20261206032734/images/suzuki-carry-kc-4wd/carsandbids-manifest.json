@@ -1,0 +1,406 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-06T03:35:15.612Z",
+  "query": "Suzuki Carry KC 4WD",
+  "visual_highlight": null,
+  "search_url": "https://carsandbids.com/search/suzuki/carry?start_year=1998&end_year=1998&csort=10",
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/30ERa77L/1998-suzuki-carry-truck",
+      "title": "1998 Suzuki Carry Truck",
+      "text": "Sold for $5,200",
+      "titleYear": 1998,
+      "score": 70
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/30ERa77L/1998-suzuki-carry-truck",
+      "title": "1998 Suzuki Carry Truck",
+      "text": "Sold for $5,200",
+      "titleYear": 1998,
+      "score": 70,
+      "usable_image_count": 15,
+      "sale_price": 5200,
+      "sale_type": "sold",
+      "page_title": "1998 Suzuki Carry Truck"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/30ERa77L/1998-suzuki-carry-truck",
+    "title": "1998 Suzuki Carry Truck",
+    "text": "Sold for $5,200",
+    "titleYear": 1998,
+    "score": 70,
+    "sale_price": 5200,
+    "sale_type": "sold",
+    "page_title": "1998 Suzuki Carry Truck",
+    "year": 1998,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/59339d5e07287c702e69307de910cceaa69c1d04/photos/exterior/9WAZ8GoB-KtfEDDL/edit/NMBtE.jpg?t=174034331104",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1998 Suzuki Carry Truck",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 275157
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/interior/9WAZ8GoB-0gmiQ4a/edit/EsQXa.jpg?t=174009530441",
+      "labels": [
+        "interior"
+      ],
+      "section": "1998 Suzuki Carry Truck",
+      "width": 512,
+      "height": 341,
+      "bytes": 227335
+    },
+    {
+      "path": "interior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/interior/9WAZ8GoB-FE6ksAi/edit/i2DJc.jpg?t=174009534961",
+      "labels": [
+        "interior"
+      ],
+      "section": "1998 Suzuki Carry Truck",
+      "width": 512,
+      "height": 341,
+      "bytes": 341361
+    },
+    {
+      "path": "interior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/interior/9WAZ8GoB-taaTNij/edit/-dJpK.jpg?t=174009532537",
+      "labels": [
+        "interior"
+      ],
+      "section": "1998 Suzuki Carry Truck",
+      "width": 512,
+      "height": 341,
+      "bytes": 347999
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/exterior/9WAZ8GoB-gScAI9N/edit/PuRXN.jpg?t=174009395829",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1998 Suzuki Carry Truck",
+      "width": 512,
+      "height": 341,
+      "bytes": 266186
+    },
+    {
+      "path": "exterior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/exterior/9WAZ8GoB-pZTZ6VE/edit/50l40.jpg?t=174009400240",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1998 Suzuki Carry Truck",
+      "width": 512,
+      "height": 341,
+      "bytes": 297225
+    },
+    {
+      "path": "exterior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/59339d5e07287c702e69307de910cceaa69c1d04/photos/exterior/9WAZ8GoB-7aX2dyM/edit/I_eAl.jpg?t=174034336091",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1998 Suzuki Carry Truck",
+      "width": 512,
+      "height": 341,
+      "bytes": 371938
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/59339d5e07287c702e69307de910cceaa69c1d04/photos/exterior/9WAZ8GoB-LrIkG8F/edit/nPTCz.jpg?t=174034333595",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1998 Suzuki Carry Truck",
+      "width": 512,
+      "height": 341,
+      "bytes": 347376
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/1fa6a7438e34cbf832b59cef6a1e276f473bd13f/photos/lUtwhk5i6.JPG",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 6332 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/9ebd143f2ae934143ad72a48e41bb2a07e6846d1/photos/30MYDYA2-yp-5RbQ.jpeg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 14107 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/a86797cd54b5dc9411cc3cf9d9f04667efe91cb3/photos/XUki_abCX_n.JPG",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 6212 bytes"
+    },
+    {
+      "path": "interior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/interior/9WAZ8GoB-yjVydCM/edit/OoxO6.jpg?t=174009538429",
+      "labels": [
+        "interior"
+      ],
+      "section": "1998 Suzuki Carry Truck",
+      "width": 512,
+      "height": 341,
+      "bytes": 276015
+    }
+  ],
+  "videos": [],
+  "ai_review": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "review_count": 9,
+    "reviews": [
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Suzuki",
+        "detected_model": "Carry",
+        "detected_generation_or_year": "1998",
+        "detected_variant_or_engine": "KC 4WD",
+        "visible_match_evidence": [
+          "Suzuki badge",
+          "unique body shape",
+          "design elements consistent with Carry from 1998"
+        ],
+        "generation_match_confidence": 8,
+        "variant_match_confidence": 7,
+        "shot_type": "front_3q",
+        "scene_fit_tags": [
+          "exterior",
+          "front"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "exterior-01.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "suzuki",
+        "detected_model": "carry",
+        "detected_generation_or_year": "1998",
+        "detected_variant_or_engine": "KC 4WD",
+        "visible_match_evidence": [
+          "front view",
+          "Suzuki badge",
+          "boxy shape"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 7,
+        "shot_type": "front",
+        "scene_fit_tags": [
+          "hero",
+          "exterior",
+          "front"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "exterior-05.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Suzuki",
+        "detected_model": "Carry",
+        "detected_generation_or_year": "1998",
+        "detected_variant_or_engine": "KC 4WD",
+        "visible_match_evidence": [
+          "distinctive flatbed design",
+          "compact size",
+          "overall proportions"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 7,
+        "shot_type": "side",
+        "scene_fit_tags": [
+          "exterior",
+          "front"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "exterior-06.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "suzuki",
+        "detected_model": "carry",
+        "detected_generation_or_year": "1998",
+        "detected_variant_or_engine": "KC 4WD",
+        "visible_match_evidence": [
+          "bodywork design",
+          "proportions",
+          "tailgate design"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 7,
+        "shot_type": "rear_3q",
+        "scene_fit_tags": [
+          "exterior",
+          "rear"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "exterior-07.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "suzuki",
+        "detected_model": "carry",
+        "detected_generation_or_year": "1998",
+        "detected_variant_or_engine": "KC 4WD",
+        "visible_match_evidence": [
+          "distinctive flatbed design",
+          "tail light shape",
+          "overall proportions"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "rear",
+        "scene_fit_tags": [
+          "exterior",
+          "rear"
+        ],
+        "quality_score": 7,
+        "composition_score": 8,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "exterior-08.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "suzuki",
+        "detected_model": "carry",
+        "detected_generation_or_year": "1998",
+        "detected_variant_or_engine": "KC 4WD",
+        "visible_match_evidence": [
+          "Suzuki branding on steering wheel",
+          "Layout and design consistent with Suzuki Carry",
+          "Interior features typical of the 1998 model year"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "interior-02.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Suzuki",
+        "detected_model": "Carry",
+        "detected_generation_or_year": "1998",
+        "detected_variant_or_engine": "KC 4WD",
+        "visible_match_evidence": [
+          "interior layout consistent with Suzuki Carry",
+          "presence of gear lever",
+          "seating design matches known variants"
+        ],
+        "generation_match_confidence": 8,
+        "variant_match_confidence": 7,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "detail"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "interior-03.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "suzuki",
+        "detected_model": "carry",
+        "detected_generation_or_year": "1998",
+        "detected_variant_or_engine": "KC 4WD",
+        "visible_match_evidence": [
+          "interior layout",
+          "seating arrangement",
+          "gear lever design"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "detail"
+        ],
+        "quality_score": 7,
+        "composition_score": 6,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "interior-04.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": null,
+        "detected_model": null,
+        "detected_generation_or_year": null,
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [],
+        "generation_match_confidence": 1,
+        "variant_match_confidence": 1,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior"
+        ],
+        "quality_score": 5,
+        "composition_score": 5,
+        "target_match_confidence": 1,
+        "reject": true,
+        "reason": "Image does not depict the target vehicle or its specific identifiers.",
+        "path": "interior-12.jpg",
+        "provider": "openai"
+      }
+    ]
+  }
+}
