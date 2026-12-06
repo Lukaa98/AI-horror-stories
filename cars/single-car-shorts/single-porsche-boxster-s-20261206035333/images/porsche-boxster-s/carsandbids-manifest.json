@@ -1,0 +1,560 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-06T03:56:21.012Z",
+  "query": "Porsche Boxster S",
+  "visual_highlight": "interior dashboard steering wheel cabin engine bay turbo horsepower wheel brake exhaust tailpipe detail",
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/3OjvWBGv/2001-porsche-boxster-s",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/3OjvWBGv/2001-porsche-boxster-s",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 24,
+      "sale_price": 14000,
+      "sale_type": "sold",
+      "page_title": "2001 Porsche Boxster S"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/3OjvWBGv/2001-porsche-boxster-s",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 14000,
+    "sale_type": "sold",
+    "page_title": "2001 Porsche Boxster S",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "downloaded_images": [
+    {
+      "path": "engine-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c90d8216a8bf103048db7cf88cd07946ede17b22/photos/Porsche2001BoxsterS002/edit/BoRW0.jpg?t=179549936299",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2001 Porsche Boxster S",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 327827
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ad699401592d6e592f3434a8d3aee0087bb055c7/photos/Porsche2001BoxsterS001.jpg?t=179545673791",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2001 Porsche Boxster S",
+      "width": 512,
+      "height": 341,
+      "bytes": 320068
+    },
+    {
+      "path": "highlight-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ad699401592d6e592f3434a8d3aee0087bb055c7/photos/Porsche2001BoxsterS007.jpg?t=179545673791",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2001 Porsche Boxster S",
+      "width": 512,
+      "height": 341,
+      "bytes": 429615
+    },
+    {
+      "path": "detail-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ad699401592d6e592f3434a8d3aee0087bb055c7/photos/Porsche2001BoxsterS004.jpg?t=179545673791",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2001 Porsche Boxster S",
+      "width": 512,
+      "height": 341,
+      "bytes": 403046
+    },
+    {
+      "path": "interior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ad699401592d6e592f3434a8d3aee0087bb055c7/photos/Porsche2001BoxsterS005.jpg?t=179545673791",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2001 Porsche Boxster S",
+      "width": 512,
+      "height": 341,
+      "bytes": 316088
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ad699401592d6e592f3434a8d3aee0087bb055c7/photos/Porsche2001BoxsterS066.jpg?t=179545673791",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2001 Porsche Boxster S",
+      "width": 512,
+      "height": 341,
+      "bytes": 215849
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ad699401592d6e592f3434a8d3aee0087bb055c7/photos/Porsche2001BoxsterS071.jpg?t=179545673791",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2001 Porsche Boxster S",
+      "width": 512,
+      "height": 341,
+      "bytes": 278248
+    },
+    {
+      "path": "interior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ad699401592d6e592f3434a8d3aee0087bb055c7/photos/Porsche2001BoxsterS068.jpg?t=179545673791",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2001 Porsche Boxster S",
+      "width": 512,
+      "height": 341,
+      "bytes": 171170
+    },
+    {
+      "path": "interior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ad699401592d6e592f3434a8d3aee0087bb055c7/photos/Porsche2001BoxsterS067.jpg?t=179545673791",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "2001 Porsche Boxster S",
+      "width": 512,
+      "height": 341,
+      "bytes": 186371
+    },
+    {
+      "path": "interior-10.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ad699401592d6e592f3434a8d3aee0087bb055c7/attachments/3OjvWBGv-9WpX3V3.jpeg?t=179633601897",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "Comments & Bids",
+      "width": 180,
+      "height": 224,
+      "bytes": 164268
+    },
+    {
+      "path": "interior-11.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ad699401592d6e592f3434a8d3aee0087bb055c7/attachments/3OjvWBGv-lNuOHST.jpeg?t=179616790032",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "Comments & Bids",
+      "width": 180,
+      "height": 141,
+      "bytes": 127082
+    },
+    {
+      "path": "interior-12.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ad699401592d6e592f3434a8d3aee0087bb055c7/attachments/3OjvWBGv-gCv7Mxp.jpeg?t=179631246092",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "Comments & Bids",
+      "width": 180,
+      "height": 135,
+      "bytes": 438681
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/85e3c7c3cf580f3b2207cf5f9175c02ec6f96c04/photos/rbYdDooD-IhJA5en.jpg",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "error": "Too small: 8163 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/c7373ea1a2c78adcd8edb6b76ab6e746f75715a7/photos/3ylyXYdw-STS6_GS.jpeg",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "error": "Too small: 17767 bytes"
+    }
+  ],
+  "videos": [],
+  "ai_review": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "review_count": 12,
+    "reviews": [
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Porsche",
+        "detected_model": "Boxster",
+        "detected_generation_or_year": "2001",
+        "detected_variant_or_engine": "Boxster S",
+        "visible_match_evidence": [
+          "badge shows Boxster S",
+          "rear shape matches Boxster generation",
+          "wheels and exhaust style typical of Boxster S"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "rear_3q",
+        "scene_fit_tags": [
+          "exterior",
+          "rear"
+        ],
+        "quality_score": 9,
+        "composition_score": 8,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "detail-04.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Porsche",
+        "detected_model": "Boxster",
+        "detected_generation_or_year": "2001",
+        "detected_variant_or_engine": "Boxster S",
+        "visible_match_evidence": [
+          "bodywork and proportions match that of a 2001 Boxster",
+          "design features consistent with the Boxster S variant",
+          "visible Porsche badge"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 7,
+        "shot_type": "front_3q",
+        "scene_fit_tags": [
+          "exterior",
+          "front"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "engine-01.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Porsche",
+        "detected_model": "Boxster",
+        "detected_generation_or_year": "2001",
+        "detected_variant_or_engine": "Boxster S",
+        "visible_match_evidence": [
+          "Bodywork matches Porsche Boxster",
+          "Proportions consistent with generation",
+          "Convertible design matches model"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 7,
+        "shot_type": "side",
+        "scene_fit_tags": [
+          "exterior",
+          "hero",
+          "front"
+        ],
+        "quality_score": 8,
+        "composition_score": 9,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "highlight-03.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "porsche",
+        "detected_model": "boxster",
+        "detected_generation_or_year": "2001",
+        "detected_variant_or_engine": "S",
+        "visible_match_evidence": [
+          "Porsche badge",
+          "Boxster design elements",
+          "Front fascia shape"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 7,
+        "shot_type": "front",
+        "scene_fit_tags": [
+          "hero",
+          "exterior",
+          "front"
+        ],
+        "quality_score": 8,
+        "composition_score": 9,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "interior-02.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Porsche",
+        "detected_model": "Boxster",
+        "detected_generation_or_year": "2001",
+        "detected_variant_or_engine": "Boxster S",
+        "visible_match_evidence": [
+          "Rear design matches Porsche Boxster S",
+          "Boxster S badge visible",
+          "Distinctive tail lights typical of 2001 model"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "rear",
+        "scene_fit_tags": [
+          "exterior",
+          "rear",
+          "hero"
+        ],
+        "quality_score": 9,
+        "composition_score": 8,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "interior-05.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Porsche",
+        "detected_model": "Boxster",
+        "detected_generation_or_year": "2001",
+        "detected_variant_or_engine": "Boxster S",
+        "visible_match_evidence": [
+          "Porsche badge on steering wheel",
+          "Interior design consistent with 2001 Boxster S",
+          "Dashboard layout specific to Boxster S"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "detail"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "interior-06.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Porsche",
+        "detected_model": "Boxster",
+        "detected_generation_or_year": "2001",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "interior design matches Boxster",
+          "seating layout conforms to Boxster specifications",
+          "blue exterior color common for this model"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 5,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "detail"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "interior-07.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Porsche",
+        "detected_model": "Boxster",
+        "detected_generation_or_year": "2001",
+        "detected_variant_or_engine": "Boxster S",
+        "visible_match_evidence": [
+          "gear shift lever",
+          "interior design",
+          "Boxster S badge"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "detail"
+        ],
+        "quality_score": 9,
+        "composition_score": 8,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "interior-08.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": null,
+        "detected_model": null,
+        "detected_generation_or_year": null,
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [],
+        "generation_match_confidence": 1,
+        "variant_match_confidence": 1,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior"
+        ],
+        "quality_score": 5,
+        "composition_score": 4,
+        "target_match_confidence": 1,
+        "reject": true,
+        "reason": "Image does not show the exterior of the vehicle, which prevents identifying the target vehicle.",
+        "path": "interior-09.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Porsche",
+        "detected_model": "Boxster",
+        "detected_generation_or_year": "2001",
+        "detected_variant_or_engine": "Boxster S",
+        "visible_match_evidence": [
+          "VIN: WP0CB29861L064194",
+          "Model: Boxster S",
+          "Year: 2001"
+        ],
+        "generation_match_confidence": 10,
+        "variant_match_confidence": 10,
+        "shot_type": "other",
+        "scene_fit_tags": [
+          "detail"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 10,
+        "reject": false,
+        "reason": "",
+        "path": "interior-10.jpeg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Porsche",
+        "detected_model": "Boxster",
+        "detected_generation_or_year": "2001",
+        "detected_variant_or_engine": "Boxster S",
+        "visible_match_evidence": [
+          "VIN",
+          "Model",
+          "Year"
+        ],
+        "generation_match_confidence": 10,
+        "variant_match_confidence": 9,
+        "shot_type": "other",
+        "scene_fit_tags": [
+          "detail",
+          "exterior"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 10,
+        "reject": false,
+        "reason": "",
+        "path": "interior-11.jpeg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": null,
+        "detected_model": null,
+        "detected_generation_or_year": null,
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [],
+        "generation_match_confidence": 1,
+        "variant_match_confidence": 1,
+        "shot_type": "other",
+        "scene_fit_tags": [],
+        "quality_score": 1,
+        "composition_score": 1,
+        "target_match_confidence": 1,
+        "reject": true,
+        "reason": "Image does not show the target vehicle; it features floor mats and keys instead.",
+        "path": "interior-12.jpeg",
+        "provider": "openai"
+      }
+    ]
+  }
+}

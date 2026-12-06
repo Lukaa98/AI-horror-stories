@@ -1,0 +1,551 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-06T04:01:35.759Z",
+  "query": "BMW M Roadster",
+  "visual_highlight": null,
+  "search_url": "https://carsandbids.com/search/bmw/m?start_year=2001&end_year=2001&csort=10",
+  "search_result_count": 6,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/3vYN5DVN/2001-bmw-z3-m-roadster",
+      "title": "2001 Bmw Z3 M Roadster",
+      "text": "Bid to $59,000",
+      "titleYear": 2001,
+      "score": 78
+    },
+    {
+      "url": "https://carsandbids.com/auctions/30AlQBwL/2001-bmw-z3-m-roadster",
+      "title": "2001 Bmw Z3 M Roadster",
+      "text": "FEATURED Bid to $38,500",
+      "titleYear": 2001,
+      "score": 78
+    },
+    {
+      "url": "https://carsandbids.com/auctions/3vYGyaVd/2001-bmw-z3-m-roadster",
+      "title": "2001 Bmw Z3 M Roadster",
+      "text": "Sold for $36,000",
+      "titleYear": 2001,
+      "score": 78
+    },
+    {
+      "url": "https://carsandbids.com/auctions/rxPw4laV/2001-bmw-z3-m-roadster",
+      "title": "2001 Bmw Z3 M Roadster",
+      "text": "Sold for $32,250",
+      "titleYear": 2001,
+      "score": 78
+    },
+    {
+      "url": "https://carsandbids.com/auctions/3qoWp0Ln/2001-bmw-z3-m-roadster",
+      "title": "2001 Bmw Z3 M Roadster",
+      "text": "Sold for $31,000",
+      "titleYear": 2001,
+      "score": 78
+    },
+    {
+      "url": "https://carsandbids.com/auctions/3Lk6w4oR/2001-bmw-z3-m-roadster",
+      "title": "2001 Bmw Z3 M Roadster",
+      "text": "Sold for $26,500",
+      "titleYear": 2001,
+      "score": 78
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/3vYN5DVN/2001-bmw-z3-m-roadster",
+      "title": "2001 Bmw Z3 M Roadster",
+      "text": "Bid to $59,000",
+      "titleYear": 2001,
+      "score": 78,
+      "usable_image_count": 26,
+      "sale_price": 59000,
+      "sale_type": "sold",
+      "page_title": "2001 BMW Z3 M Roadster"
+    },
+    {
+      "url": "https://carsandbids.com/auctions/30AlQBwL/2001-bmw-z3-m-roadster",
+      "title": "2001 Bmw Z3 M Roadster",
+      "text": "FEATURED Bid to $38,500",
+      "titleYear": 2001,
+      "score": 78,
+      "usable_image_count": 15,
+      "sale_price": 38500,
+      "sale_type": "sold",
+      "page_title": "2001 BMW Z3 M Roadster"
+    },
+    {
+      "url": "https://carsandbids.com/auctions/3vYGyaVd/2001-bmw-z3-m-roadster",
+      "title": "2001 Bmw Z3 M Roadster",
+      "text": "Sold for $36,000",
+      "titleYear": 2001,
+      "score": 78,
+      "usable_image_count": 25,
+      "sale_price": 36000,
+      "sale_type": "sold",
+      "page_title": "2001 BMW Z3 M Roadster"
+    },
+    {
+      "url": "https://carsandbids.com/auctions/rxPw4laV/2001-bmw-z3-m-roadster",
+      "title": "2001 Bmw Z3 M Roadster",
+      "text": "Sold for $32,250",
+      "titleYear": 2001,
+      "score": 78,
+      "usable_image_count": 15,
+      "sale_price": 32250,
+      "sale_type": "sold",
+      "page_title": "2001 BMW Z3 M Roadster"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/3vYN5DVN/2001-bmw-z3-m-roadster",
+    "title": "2001 Bmw Z3 M Roadster",
+    "text": "Bid to $59,000",
+    "titleYear": 2001,
+    "score": 78,
+    "sale_price": 59000,
+    "sale_type": "sold",
+    "page_title": "2001 BMW Z3 M Roadster",
+    "year": 2001,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/KmaokqXl-t2mAslr/edit/u4TMf.jpg?t=178892458959",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 BMW Z3 M Roadster",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 273494
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/KmaokqXl-Rf6oIgn/edit/Xs0QV.jpg?t=178892504729",
+      "labels": [
+        "interior"
+      ],
+      "section": "2001 BMW Z3 M Roadster",
+      "width": 512,
+      "height": 341,
+      "bytes": 245455
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/603d6ae37af2b09b7bc8f7384840b4e4bb891aef/photos/K1NP4Xw4--qEVj8j.jpg",
+      "labels": [
+        "detail",
+        "exterior"
+      ],
+      "error": "Too small: 2428 bytes"
+    },
+    {
+      "path": "interior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/KmaokqXl-z2TBRCO/edit/KZ9X1.jpg?t=178892514735",
+      "labels": [
+        "interior"
+      ],
+      "section": "2001 BMW Z3 M Roadster",
+      "width": 512,
+      "height": 341,
+      "bytes": 229477
+    },
+    {
+      "path": "interior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/KmaokqXl-P1WQwvD/edit/dBh5h.jpg?t=178892506427",
+      "labels": [
+        "interior"
+      ],
+      "section": "2001 BMW Z3 M Roadster",
+      "width": 512,
+      "height": 341,
+      "bytes": 186607
+    },
+    {
+      "path": "exterior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/KmaokqXl-K7VrPCp/edit/aFHc0.jpg?t=178892461097",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 BMW Z3 M Roadster",
+      "width": 512,
+      "height": 341,
+      "bytes": 230171
+    },
+    {
+      "path": "exterior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/KmaokqXl-YWD0_fG/edit/Uv9X7.jpg?t=178892462825",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 BMW Z3 M Roadster",
+      "width": 512,
+      "height": 341,
+      "bytes": 272289
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/KmaokqXl-fwvWmvM/edit/eD4Hr.jpg?t=178892466052",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 BMW Z3 M Roadster",
+      "width": 512,
+      "height": 341,
+      "bytes": 269253
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/KmaokqXl-54sv9un/edit/HGH62.jpg?t=178892469273",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 BMW Z3 M Roadster",
+      "width": 512,
+      "height": 341,
+      "bytes": 213321
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/cf4a8fcaefd68b2c06dfb504be80a83188eea2dc/photos/9AopAm8K-zPo2dpw.jpeg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 11839 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/64e68a0156417a70108213bca407a5ffda197fb4/photos/92lyyybW-gTF73hH.jpeg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 16442 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/6f12d52b562b487fcdea9a59f44b622dea714582/photos/3776EWo7-Rwq-Kn_.jpeg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 19139 bytes"
+    },
+    {
+      "path": "interior-13.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/KmaokqXl-LfpjocW/edit/44au0.jpg?t=178892508725",
+      "labels": [
+        "interior"
+      ],
+      "section": "2001 BMW Z3 M Roadster",
+      "width": 512,
+      "height": 341,
+      "bytes": 148311
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/42ed98e9fb4c672b3402439445f5eff4/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/42ed98e9fb4c672b3402439445f5eff4/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2001 BMW Z3 M Roadster",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/42ed98e9fb4c672b3402439445f5eff4/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/rxPw4laV/2001-bmw-z3-m-roadster",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/42ed98e9fb4c672b3402439445f5eff4/manifest/video.m3u8",
+      "auction_title": "2001 BMW Z3 M Roadster",
+      "auction_year": 2001,
+      "search_score": 78
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/9d4823ab9f19fd5cbc9957c96009bf28/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/9d4823ab9f19fd5cbc9957c96009bf28/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2001 BMW Z3 M Roadster",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/9d4823ab9f19fd5cbc9957c96009bf28/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/rxPw4laV/2001-bmw-z3-m-roadster",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/9d4823ab9f19fd5cbc9957c96009bf28/manifest/video.m3u8",
+      "auction_title": "2001 BMW Z3 M Roadster",
+      "auction_year": 2001,
+      "search_score": 78
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/c31658396c5be752d511bafcb1ea5db1/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/c31658396c5be752d511bafcb1ea5db1/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2001 BMW Z3 M Roadster",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/c31658396c5be752d511bafcb1ea5db1/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/rxPw4laV/2001-bmw-z3-m-roadster",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/c31658396c5be752d511bafcb1ea5db1/manifest/video.m3u8",
+      "auction_title": "2001 BMW Z3 M Roadster",
+      "auction_year": 2001,
+      "search_score": 78
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/1a84d079cbe8a9c8294da453d65df683/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/1a84d079cbe8a9c8294da453d65df683/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2001 BMW Z3 M Roadster",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/1a84d079cbe8a9c8294da453d65df683/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/rxPw4laV/2001-bmw-z3-m-roadster",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/1a84d079cbe8a9c8294da453d65df683/manifest/video.m3u8",
+      "auction_title": "2001 BMW Z3 M Roadster",
+      "auction_year": 2001,
+      "search_score": 78
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/6f342c3b115a95994fdf2d574dd3c951/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/6f342c3b115a95994fdf2d574dd3c951/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2001 BMW Z3 M Roadster",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/6f342c3b115a95994fdf2d574dd3c951/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/rxPw4laV/2001-bmw-z3-m-roadster",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/6f342c3b115a95994fdf2d574dd3c951/manifest/video.m3u8",
+      "auction_title": "2001 BMW Z3 M Roadster",
+      "auction_year": 2001,
+      "search_score": 78
+    }
+  ],
+  "ai_review": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "review_count": 9,
+    "reviews": [
+      {
+        "is_target_vehicle": true,
+        "detected_make": "BMW",
+        "detected_model": "M",
+        "detected_generation_or_year": "2001",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "BMW badge",
+          "M designation",
+          "roadster body style"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 5,
+        "shot_type": "front_3q",
+        "scene_fit_tags": [
+          "hero",
+          "exterior",
+          "front"
+        ],
+        "quality_score": 9,
+        "composition_score": 8,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "exterior-01.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "BMW",
+        "detected_model": "M",
+        "detected_generation_or_year": "2001",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "front view",
+          "BMW badge",
+          "M model characteristics"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 5,
+        "shot_type": "front",
+        "scene_fit_tags": [
+          "hero",
+          "exterior",
+          "front"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "exterior-06.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "BMW",
+        "detected_model": "M",
+        "detected_generation_or_year": "2001",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "bodywork design matches BMW M Roadster",
+          "proportions consistent with 2001 M Roadster",
+          "side profile shows M badge"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 5,
+        "shot_type": "side",
+        "scene_fit_tags": [
+          "exterior",
+          "hero"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": null,
+        "path": "exterior-07.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "BMW",
+        "detected_model": "M",
+        "detected_generation_or_year": "2001",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "distinct BMW M styling",
+          "roadster body shape",
+          "characteristic rear lights"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 5,
+        "shot_type": "rear_3q",
+        "scene_fit_tags": [
+          "exterior",
+          "rear"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "exterior-08.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "BMW",
+        "detected_model": "M",
+        "detected_generation_or_year": "2001",
+        "detected_variant_or_engine": "M Roadster",
+        "visible_match_evidence": [
+          "M badge",
+          "configuration",
+          "proportions"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 8,
+        "shot_type": "rear_3q",
+        "scene_fit_tags": [
+          "exterior",
+          "rear",
+          "hero"
+        ],
+        "quality_score": 9,
+        "composition_score": 8,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "exterior-09.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "BMW",
+        "detected_model": "M",
+        "detected_generation_or_year": "2001",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "BMW M specific interior design",
+          "M branding on the gear shift",
+          "Proportions consistent with the M Roadster"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 5,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "detail"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "interior-02.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "bmw",
+        "detected_model": "m roadster",
+        "detected_generation_or_year": "2001",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "interior design matches BMW M Roadster",
+          "color and style of seats consistent with target model"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 7,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "detail"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "interior-04.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": null,
+        "detected_model": null,
+        "detected_generation_or_year": null,
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [],
+        "generation_match_confidence": 1,
+        "variant_match_confidence": 1,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior"
+        ],
+        "quality_score": 4,
+        "composition_score": 3,
+        "target_match_confidence": 1,
+        "reject": true,
+        "reason": "Image does not show the target vehicle, it's a close-up of the speedometer.",
+        "path": "interior-05.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "bmw",
+        "detected_model": "m",
+        "detected_generation_or_year": "2001",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "M badge on gear shift",
+          "specific gauge design consistent with BMW M models",
+          "interior design elements typical of the 2001 BMW M Roadster"
+        ],
+        "generation_match_confidence": 8,
+        "variant_match_confidence": 5,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "detail"
+        ],
+        "quality_score": 7,
+        "composition_score": 6,
+        "target_match_confidence": 7,
+        "reject": false,
+        "reason": "",
+        "path": "interior-13.jpg",
+        "provider": "openai"
+      }
+    ]
+  }
+}
