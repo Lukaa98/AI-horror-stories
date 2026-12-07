@@ -1,0 +1,474 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-07T04:21:51.674Z",
+  "query": "BMW M5 (E39)",
+  "visual_highlight": null,
+  "search_url": "https://carsandbids.com/search/bmw/m5?start_year=2002&end_year=2002&csort=10",
+  "search_result_count": 6,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/3qypzlny/2002-bmw-m5",
+      "title": "2002 Bmw M5",
+      "text": "Sold for $64,000",
+      "titleYear": 2002,
+      "score": 60
+    },
+    {
+      "url": "https://carsandbids.com/auctions/rj4ROOm2/2002-bmw-m5",
+      "title": "2002 Bmw M5",
+      "text": "Bid to $46,000",
+      "titleYear": 2002,
+      "score": 60
+    },
+    {
+      "url": "https://carsandbids.com/auctions/3R5xzBY1/2002-bmw-m5",
+      "title": "2002 Bmw M5",
+      "text": "Sold for $41,493",
+      "titleYear": 2002,
+      "score": 60
+    },
+    {
+      "url": "https://carsandbids.com/auctions/rwYDOOEx/2002-bmw-m5",
+      "title": "2002 Bmw M5",
+      "text": "Sold for $40,750",
+      "titleYear": 2002,
+      "score": 60
+    },
+    {
+      "url": "https://carsandbids.com/auctions/30RB2lnL/2002-bmw-m5",
+      "title": "2002 Bmw M5",
+      "text": "Sold for $35,539",
+      "titleYear": 2002,
+      "score": 60
+    },
+    {
+      "url": "https://carsandbids.com/auctions/Kmm2oobx/2002-bmw-m5",
+      "title": "2002 Bmw M5",
+      "text": "Sold for $35,000",
+      "titleYear": 2002,
+      "score": 60
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/3qypzlny/2002-bmw-m5",
+      "title": "2002 Bmw M5",
+      "text": "Sold for $64,000",
+      "titleYear": 2002,
+      "score": 60,
+      "usable_image_count": 28,
+      "sale_price": 64000,
+      "sale_type": "sold",
+      "page_title": "2002 BMW M5"
+    },
+    {
+      "url": "https://carsandbids.com/auctions/rj4ROOm2/2002-bmw-m5",
+      "title": "2002 Bmw M5",
+      "text": "Bid to $46,000",
+      "titleYear": 2002,
+      "score": 60,
+      "usable_image_count": 15,
+      "sale_price": 46000,
+      "sale_type": "sold",
+      "page_title": "2002 BMW M5"
+    },
+    {
+      "url": "https://carsandbids.com/auctions/3R5xzBY1/2002-bmw-m5",
+      "title": "2002 Bmw M5",
+      "text": "Sold for $41,493",
+      "titleYear": 2002,
+      "score": 60,
+      "usable_image_count": 30,
+      "sale_price": 41493,
+      "sale_type": "sold",
+      "page_title": "2002 BMW M5"
+    },
+    {
+      "url": "https://carsandbids.com/auctions/rwYDOOEx/2002-bmw-m5",
+      "title": "2002 Bmw M5",
+      "text": "Sold for $40,750",
+      "titleYear": 2002,
+      "score": 60,
+      "usable_image_count": 25,
+      "sale_price": 40750,
+      "sale_type": "sold",
+      "page_title": "2002 BMW M5"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/3R5xzBY1/2002-bmw-m5",
+    "title": "2002 Bmw M5",
+    "text": "Sold for $41,493",
+    "titleYear": 2002,
+    "score": 60,
+    "sale_price": 41493,
+    "sale_type": "sold",
+    "page_title": "2002 BMW M5",
+    "year": 2002,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da4b9237bacccdf19c0760cab7aec4a8359010b0/photos/9XVLdvPN.mCQaGzm1w-(edit)2-2-nZkeVP17VX.jpg?t=164797980108",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2002 BMW M5",
+      "width": 1717,
+      "height": 1145,
+      "bytes": 199297
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/37e0d12ee547ba13beecbc1def609de677e2b565/photos/9XVLdvPN-udLsJkphGM-(edit).jpg?t=164712323205",
+      "labels": [
+        "interior"
+      ],
+      "section": "2002 BMW M5",
+      "width": 512,
+      "height": 341,
+      "bytes": 254354
+    },
+    {
+      "path": "interior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/37697ed0c0b9493cfd3b42c00d4b96cdc7f9c994/photos/9XVLdvPN-7dpRHuENuBC.jpg?t=164436740384",
+      "labels": [
+        "interior"
+      ],
+      "section": "2002 BMW M5",
+      "width": 512,
+      "height": 341,
+      "bytes": 245514
+    },
+    {
+      "path": "interior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/37e0d12ee547ba13beecbc1def609de677e2b565/photos/9XVLdvPN.kPj4Dt32H-(edit).jpg?t=164671306459",
+      "labels": [
+        "interior"
+      ],
+      "section": "2002 BMW M5",
+      "width": 512,
+      "height": 341,
+      "bytes": 220136
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/37e0d12ee547ba13beecbc1def609de677e2b565/photos/9XVLdvPN.jRgaOVLfs-(edit).jpg?t=164671134151",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2002 BMW M5",
+      "width": 512,
+      "height": 341,
+      "bytes": 125942
+    },
+    {
+      "path": "exterior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/37e0d12ee547ba13beecbc1def609de677e2b565/photos/9XVLdvPN.hSTAqzp5m-(edit).jpg?t=164671214088",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2002 BMW M5",
+      "width": 512,
+      "height": 341,
+      "bytes": 199730
+    },
+    {
+      "path": "exterior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/37e0d12ee547ba13beecbc1def609de677e2b565/photos/9XVLdvPN.kRYTeK7JP-(edit).jpg?t=164671186100",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2002 BMW M5",
+      "width": 512,
+      "height": 341,
+      "bytes": 184328
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/37e0d12ee547ba13beecbc1def609de677e2b565/photos/9XVLdvPN.BILMawK1P-(edit).jpg?t=164671176935",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2002 BMW M5",
+      "width": 512,
+      "height": 341,
+      "bytes": 209084
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/2277a775567b16453e527e36a822a626b33adb3c/photos/h21gVbLRi.JPG",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 13562 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/3809f8e439bda38db9933520009edfdfa062ac7c/photos/2l3sPPSkn.jpeg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 8285 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/2bdb21ca80ad57f61e1f06919eb6478cbf3f410c/photos/3zWR1WVL-3jC6nsjOLVD.jpg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 14117 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/c80a186b7e0428e3038ffe3ae1963c4db75b5205/photos/jvMdufgok.jpg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 10527 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/eaa68397e6210883dcefc65d5441ed48d4a72e59/photos/rGN1p4ME-SwVbS5Kh45X.jpg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 15820 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/d7d4c35a11441d8665150754a6f8726b69fa382a/photos/7w1L5nn43.jpg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 12103 bytes"
+    }
+  ],
+  "videos": [],
+  "ai_review": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "review_count": 8,
+    "reviews": [
+      {
+        "is_target_vehicle": true,
+        "detected_make": "BMW",
+        "detected_model": "M5",
+        "detected_generation_or_year": "2002",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "BMW badge",
+          "E39 body style",
+          "front quad headlights",
+          "sporty stance",
+          "distinctive side vents"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 5,
+        "shot_type": "front_3q",
+        "scene_fit_tags": [
+          "hero",
+          "exterior",
+          "front"
+        ],
+        "quality_score": 9,
+        "composition_score": 8,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "exterior-01.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "BMW",
+        "detected_model": "M5",
+        "detected_generation_or_year": "2002",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "characteristic kidney grille",
+          "headlight design specific to E39",
+          "front bumper styling"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 5,
+        "shot_type": "front",
+        "scene_fit_tags": [
+          "hero",
+          "exterior",
+          "front"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "exterior-05.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "BMW",
+        "detected_model": "M5",
+        "detected_generation_or_year": "2002",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "BMW badge",
+          "e39 body shape",
+          "four-door sedan design",
+          "front fascia design"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 4,
+        "shot_type": "front_3q",
+        "scene_fit_tags": [
+          "exterior",
+          "hero",
+          "front"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "exterior-06.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "bmw",
+        "detected_model": "m5",
+        "detected_generation_or_year": "2002",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "bodywork design matches E39",
+          "BMW badge visible",
+          "sporty wheels",
+          "sideskirts and trim consistent with M5"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 6,
+        "shot_type": "side",
+        "scene_fit_tags": [
+          "exterior",
+          "front"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "exterior-07.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "BMW",
+        "detected_model": "M5",
+        "detected_generation_or_year": "E39",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "BMW badge",
+          "M5 badge",
+          "E39 body shape",
+          "rear lights design"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 7,
+        "shot_type": "rear_3q",
+        "scene_fit_tags": [
+          "exterior",
+          "rear"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "exterior-08.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "BMW",
+        "detected_model": "M5",
+        "detected_generation_or_year": "2002",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "BMW badge",
+          "M5-specific interior layout",
+          "classic BMW gauges"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 6,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "hero"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": null,
+        "path": "interior-02.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "BMW",
+        "detected_model": "M5",
+        "detected_generation_or_year": "2002",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "BMW logo on steering wheel",
+          "M badge on steering wheel",
+          "Interior design matches M5 (E39)"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 5,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "detail"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "interior-03.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "bmw",
+        "detected_model": "m5",
+        "detected_generation_or_year": "2002",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "interior design",
+          "seat configuration",
+          "controls placement"
+        ],
+        "generation_match_confidence": 8,
+        "variant_match_confidence": 5,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "detail"
+        ],
+        "quality_score": 7,
+        "composition_score": 6,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "interior-04.jpg",
+        "provider": "openai"
+      }
+    ]
+  }
+}
