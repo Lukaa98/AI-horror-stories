@@ -428,6 +428,113 @@ def choose_auctions(listings, covered, count=1, min_price=0, max_price=0):
     return picked
 
 
+# --------------------------------------------------------------------------
+# One car, or two or three that belong together.
+# --------------------------------------------------------------------------
+
+# How many candidates the planner is shown. The whole page is 50, and a
+# longer list costs tokens without helping: the comparison that is worth
+# making is between cars that are close in money and class, and those sit
+# near each other once the list is sorted by price.
+PLAN_CANDIDATES = 24
+
+PLAN_SCHEMA = {
+    "type": "object", "additionalProperties": False,
+    "required": ["mode", "cars", "theme", "why"],
+    "properties": {
+        "mode": {"type": "string", "enum": ["single", "compare"]},
+        # Indexes into the candidate list. One for single, two or three
+        # for compare.
+        "cars": {"type": "array", "items": {"type": "integer"}, "minItems": 1, "maxItems": 3},
+        # Empty for a single car. For a comparison, what makes them one
+        # video, in the words the script should open on.
+        "theme": {"type": "string"},
+        "why": {"type": "string"},
+    },
+}
+
+
+def plan_prompt(candidates):
+    lines = []
+    for index, car in enumerate(candidates):
+        price = f"${car['price']:,}" if car.get("price") else "price not stated"
+        lines.append(f"{index}: {car['year']} {car['make']} {car['model']} -- sold {price}")
+    listing = "\n".join(lines)
+    return f"""Today's car video comes from this list of recently sold cars.
+
+{listing}
+
+Choose ONE of:
+
+  - mode "single": one car that carries a whole video on its own. The odd,
+    the cheap-and-surprising and the genuinely famous all work; a dull
+    car in the middle of the market does not.
+
+  - mode "compare": two or three cars that genuinely belong in the same
+    video. Rivals people actually cross-shop -- a C63 against an M3 against
+    an S4, three hot hatches, three ways into a V8 -- or the same money
+    buying very different things. They must be close enough that choosing
+    between them is a real question.
+
+Pick a comparison ONLY when the cars truly belong together. Three unrelated
+cars in one video is worse than one good car on its own, because the viewer
+is given nothing to decide. If nothing on this list pairs up, choose single.
+
+Answer with the indexes, and for a comparison a short theme in the words
+the script should open on, e.g. "three German saloons under thirty grand".
+"""
+
+
+def plan_day(candidates, ask=None):
+    """{"mode", "cars": [listing, ...], "theme"} for today's video.
+
+    Falls back to a single car whenever the answer cannot be used. A
+    comparison assembled from a bad answer is the one outcome worse than
+    a solo video: three unrelated cars on screen together, with narration
+    insisting they belong.
+    """
+    if not candidates:
+        return None
+    if len(candidates) == 1:
+        return {"mode": "single", "cars": candidates[:1], "theme": "", "why": "only one car"}
+    try:
+        answer = (ask or _ask_plan)(candidates)
+    except Exception as error:  # noqa: BLE001 - a plan is not worth the day
+        print(f"[pick] Could not plan the day ({error}); one car it is.")
+        return {"mode": "single", "cars": candidates[:1], "theme": "", "why": "planner failed"}
+
+    indexes = [i for i in (answer or {}).get("cars", []) if isinstance(i, int)
+               and 0 <= i < len(candidates)]
+    # Deduped, because the same index twice would put one car on screen
+    # against itself.
+    indexes = list(dict.fromkeys(indexes))
+    mode = (answer or {}).get("mode")
+    if mode == "compare" and len(indexes) >= 2:
+        chosen = [candidates[i] for i in indexes[:3]]
+        return {"mode": "compare", "cars": chosen,
+                "theme": (answer.get("theme") or "").strip(),
+                "why": (answer.get("why") or "").strip()}
+    if indexes:
+        return {"mode": "single", "cars": [candidates[indexes[0]]], "theme": "",
+                "why": (answer or {}).get("why", "")}
+    return {"mode": "single", "cars": candidates[:1], "theme": "", "why": "unusable plan"}
+
+
+def _ask_plan(candidates):
+    from openai import OpenAI
+
+    from openai_models import with_text_model
+    from openai_retry import with_openai_retry
+
+    response = with_text_model(lambda chosen: with_openai_retry(lambda: OpenAI().responses.create(
+        model=chosen,
+        input=plan_prompt(candidates),
+        text={"format": {"type": "json_schema", "name": "day_plan",
+                         "strict": True, "schema": PLAN_SCHEMA}},
+    )))
+    return json.loads(response.output_text.strip())
+
+
 def load_feeds(path):
     path = Path(path)
     if not path.exists():
@@ -468,6 +575,8 @@ def main():
     parser.add_argument("--listings", default="",
                         help="auctions mode: the JSON written by scrape-carsandbids-list.js.")
     parser.add_argument("--count", type=int, default=1, help="How many cars to pick.")
+    parser.add_argument("--solo", action="store_true",
+                        help="Skip the planner and take one car, whatever today's list holds.")
     parser.add_argument("--min-price", type=int, default=0)
     parser.add_argument("--max-price", type=int, default=0)
     parser.add_argument("--feeds", default=str(DEFAULT_FEEDS_PATH))
@@ -482,12 +591,21 @@ def main():
     if args.source == "auctions":
         if not args.listings:
             raise SystemExit("[pick] auctions mode needs --listings.")
-        picked = pick_from_auctions(args.listings, covered, args.count,
-                                    args.min_price, args.max_price)
-        for entry in picked:
+        # A pool rather than one car, because the planner can only find a
+        # comparison among cars it has been shown.
+        candidates = pick_from_auctions(args.listings, covered, PLAN_CANDIDATES,
+                                        args.min_price, args.max_price)
+        plan = ({"mode": "single", "cars": candidates[:1], "theme": "", "why": "asked for one"}
+                if args.solo else plan_day(candidates))
+        if not plan:
+            raise SystemExit("[pick] Nothing to build today.")
+        for entry in plan["cars"]:
             price = f"${entry['price']:,}" if entry["price"] else "price not stated"
             print(f"[pick] {entry['year']} {entry['make']} {entry['model']} -- {price}")
-        payload = json.dumps(picked, indent=2)
+        print(f"[pick] Today is a {plan['mode']} video"
+              + (f": {plan['theme']}" if plan.get("theme") else "")
+              + (f" ({plan['why']})" if plan.get("why") else ""))
+        payload = json.dumps(plan, indent=2)
         Path(args.out).write_text(payload, encoding="utf-8") if args.out else print(payload)
         return 0
 

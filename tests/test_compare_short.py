@@ -26,8 +26,9 @@ def _cars(count=3, photos=True):
 
 
 def _scene(media_type="exterior", narration="Words about all of them here.",
-           headline="A REAL CLAIM"):
-    return {"media_type": media_type, "headline": headline, "narration": narration,
+           headline="A REAL CLAIM", focus=None):
+    return {"media_type": media_type, "focus": focus, "headline": headline,
+            "narration": narration,
             "photo_label": None, "stat_label": None, "stat_value": None,
             "stat_label_2": None, "stat_value_2": None, "rival_make": None,
             "rival_model": None, "main_horsepower": None, "rival_horsepower": None,
@@ -39,17 +40,21 @@ def _package(cars, words=None):
     low, high = compare.COMPARE_STYLES[len(cars)]["words"]
     target = words if words is not None else (low + high) // 2
     names = " and ".join(car["label"] for car in cars)
-    scenes = [
-        _scene("exterior", f"Here are {names}, and what is at stake between them."),
-        _scene("engine", "The engines are the first real difference between these."),
-        _scene("interior", "Inside, the three of them make very different arguments."),
-        _scene("exterior", "On the road the gap narrows more than the numbers say."),
-        _scene("exterior", "So which one would you actually put on your driveway?"),
-    ]
+    scenes = [_scene("exterior", f"Here are {names}, and what is at stake between them.")]
+    for index, car in enumerate(cars):
+        scenes.append(_scene("exterior", f"The {car['label']} is the cheapest one here.",
+                             focus=index + 1))
+    scenes.append(_scene("engine", "The engines are the first real difference between these."))
+    scenes.append(_scene("interior", "Inside, they make very different arguments."))
+    scenes.append(_scene("exterior", "So which one would you actually put on your driveway?"))
     spoken = sum(len(s["narration"].split()) for s in scenes)
     if spoken < target:
-        scenes[1]["narration"] += " filler" * (target - spoken)
+        scenes[-2]["narration"] += " filler" * (target - spoken)
     package = {"theme": "three German saloons", "youtube_title": "THREE GERMAN SALOONS",
+               "cars": [{"label": car["label"], "horsepower": 300 + 10 * index,
+                         "zero_to_sixty_seconds": 5.0, "price_today": f"around ${index + 9},000",
+                         "the_catch": "the timing chain"}
+                        for index, car in enumerate(cars)],
                "scenes": scenes}
     package["script"] = " ".join(s["narration"] for s in scenes)
     return package
@@ -149,7 +154,7 @@ def test_the_prompt_tells_the_model_every_car_is_on_screen_at_once():
         assert f"CAR {index + 1}:" in prompt
     assert "the S65 engine swap" in prompt
     assert "German saloons" in prompt
-    assert "on screen together" in prompt
+    assert "stacked one above the other" in prompt
     assert "SAME" in prompt and "media_type" in prompt
     # And it must not ask for a countdown any more.
     assert "number one" not in prompt.lower()
@@ -296,3 +301,194 @@ def test_public_text_never_carries_an_em_dash():
     for field in ("title", "description", "comment"):
         assert "—" not in meta[field], (field, meta[field])
     assert not any("—" in tag for tag in meta["tags"])
+
+
+# ------------------------------------------------- the spotlight format
+
+def test_a_focused_beat_shows_that_car_alone(tmp_path):
+    """The open and the verdict are the whole row; a beat about one car is
+    that car, filling the box. Held in the stacked view for the entire
+    minute each car gets a third of the screen, and at that size an
+    interior is a smudge."""
+    import compare_frame
+
+    output = tmp_path / "build"
+    reds, greens = (220, 30, 30, 255), (30, 200, 30, 255)
+    for index, colour in enumerate([reds, greens]):
+        _photo_file(output / "images" / f"car{index}", "front.png", colour)
+        _photo_file(output / "images" / f"car{index}", "int.png", colour)
+    by_car = [{"front": {"path": f"images/car{i}/front.png"},
+               "interior": {"path": f"images/car{i}/int.png"}} for i in range(2)]
+    cars = compare.parse_cars(json.dumps(_cars(2)))
+    scenes = [_scene("exterior"), _scene("exterior", focus=2), _scene("exterior")]
+    media = compare.comparison_frames(scenes, by_car, cars, output, (0, 0, 1063, 879))
+
+    def colours(path):
+        with Image.open(output / path) as frame:
+            frame = frame.convert("RGBA")
+            return [c for n, c in (frame.getcolors(maxcolors=1_000_000) or []) if c[3] > 200]
+
+    # Car one's red specifically, not the badge's: the badge is drawn in
+    # an accent red too, and a looser test passes whatever is on screen.
+    is_car_one = lambda c: c[0] > 200 and c[1] < 40 and c[2] < 40
+    is_car_two = lambda c: c[1] > 150 and c[0] < 100
+
+    focused = colours(media[1]["path"])
+    assert any(is_car_two(c) for c in focused), "car two is not on the focused beat"
+    assert not any(is_car_one(c) for c in focused), "car one is still on screen"
+    # And the beats either side still hold both.
+    for index in (0, 2):
+        both = colours(media[index]["path"])
+        assert any(is_car_one(c) for c in both)
+        assert any(is_car_two(c) for c in both)
+
+
+def test_a_focused_beat_carries_the_price_the_script_researched(tmp_path):
+    """What the narration says out loud and what the badge says have to be
+    the same number, so the frame takes the script's figure over the
+    listing's sold price when the model found one."""
+    output = tmp_path / "build"
+    _photo_file(output / "images" / "car0", "front.png", (200, 200, 200, 255))
+    _photo_file(output / "images" / "car1", "front.png", (200, 200, 200, 255))
+    by_car = [{"front": {"path": f"images/car{i}/front.png"}} for i in range(2)]
+    cars = compare.parse_cars(json.dumps(_cars(2)))
+    package = _package(cars)
+    captured = {}
+
+    import compare_frame
+    original = compare.write_spotlight
+
+    def spy(photo, out, **kwargs):
+        captured.update(kwargs)
+        return original(photo, out, **kwargs)
+
+    compare.write_spotlight = spy
+    try:
+        compare.comparison_frames([_scene("exterior", focus=1)], by_car, cars, output,
+                                  (0, 0, 1063, 879), facts=package["cars"])
+    finally:
+        compare.write_spotlight = original
+    assert captured["label"] == cars[0]["label"]
+    assert captured["sublabel"] == package["cars"][0]["price_today"]
+
+
+def test_every_car_has_to_get_a_beat_of_its_own():
+    cars = compare.parse_cars(json.dumps(_cars(3)))
+    package = _package(cars)
+    for scene in package["scenes"]:
+        if scene["focus"] == 2:
+            scene["focus"] = 1
+    problems = compare.compare_violations(package, cars)
+    assert any("car 2" in p and "never gets a beat" in p for p in problems), problems
+
+
+def test_the_open_and_the_verdict_have_to_show_everybody():
+    cars = compare.parse_cars(json.dumps(_cars(2)))
+    package = _package(cars)
+    package["scenes"][0]["focus"] = 1
+    assert any("the open has to show all of them" in p
+               for p in compare.compare_violations(package, cars))
+
+    package = _package(cars)
+    package["scenes"][-1]["focus"] = 2
+    assert any("the verdict has to show all of them" in p
+               for p in compare.compare_violations(package, cars))
+
+
+def test_close_ups_out_of_order_are_caught():
+    """The stacked row is the only thing tying a close-up back to a
+    position. Visiting the cars 1, 3, 2 makes that row a lie."""
+    cars = compare.parse_cars(json.dumps(_cars(3)))
+    package = _package(cars)
+    focused = [s for s in package["scenes"] if s["focus"]]
+    focused[1]["focus"], focused[2]["focus"] = 3, 2
+    assert any("out of order" in p for p in compare.compare_violations(package, cars))
+
+
+def test_a_focused_beat_that_never_mentions_the_others_is_caught():
+    """One car is on screen alone and the narration reads fine by itself
+    while telling the viewer nothing about the choice they came for."""
+    cars = compare.parse_cars(json.dumps(_cars(2)))
+    package = _package(cars)
+    focused = [s for s in package["scenes"] if s["focus"]][0]
+    focused["narration"] = "It makes three hundred and six horsepower and sounds good."
+    package["script"] = " ".join(s["narration"] for s in package["scenes"])
+    problems = compare.compare_violations(package, cars)
+    assert any("never measures it against the others" in p for p in problems), problems
+
+
+def test_a_comparison_that_slips_back_into_a_countdown_is_caught():
+    cars = compare.parse_cars(json.dumps(_cars(3)))
+    package = _package(cars)
+    package["scenes"][1]["narration"] = "Number three, the Audi S4, cheapest of the lot."
+    package["script"] = " ".join(s["narration"] for s in package["scenes"])
+    assert any("nothing in this video is ranked" in p
+               for p in compare.compare_violations(package, cars))
+
+
+def test_all_the_cars_need_the_same_facts_filled_in():
+    """Asked for free text the model praised one car's engine and another
+    car's cabin, which tells a viewer nothing, because the two are never
+    measured against each other. The grid forces the axes to match."""
+    cars = compare.parse_cars(json.dumps(_cars(2)))
+    package = _package(cars)
+    package["cars"][1]["price_today"] = ""
+    package["cars"][1]["horsepower"] = None
+    package["cars"][0]["the_catch"] = ""
+    problems = compare.compare_violations(package, cars)
+    assert any("no price in the grid" in p for p in problems), problems
+    assert any("no power figure" in p for p in problems), problems
+    assert any("makes it an advert" in p for p in problems), problems
+
+
+def test_a_missing_grid_is_caught():
+    cars = compare.parse_cars(json.dumps(_cars(3)))
+    package = _package(cars)
+    package["cars"] = package["cars"][:1]
+    assert any("the car grid has 1 car(s) in it, not 3" in p
+               for p in compare.compare_violations(package, cars))
+
+
+def test_the_schema_lets_a_scene_name_one_car_and_demands_the_grid():
+    schema = compare._compare_schema(3, 9)
+    scene = schema["properties"]["scenes"]["items"]
+    assert "focus" in scene["required"]
+    assert scene["properties"]["focus"]["type"] == ["integer", "null"]
+    grid = schema["properties"]["cars"]
+    assert grid["minItems"] == grid["maxItems"] == 3
+    assert set(grid["items"]["required"]) == {
+        "label", "horsepower", "zero_to_sixty_seconds", "price_today", "the_catch"}
+    assert "cars" in schema["required"]
+
+
+def test_the_prompt_asks_for_both_kinds_of_beat():
+    cars = compare.parse_cars(json.dumps(_cars(3)))
+    prompt = compare.compare_prompt(cars, compare.COMPARE_STYLES[3], "German saloons")
+    assert "focus null" in prompt
+    assert "focus 1, 2 or 3" in prompt
+    assert "One focused beat per car" in prompt
+    # And it has to say what a focused beat must still do, because that is
+    # the beat where a comparison quietly stops comparing.
+    assert "against the others" in prompt
+    assert "Never say \"number two\"" in prompt
+
+
+def test_a_close_up_says_where_that_car_sits_in_the_row(tmp_path):
+    """"2 of 3", not "#2": the badge places the close-up in the row the
+    viewer has been looking at. A "#2" would say it came second, and
+    nothing in this video is ranked."""
+    output = tmp_path / "build"
+    for index in range(3):
+        _photo_file(output / "images" / f"car{index}", "front.png", (200, 200, 200, 255))
+    by_car = [{"front": {"path": f"images/car{i}/front.png"}} for i in range(3)]
+    cars = compare.parse_cars(json.dumps(_cars(3)))
+    seen = []
+    original = compare.write_spotlight
+    compare.write_spotlight = lambda photo, out, **kw: (seen.append(kw["badge"]),
+                                                        original(photo, out, **kw))[1]
+    try:
+        compare.comparison_frames([_scene("exterior", focus=2)], by_car, cars, output,
+                                  (0, 0, 1063, 879))
+    finally:
+        compare.write_spotlight = original
+    assert seen == ["2 of 3"], seen

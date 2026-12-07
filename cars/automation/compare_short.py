@@ -32,7 +32,7 @@ from pathlib import Path
 from openai import OpenAI
 
 from narrator_video import render_narrator_video, _media_zone_geometry
-from compare_frame import write_comparison
+from compare_frame import write_comparison, write_spotlight
 from narrator_script import (_extract_wav, build_mouth_timeline, narration_settings,
                              synthesize_narration)
 from openai_models import with_text_model
@@ -148,17 +148,45 @@ def _compare_schema(car_count, max_scenes):
     return {
         "type": "object",
         "additionalProperties": False,
-        "required": ["theme", "youtube_title", "scenes"],
+        "required": ["theme", "youtube_title", "cars", "scenes"],
         "properties": {
             # What makes these one video -- "three German saloons under
             # thirty grand". Used for the title and the opening headline.
             "theme": {"type": "string"},
             "youtube_title": {"type": "string"},
+            # The same four facts for every car, in the order they were
+            # given. This is what makes the script a comparison rather
+            # than two tours back to back: asked for free text, the model
+            # praised one car's engine and another car's cabin, which
+            # tells a viewer nothing because the two are never measured
+            # against each other. Filling one grid forces the axes to
+            # match, and the figures here are also what the badges on
+            # screen show.
+            "cars": {
+                "type": "array", "minItems": car_count, "maxItems": car_count,
+                "items": {
+                    "type": "object", "additionalProperties": False,
+                    "required": ["label", "horsepower", "zero_to_sixty_seconds",
+                                 "price_today", "the_catch"],
+                    "properties": {
+                        "label": {"type": "string"},
+                        "horsepower": {"type": ["integer", "null"]},
+                        "zero_to_sixty_seconds": {"type": ["number", "null"]},
+                        # What one costs now, as it would be said out
+                        # loud: "around $9,000", "from $3,500".
+                        "price_today": {"type": "string"},
+                        # The thing that stops it being the obvious
+                        # answer. A comparison with no catches is an
+                        # advert for all three.
+                        "the_catch": {"type": "string"},
+                    },
+                },
+            },
             "scenes": {
                 "type": "array", "minItems": 5, "maxItems": max_scenes,
                 "items": {
                     "type": "object", "additionalProperties": False,
-                    "required": ["media_type", "headline", "narration",
+                    "required": ["media_type", "focus", "headline", "narration",
                                  "photo_label", "stat_label", "stat_value",
                                  "stat_label_2", "stat_value_2",
                                  "rival_make", "rival_model", "main_horsepower",
@@ -168,6 +196,11 @@ def _compare_schema(car_count, max_scenes):
                         # Which view of every car this beat is spoken over.
                         "media_type": {"type": "string",
                                        "enum": ["exterior", "engine", "interior", "detail", "wheel"]},
+                        # Which car is on screen alone for this beat, 1-based,
+                        # or null for all of them stacked together. The open
+                        # and the verdict are null; the beat about one car's
+                        # engine names that car, and it fills the frame.
+                        "focus": {"type": ["integer", "null"]},
                         "headline": {"type": "string"},
                         "narration": {"type": "string"},
                         "photo_label": {"type": ["string", "null"]},
@@ -197,6 +230,8 @@ def compare_prompt(cars, style, theme_hint=""):
     scene_low, scene_high = style["scenes"]
     count = len(cars)
     position_words = {2: "two", 3: "three"}[count]
+    third = " then 3" if count == 3 else ""
+    focus_values = "1, 2 or 3" if count == 3 else "1 or 2"
     lines = []
     for index, car in enumerate(cars):
         bits = [f"CAR {index + 1}: {car['label'] or car['url']}"]
@@ -219,29 +254,43 @@ The cars:
 
 Use web search and verify every number you state. Never invent a figure.
 
-HOW THIS VIDEO LOOKS, which decides how it has to be written:
-All {position_words} cars are on screen together for every single beat, stacked one
-above the other in the same order throughout, and each beat shows the SAME
-view of each car -- all the exteriors, then all the engine bays, then all
-the interiors. That is what `media_type` chooses, and it applies to every
-car at once.
+HOW THIS VIDEO LOOKS, which decides how it has to be written. Every scene
+is one picture, and `focus` chooses which of two kinds it is:
 
-So a beat is about a SUBJECT, never about one car. Write each scene to
-compare the cars on the thing the viewer is looking at while you say it:
-on the engine beat, every engine; on the interior beat, every cabin. Do
-not walk through car one, then car two -- the pictures will not follow
-you, because all of them are up the whole time.
+  - focus null: all {position_words} cars stacked one above the other, in the same
+    order throughout, showing the SAME view of each -- all the exteriors,
+    or all the engine bays, or all the interiors. `media_type` picks which,
+    and it applies to every car at once.
+
+  - focus {focus_values}: that one car alone, filling the screen, with its name
+    and its price on it. The others are not visible during that beat.
+
+A focus-null beat is about a SUBJECT and must compare the cars on the thing
+the viewer is looking at while you say it, because all of them are up at
+once. A focused beat is about THAT car, and the words must still place it
+against the others: what it has that they do not, where it loses, whether
+it is the cheap one or the quick one. "It makes 306 horsepower" is a fact;
+"306 horsepower, the least here, and the only one that is rear-wheel drive"
+is a comparison. Write the second kind. Never say "number two" or "number
+three": this is not a countdown and nothing is ranked.
 
 STRUCTURE:
-1. OPEN on what makes these a comparison and what is at stake, and name
-   all {position_words} cars. media_type "exterior".
-2. Then the beats that matter, each on its own view: engine and real power
-   figures, what each costs today, the interiors, and whatever genuinely
-   separates them. Use "engine" and "interior" as media_type on the beats
-   that are about those things, so the right pictures are up.
-3. END on a direct question to the viewer asking which one they would
-   take. Not a summary. A closing scene that restates what you just said
-   is a failed ending.
+1. OPEN with focus null, all {position_words} cars on screen, on what makes these one
+   comparison and what is at stake, naming every one of them. media_type
+   "exterior".
+2. One focused beat per car, in order, 1 then 2{third}. Give each its real
+   power figure, what it costs today, and its catch, and say in the same
+   breath how that compares with the others.
+3. At least one focus-null beat in the middle where the same view of all
+   {position_words} is up and you compare them directly on it -- the engine bays or
+   the interiors. Use media_type "engine" or "interior" there.
+4. END with focus null and a direct question to the viewer asking which one
+   they would take. Not a summary. A closing scene that restates what you
+   just said is a failed ending.
+
+Fill in the "cars" grid first, with the same four facts for every car, and
+write the scenes from it. Every figure you put in that grid must be a real
+researched number for that exact car, and the narration must agree with it.
 
 Write {low}-{high} words in total across {scene_low}-{scene_high} scenes -- count as you
 go, this is a hard requirement. Each scene's "narration" is the exact words
@@ -340,6 +389,95 @@ def compare_violations(package, cars):
         problems.append("every scene shows the same view, so the picture never changes")
     if not re.search(r"\?\s*$", (scenes[-1].get("narration") or "").strip()):
         problems.append("the last scene does not end on a question to the viewer")
+    problems.extend(_structure_violations(scenes, cars))
+    problems.extend(_fact_violations(package, cars))
+    return problems
+
+
+# Words that place one car against the others. A focused beat is the
+# only place a comparison can quietly stop comparing -- one car is on
+# screen alone, and a paragraph about it reads fine in isolation while
+# telling the viewer nothing about the choice they came for.
+COMPARATIVE_CUES = (
+    "than", "cheapest", "cheaper", "dearest", "priciest", "quickest", "quicker",
+    "fastest", "faster", "slowest", "slower", "most", "least", "best", "worst",
+    "only one", "bargain", "undercuts", "beats", "either", "any of them",
+    "the others", "the other", "both", "all three", "here", "same money",
+)
+
+
+def _structure_violations(scenes, cars):
+    """What is wrong with the shape of the video, as opposed to its words."""
+    problems = []
+    count = len(cars)
+    focuses = [scene.get("focus") for scene in scenes]
+    for index, focus in enumerate(focuses):
+        if focus is not None and not (isinstance(focus, int) and 1 <= focus <= count):
+            problems.append(
+                f"scene {index + 1} focuses on car {focus!r}, which is not one of the {count}")
+    if focuses and focuses[0] is not None:
+        problems.append("the first scene is one car alone; the open has to show all of them")
+    if focuses and focuses[-1] is not None:
+        problems.append("the last scene is one car alone; the verdict has to show all of them")
+    named = [f for f in focuses if isinstance(f, int) and 1 <= f <= count]
+    missing = [n for n in range(1, count + 1) if n not in named]
+    if missing:
+        problems.append(
+            "car " + " and ".join(str(n) for n in missing)
+            + " never gets a beat of its own, so it is only ever a third of the screen")
+    # In order, because the badge and the name are the only thing tying a
+    # close-up back to the row. Jumping 1, 3, 2 makes the row meaningless.
+    first_seen = []
+    for focus in named:
+        if focus not in first_seen:
+            first_seen.append(focus)
+    if first_seen != sorted(first_seen):
+        problems.append(
+            f"the cars get their close-ups out of order ({first_seen}), "
+            "so the stacked row stops telling the viewer which is which")
+    if all(f is not None for f in focuses[1:-1]):
+        problems.append(
+            "there is no beat in the middle with all of them on screen, "
+            "which is the only place they can actually be compared side by side")
+    for index, scene in enumerate(scenes):
+        if scene.get("focus") is None:
+            continue
+        text = (scene.get("narration") or "").lower()
+        others = [car.get("label", "").lower() for i, car in enumerate(cars)
+                  if i != scene["focus"] - 1]
+        other_named = any(word in text for label in others
+                          for word in re.split(r"[^a-z0-9]+", label) if len(word) > 2)
+        if not other_named and not any(cue in text for cue in COMPARATIVE_CUES):
+            problems.append(
+                f"scene {index + 1} is about car {scene['focus']} and never measures it "
+                "against the others, so it is a review rather than a comparison")
+    # Nothing is ranked here, and a script that says "number two" has
+    # quietly turned back into the countdown this replaced.
+    joined = " ".join((scene.get("narration") or "") for scene in scenes).lower()
+    for phrase in ("number one", "number two", "number three", "in third", "in second"):
+        if phrase in joined:
+            problems.append(f'the script says "{phrase}" -- nothing in this video is ranked')
+            break
+    return problems
+
+
+def _fact_violations(package, cars):
+    """What is missing from the grid the scenes are written from."""
+    problems = []
+    facts = (package or {}).get("cars") or []
+    if len(facts) != len(cars):
+        return [f"the car grid has {len(facts)} car(s) in it, not {len(cars)}"]
+    for index, fact in enumerate(facts):
+        where = f"car {index + 1} ({cars[index].get('label') or '?'})"
+        if not (fact.get("price_today") or "").strip():
+            problems.append(f"{where} has no price in the grid, so there is nothing to compare")
+        if not (fact.get("the_catch") or "").strip():
+            problems.append(f"{where} has no catch in the grid, which makes it an advert")
+        if not fact.get("horsepower"):
+            problems.append(f"{where} has no power figure in the grid")
+    powers = [fact.get("horsepower") for fact in facts]
+    if all(powers) and len(set(powers)) == 1:
+        problems.append("every car in the grid makes exactly the same power, which is suspect")
     return problems
 
 
@@ -396,28 +534,55 @@ def _pick_view(photos, media_type, used):
     return next(iter(photos.values()), None)
 
 
-def comparison_frames(scenes, by_car, cars, output_dir, media_box):
-    """One composited frame per scene, every car in it, same view.
+def comparison_frames(scenes, by_car, cars, output_dir, media_box, facts=None):
+    """One composited frame per scene: all the cars, or one of them.
 
-    This is what makes it a comparison rather than a countdown: the
-    renderer is handed a single picture per scene, as it always is, and
-    that picture happens to hold all of the cars.
+    The renderer is handed a single picture per scene, as it always is,
+    and that picture is either the whole row stacked or one car filling
+    the box. Which, is the scene's `focus`. Holding the stacked row for
+    the entire minute gives each car a third of the screen throughout,
+    and at that size an interior is a smudge -- so the hook and the
+    verdict are the row, and the beat about one car is that car.
     """
     frames_dir = output_dir / "images" / "_compare"
     media = []
     used = set()
     width, height = int(media_box[2]), int(media_box[3])
     labels = [car["label"] or f"Car {i + 1}" for i, car in enumerate(cars)]
-    sublabels = [car.get("worth") or "" for car in cars]
+    # The price under each name comes from the script when the model
+    # researched one, because that is the figure the narration says out
+    # loud, and falls back to what the listing sold for.
+    facts = list(facts or [])
+    sublabels = []
+    for index, car in enumerate(cars):
+        fact = facts[index] if index < len(facts) else {}
+        sublabels.append((fact or {}).get("price_today") or car.get("worth") or "")
     for index, scene in enumerate(scenes):
         media_type = scene.get("media_type") or "exterior"
-        chosen = [_pick_view(photos, media_type, used) for photos in by_car]
-        for item in chosen:
+        focus = scene.get("focus")
+        focused = (focus - 1) if isinstance(focus, int) and 1 <= focus <= len(cars) else None
+        wanted = [focused] if focused is not None else range(len(by_car))
+        chosen = {}
+        for car_index in wanted:
+            item = _pick_view(by_car[car_index], media_type, used)
             if item:
                 used.add(item["path"])
-        paths = [output_dir / item["path"] if item else None for item in chosen]
+            chosen[car_index] = item
         out = frames_dir / f"scene-{index:02d}-{media_type}.png"
-        write_comparison(paths, out, labels=labels, size=(width, height), sublabels=sublabels)
+        if focused is not None:
+            item = chosen[focused]
+            # "2 of 3", not "#2". The badge says where this car sits in
+            # the row the viewer has been looking at, which is what makes
+            # a close-up legible. A "#2" would say it came second, and
+            # nothing in this video is ranked.
+            write_spotlight(output_dir / item["path"] if item else None, out,
+                            label=labels[focused], sublabel=sublabels[focused],
+                            badge=f"{focused + 1} of {len(cars)}", size=(width, height))
+        else:
+            paths = [output_dir / chosen[i]["path"] if chosen[i] else None
+                     for i in range(len(by_car))]
+            write_comparison(paths, out, labels=labels, size=(width, height),
+                             sublabels=sublabels)
         media.append({
             "path": str(out.relative_to(output_dir)).replace("\\", "/"),
             "type": media_type, "category": media_type, "facing_direction": "unclear",
@@ -510,13 +675,14 @@ def build_compare(args):
     package = research_comparison(cars, theme_hint=theme)
     scenes = package["scenes"]
 
-    # Every car's photos, then one composited frame per scene holding all
-    # of them in the same view. The renderer is handed one picture per
-    # scene exactly as it always is; that picture simply has every car in
-    # it, stacked in the same order from the first beat to the last.
+    # Every car's photos, then one composited frame per scene: the whole
+    # row stacked in the same order throughout, or, on a beat the script
+    # marked with a focus, that one car filling the box. The renderer is
+    # handed one picture per scene exactly as it always is.
     by_car = _photos_by_car(cars, images_dir)
     _, media_box, _ = _media_zone_geometry(CANVAS)
-    media = comparison_frames(scenes, by_car, cars, output_dir, media_box)
+    media = comparison_frames(scenes, by_car, cars, output_dir, media_box,
+                              facts=package.get("cars"))
     photo_sections = collect_photo_sections(media)
 
     audio_path = output_dir / "narration.mp3"

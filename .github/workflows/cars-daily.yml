@@ -1,6 +1,6 @@
 name: Cars - Daily shorts (Automatic)
 
-run-name: "daily: ${{ inputs.count || 1 }} car(s) from ${{ inputs.page || 'past-auctions' }}"
+run-name: "daily: ${{ inputs.format || 'auto' }} from ${{ inputs.page || 'past-auctions' }}"
 
 # A few car stories a day, start to finish, with nobody in the room.
 #
@@ -34,13 +34,17 @@ on:
     - cron: "5 23 * * *"   # video lands about 19:00 Eastern
   workflow_dispatch:
     inputs:
-      count:
-        description: "How many cars to build today"
+      format:
+        description: "auto lets the planner choose one car or a comparison; single forces one car"
         required: false
-        type: string
-        # One, until a build has said what it costs. The usage table every
-        # build now prints is the thing to read before raising this.
-        default: "1"
+        type: choice
+        # Always one video per run, whichever shape it is. Two videos a day
+        # is the schedule, and the usage table every build prints is the
+        # thing to read before that changes.
+        default: auto
+        options:
+          - auto
+          - single
       page:
         description: "Which Cars & Bids index page to pick from"
         required: false
@@ -86,8 +90,14 @@ jobs:
   pick:
     runs-on: ubuntu-latest
     outputs:
-      cars: ${{ steps.choose.outputs.cars }}
-      found: ${{ steps.choose.outputs.found }}
+      mode: ${{ steps.choose.outputs.mode }}
+      plan: ${{ steps.choose.outputs.plan }}
+      theme: ${{ steps.choose.outputs.theme }}
+      make: ${{ steps.choose.outputs.make }}
+      model: ${{ steps.choose.outputs.model }}
+      year: ${{ steps.choose.outputs.year }}
+      url: ${{ steps.choose.outputs.url }}
+      label: ${{ steps.choose.outputs.label }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -100,6 +110,14 @@ jobs:
       - name: Install scraper dependencies
         working-directory: scraper/car-source-scraper
         run: npm ci
+
+      # Just the client, not the whole requirements file: this job scrapes
+      # a page and chooses, and the render's dependencies are twenty times
+      # the size. Without it the planner cannot run and plan_day degrades
+      # to one car -- correctly, and silently, so every day would be a
+      # solo video and the comparison format would never once fire.
+      - name: Install the model client
+        run: pip install --quiet openai
 
       - name: Install Puppeteer Linux deps
         working-directory: scraper/car-source-scraper
@@ -132,43 +150,47 @@ jobs:
             --page="${{ inputs.page || 'past-auctions' }}" \
             --out-json="${GITHUB_WORKSPACE}/listings.json"
 
-      - name: Choose today's cars
+      - name: Choose today's video
         id: choose
         env:
           COVERED: ${{ steps.covered.outputs.ids }}
           MIN_PRICE: ${{ inputs.min_price }}
           MAX_PRICE: ${{ inputs.max_price }}
+          FORMAT: ${{ inputs.format || 'auto' }}
         run: |
           set -euo pipefail
           ARGS=()
           if [ -n "${MIN_PRICE}" ]; then ARGS+=(--min-price "${MIN_PRICE}"); fi
           if [ -n "${MAX_PRICE}" ]; then ARGS+=(--max-price "${MAX_PRICE}"); fi
-          # --count takes the fallback, not the input's default: a schedule
-          # event carries no inputs at all, so `default: "1"` never applies
-          # to a scheduled run and the `|| n` here is what decides.
+          # A schedule event carries no inputs at all, so `default: auto`
+          # never applies to a scheduled run -- the `|| 'auto'` above is
+          # what decides, and the planner picks the shape.
+          if [ "${FORMAT}" = "single" ]; then ARGS+=(--solo); fi
           python cars/automation/daily_pick.py \
             --source auctions \
             --listings listings.json \
-            --count "${{ inputs.count || 1 }}" \
             --covered "$COVERED" \
-            --out picks.json "${ARGS[@]}"
-          # Compact, because a matrix is read out of one line of JSON.
-          echo "cars=$(python -c 'import json;print(json.dumps(json.load(open("picks.json"))))')" >> "$GITHUB_OUTPUT"
-          echo "found=$(python -c 'import json;print(len(json.load(open("picks.json"))))')" >> "$GITHUB_OUTPUT"
+            --out plan.json "${ARGS[@]}"
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          plan = json.load(open("plan.json"))
+          cars = plan["cars"]
+          first = cars[0]
+          print("mode=" + plan["mode"])
+          print("plan=" + json.dumps(plan))
+          print("theme=" + (plan.get("theme") or ""))
+          # The first car names the build either way.
+          print("make=" + first["make"])
+          print("model=" + first["model"])
+          print("year=" + str(first.get("year") or ""))
+          print("url=" + (first.get("url") or ""))
+          print("label=" + " vs ".join(f"{c['make']} {c['model']}" for c in cars))
+          PY
 
   build:
     needs: pick
-    if: ${{ needs.pick.outputs.found != '0' }}
+    if: ${{ needs.pick.outputs.mode != '' }}
     runs-on: ubuntu-latest
-    strategy:
-      # One at a time. These builds are twenty minutes of CPU and a real
-      # bill each, and running them together only makes the day's spend
-      # arrive faster.
-      max-parallel: 1
-      # One bad car must cost one video, not the day.
-      fail-fast: false
-      matrix:
-        car: ${{ fromJSON(needs.pick.outputs.cars) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -204,21 +226,28 @@ jobs:
       - name: Name the build
         id: name
         env:
-          MAKE: ${{ matrix.car.make }}
-          MODEL: ${{ matrix.car.model }}
+          MAKE: ${{ needs.pick.outputs.make }}
+          MODEL: ${{ needs.pick.outputs.model }}
+          MODE: ${{ needs.pick.outputs.mode }}
         run: |
           set -euo pipefail
           slug="$(printf '%s %s' "$MAKE" "$MODEL" | tr '[:upper:]' '[:lower:]' \
                   | sed -E 's/[^a-z0-9]+/-/g; s/^-+//; s/-+$//' | cut -c1-40)"
-          echo "build_id=single-${slug}-$(date -u +%Y%m%d%H%M%S)" >> "$GITHUB_OUTPUT"
+          # Both kinds live in the same folder and the same dedupe reads
+          # them, so a comparison is named after the car it leads with and
+          # marked so the two are telling apart at a glance.
+          prefix="single"
+          if [ "$MODE" = "compare" ]; then prefix="compare"; fi
+          echo "build_id=${prefix}-${slug}-$(date -u +%Y%m%d%H%M%S)" >> "$GITHUB_OUTPUT"
 
-      - name: Build the short
+      - name: Build one car
+        if: ${{ needs.pick.outputs.mode == 'single' }}
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          MAKE: ${{ matrix.car.make }}
-          MODEL: ${{ matrix.car.model }}
-          AUCTION_URL: ${{ matrix.car.url }}
-          YEAR: ${{ matrix.car.year }}
+          MAKE: ${{ needs.pick.outputs.make }}
+          MODEL: ${{ needs.pick.outputs.model }}
+          AUCTION_URL: ${{ needs.pick.outputs.url }}
+          YEAR: ${{ needs.pick.outputs.year }}
           NARRATOR_RENDERER: v21
           # Blank leaves the ladder alone. Set it and every model call in
           # the build uses that id instead of the newest one available.
@@ -236,6 +265,35 @@ jobs:
             --auction-url "$AUCTION_URL" \
             --start-year "$YEAR" \
             --end-year "$YEAR"
+
+      - name: Build a comparison
+        if: ${{ needs.pick.outputs.mode == 'compare' }}
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          # Through an env var, never interpolated: this is JSON full of
+          # double quotes and a theme somebody may have typed.
+          PLAN: ${{ needs.pick.outputs.plan }}
+          THEME: ${{ needs.pick.outputs.theme }}
+          NARRATOR_RENDERER: v21
+          CARS_TEXT_MODEL: ${{ inputs.text_model }}
+        run: |
+          set -euo pipefail
+          # compare_short takes the cars in the shape it writes them, so
+          # the plan's own list is reshaped here rather than in the picker,
+          # which has no business knowing what a build wants.
+          python - <<'PY'
+          import json, os
+          plan = json.loads(os.environ["PLAN"])
+          cars = [{"url": car.get("url", ""),
+                   "label": f"{car.get('year', '')} {car['make']} {car['model']}".strip(),
+                   "worth": (f"${car['price']:,}" if car.get("price") else ""),
+                   "notes": ""} for car in plan["cars"]]
+          json.dump({"theme": plan.get("theme", ""), "cars": cars}, open("compare_cars.json", "w"))
+          PY
+          python cars/automation/compare_short.py \
+            --cars "$(cat compare_cars.json)" \
+            --short-id "${{ steps.name.outputs.build_id }}" \
+            --voice onyx
 
       # On the file, before anything is public. Non-zero does not fail the
       # run: the build is still worth keeping and looking at, it simply is

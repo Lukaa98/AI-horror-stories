@@ -242,7 +242,7 @@ def test_the_daily_workflow_checks_the_video_before_it_publishes():
 
     gate_at = names.index("Check the finished video")
     publish_at = names.index("Publish it")
-    build_at = names.index("Build the short")
+    build_at = max(names.index("Build one car"), names.index("Build a comparison"))
     assert build_at < gate_at < publish_at, names
 
     gate = steps[gate_at]
@@ -260,19 +260,30 @@ def test_the_daily_workflow_checks_the_video_before_it_publishes():
     assert steps[commit_at].get("if") is None, "a held build must still be committed"
 
 
-def test_one_bad_car_costs_one_video_not_the_day():
-    """Each car is built in its own matrix job. fail-fast would cancel the
-    rest the moment one car's research failed, which on a two-car day is
-    one bad listing throwing away a good one."""
+def test_a_run_builds_exactly_one_video_whichever_shape_it_is():
+    """One run, one video. The matrix that used to fan out over several
+    cars is gone: a comparison IS several cars, in one build, and leaving
+    the matrix behind would multiply a three-car day by itself.
+
+    The two build steps are mutually exclusive on the planner's mode, so
+    whichever shape today is, exactly one of them runs.
+    """
     import yaml
 
     workflow = yaml.safe_load((ROOT / ".github" / "workflows" / "cars-daily.yml").read_text())
-    strategy = workflow["jobs"]["build"]["strategy"]
-    assert strategy["fail-fast"] is False
-    # And one at a time: these are twenty minutes of CPU and a real bill
-    # each, so running them together only makes the day's spend arrive
-    # faster.
-    assert strategy["max-parallel"] == 1
+    build = workflow["jobs"]["build"]
+    assert "strategy" not in build, "a matrix here would build the day several times over"
+
+    steps = {step.get("name"): step for step in build["steps"]}
+    single, compare = steps["Build one car"], steps["Build a comparison"]
+    assert "mode == 'single'" in single["if"], single["if"]
+    assert "mode == 'compare'" in compare["if"], compare["if"]
+    assert "single_car_short.py" in single["run"]
+    assert "compare_short.py" in compare["run"]
+    # And the names they write must match, or the gate and the publish
+    # step would look for the build in two different places.
+    assert "steps.name.outputs.build_id" in single["run"]
+    assert "steps.name.outputs.build_id" in compare["run"]
 
 
 def test_the_daily_workflow_cannot_run_twice_at_once():
@@ -468,8 +479,13 @@ def test_picking_from_cars_and_bids_needs_no_openai_at_all(tmp_path):
          "--out", str(out)],
         capture_output=True, text=True, env=env)
     assert done.returncode == 0, done.stderr
-    picked = json.loads(out.read_text())
-    assert picked[0]["make"] == "Mercedes-Benz"
+    plan = json.loads(out.read_text())
+    assert plan["cars"][0]["make"] == "Mercedes-Benz"
+    # The planner needs a model and this run has none, so the day degrades
+    # to a single car rather than failing. Graceful -- but it means the
+    # pick job MUST install openai, or every day silently becomes a solo
+    # video and no comparison is ever made. See the workflow test below.
+    assert plan["mode"] == "single"
 
 
 def test_committing_the_build_leaves_the_checkout_where_it_found_it():
@@ -570,28 +586,57 @@ def test_the_upload_waits_long_enough_to_be_stopped_but_not_so_long_it_misses_th
     assert 10 <= int(found.group(1)) <= 60, found.group(1)
 
 
-def test_a_scheduled_run_builds_what_the_input_default_says():
+def test_a_scheduled_run_gets_what_the_input_default_promises():
     """A schedule event carries no inputs, so `default:` on a
-    workflow_dispatch input never applies to it -- the `|| n` fallback in
-    the expression is the number that decides.
+    workflow_dispatch input never applies to it -- the `|| x` fallback in
+    the expression is what decides.
 
-    The two disagreed: the input said 1 and the fallback said 2, so the
-    first scheduled run picked two cars, and across two schedules that is
-    four videos a day instead of two. Nothing warned, because on a manual
-    run the input default hides the fallback completely.
+    The two disagreed once: the input said 1 car and the fallback said 2,
+    so each scheduled run built two videos and the day shipped four
+    instead of two. Nothing warned, because on a manual run the input
+    default hides the fallback completely. So every fallback in every
+    workflow is checked against the input it is falling back for, not
+    just the one that bit.
     """
     import re
 
     import yaml
 
-    text = (ROOT / ".github" / "workflows" / "cars-daily.yml").read_text()
-    workflow = yaml.safe_load(text)
-    declared = workflow[True]["workflow_dispatch"]["inputs"]["count"]["default"]
-    fallbacks = set(re.findall(r"inputs\.count \|\| (\d+)", text))
-    assert fallbacks, "the count fallback disappeared"
-    assert fallbacks == {str(declared)}, (
-        f"input default is {declared!r} but scheduled runs use {fallbacks} -- "
-        "a scheduled run never sees the input default")
+    for path in sorted((ROOT / ".github" / "workflows").glob("*.yml")):
+        text = path.read_text()
+        triggers = yaml.safe_load(text)[True]
+        # Only a workflow that fires on its own can be bitten by this. On a
+        # manual-only workflow a blank input is a person leaving a box
+        # empty, and a fallback is the right way to handle that.
+        if "schedule" not in (triggers or {}):
+            continue
+        inputs = (triggers.get("workflow_dispatch") or {}).get("inputs") or {}
+        for name, fallback in re.findall(
+                r"inputs\.([a-z_]+) \|\| '?([A-Za-z0-9_.-]+)'?", text):
+            assert name in inputs, f"{path.name}: falls back for unknown input {name!r}"
+            declared = inputs[name].get("default")
+            assert declared is not None, (
+                f"{path.name}: {name} has a fallback of {fallback!r} but declares no default, "
+                "so a manual run and a scheduled run disagree")
+            assert str(declared) == fallback, (
+                f"{path.name}: {name} defaults to {declared!r} but a scheduled run uses "
+                f"{fallback!r} -- a scheduled run never sees the input default")
+
+
+def test_forcing_one_car_reaches_the_picker():
+    """The format input exists to override the planner on a manual run.
+    Declared but never passed through, it would read as a working control
+    that silently does nothing.
+    """
+    import yaml
+
+    workflow = yaml.safe_load((ROOT / ".github" / "workflows" / "cars-daily.yml").read_text())
+    options = workflow[True]["workflow_dispatch"]["inputs"]["format"]["options"]
+    assert "single" in options and "auto" in options, options
+    choose = [s for s in workflow["jobs"]["pick"]["steps"]
+              if s.get("id") == "choose"][0]
+    assert "--solo" in choose["run"], choose["run"]
+    assert "FORMAT" in choose["env"], choose["env"]
 
 
 def test_a_make_that_is_initials_is_not_title_cased():
@@ -718,3 +763,103 @@ def test_families_are_read_off_the_build_ids_already_on_the_branch():
         "single-porsche-911-targa-4-gts-20261204230453",
     ]))
     assert families == {"fisker-ocean", "porsche-911"}
+
+
+def _candidates():
+    return [
+        {"url": "u0", "year": 2015, "make": "Mercedes-Benz", "model": "C63 AMG", "price": 32000},
+        {"url": "u1", "year": 2016, "make": "BMW", "model": "M3", "price": 38000},
+        {"url": "u2", "year": 2014, "make": "Audi", "model": "S4", "price": 21000},
+        {"url": "u3", "year": 1998, "make": "Honda", "model": "Acty Town 4WD", "price": 8420},
+    ]
+
+
+def test_the_planner_can_choose_a_comparison():
+    plan = daily_pick.plan_day(_candidates(), ask=lambda c: {
+        "mode": "compare", "cars": [0, 1, 2], "theme": "three German saloons", "why": "rivals"})
+    assert plan["mode"] == "compare"
+    assert [car["model"] for car in plan["cars"]] == ["C63 AMG", "M3", "S4"]
+    assert plan["theme"] == "three German saloons"
+
+
+def test_the_planner_can_choose_one_car():
+    plan = daily_pick.plan_day(_candidates(), ask=lambda c: {
+        "mode": "single", "cars": [3], "theme": "", "why": "odd and cheap"})
+    assert plan["mode"] == "single"
+    assert [car["model"] for car in plan["cars"]] == ["Acty Town 4WD"]
+
+
+def test_a_comparison_of_one_car_falls_back_to_a_single():
+    """Three unrelated cars on screen with narration insisting they belong
+    is the one outcome worse than a solo video, so anything unusable comes
+    back as one car rather than as a comparison assembled from a bad
+    answer."""
+    plan = daily_pick.plan_day(_candidates(), ask=lambda c: {
+        "mode": "compare", "cars": [1], "theme": "x", "why": "y"})
+    assert plan["mode"] == "single"
+    assert plan["cars"][0]["model"] == "M3"
+
+
+def test_an_index_that_is_not_on_the_list_is_dropped():
+    plan = daily_pick.plan_day(_candidates(), ask=lambda c: {
+        "mode": "compare", "cars": [0, 99, 2], "theme": "t", "why": "w"})
+    assert [car["model"] for car in plan["cars"]] == ["C63 AMG", "S4"]
+
+
+def test_the_same_car_twice_is_not_a_comparison():
+    """One car on screen against itself."""
+    plan = daily_pick.plan_day(_candidates(), ask=lambda c: {
+        "mode": "compare", "cars": [1, 1], "theme": "t", "why": "w"})
+    assert plan["mode"] == "single"
+
+
+def test_never_more_than_three_cars():
+    plan = daily_pick.plan_day(_candidates(), ask=lambda c: {
+        "mode": "compare", "cars": [0, 1, 2, 3], "theme": "t", "why": "w"})
+    assert len(plan["cars"]) == 3
+
+
+def test_a_planner_that_throws_still_gives_a_video():
+    def boom(candidates):
+        raise RuntimeError("no credits")
+
+    plan = daily_pick.plan_day(_candidates(), ask=boom)
+    assert plan["mode"] == "single"
+    assert plan["cars"][0]["model"] == "C63 AMG"
+
+
+def test_one_candidate_needs_no_planner():
+    calls = []
+    plan = daily_pick.plan_day(_candidates()[:1], ask=lambda c: calls.append(c))
+    assert plan["mode"] == "single"
+    assert calls == [], "the planner was asked to choose between one car"
+
+
+def test_no_candidates_is_no_plan():
+    assert daily_pick.plan_day([]) is None
+
+
+def test_the_planner_is_told_to_prefer_one_car_over_a_bad_pairing():
+    prompt = daily_pick.plan_prompt(_candidates())
+    for model in ("C63 AMG", "M3", "S4", "Acty Town 4WD"):
+        assert model in prompt
+    assert "ONLY when the cars truly belong together" in prompt
+    assert "worse than one good car" in prompt
+    # Prices are what makes two cars cross-shoppable, so they have to be there.
+    assert "$32,000" in prompt
+
+
+def test_the_pick_job_installs_what_the_planner_needs():
+    """plan_day falls back to a single car when openai cannot be imported,
+    which is the right behaviour and a silent one: without the dependency
+    installed, every day would quietly be a solo video and the comparison
+    format would never once run.
+    """
+    import yaml
+
+    workflow = yaml.safe_load((ROOT / ".github" / "workflows" / "cars-daily.yml").read_text())
+    pick = workflow["jobs"]["pick"]["steps"]
+    installs = " ".join(step.get("run", "") for step in pick)
+    assert "openai" in installs, (
+        "the pick job installs no openai, so the planner can never run and "
+        "every day falls back to a single car")

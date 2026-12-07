@@ -34,7 +34,18 @@ BAND_PAD_RATIO = 0.04
 # squeezed. A photo wider than this is allowed to grow into the label's
 # space only until this line, because a name that has to wrap is a name
 # nobody reads at this size.
+#
+# It is a ceiling, not a column. Car photos are wider than they are tall
+# and the bands are wider still, so a photo is almost always limited by
+# the band's height and comes out narrower than this -- a 3:2 photo in a
+# three-car band reaches about a third of the width. Measuring the photos
+# first and starting the names after the widest one closes a gap that was
+# otherwise a third of the frame of nothing.
 PHOTO_WIDTH_SHARE = 0.68
+
+# Clear of the right edge. The frame is composited into the media box one
+# to one, so ink at x = width is ink against the edge of the card.
+EDGE_MARGIN_RATIO = 0.03
 
 LABEL_COLOR = (23, 23, 28, 255)
 SUBLABEL_COLOR = (93, 93, 107, 255)
@@ -66,6 +77,37 @@ def _fit(image, box_w, box_h):
                          max(1, int(image.height * scale))), Image.LANCZOS)
 
 
+def _fitted_photos(photo_paths, boxes):
+    """Each car's photo scaled into its band, or None where there is none."""
+    photos = []
+    for path, (_, _, bw, bh) in zip(photo_paths, boxes):
+        inner_h = max(1, bh - 2 * bh * BAND_PAD_RATIO)
+        photo = None
+        if path:
+            try:
+                with Image.open(path) as opened:
+                    photo = _fit(opened.convert("RGBA"), bw * PHOTO_WIDTH_SHARE, inner_h)
+            except Exception:  # noqa: BLE001 - a missing photo is an empty band
+                photo = None
+        photos.append(photo)
+    return photos
+
+
+def label_column(size, photo_paths):
+    """Where the names start, in pixels from the left of the frame.
+
+    One column for all of them, set by the widest photo: ragged left
+    edges read as three separate captions rather than as a list.
+    """
+    paths = list(photo_paths or [])
+    if not paths:
+        return 0
+    boxes = band_boxes(size, len(paths))
+    gap = (boxes[0][3] if boxes else size[1]) * 0.06
+    widest = max((photo.width for photo in _fitted_photos(paths, boxes) if photo), default=0)
+    return min(widest + gap, size[0] * PHOTO_WIDTH_SHARE)
+
+
 def compose_comparison(photo_paths, labels=None, size=(1063, 879), sublabels=None):
     """One RGBA frame holding every car, same view, equal room.
 
@@ -84,13 +126,20 @@ def compose_comparison(photo_paths, labels=None, size=(1063, 879), sublabels=Non
     labels = list(labels or [])
     sublabels = list(sublabels or [])
     boxes = band_boxes((width, height), len(paths))
+    band_h = boxes[0][3] if boxes else height
+
+    # Fit every photo before anything is drawn, because where the names
+    # start depends on how wide the photos actually came out. Sizing the
+    # photos against a fixed column left the names stranded a third of a
+    # frame away from the cars they name.
+    photos = _fitted_photos(paths, boxes)
+    text_x = label_column((width, height), paths)
+    available = max(40, width - text_x - width * EDGE_MARGIN_RATIO)
+
     # One size for every name, chosen from the longest. Sized per band,
     # "Diablo" came out larger than "Lamborghini Murcielago LP640" beside
     # it, and a row of names at three different sizes reads as a mistake
     # rather than as a list.
-    band_h = boxes[0][3] if boxes else height
-    photo_w = width * PHOTO_WIDTH_SHARE
-    available = max(40, width - photo_w - band_h * 0.06)
     font = _font(max(18, int(band_h * 0.17)))
     while labels and font.size > 18 and max(
             (font.getlength(text) for text in labels if text), default=0) > available:
@@ -100,32 +149,22 @@ def compose_comparison(photo_paths, labels=None, size=(1063, 879), sublabels=Non
             (sub_font.getlength(text) for text in sublabels if text), default=0) > available:
         sub_font = _font(sub_font.size - 2)
 
-    for index, (path, (bx, by, bw, bh)) in enumerate(zip(paths, boxes)):
-        pad = bh * BAND_PAD_RATIO
-        inner_h = max(1, bh - 2 * pad)
-        photo_w = bw * PHOTO_WIDTH_SHARE
-        if path:
-            try:
-                with Image.open(path) as opened:
-                    photo = _fit(opened.convert("RGBA"), photo_w, inner_h)
-            except Exception:  # noqa: BLE001 - a missing photo is an empty band
-                photo = None
-            if photo is not None:
-                # Left of its band, vertically centred: a row of photos
-                # sharing a left edge reads as a list, which is what this
-                # is, where centring each one makes them look scattered.
-                frame.alpha_composite(photo, (int(bx), int(by + (bh - photo.height) / 2)))
+    for index, (photo, (bx, by, bw, bh)) in enumerate(zip(photos, boxes)):
+        if photo is not None:
+            # Left of its band, vertically centred: a row of photos
+            # sharing a left edge reads as a list, which is what this
+            # is, where centring each one makes them look scattered.
+            frame.alpha_composite(photo, (int(bx), int(by + (bh - photo.height) / 2)))
 
         label = labels[index] if index < len(labels) else ""
         if not label:
             continue
-        text_x = int(bx + photo_w + bh * 0.06)
         text_y = by + bh / 2 - font.size * (0.95 if sublabels else 0.55)
-        draw.text((text_x, text_y), label, font=font, fill=LABEL_COLOR)
+        draw.text((int(bx + text_x), text_y), label, font=font, fill=LABEL_COLOR)
 
         sub = sublabels[index] if index < len(sublabels) else ""
         if sub:
-            draw.text((text_x, text_y + font.size * 1.15), sub,
+            draw.text((int(bx + text_x), text_y + font.size * 1.15), sub,
                       font=sub_font, fill=SUBLABEL_COLOR)
     return frame
 
@@ -135,4 +174,70 @@ def write_comparison(photo_paths, out_path, labels=None, size=(1063, 879), subla
     out_path = Path(out_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     compose_comparison(photo_paths, labels=labels, size=size, sublabels=sublabels).save(out_path)
+    return out_path
+
+
+# The spotlight beat: one car filling the box while the others wait.
+#
+# A comparison that never leaves the stacked view gives each car a third
+# of the screen for the whole minute, and at that size an interior is a
+# smudge. The format that works is both: everyone together for the hook
+# and the verdict, one car at a time for the beat that is actually about
+# it. The badge and the name at the top are what tie the close-up back to
+# the row, so a viewer knows which of the three they are looking at.
+BADGE_COLOR = (182, 58, 48, 255)
+
+
+def compose_spotlight(photo_path, label="", sublabel="", badge="", size=(1063, 879)):
+    """One RGBA frame holding a single car, named and badged.
+
+    Same box, same type, same colours as the stacked frame, because the
+    video cuts between the two every few seconds and a close-up styled
+    differently reads as a different video.
+    """
+    width, height = int(size[0]), int(size[1])
+    frame = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(frame)
+
+    font = _font(max(22, int(height * 0.062)))
+    while font.size > 22 and (font.getlength(f"{badge}  {label}" if badge else label)
+                              > width * (1 - 2 * EDGE_MARGIN_RATIO)):
+        font = _font(font.size - 2)
+    sub_font = _font(max(18, int(font.size * 0.74)))
+
+    top = height * 0.02
+    text = f"{badge}  {label}".strip() if badge else (label or "")
+    if text:
+        # Centred, because a lone car in a wide box centred low and named
+        # off to the left looks like a mistake rather than a layout.
+        draw.text((width / 2, top), text, font=font, fill=LABEL_COLOR, anchor="ma")
+        top += font.size * 1.25
+        if badge:
+            # The badge again in the accent colour, over the top of the
+            # black one, so it reads as a position rather than as part of
+            # the car's name.
+            offset = (width - font.getlength(text)) / 2
+            draw.text((offset, top - font.size * 1.25), badge, font=font, fill=BADGE_COLOR)
+    if sublabel:
+        draw.text((width / 2, top), sublabel, font=sub_font, fill=SUBLABEL_COLOR, anchor="ma")
+        top += sub_font.size * 1.35
+
+    if photo_path:
+        try:
+            with Image.open(photo_path) as opened:
+                photo = _fit(opened.convert("RGBA"), width, max(1, height - top))
+        except Exception:  # noqa: BLE001 - a missing photo is a named empty frame
+            photo = None
+        if photo is not None:
+            frame.alpha_composite(photo, (int((width - photo.width) / 2),
+                                          int(top + (height - top - photo.height) / 2)))
+    return frame
+
+
+def write_spotlight(photo_path, out_path, label="", sublabel="", badge="", size=(1063, 879)):
+    """compose_spotlight, saved. Returns the path."""
+    out_path = Path(out_path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    compose_spotlight(photo_path, label=label, sublabel=sublabel,
+                      badge=badge, size=size).save(out_path)
     return out_path

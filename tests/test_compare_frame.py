@@ -108,7 +108,7 @@ def test_labels_are_all_one_size(count, tmp_path):
     labels = ["Ay", "Ay A Very Much Longer Car Name Indeed", "Ay Mid Length"][:count]
     frame = compare_frame.compose_comparison(photos, labels=labels, size=SIZE)
     boxes = compare_frame.band_boxes(SIZE, count)
-    text_left = int(SIZE[0] * compare_frame.PHOTO_WIDTH_SHARE)
+    text_left = int(compare_frame.label_column(SIZE, photos))
     heights = []
     for (bx, by, bw, bh) in boxes:
         rows = [y for y in range(by, by + bh)
@@ -143,3 +143,88 @@ def test_a_photo_that_will_not_open_leaves_its_band_rather_than_failing(tmp_path
     colours = _band_colours(frame, 2)
     assert colours[0] is None
     assert colours[1] is not None and colours[1][1] > 150
+
+
+def test_a_spotlight_is_one_car_filling_the_same_box(tmp_path):
+    """The video cuts between the stacked row and a close-up every few
+    seconds, so the close-up has to be the same box, or the whole frame
+    appears to jump."""
+    photo = _photo(tmp_path, "one.png", (30, 200, 30, 255))
+    frame = compare_frame.compose_spotlight(photo, label="BMW M3", sublabel="around $25,000",
+                                            badge="#2", size=SIZE)
+    assert frame.size == SIZE and frame.mode == "RGBA"
+    painted = [(x, y) for x in range(0, SIZE[0], 4) for y in range(0, SIZE[1], 4)
+               if frame.getpixel((x, y))[3] > 200]
+    assert painted, "nothing was drawn"
+    # Bigger than a band: a car that only ever has a third of the screen
+    # is the problem the spotlight exists to fix.
+    height = max(y for _, y in painted) - min(y for _, y in painted)
+    assert height > compare_frame.band_boxes(SIZE, 3)[0][3], height
+
+
+def test_the_spotlight_writes_its_name_and_its_price(tmp_path):
+    """Without the name, a close-up of a silver German saloon is a silver
+    German saloon. The name is what ties it back to the row."""
+    photo = _photo(tmp_path, "one.png", (240, 240, 240, 255))
+    bare = compare_frame.compose_spotlight(photo, size=SIZE)
+    named = compare_frame.compose_spotlight(photo, label="Audi S4",
+                                            sublabel="from $5,000", size=SIZE)
+    ink = lambda frame: sum(1 for x in range(0, SIZE[0], 2) for y in range(0, SIZE[1], 2)
+                            if frame.getpixel((x, y))[3] > 120)
+    assert ink(named) > ink(bare)
+
+
+def test_a_spotlight_with_no_photo_still_names_the_car(tmp_path):
+    """A build that has researched and narrated three cars is not worth
+    losing to one unreadable file."""
+    broken = tmp_path / "broken.png"
+    broken.write_bytes(b"not an image")
+    frame = compare_frame.compose_spotlight(broken, label="Audi S4", size=SIZE)
+    assert frame.size == SIZE
+    assert any(frame.getpixel((x, y))[3] > 120
+               for x in range(0, SIZE[0], 2) for y in range(0, SIZE[1], 2))
+
+
+def test_a_long_name_is_shrunk_rather_than_run_off_the_frame():
+    """No photo here on purpose: a car photo fills the width by design,
+    so the only ink that can reach the edge is the name."""
+    frame = compare_frame.compose_spotlight(
+        None, label="Mercedes-Benz C63 AMG Black Series Coupe", badge="#3", size=SIZE)
+    for x in (1, SIZE[0] - 2):
+        edge = [y for y in range(0, SIZE[1]) if frame.getpixel((x, y))[3] > 120]
+        assert not edge, f"the name reaches x={x} at rows {edge[:5]}"
+
+
+def test_the_spotlight_writes_a_file_where_it_is_told(tmp_path):
+    photo = _photo(tmp_path, "p.png", (100, 100, 100, 255))
+    out = tmp_path / "nested" / "spot.png"
+    written = compare_frame.write_spotlight(photo, out, label="One", sublabel="$1")
+    assert written == out and out.exists()
+    with Image.open(out) as opened:
+        assert opened.size == (1063, 879)
+
+
+def test_the_names_start_where_the_photos_end(tmp_path):
+    """Car photos are landscape and the bands are wider still, so a photo
+    is limited by the band's HEIGHT and comes out about a third of the
+    frame wide. Against a fixed column that left a third of the frame
+    empty between each car and its own name."""
+    photos = [_photo(tmp_path, f"{i}.png", (200, 200, 200, 255), size=(1200, 800))
+              for i in range(3)]
+    column = compare_frame.label_column(SIZE, photos)
+    frame = compare_frame.compose_comparison(photos, labels=["A", "B", "C"], size=SIZE)
+    right_edge = max(x for x in range(SIZE[0])
+                     for y in range(0, SIZE[1], 4) if frame.getpixel((x, y))[3] > 200)
+    assert column - right_edge < SIZE[0] * 0.1, (
+        f"the names start at {column:.0f} and the photos end at {right_edge}")
+
+
+def test_nothing_is_drawn_against_the_edge_of_the_frame(tmp_path):
+    """The frame is composited into the media box one to one, so ink at
+    the last column is ink against the edge of the card."""
+    photos = [_photo(tmp_path, f"{i}.png", (200, 200, 200, 255), size=(1200, 800))
+              for i in range(3)]
+    names = ["2010 Vauxhall Insignia VXR", "2005 Audi S4 Avant", "2008 BMW 335i"]
+    frame = compare_frame.compose_comparison(photos, labels=names, size=SIZE)
+    edge = [y for y in range(SIZE[1]) if frame.getpixel((SIZE[0] - 2, y))[3] > 120]
+    assert not edge, f"a name reaches the right edge at rows {edge[:5]}"
