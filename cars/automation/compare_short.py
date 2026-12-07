@@ -31,7 +31,8 @@ from pathlib import Path
 
 from openai import OpenAI
 
-from narrator_video import render_narrator_video
+from narrator_video import render_narrator_video, _media_zone_geometry
+from compare_frame import write_comparison
 from narrator_script import (_extract_wav, build_mouth_timeline, narration_settings,
                              synthesize_narration)
 from openai_models import with_text_model
@@ -40,7 +41,7 @@ from photo_story import collect_photo_sections
 from thumbnail import build_thumbnail
 from youtube_metadata import (DESCRIPTION_LIMIT, FIXED_TAGS, TAGS_TOTAL_LIMIT, TITLE_LIMIT,
                               fix_name, photo_credit, plain_dashes)
-from single_car_short import (FAST_TTS_SPEED, OUTPUT_ROOT, _plain_dashes_everywhere,
+from single_car_short import (CANVAS, FAST_TTS_SPEED, OUTPUT_ROOT, _plain_dashes_everywhere,
                               _strip_citations, add_narration_lead_in, fetch_engine_clip,
                               gather_manual_media, normalize_audio_duration, pad_tail_silence,
                               prepend_engine_clip, transcribe_word_timeline)
@@ -134,48 +135,37 @@ def theme_in(raw):
 
 
 def _compare_schema(car_count, max_scenes):
-    """The scene schema, plus the one field a countdown needs that a tour
-    does not: which car each beat is about.
+    """The scene schema for a side-by-side comparison.
 
-    car_index is null on the opening hook and on the closing catch, because
-    those two are about the theme rather than about one car -- and a beat
-    that claims to be about car 2 while the hook is still being spoken puts
-    the wrong photo on screen for the only seconds anybody is still
-    watching.
+    No car_index and no ranking, which is what changed when this stopped
+    being a countdown. Every scene shows every car, so a beat is about a
+    subject -- the engines, the interiors, the numbers -- rather than
+    about one of the cars. media_type is therefore load-bearing rather
+    than decorative: it decides which photo of EACH car is composited into
+    that scene's frame, so "interior" puts all three interiors up at once
+    and the narration can compare them while they are on screen.
     """
     return {
         "type": "object",
         "additionalProperties": False,
-        "required": ["theme", "youtube_title", "ranking", "scenes"],
+        "required": ["theme", "youtube_title", "scenes"],
         "properties": {
-            # What the list is a list of, in the video's own words -- "the
-            # three cheapest ways into a V8 AMG". Used for the title and
-            # for the opening headline.
+            # What makes these one video -- "three German saloons under
+            # thirty grand". Used for the title and the opening headline.
             "theme": {"type": "string"},
             "youtube_title": {"type": "string"},
-            # The cars in the order they are counted down, worst-to-best,
-            # as indexes into the --cars list. The model decides this from
-            # the theme rather than the caller fixing it, because the theme
-            # is what defines the ranking ("cheapest" ranks on price,
-            # "fastest" on time) and a caller who has to work the order out
-            # by hand will get it wrong on the one that matters.
-            "ranking": {
-                "type": "array",
-                "minItems": car_count, "maxItems": car_count,
-                "items": {"type": "integer"},
-            },
             "scenes": {
                 "type": "array", "minItems": 5, "maxItems": max_scenes,
                 "items": {
                     "type": "object", "additionalProperties": False,
-                    "required": ["car_index", "media_type", "headline", "narration",
+                    "required": ["media_type", "headline", "narration",
                                  "photo_label", "stat_label", "stat_value",
                                  "stat_label_2", "stat_value_2",
                                  "rival_make", "rival_model", "main_horsepower",
                                  "rival_horsepower", "main_quarter_mile_seconds",
                                  "rival_quarter_mile_seconds"],
                     "properties": {
-                        "car_index": {"type": ["integer", "null"]},
+                        # Which view of every car this beat is spoken over.
                         "media_type": {"type": "string",
                                        "enum": ["exterior", "engine", "interior", "detail", "wheel"]},
                         "headline": {"type": "string"},
@@ -185,13 +175,9 @@ def _compare_schema(car_count, max_scenes):
                         "stat_value": {"type": ["string", "null"]},
                         "stat_label_2": {"type": ["string", "null"]},
                         "stat_value_2": {"type": ["string", "null"]},
-                        # Carried and always null. The renderer's drag race
-                        # reads these, and a countdown has no head-to-head
-                        # beat to run one from -- but leaving the keys out
-                        # entirely would mean every .get() downstream is
-                        # the only thing standing between this and a
-                        # KeyError, which is not a guarantee worth relying
-                        # on across two modules.
+                        # Carried and always null, so every .get() in the
+                        # renderer keeps working without this module having
+                        # to know which of them are load-bearing.
                         "rival_make": {"type": ["string", "null"]},
                         "rival_model": {"type": ["string", "null"]},
                         "main_horsepower": {"type": ["integer", "null"]},
@@ -206,14 +192,14 @@ def _compare_schema(car_count, max_scenes):
 
 
 def compare_prompt(cars, style, theme_hint=""):
-    """The instruction for one countdown script."""
+    """The instruction for one side-by-side comparison script."""
     low, high = style["words"]
     scene_low, scene_high = style["scenes"]
     count = len(cars)
     position_words = {2: "two", 3: "three"}[count]
     lines = []
     for index, car in enumerate(cars):
-        bits = [f"CAR {index}: {car['label'] or car['url']}"]
+        bits = [f"CAR {index + 1}: {car['label'] or car['url']}"]
         if car["url"]:
             bits.append(f"listing: {car['url']}")
         if car["worth"]:
@@ -223,36 +209,39 @@ def compare_prompt(cars, style, theme_hint=""):
         lines.append("\n  ".join(bits))
     roster = "\n".join(lines)
     theme_line = (f"The theme is: {theme_hint}\n" if theme_hint else
-                  "Work out what these cars have in common and make that the theme -- the thing "
-                  "that makes them one list rather than three unrelated cars.\n")
-    return f"""Write one vertical car-video script: a countdown of {position_words} cars.
+                  "Work out what makes these one comparison -- the class they share, the money "
+                  "they cost, the job they do -- and open on that.\n")
+    return f"""Write one vertical car-video script comparing {position_words} cars.
 
 {theme_line}
-The cars, in no particular order:
+The cars:
 {roster}
 
 Use web search and verify every number you state. Never invent a figure.
 
-STRUCTURE, in this order, and do not depart from it:
-1. OPEN on the theme and give away one thing about the best entry so the
-   viewer has a reason to stay to the end -- the reference for this format
-   opens "the three cheapest ways into a V8 AMG right now, and the cheapest
-   one makes 500 horsepower". This scene's car_index is null.
-2. Then count DOWN. "Number {position_words}" first, finishing on "number one".
-   Each car gets its engine (capacity and layout), its real horsepower as a
-   number, what one costs today, and one concrete reason somebody wants it.
-   Name each car properly -- make, model and the chassis code or generation
-   if it is how people refer to it. These scenes carry the car_index of the
-   car they are about.
-3. END on the catch. A real, specific, verifiable drawback of the car you
-   put at number one -- the reference ends on a hydraulic suspension rebuild
-   costing as much as the car. This is NOT optional and it is NOT a summary:
-   a closing scene that restates what you just said is a failed ending. Its
-   car_index is the number one car's, because the picture should be on that
-   car while you take it back.
+HOW THIS VIDEO LOOKS, which decides how it has to be written:
+All {position_words} cars are on screen together for every single beat, stacked one
+above the other in the same order throughout, and each beat shows the SAME
+view of each car -- all the exteriors, then all the engine bays, then all
+the interiors. That is what `media_type` chooses, and it applies to every
+car at once.
 
-The `ranking` array is the car indexes in the order you count them down:
-worst or least impressive first, the best last.
+So a beat is about a SUBJECT, never about one car. Write each scene to
+compare the cars on the thing the viewer is looking at while you say it:
+on the engine beat, every engine; on the interior beat, every cabin. Do
+not walk through car one, then car two -- the pictures will not follow
+you, because all of them are up the whole time.
+
+STRUCTURE:
+1. OPEN on what makes these a comparison and what is at stake, and name
+   all {position_words} cars. media_type "exterior".
+2. Then the beats that matter, each on its own view: engine and real power
+   figures, what each costs today, the interiors, and whatever genuinely
+   separates them. Use "engine" and "interior" as media_type on the beats
+   that are about those things, so the right pictures are up.
+3. END on a direct question to the viewer asking which one they would
+   take. Not a summary. A closing scene that restates what you just said
+   is a failed ending.
 
 Write {low}-{high} words in total across {scene_low}-{scene_high} scenes -- count as you
 go, this is a hard requirement. Each scene's "narration" is the exact words
@@ -261,19 +250,18 @@ so each must read naturally alone and flowing into the next.
 
 Short spoken sentences, natural contractions, no em dashes. Do not imitate
 or quote any creator. Give every scene a headline of two to five words that
-is a complete claim a stranger can read and understand on its own -- "457
-HP, NO TURBOS" works, "AP2" and "$50K" do not, because they mean nothing to
-somebody who does not already know the car.
+is a complete claim a stranger can read on its own -- "THREE WAYS TO 500 HP"
+works, "AMG" does not.
 
 Set stat_label/stat_value (and the _2 pair when there is a second worth
-showing) to the hard numbers for that beat, e.g. "POWER" / "457 hp",
-"PRICE" / "under $20K". Leave rival_make, rival_model, main_horsepower,
-rival_horsepower and both quarter-mile fields null on every scene.
+showing) to the hard numbers for that beat. Leave rival_make, rival_model,
+main_horsepower, rival_horsepower and both quarter-mile fields null on every
+scene.
 """
 
 
 def _request_compare_package(prompt, car_count, max_scenes):
-    """One countdown script from the model, with web search."""
+    """One comparison script from the model, with web search."""
     response = with_text_model(lambda chosen: with_openai_retry(lambda: OpenAI().responses.create(
         model=chosen,
         input=prompt,
@@ -292,20 +280,8 @@ def _request_compare_package(prompt, car_count, max_scenes):
     return package
 
 
-def _valid_ranking(ranking, car_count):
-    """Whether `ranking` is a real permutation of the cars given.
-
-    Checked rather than trusted: the ranking decides which car is the
-    climax and which photo the catch is spoken over, and a model that
-    repeats an index or invents a fourth one would put the wrong car at
-    number one without anything else noticing.
-    """
-    return (isinstance(ranking, list) and len(ranking) == car_count
-            and sorted(ranking) == list(range(car_count)))
-
-
-def research_countdown(cars, theme_hint="", max_attempts=3):
-    """A verified countdown script for these cars."""
+def research_comparison(cars, theme_hint="", max_attempts=3):
+    """A verified side-by-side comparison script for these cars."""
     style = COMPARE_STYLES[len(cars)]
     prompt = compare_prompt(cars, style, theme_hint)
     package = None
@@ -321,148 +297,157 @@ def research_countdown(cars, theme_hint="", max_attempts=3):
                       + "\n".join(f"- {problem}" for problem in problems))
     problems = compare_violations(package, cars)
     if problems:
-        # Shipped anyway, loudly, exactly as the single-car build does: a
-        # video is worth more than a perfect script, but a script that
-        # broke the rules must never look like one that kept them.
+        # Shipped anyway, loudly, exactly as the single-car build does.
         package["rule_violations"] = problems
         print(f"[compare] Shipping with {len(problems)} rule(s) still broken: "
               + "; ".join(problems))
-    if not _valid_ranking(package.get("ranking"), len(cars)):
-        package["ranking"] = list(range(len(cars)))
-        print("[compare] The ranking came back unusable; counting down in the order given.")
     return _plain_dashes_everywhere(package)
 
 
 def compare_violations(package, cars):
-    """Everything wrong with a countdown script, in plain words."""
+    """Everything wrong with a comparison script, in plain words."""
     problems = []
     scenes = (package or {}).get("scenes") or []
     if not scenes:
         return ["there are no scenes at all"]
     style = COMPARE_STYLES[len(cars)]
-    words = len((package.get("script") or "").split())
+    script = (package.get("script") or "")
+    words = len(script.split())
     low, high = style["words"]
     if words < low:
         problems.append(f"the script is {words} words, under the {low}-word floor")
     if words > high:
         problems.append(f"the script is {words} words, over the {high}-word cap")
-    covered = {scene.get("car_index") for scene in scenes if scene.get("car_index") is not None}
-    missing = [index for index in range(len(cars)) if index not in covered]
-    if missing:
-        named = ", ".join(str(index + 1) for index in missing)
-        problems.append(f"car {named} never gets a beat of its own")
+    # Every car has to be named somewhere, because every car is on screen
+    # the whole time -- one that is never mentioned is a picture the
+    # viewer is left to explain to themselves.
+    lowered = script.lower()
+    for index, car in enumerate(cars):
+        label = (car.get("label") or "").lower()
+        words_in = [w for w in re.split(r"[^a-z0-9]+", label) if len(w) > 2]
+        if words_in and not any(w in lowered for w in words_in):
+            problems.append(f"car {index + 1} ({car.get('label')}) is never named in the script")
     for index, scene in enumerate(scenes):
-        car_index = scene.get("car_index")
-        if car_index is not None and not 0 <= car_index < len(cars):
-            problems.append(f"scene {index + 1} points at car {car_index}, which was not given")
         headline = (scene.get("headline") or "").strip()
         if not headline:
             problems.append(f"scene {index + 1} has no headline")
         elif len(headline.split()) < 2:
-            # The AP2/$50K failure, as a rule: a one-word headline is a
-            # fragment, and the opening one is the only thing on screen
-            # while somebody decides whether to keep watching.
             problems.append(f"scene {index + 1}'s headline \"{headline}\" is one word, not a claim")
-    if scenes[0].get("car_index") is not None:
-        problems.append("the opening scene is about one car; it should set up the theme")
-    last = scenes[-1]
-    if not re.search(r"\bcatch\b|\bbut\b|\bexcept\b|\bproblem\b|\bdownside\b",
-                     (last.get("narration") or ""), re.I):
-        problems.append("the last scene does not turn -- it needs the catch, not a summary")
+    # The views have to move. Every scene on "exterior" is the same
+    # picture held for a minute.
+    types = [scene.get("media_type") for scene in scenes]
+    if len(set(types)) < 2:
+        problems.append("every scene shows the same view, so the picture never changes")
+    if not re.search(r"\?\s*$", (scenes[-1].get("narration") or "").strip()):
+        problems.append("the last scene does not end on a question to the viewer")
     return problems
 
 
-def _media_for_cars(cars, images_dir):
-    """Every car's photos, gathered into one list, tagged with its car.
+def _photos_by_car(cars, images_dir):
+    """Each car's downloaded photos, keyed by slot.
 
-    Each car writes into its own directory. gather_manual_media names a
-    downloaded file after the slot it came from, so three cars sharing one
-    directory would have left one front.jpg between them and built the
-    whole countdown from the last car's photos.
+    Per-car directories, because gather_manual_media names a file after
+    the slot it came from and three cars sharing one would have left a
+    single front.jpg between them.
     """
-    media = []
+    by_car = []
     for index, car in enumerate(cars):
         car_dir = images_dir / f"car{index}"
         slots = {slot: url for slot, url in (car["photos"] or {}).items() if url}
         if not slots:
             raise SystemExit(
-                f"[compare] Car {index + 1} has no photos. A countdown shows each car while it "
-                "is being talked about, so every car needs at least one.")
-        if len(slots) > MAX_PHOTOS_PER_CAR:
-            kept = dict(list(slots.items())[:MAX_PHOTOS_PER_CAR])
-            print(f"[compare] Car {index + 1} has {len(slots)} photos; using the first "
-                  f"{MAX_PHOTOS_PER_CAR}. Each car is on screen for about fifteen seconds.")
-            slots = kept
+                f"[compare] Car {index + 1} has no photos. Every car is on screen for every "
+                "beat of a comparison, so every car needs at least one.")
         entry = {"make": car["label"], "model": "", "start_year": None, "end_year": None}
-        car_media = gather_manual_media(slots, car_dir, entry, plate_boxes=car.get("blur"))
-        for item in car_media:
-            # gather_manual_media returns a path relative to the directory
-            # it was handed, which here is one level further down than the
-            # build's own images directory. The manifest's paths are read
-            # against the build root, so the prefix goes back on.
+        gathered = gather_manual_media(slots, car_dir, entry, plate_boxes=car.get("blur"))
+        found = {}
+        for item in gathered:
             item["path"] = f"images/car{index}/{item['path']}"
-            item["car_index"] = index
-        media.extend(car_media)
+            found.setdefault(item.get("category") or item.get("type"), item)
+        by_car.append(found)
+    return by_car
+
+
+# Which of a car's photos stands in for each kind of beat, best first. A
+# comparison asks for the same view of every car, and a car that has no
+# engine bay should still appear on the engine beat -- as its side, which
+# is wrong but recognisable -- rather than vanish and leave the viewer
+# counting two cars where there were three.
+VIEW_ORDER = {
+    "exterior": ("side", "front", "rear", "interior", "engine"),
+    "engine": ("engine", "front", "side", "rear"),
+    "interior": ("interior", "front", "side", "rear"),
+    "wheel": ("side", "front", "rear", "interior"),
+    "detail": ("front", "rear", "side", "interior"),
+}
+
+
+def _pick_view(photos, media_type, used):
+    """One car's photo for this beat, preferring one not shown yet."""
+    order = VIEW_ORDER.get(media_type, VIEW_ORDER["exterior"])
+    for want in order:
+        item = photos.get(want)
+        if item and item["path"] not in used:
+            return item
+    for want in order:
+        item = photos.get(want)
+        if item:
+            return item
+    return next(iter(photos.values()), None)
+
+
+def comparison_frames(scenes, by_car, cars, output_dir, media_box):
+    """One composited frame per scene, every car in it, same view.
+
+    This is what makes it a comparison rather than a countdown: the
+    renderer is handed a single picture per scene, as it always is, and
+    that picture happens to hold all of the cars.
+    """
+    frames_dir = output_dir / "images" / "_compare"
+    media = []
+    used = set()
+    width, height = int(media_box[2]), int(media_box[3])
+    labels = [car["label"] or f"Car {i + 1}" for i, car in enumerate(cars)]
+    sublabels = [car.get("worth") or "" for car in cars]
+    for index, scene in enumerate(scenes):
+        media_type = scene.get("media_type") or "exterior"
+        chosen = [_pick_view(photos, media_type, used) for photos in by_car]
+        for item in chosen:
+            if item:
+                used.add(item["path"])
+        paths = [output_dir / item["path"] if item else None for item in chosen]
+        out = frames_dir / f"scene-{index:02d}-{media_type}.png"
+        write_comparison(paths, out, labels=labels, size=(width, height), sublabels=sublabels)
+        media.append({
+            "path": str(out.relative_to(output_dir)).replace("\\", "/"),
+            "type": media_type, "category": media_type, "facing_direction": "unclear",
+        })
     return media
 
 
-def order_media_for_countdown(scenes, media):
-    """One photo per scene, of the car that scene is about.
-
-    The single-car ordering function matches on media_type alone, which is
-    right when every photo is the same car and wrong here: an "engine" beat
-    about car 2 would happily take car 1's engine bay. So the car comes
-    first and the type is only a preference inside it.
-    """
-    by_car = {}
-    for item in media:
-        by_car.setdefault(item.get("car_index"), []).append(item)
-    used = set()
-    ordered = []
-    for scene in scenes:
-        car_index = scene.get("car_index")
-        pool = by_car.get(car_index) or []
-        if not pool:
-            # The hook and the catch have no car of their own. The hook
-            # opens on the car the countdown ends with, because that is the
-            # one the opening line has just promised something about.
-            pool = by_car.get(scene.get("_fallback_car")) or media
-        wanted = scene.get("media_type")
-        choice = next((item for item in pool
-                       if item["type"] == wanted and id(item) not in used), None)
-        if choice is None:
-            choice = next((item for item in pool if id(item) not in used), None)
-        if choice is None:
-            choice = pool[0] if pool else media[0]
-        used.add(id(choice))
-        ordered.append(choice)
-    return ordered
-
-
-def compare_metadata(manifest, cars, ranking):
-    """Title, description, tags and first comment for a countdown.
+def compare_metadata(manifest, cars):
+    """Title, description, tags and first comment for a comparison.
 
     Its own rather than youtube_metadata's, which reads one make and one
-    model off the manifest and would have described a three-car countdown
+    model off the manifest and would have described a three-car video
     with two blanks and no list. The house shape is kept -- the written
-    title, the spec line, subscribe, hashtags, the photo credit -- because
-    that is what the channel's other descriptions look like and a countdown
-    is not a reason to look like a different channel.
+    title, subscribe, hashtags, the photo credit -- because that is what
+    the channel's other descriptions look like and a comparison is not a
+    reason to look like a different channel.
     """
     theme = (manifest.get("theme") or "").strip()
     title = (manifest.get("youtube_title") or theme or "Which one would you take?").strip()
-    # Counted down the way the video says them: the climax is last here too,
-    # so a reader's list matches the one they just heard.
-    ordered = [cars[index] for index in ranking]
+    # Listed in the order they are stacked on screen, top to bottom, so a
+    # reader's list matches the picture they just watched.
+    ordered = list(cars)
     lines = [title[:TITLE_LIMIT], ""]
     if theme:
-        lines.append(f"Counting down {theme}. 💨")
+        lines.append(f"{theme[:1].upper()}{theme[1:]}. 💨")
         lines.append("")
-    for position, car in enumerate(ordered):
-        rank = len(ordered) - position
+    for car in ordered:
         label = fix_name(car["label"]) or car["url"]
         worth = f" - {car['worth']}" if car["worth"] else ""
-        lines.append(f"{rank}. {label}{worth}")
+        lines.append(f"{label}{worth}")
     lines += ["", "Subscribe for more fire car content. 🔥", ""]
     hashtags = []
     for car in ordered:
@@ -490,9 +475,10 @@ def compare_metadata(manifest, cars, ranking):
         tags.append(tag)
         used += len(tag) + 1
 
-    winner = fix_name(ordered[-1]["label"]) if ordered else ""
-    comment = (f"Would you take the {winner}, or is one of the other two the smarter buy? 👇"
-               if winner else "Which one would you actually buy? 👇")
+    named = [fix_name(car["label"]) for car in ordered if car.get("label")]
+    comment = (f"{named[0]}, {named[1]} or {named[2]}? 👇" if len(named) >= 3 else
+               f"{named[0]} or {named[1]}? 👇" if len(named) == 2 else
+               "Which one would you actually buy? 👇")
     return {
         "title": plain_dashes(title[:TITLE_LIMIT]),
         "description": plain_dashes("\n".join(lines)[:DESCRIPTION_LIMIT]),
@@ -515,24 +501,23 @@ def build_compare(args):
     images_dir = output_dir / "images"
     output_dir.mkdir(parents=True, exist_ok=True)
 
-    print(f"[compare] A {len(cars)}-car countdown: "
-          + ", ".join(car["label"] or car["url"] for car in cars))
+    print(f"[compare] A {len(cars)}-car comparison: "
+          + " vs ".join(car["label"] or car["url"] for car in cars))
     # --theme wins when it is given, which is how a local run says it; the
     # workflow has no input left to spend on one, so it rides in the
     # payload instead.
     theme = (args.theme or "").strip() or theme_in(args.cars)
-    package = research_countdown(cars, theme_hint=theme)
+    package = research_comparison(cars, theme_hint=theme)
     scenes = package["scenes"]
-    ranking = package["ranking"]
-    winner = ranking[-1]
-    for scene in scenes:
-        scene["_fallback_car"] = winner
 
-    media = _media_for_cars(cars, images_dir)
+    # Every car's photos, then one composited frame per scene holding all
+    # of them in the same view. The renderer is handed one picture per
+    # scene exactly as it always is; that picture simply has every car in
+    # it, stacked in the same order from the first beat to the last.
+    by_car = _photos_by_car(cars, images_dir)
+    _, media_box, _ = _media_zone_geometry(CANVAS)
+    media = comparison_frames(scenes, by_car, cars, output_dir, media_box)
     photo_sections = collect_photo_sections(media)
-    media = order_media_for_countdown(scenes, media)
-    for scene in scenes:
-        scene.pop("_fallback_car", None)
 
     audio_path = output_dir / "narration.mp3"
     synthesize_narration(package["script"], audio_path, preset=args.voice, speed=FAST_TTS_SPEED)
@@ -574,13 +559,12 @@ def build_compare(args):
         "compare": {
             "cars": [{"label": car["label"], "url": car["url"], "worth": car["worth"]}
                      for car in cars],
-            "ranking": ranking,
             "theme": package.get("theme", ""),
         },
         "build_inputs": {"cars": args.cars, "theme": theme, "voice": args.voice},
         "title": package.get("theme", "Countdown"),
         "youtube_title": package.get("youtube_title", package.get("theme", "")),
-        **{k: v for k, v in package.items() if k not in ("ranking",)},
+        **package,
         "voice_preset": args.voice,
         "tts_speed": FAST_TTS_SPEED if narration_settings()["engine"] == "tts" else None,
         "narration": narration_settings(),
@@ -617,7 +601,7 @@ def build_compare(args):
 
     upload_path = output_dir / "upload.json"
     upload_path.write_text(json.dumps({
-        **compare_metadata(manifest, cars, ranking),
+        **compare_metadata(manifest, cars),
         "video": video_path.name,
         "thumbnail": thumbnail_name,
         "privacy": "private",
