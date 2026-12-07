@@ -523,12 +523,18 @@ function candidateLooksRelevant(candidate, { auctionId, makeToken, modelToken, q
   if (/related listings|you may also like|recommended|more auctions/i.test(haystack)) return false;
 
   const foreignMakes = ["acura", "alfa", "aston", "bentley", "bmw", "bugatti", "cadillac", "chevrolet", "ferrari", "ford", "honda", "hyundai", "jaguar", "lamborghini", "lexus", "lotus", "maserati", "mazda", "mclaren", "mercedes", "mini", "nissan", "porsche", "subaru", "tesla", "toyota", "volkswagen"];
+  // The list above holds one word per make, and a real make is not always
+  // one word. Asked for "mercedes-benz" this rejected every photo on a
+  // Mercedes listing: "mercedes" is not equal to "mercedes-benz", so the
+  // car's own make was tested as a foreign one and matched every time.
+  // Both tests use the first word of the make for that reason.
+  const makeRoot = makeToken.split(/[-\s/]+/).filter(Boolean)[0] || "";
   for (const foreignMake of foreignMakes) {
-    if (foreignMake === makeToken) continue;
+    if (foreignMake === makeToken || foreignMake === makeRoot) continue;
     if (new RegExp(`\\b${escapeRegExp(foreignMake)}\\b`, "i").test(haystack)) return false;
   }
 
-  if (makeToken && !new RegExp(`\\b${escapeRegExp(makeToken)}\\b`, "i").test(haystack)) return false;
+  if (makeRoot && !new RegExp(`\\b${escapeRegExp(makeRoot)}\\b`, "i").test(haystack)) return false;
 
   const strongModelMatch = modelToken && new RegExp(`\\b${escapeRegExp(modelToken)}\\b`, "i").test(haystack);
   const queryMatches = queryTokens.filter((token) => token.length >= 2 && haystack.includes(token)).length;

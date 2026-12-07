@@ -543,3 +543,31 @@ def test_a_listing_that_yields_nothing_stops_the_build(tmp_path, monkeypatch):
     with pytest.raises(SystemExit) as error:
         compare._photos_by_car(cars, tmp_path)
     assert "no photos" in str(error.value)
+
+
+def test_photos_are_gathered_before_the_script_is_paid_for():
+    """A run that found no gallery for the second car died after the
+    script had been written and billed. Scraping is free and researching
+    is not, so the free thing goes first."""
+    import inspect
+
+    source = inspect.getsource(compare.build_compare)
+    assert source.index("_photos_by_car") < source.index("research_comparison("), (
+        "research is paid for before the photos are known to exist")
+
+
+def test_a_two_word_make_is_not_treated_as_a_foreign_one():
+    """The scraper rejects a photo whose caption names a make other than
+    the car's. Asked for "mercedes-benz" it rejected every photo on a
+    Mercedes listing, because "mercedes" in its own list of makes is not
+    equal to "mercedes-benz", so the car's own make was tested as a
+    foreign one and matched every caption. Fifty usable photos became
+    none, and the build died.
+
+    This reads the source because the scraper is a script with no exports
+    and no runner; it is here to stop the equality test coming back.
+    """
+    source = (ROOT / "scraper" / "car-source-scraper" / "src"
+              / "scrape-carsandbids-gallery.js").read_text()
+    assert "makeRoot" in source, "the first-word fallback is gone"
+    assert "foreignMake === makeToken || foreignMake === makeRoot" in source, source[:0]

@@ -736,14 +736,19 @@ def build_compare(args):
     # workflow has no input left to spend on one, so it rides in the
     # payload instead.
     theme = (args.theme or "").strip() or theme_in(args.cars)
+
+    # Photos first, and that order is the whole point: scraping is free
+    # and researching is not. A run that found no gallery for the second
+    # car used to die after the script had been written and paid for.
+    by_car = _photos_by_car(cars, images_dir)
+
     package = research_comparison(cars, theme_hint=theme)
     scenes = package["scenes"]
 
-    # Every car's photos, then one composited frame per scene: the whole
-    # row stacked in the same order throughout, or, on a beat the script
-    # marked with a focus, that one car filling the box. The renderer is
-    # handed one picture per scene exactly as it always is.
-    by_car = _photos_by_car(cars, images_dir)
+    # One composited frame per scene: the whole row stacked in the same
+    # order throughout, or, on a beat the script marked with a focus,
+    # that one car filling the box. The renderer is handed one picture
+    # per scene exactly as it always is.
     _, media_box, _ = _media_zone_geometry(CANVAS)
     media = comparison_frames(scenes, by_car, cars, output_dir, media_box,
                               facts=package.get("cars"))
