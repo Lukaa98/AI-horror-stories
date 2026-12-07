@@ -656,3 +656,65 @@ def test_no_workflow_hides_a_comment_inside_a_continued_command():
                             f"{following[:60]}")
     assert not offenders, (
         "a comment inside a continued command truncates it:\n" + "\n".join(offenders))
+
+
+FAMILY_LISTINGS = [
+    {"url": "https://carsandbids.com/auctions/a/2023-fisker-ocean-one",
+     "text": "Sold for $16,000"},
+    {"url": "https://carsandbids.com/auctions/b/2023-porsche-911-gt3",
+     "text": "Sold for $200,000"},
+    {"url": "https://carsandbids.com/auctions/c/1998-honda-acty-town-4wd",
+     "text": "Sold for $8,420"},
+]
+
+
+def test_a_family_already_covered_is_passed_over_when_there_is_an_alternative():
+    """The channel posted a Fisker Ocean Extreme and, a month later, a
+    Fisker Ocean ONE. Same car, different trim, and the dedupe never saw
+    it because the full model names differ.
+    """
+    covered = daily_pick.covered_cars([
+        "single-fisker-ocean-extreme-1", "single-porsche-911-targa-4-gts-2"])
+    picked = daily_pick.choose_auctions(FAMILY_LISTINGS, covered, count=1)
+    assert [(p["make"], p["model"]) for p in picked] == [("Honda", "Acty Town 4WD")]
+
+
+def test_a_covered_family_is_still_allowed_when_nothing_else_is_left():
+    """Preferred, not required. A rule that forbade a covered family would
+    forbid a 911 GT3 because a 911 Targa exists -- completely different
+    videos that happen to share a number -- and on a quiet page it would
+    return nothing at all rather than a car worth building.
+    """
+    covered = daily_pick.covered_cars([
+        "single-fisker-ocean-extreme-1", "single-porsche-911-targa-4-gts-2"])
+    picked = daily_pick.choose_auctions(FAMILY_LISTINGS, covered, count=3)
+    models = [p["model"] for p in picked]
+    assert len(picked) == 3, models
+    # The fresh family still comes first.
+    assert models[0] == "Acty Town 4WD"
+    assert "911 GT3" in models
+
+
+def test_the_exact_same_car_is_still_refused_outright():
+    """The family preference must not loosen the real dedupe."""
+    covered = daily_pick.covered_cars(["single-honda-acty-town-4wd-1"])
+    listings = [FAMILY_LISTINGS[2]]
+    assert daily_pick.choose_auctions(listings, covered, count=1) == []
+
+
+def test_a_family_is_the_make_and_the_models_first_word():
+    assert daily_pick.car_family("Fisker", "Ocean ONE") == "fisker-ocean"
+    assert daily_pick.car_family("Fisker", "Ocean Extreme") == "fisker-ocean"
+    assert daily_pick.car_family("Porsche", "911 GT3") == "porsche-911"
+    assert daily_pick.car_family("Porsche", "911 Targa 4 GTS") == "porsche-911"
+    # Normalised the same way as everything else.
+    assert daily_pick.car_family("Mercedes-Benz", "E55 AMG") == "mercedes-e55"
+    assert daily_pick.car_family("Honda", "") == "honda"
+
+
+def test_families_are_read_off_the_build_ids_already_on_the_branch():
+    families = daily_pick.covered_families(daily_pick.covered_cars([
+        "single-fisker-ocean-extreme-20261109120000",
+        "single-porsche-911-targa-4-gts-20261204230453",
+    ]))
+    assert families == {"fisker-ocean", "porsche-911"}

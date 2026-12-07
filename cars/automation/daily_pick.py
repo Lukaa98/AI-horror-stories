@@ -351,29 +351,80 @@ def parse_listing(entry):
     return {"url": url, "year": year, "make": make, "model": model.strip(), "price": price}
 
 
+def car_family(make, model=""):
+    """The make and the first word of the model: "fisker-ocean", "porsche-911".
+
+    Coarser than car_slug on purpose, and used only as a preference, never
+    as a filter. A Fisker Ocean ONE and a Fisker Ocean Extreme are the same
+    car wearing different trim, and this channel posted both a month apart.
+    A Porsche 911 GT3 and a Porsche 911 Targa share just as much of their
+    name and are completely different videos.
+
+    No rule made of words can tell those two cases apart, so this does not
+    try. It sorts rather than excludes: a family nobody has covered goes
+    first, and a repeat is still allowed when there is nothing else worth
+    building.
+    """
+    first = (model or "").split()
+    return normalize_car(f"{make} {first[0]}" if first else make)
+
+
+def covered_families(covered):
+    """The families behind a set of already-built car slugs."""
+    families = set()
+    for slug in covered:
+        parts = str(slug).split("-")
+        if parts:
+            families.add("-".join(parts[:2]))
+    return families
+
+
 def choose_auctions(listings, covered, count=1, min_price=0, max_price=0):
     """Up to `count` listings worth building, newest page order first.
 
     Deduped against what has been built AND against each other, because a
     single page routinely carries three of the same car and a day that
     posted all three would be worse than a day that posted nothing.
+
+    Within what is left, a car from a family this channel has not covered
+    is preferred -- see car_family. Preferred, not required: on a page
+    where everything shares a family with something already built, this
+    still returns a car rather than nothing.
     """
-    picked, taken = [], set(covered)
-    for entry in listings:
-        if len(picked) >= count:
-            break
+    families = covered_families(covered)
+
+    def usable(entry, taken):
         parsed = parse_listing(entry)
         if not parsed:
-            continue
+            return None
         price = parsed["price"]
         if min_price and (price is None or price < min_price):
-            continue
+            return None
         if max_price and price is not None and price > max_price:
-            continue
+            return None
         if already_covered(parsed["make"], parsed["model"], taken):
-            continue
-        taken.add(car_slug(parsed["make"], parsed["model"]))
-        picked.append(parsed)
+            return None
+        return parsed
+
+    picked, taken = [], set(covered)
+    seen_families = set(families)
+    # Two passes over the same page: fresh families first, then anything
+    # else that is not already built.
+    for fresh_only in (True, False):
+        for entry in listings:
+            if len(picked) >= count:
+                break
+            parsed = usable(entry, taken)
+            if not parsed:
+                continue
+            family = car_family(parsed["make"], parsed["model"])
+            if fresh_only and family in seen_families:
+                continue
+            taken.add(car_slug(parsed["make"], parsed["model"]))
+            seen_families.add(family)
+            picked.append(parsed)
+        if len(picked) >= count:
+            break
     return picked
 
 
