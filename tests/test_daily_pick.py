@@ -921,3 +921,69 @@ def test_the_brief_changes_when_the_shape_is_already_decided():
     assert "Choose ONE of" in auto
     assert "Choose ONE of" not in forced
     assert "Today is a comparison" in forced
+
+
+def test_the_planner_is_given_the_key_it_needs():
+    """It failed silently: "could not plan the day" is one line in a log
+    nobody reads, the fallback always produces a video, and the run went
+    green. Every day would have been one car forever, with the comparison
+    format never firing once."""
+    import yaml
+
+    workflow = yaml.safe_load((ROOT / ".github" / "workflows" / "cars-daily.yml").read_text())
+    choose = [s for s in workflow["jobs"]["pick"]["steps"] if s.get("id") == "choose"][0]
+    assert "OPENAI_API_KEY" in (choose.get("env") or {}), choose.get("env")
+    # And the client it calls through has to be installed in this job too.
+    runs = " ".join(str(step.get("run") or "") for step in workflow["jobs"]["pick"]["steps"])
+    assert "openai" in runs, "the pick job never installs the model client"
+
+
+def test_a_fallback_comparison_picks_cars_that_cost_about_the_same():
+    """Taking the three highest-ranked cars from three different families
+    produced an Audi RS7, a Ford F-150 Raptor and a 1997 BMW 540i. Three
+    unrelated cars is the one thing this format cannot survive. Cars that
+    cost the same at least share a premise a viewer can argue with."""
+    listings = [
+        {"year": 2021, "make": "Audi", "model": "RS7", "price": 60000, "url": "u1"},
+        {"year": 2020, "make": "Ford", "model": "F-150 Raptor", "price": 36500, "url": "u2"},
+        {"year": 1997, "make": "BMW", "model": "540i Sedan", "price": 4500, "url": "u3"},
+        {"year": 2015, "make": "Chevrolet", "model": "Corvette Stingray", "price": 35000,
+         "url": "u4"},
+        {"year": 2019, "make": "Honda", "model": "Civic Type R", "price": 34000, "url": "u5"},
+    ]
+
+    def boom(candidates, want="auto"):
+        raise RuntimeError("no credits")
+
+    plan = daily_pick.plan_day(listings, ask=boom, want="compare")
+    assert plan["mode"] == "compare"
+    prices = sorted(car["price"] for car in plan["cars"])
+    assert prices == [34000, 35000, 36500], plan["cars"]
+    # And it says what it chose on, because that is the opening line.
+    assert "$34,000" in plan["theme"] and "$36,500" in plan["theme"], plan["theme"]
+
+
+def test_a_fallback_comparison_never_shows_the_same_car_twice():
+    listings = [
+        {"year": 2016, "make": "Audi", "model": "S5 Cabriolet", "price": 20000, "url": "u1"},
+        {"year": 2015, "make": "Audi", "model": "S5 Coupe", "price": 20500, "url": "u2"},
+        {"year": 2014, "make": "BMW", "model": "435i", "price": 21000, "url": "u3"},
+    ]
+
+    def boom(candidates, want="auto"):
+        raise RuntimeError("no credits")
+
+    plan = daily_pick.plan_day(listings, ask=boom, want="compare")
+    families = [daily_pick.car_family(c["make"], c["model"]) for c in plan["cars"]]
+    assert len(families) == len(set(families)), plan["cars"]
+
+
+def test_a_fallback_comparison_with_no_prices_still_produces_a_video():
+    listings = [{"year": 2016, "make": "Audi", "model": "S5", "price": None, "url": "u1"},
+                {"year": 2014, "make": "BMW", "model": "435i", "price": None, "url": "u2"}]
+
+    def boom(candidates, want="auto"):
+        raise RuntimeError("no credits")
+
+    plan = daily_pick.plan_day(listings, ask=boom, want="compare")
+    assert plan["mode"] == "compare" and len(plan["cars"]) == 2

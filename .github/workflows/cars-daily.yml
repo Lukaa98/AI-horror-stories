@@ -154,6 +154,11 @@ jobs:
       - name: Choose today's video
         id: choose
         env:
+          # Without this the planner cannot be asked anything, and every
+          # day falls back to one car forever. It failed silently and the
+          # run looked fine: "could not plan the day" is one line in a log
+          # nobody reads, and the fallback always produces a video.
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           COVERED: ${{ steps.covered.outputs.ids }}
           MIN_PRICE: ${{ inputs.min_price }}
           MAX_PRICE: ${{ inputs.max_price }}

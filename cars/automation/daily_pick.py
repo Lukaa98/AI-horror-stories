@@ -514,18 +514,40 @@ def _fallback(candidates, want, why):
     """
     if want != "compare" or len(candidates) < 2:
         return {"mode": "single", "cars": candidates[:1], "theme": "", "why": why}
-    picked, families = [], set()
-    for car in candidates:
-        family = car_family(car.get("make", ""), car.get("model", ""))
-        if family in families:
+    # Money, not variety. The first version of this took the three
+    # highest-ranked cars from three different families and produced an
+    # Audi RS7, a Ford F-150 Raptor and a 1997 BMW 540i: three unrelated
+    # cars, which is the one thing the format cannot survive. Cars that
+    # cost about the same at least share a premise a viewer can argue
+    # with -- this much money, three ways to spend it.
+    priced = [car for car in candidates if car.get("price")]
+    if len(priced) < 2:
+        return {"mode": "compare", "cars": candidates[:2], "theme": "", "why": why}
+    priced.sort(key=lambda car: car["price"])
+    best, spread = None, None
+    for start in range(len(priced)):
+        window, families = [], set()
+        for car in priced[start:]:
+            family = car_family(car.get("make", ""), car.get("model", ""))
+            if family in families:
+                continue
+            families.add(family)
+            window.append(car)
+            if len(window) == 3:
+                break
+        if len(window) < 2:
             continue
-        families.add(family)
-        picked.append(car)
-        if len(picked) == 3:
-            break
-    if len(picked) < 2:
-        picked = candidates[:2]
-    return {"mode": "compare", "cars": picked, "theme": "", "why": why}
+        # How far apart the cheapest and dearest of the window are, as a
+        # fraction of the cheaper one.
+        gap = (window[-1]["price"] - window[0]["price"]) / max(1, window[0]["price"])
+        if spread is None or gap < spread:
+            best, spread = window, gap
+    if not best:
+        return {"mode": "compare", "cars": priced[:2], "theme": "", "why": why}
+    low, high = best[0]["price"], best[-1]["price"]
+    theme = (f"{len(best)} cars for about ${low:,}" if low == high
+             else f"{len(best)} cars between ${low:,} and ${high:,}")
+    return {"mode": "compare", "cars": best, "theme": theme, "why": why}
 
 
 def plan_day(candidates, ask=None, want="auto"):
