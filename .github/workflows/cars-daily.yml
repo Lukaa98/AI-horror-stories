@@ -35,7 +35,7 @@ on:
   workflow_dispatch:
     inputs:
       format:
-        description: "auto lets the planner choose one car or a comparison; single forces one car"
+        description: "auto lets the planner choose; single forces one car; compare forces a 2-3 car comparison"
         required: false
         type: choice
         # Always one video per run, whichever shape it is. Two videos a day
@@ -45,6 +45,7 @@ on:
         options:
           - auto
           - single
+          - compare
       page:
         description: "Which Cars & Bids index page to pick from"
         required: false
@@ -166,6 +167,9 @@ jobs:
           # never applies to a scheduled run -- the `|| 'auto'` above is
           # what decides, and the planner picks the shape.
           if [ "${FORMAT}" = "single" ]; then ARGS+=(--solo); fi
+          # The planner still chooses WHICH cars; only the shape is taken
+          # out of its hands.
+          if [ "${FORMAT}" = "compare" ]; then ARGS+=(--compare); fi
           python cars/automation/daily_pick.py \
             --source auctions \
             --listings listings.json \
@@ -345,25 +349,39 @@ jobs:
           exit 1
 
       - name: Publish it
-        if: ${{ steps.gate.outcome == 'success' && (inputs.publish == null || inputs.publish) }}
+        if: ${{ steps.gate.outcome == 'success' }}
         env:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           GH_PAT: ${{ secrets.GH_PAT }}
+          PUBLISH: ${{ inputs.publish == null || inputs.publish }}
         run: |
           set -euo pipefail
           pip install --quiet google-api-python-client google-auth google-auth-oauthlib
-          python -m youtube_tools.upload_build \
-            --build-id "${{ steps.name.outputs.build_id }}" \
-            --publish-at "$(date -u -d '+30 minutes' +%Y-%m-%dT%H:%M:%S+00:00)"
+          # It always goes up, and it always goes up private. Only the
+          # scheduled publish time is conditional: without one the video
+          # stays private on the channel, which is how a new format gets
+          # watched on a phone before anyone else can see it. Before this,
+          # publish: false meant the file never left the output branch and
+          # there was no way to look at a build except by downloading it.
+          ARGS=(--build-id "${{ steps.name.outputs.build_id }}")
+          if [ "$PUBLISH" = "true" ]; then
+            ARGS+=(--publish-at "$(date -u -d '+30 minutes' +%Y-%m-%dT%H:%M:%S+00:00)")
+          fi
+          python -m youtube_tools.upload_build "${ARGS[@]}"
 
       - name: Say what happened
         if: always()
         run: |
           build_id="${{ steps.name.outputs.build_id }}"
           if [ "${{ steps.gate.outcome }}" = "success" ]; then
-            echo "### Published ${build_id}" >> "$GITHUB_STEP_SUMMARY"
+            if [ "${{ inputs.publish }}" = "false" ]; then
+              echo "### Uploaded ${build_id}, private" >> "$GITHUB_STEP_SUMMARY"
+              echo "It is on the channel but not scheduled, so nobody else can see it." >> "$GITHUB_STEP_SUMMARY"
+            else
+              echo "### Published ${build_id}" >> "$GITHUB_STEP_SUMMARY"
+            fi
           else
             echo "### Held ${build_id}" >> "$GITHUB_STEP_SUMMARY"
             echo "It did not pass the check, so it was committed but not uploaded." >> "$GITHUB_STEP_SUMMARY"

@@ -454,17 +454,7 @@ PLAN_SCHEMA = {
 }
 
 
-def plan_prompt(candidates):
-    lines = []
-    for index, car in enumerate(candidates):
-        price = f"${car['price']:,}" if car.get("price") else "price not stated"
-        lines.append(f"{index}: {car['year']} {car['make']} {car['model']} -- sold {price}")
-    listing = "\n".join(lines)
-    return f"""Today's car video comes from this list of recently sold cars.
-
-{listing}
-
-Choose ONE of:
+AUTO_BRIEF = """Choose ONE of:
 
   - mode "single": one car that carries a whole video on its own. The odd,
     the cheap-and-surprising and the genuinely famous all work; a dull
@@ -478,30 +468,81 @@ Choose ONE of:
 
 Pick a comparison ONLY when the cars truly belong together. Three unrelated
 cars in one video is worse than one good car on its own, because the viewer
-is given nothing to decide. If nothing on this list pairs up, choose single.
+is given nothing to decide. If nothing on this list pairs up, choose single."""
+
+COMPARE_BRIEF = """Today is a comparison: answer with mode "compare" and three cars, or two
+if the list genuinely only supports two.
+
+Pick the three that most belong in one video. Rivals people actually
+cross-shop -- a C63 against an M3 against an S4, three hot hatches, three
+ways into a V8 -- or the same money buying very different things. They
+must be close enough that choosing between them is a real question.
+
+If nothing on this list pairs up well, still choose the closest three and
+say so in "why". The shape of today's video is already decided."""
+
+
+def plan_prompt(candidates, want="auto"):
+    lines = []
+    for index, car in enumerate(candidates):
+        price = f"${car['price']:,}" if car.get("price") else "price not stated"
+        lines.append(f"{index}: {car['year']} {car['make']} {car['model']} -- sold {price}")
+    listing = "\n".join(lines)
+    choice = COMPARE_BRIEF if want == "compare" else AUTO_BRIEF
+    return f"""Today's car video comes from this list of recently sold cars.
+
+{listing}
+
+{choice}
+
+Answer with the indexes, and for a comparison a short theme in the words
+the script should open on, e.g. "three German saloons under thirty grand".
 
 Answer with the indexes, and for a comparison a short theme in the words
 the script should open on, e.g. "three German saloons under thirty grand".
 """
 
 
-def plan_day(candidates, ask=None):
+def _fallback(candidates, want, why):
+    """Today's video when the planner's answer cannot be used.
+
+    A single car, normally: a comparison assembled from a bad answer is
+    the one outcome worse than a solo video, three unrelated cars on
+    screen together with narration insisting they belong. When a
+    comparison was asked for outright, the shape is not the planner's to
+    change, so take the closest cars by family instead.
+    """
+    if want != "compare" or len(candidates) < 2:
+        return {"mode": "single", "cars": candidates[:1], "theme": "", "why": why}
+    picked, families = [], set()
+    for car in candidates:
+        family = car_family(car.get("make", ""), car.get("model", ""))
+        if family in families:
+            continue
+        families.add(family)
+        picked.append(car)
+        if len(picked) == 3:
+            break
+    if len(picked) < 2:
+        picked = candidates[:2]
+    return {"mode": "compare", "cars": picked, "theme": "", "why": why}
+
+
+def plan_day(candidates, ask=None, want="auto"):
     """{"mode", "cars": [listing, ...], "theme"} for today's video.
 
-    Falls back to a single car whenever the answer cannot be used. A
-    comparison assembled from a bad answer is the one outcome worse than
-    a solo video: three unrelated cars on screen together, with narration
-    insisting they belong.
+    `want` is "auto" when the shape is the planner's to choose and
+    "compare" when it has already been decided elsewhere.
     """
     if not candidates:
         return None
     if len(candidates) == 1:
         return {"mode": "single", "cars": candidates[:1], "theme": "", "why": "only one car"}
     try:
-        answer = (ask or _ask_plan)(candidates)
+        answer = (ask or _ask_plan)(candidates, want)
     except Exception as error:  # noqa: BLE001 - a plan is not worth the day
-        print(f"[pick] Could not plan the day ({error}); one car it is.")
-        return {"mode": "single", "cars": candidates[:1], "theme": "", "why": "planner failed"}
+        print(f"[pick] Could not plan the day ({error}).")
+        return _fallback(candidates, want, "planner failed")
 
     indexes = [i for i in (answer or {}).get("cars", []) if isinstance(i, int)
                and 0 <= i < len(candidates)]
@@ -514,13 +555,13 @@ def plan_day(candidates, ask=None):
         return {"mode": "compare", "cars": chosen,
                 "theme": (answer.get("theme") or "").strip(),
                 "why": (answer.get("why") or "").strip()}
-    if indexes:
+    if indexes and want != "compare":
         return {"mode": "single", "cars": [candidates[indexes[0]]], "theme": "",
                 "why": (answer or {}).get("why", "")}
-    return {"mode": "single", "cars": candidates[:1], "theme": "", "why": "unusable plan"}
+    return _fallback(candidates, want, "unusable plan")
 
 
-def _ask_plan(candidates):
+def _ask_plan(candidates, want="auto"):
     from openai import OpenAI
 
     from openai_models import with_text_model
@@ -528,7 +569,7 @@ def _ask_plan(candidates):
 
     response = with_text_model(lambda chosen: with_openai_retry(lambda: OpenAI().responses.create(
         model=chosen,
-        input=plan_prompt(candidates),
+        input=plan_prompt(candidates, want),
         text={"format": {"type": "json_schema", "name": "day_plan",
                          "strict": True, "schema": PLAN_SCHEMA}},
     )))
@@ -577,6 +618,8 @@ def main():
     parser.add_argument("--count", type=int, default=1, help="How many cars to pick.")
     parser.add_argument("--solo", action="store_true",
                         help="Skip the planner and take one car, whatever today's list holds.")
+    parser.add_argument("--compare", action="store_true",
+                        help="Today is a comparison; the planner chooses which cars, not whether.")
     parser.add_argument("--min-price", type=int, default=0)
     parser.add_argument("--max-price", type=int, default=0)
     parser.add_argument("--feeds", default=str(DEFAULT_FEEDS_PATH))
@@ -596,7 +639,8 @@ def main():
         candidates = pick_from_auctions(args.listings, covered, PLAN_CANDIDATES,
                                         args.min_price, args.max_price)
         plan = ({"mode": "single", "cars": candidates[:1], "theme": "", "why": "asked for one"}
-                if args.solo else plan_day(candidates))
+                if args.solo
+                else plan_day(candidates, want="compare" if args.compare else "auto"))
         if not plan:
             raise SystemExit("[pick] Nothing to build today.")
         for entry in plan["cars"]:

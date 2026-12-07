@@ -492,3 +492,54 @@ def test_a_close_up_says_where_that_car_sits_in_the_row(tmp_path):
     finally:
         compare.write_spotlight = original
     assert seen == ["2 of 3"], seen
+
+
+# ------------------------------------------- photos, without a model bill
+
+def test_a_car_with_only_a_listing_gets_its_photos_scraped(tmp_path):
+    """The planner picks cars off an index page, which carries no gallery,
+    so a comparison arrives with a URL and nothing else. Without this
+    every scheduled comparison stopped at "car 1 has no photos"."""
+    calls = []
+
+    def fake_run(command, cwd=None, check=False):
+        calls.append(command)
+        out_json = [a.split("=", 1)[1] for a in command if a.startswith("--out-json=")][0]
+        Path(out_json).write_text(json.dumps({"downloaded_images": [
+            {"path": "front-01.jpg", "url": "https://img/f.jpg", "labels": ["front"]},
+            {"path": "interior-02.jpg", "url": "https://img/i.jpg", "labels": ["interior"]},
+            {"path": "engine-03.jpg", "url": "https://img/e.jpg", "labels": ["engine"]},
+            {"path": "detail-04.jpg", "url": "https://img/d.jpg", "labels": ["detail"]},
+        ]}))
+
+    car = {"url": "https://carsandbids.com/auctions/x/2008-bmw-335i", "label": "2008 BMW 335i"}
+    slots = compare.listing_photos(car, 0, tmp_path, run=fake_run)
+    assert slots == {"front": "https://img/f.jpg", "interior": "https://img/i.jpg",
+                     "engine": "https://img/e.jpg"}
+    assert any(a.startswith("--auction-url=https://carsandbids.com/") for a in calls[0])
+
+
+def test_scraping_a_gallery_costs_no_model_calls(tmp_path, monkeypatch):
+    """The single-car build pays a model call per photo to sort them into
+    slots. On three cars that bill is tripled, for pictures that are on
+    screen for fifteen seconds each -- and the listing's own captions
+    already say which is which."""
+    import cars_and_bids
+
+    def explode(*args, **kwargs):
+        raise AssertionError("a comparison must not pay to review photos")
+
+    monkeypatch.setattr(cars_and_bids, "review_draft_images", explode)
+    monkeypatch.setattr(cars_and_bids, "_openai_review", explode)
+    compare.listing_photos({"url": "https://carsandbids.com/auctions/x/y", "label": "A B C"},
+                           0, tmp_path, run=lambda *a, **k: None)
+
+
+def test_a_listing_that_yields_nothing_stops_the_build(tmp_path, monkeypatch):
+    """Loudly, before the research spend, rather than rendering a
+    comparison with an empty band where a car should be."""
+    monkeypatch.setattr(compare, "listing_photos", lambda *a, **k: {})
+    cars = compare.parse_cars(json.dumps(_cars(2, photos=False)))
+    with pytest.raises(SystemExit) as error:
+        compare._photos_by_car(cars, tmp_path)
+    assert "no photos" in str(error.value)

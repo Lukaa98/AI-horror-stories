@@ -27,6 +27,7 @@ the same way the closing question is required in the single-car script.
 import argparse
 import json
 import re
+import subprocess
 from pathlib import Path
 
 from openai import OpenAI
@@ -41,10 +42,11 @@ from photo_story import collect_photo_sections
 from thumbnail import build_thumbnail
 from youtube_metadata import (DESCRIPTION_LIMIT, FIXED_TAGS, TAGS_TOTAL_LIMIT, TITLE_LIMIT,
                               fix_name, photo_credit, plain_dashes)
-from single_car_short import (CANVAS, FAST_TTS_SPEED, OUTPUT_ROOT, _plain_dashes_everywhere,
-                              _strip_citations, add_narration_lead_in, fetch_engine_clip,
-                              gather_manual_media, normalize_audio_duration, pad_tail_silence,
-                              prepend_engine_clip, transcribe_word_timeline)
+from single_car_short import (CANVAS, FAST_TTS_SPEED, OUTPUT_ROOT, SCRAPER_DIR,
+                              _plain_dashes_everywhere, _strip_citations,
+                              add_narration_lead_in, fetch_engine_clip, gather_manual_media,
+                              normalize_audio_duration, pad_tail_silence, prepend_engine_clip,
+                              transcribe_word_timeline)
 
 
 # How long a countdown runs, and how many words that is, by how many cars
@@ -481,6 +483,65 @@ def _fact_violations(package, cars):
     return problems
 
 
+# What the gallery scraper calls a shot, and which of our five slots it
+# goes in. The labels come off the listing's own captions, so they cost
+# nothing: the single-car build pays a model call per photo to sort them,
+# and on a three-car comparison that bill would be tripled for pictures
+# that are on screen for fifteen seconds each.
+GALLERY_LABEL_SLOTS = {
+    "front": "front", "front_3q": "front",
+    "rear": "rear", "rear_3q": "rear",
+    "side": "side", "exterior": "side", "highlight": "side",
+    "engine": "engine",
+    "interior": "interior",
+}
+
+
+def listing_photos(car, index, images_dir, scraper_dir=SCRAPER_DIR, run=None):
+    """One car's five slots, scraped straight from its own listing.
+
+    A comparison is handed a listing URL and nothing else -- the planner
+    picks cars off an index page, which carries no gallery. Without this
+    every scheduled comparison would stop at "car 1 has no photos".
+    """
+    dest = Path(images_dir) / f"car{index}" / "listing"
+    dest.mkdir(parents=True, exist_ok=True)
+    manifest_path = dest / "carsandbids-manifest.json"
+    label = car.get("label") or ""
+    bits = label.split()
+    command = [
+        "node", "src/scrape-carsandbids-gallery.js",
+        f"--auction-url={car['url']}",
+        f"--make={bits[1] if len(bits) > 1 else ''}",
+        f"--model={' '.join(bits[2:]) if len(bits) > 2 else ''}",
+        f"--query={label}",
+        f"--out-dir={dest}",
+        f"--out-json={manifest_path}",
+        "--visual-highlight=",
+    ]
+    (run or subprocess.run)(command, cwd=scraper_dir, check=False)
+    if not manifest_path.exists():
+        return {}
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    slots = {}
+    for item in manifest.get("downloaded_images") or []:
+        url = (item or {}).get("url")
+        if not url:
+            continue
+        # primaryLabel is what the file was named after, and the labels
+        # list is what the caption actually matched; either will do.
+        labels = [str(item.get("primary_label") or "")] + list(item.get("labels") or [])
+        stem = str(item.get("path") or "").split("-")[0]
+        for name in [stem] + labels:
+            slot = GALLERY_LABEL_SLOTS.get(name)
+            if slot and slot not in slots:
+                slots[slot] = url
+                break
+    print(f"[compare] Car {index + 1}: {len(slots)} slot(s) from the listing "
+          + "(" + ", ".join(sorted(slots)) + ")")
+    return slots
+
+
 def _photos_by_car(cars, images_dir):
     """Each car's downloaded photos, keyed by slot.
 
@@ -492,10 +553,13 @@ def _photos_by_car(cars, images_dir):
     for index, car in enumerate(cars):
         car_dir = images_dir / f"car{index}"
         slots = {slot: url for slot, url in (car["photos"] or {}).items() if url}
+        if not slots and car["url"]:
+            slots = listing_photos(car, index, images_dir)
         if not slots:
             raise SystemExit(
-                f"[compare] Car {index + 1} has no photos. Every car is on screen for every "
-                "beat of a comparison, so every car needs at least one.")
+                f"[compare] Car {index + 1} has no photos, and none could be scraped from its "
+                "listing. Every car is on screen for most of a comparison, so every car "
+                "needs at least one.")
         entry = {"make": car["label"], "model": "", "start_year": None, "end_year": None}
         gathered = gather_manual_media(slots, car_dir, entry, plate_boxes=car.get("blur"))
         found = {}

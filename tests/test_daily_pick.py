@@ -775,7 +775,7 @@ def _candidates():
 
 
 def test_the_planner_can_choose_a_comparison():
-    plan = daily_pick.plan_day(_candidates(), ask=lambda c: {
+    plan = daily_pick.plan_day(_candidates(), ask=lambda c, want="auto": {
         "mode": "compare", "cars": [0, 1, 2], "theme": "three German saloons", "why": "rivals"})
     assert plan["mode"] == "compare"
     assert [car["model"] for car in plan["cars"]] == ["C63 AMG", "M3", "S4"]
@@ -783,7 +783,7 @@ def test_the_planner_can_choose_a_comparison():
 
 
 def test_the_planner_can_choose_one_car():
-    plan = daily_pick.plan_day(_candidates(), ask=lambda c: {
+    plan = daily_pick.plan_day(_candidates(), ask=lambda c, want="auto": {
         "mode": "single", "cars": [3], "theme": "", "why": "odd and cheap"})
     assert plan["mode"] == "single"
     assert [car["model"] for car in plan["cars"]] == ["Acty Town 4WD"]
@@ -794,27 +794,27 @@ def test_a_comparison_of_one_car_falls_back_to_a_single():
     is the one outcome worse than a solo video, so anything unusable comes
     back as one car rather than as a comparison assembled from a bad
     answer."""
-    plan = daily_pick.plan_day(_candidates(), ask=lambda c: {
+    plan = daily_pick.plan_day(_candidates(), ask=lambda c, want="auto": {
         "mode": "compare", "cars": [1], "theme": "x", "why": "y"})
     assert plan["mode"] == "single"
     assert plan["cars"][0]["model"] == "M3"
 
 
 def test_an_index_that_is_not_on_the_list_is_dropped():
-    plan = daily_pick.plan_day(_candidates(), ask=lambda c: {
+    plan = daily_pick.plan_day(_candidates(), ask=lambda c, want="auto": {
         "mode": "compare", "cars": [0, 99, 2], "theme": "t", "why": "w"})
     assert [car["model"] for car in plan["cars"]] == ["C63 AMG", "S4"]
 
 
 def test_the_same_car_twice_is_not_a_comparison():
     """One car on screen against itself."""
-    plan = daily_pick.plan_day(_candidates(), ask=lambda c: {
+    plan = daily_pick.plan_day(_candidates(), ask=lambda c, want="auto": {
         "mode": "compare", "cars": [1, 1], "theme": "t", "why": "w"})
     assert plan["mode"] == "single"
 
 
 def test_never_more_than_three_cars():
-    plan = daily_pick.plan_day(_candidates(), ask=lambda c: {
+    plan = daily_pick.plan_day(_candidates(), ask=lambda c, want="auto": {
         "mode": "compare", "cars": [0, 1, 2, 3], "theme": "t", "why": "w"})
     assert len(plan["cars"]) == 3
 
@@ -830,7 +830,7 @@ def test_a_planner_that_throws_still_gives_a_video():
 
 def test_one_candidate_needs_no_planner():
     calls = []
-    plan = daily_pick.plan_day(_candidates()[:1], ask=lambda c: calls.append(c))
+    plan = daily_pick.plan_day(_candidates()[:1], ask=lambda c, want="auto": calls.append(c))
     assert plan["mode"] == "single"
     assert calls == [], "the planner was asked to choose between one car"
 
@@ -863,3 +863,61 @@ def test_the_pick_job_installs_what_the_planner_needs():
     assert "openai" in installs, (
         "the pick job installs no openai, so the planner can never run and "
         "every day falls back to a single car")
+
+
+def test_a_build_that_is_not_published_still_goes_up_private():
+    """Before this, publish: false meant the file never left the output
+    branch and the only way to look at a build was to download it. A new
+    format has to be watchable on a phone before anyone else can see it,
+    so the upload is unconditional and only the scheduled publish time
+    depends on the input."""
+    import yaml
+
+    workflow = yaml.safe_load((ROOT / ".github" / "workflows" / "cars-daily.yml").read_text())
+    publish = [s for s in workflow["jobs"]["build"]["steps"]
+               if s.get("name") == "Publish it"][0]
+    # Gated on the video being good, and on nothing else.
+    assert publish["if"] == "${{ steps.gate.outcome == 'success' }}", publish["if"]
+    assert "--publish-at" in publish["run"]
+    assert 'if [ "$PUBLISH" = "true" ]' in publish["run"], publish["run"]
+
+
+def test_forcing_a_comparison_reaches_the_picker():
+    import yaml
+
+    workflow = yaml.safe_load((ROOT / ".github" / "workflows" / "cars-daily.yml").read_text())
+    assert "compare" in workflow[True]["workflow_dispatch"]["inputs"]["format"]["options"]
+    choose = [s for s in workflow["jobs"]["pick"]["steps"] if s.get("id") == "choose"][0]
+    assert "--compare" in choose["run"]
+
+
+def test_a_forced_comparison_does_not_quietly_become_one_car():
+    """The shape is not the planner's to change once it has been decided
+    elsewhere: a run asked for three cars and given one is a run that
+    silently did something else."""
+    def unusable(candidates, want="auto"):
+        return {"mode": "single", "cars": [0], "theme": "", "why": "I prefer one"}
+
+    plan = daily_pick.plan_day(_candidates(), ask=unusable, want="compare")
+    assert plan["mode"] == "compare"
+    assert 2 <= len(plan["cars"]) <= 3, plan["cars"]
+    # And from different families, since nothing better was offered.
+    families = {daily_pick.car_family(c["make"], c["model"]) for c in plan["cars"]}
+    assert len(families) == len(plan["cars"]), plan["cars"]
+
+
+def test_a_forced_comparison_survives_a_planner_that_throws():
+    def boom(candidates, want="auto"):
+        raise RuntimeError("no credits")
+
+    plan = daily_pick.plan_day(_candidates(), ask=boom, want="compare")
+    assert plan["mode"] == "compare" and len(plan["cars"]) >= 2
+
+
+def test_the_brief_changes_when_the_shape_is_already_decided():
+    candidates = _candidates()
+    auto = daily_pick.plan_prompt(candidates)
+    forced = daily_pick.plan_prompt(candidates, want="compare")
+    assert "Choose ONE of" in auto
+    assert "Choose ONE of" not in forced
+    assert "Today is a comparison" in forced
