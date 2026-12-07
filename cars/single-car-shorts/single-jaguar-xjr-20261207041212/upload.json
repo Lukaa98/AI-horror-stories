@@ -15,5 +15,12 @@
   "video": "single_car_short.mp4",
   "thumbnail": "thumbnail.jpg",
   "privacy": "private",
-  "status": "ready"
+  "status": "uploaded",
+  "publish_at": "2026-12-07T05:05:38Z",
+  "thumbnail_set": true,
+  "comment_posted": false,
+  "comment_error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">",
+  "video_id": "yXEisemxxRU",
+  "video_url": "https://youtu.be/yXEisemxxRU",
+  "uploaded_at": 1796618145
 }
