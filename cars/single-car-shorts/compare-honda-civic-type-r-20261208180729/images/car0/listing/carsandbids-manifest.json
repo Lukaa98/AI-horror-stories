@@ -1,0 +1,211 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-08T18:07:55.569Z",
+  "query": "2019 Honda Civic Type R",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/36G855Xy/2019-honda-civic-type-r",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/36G855Xy/2019-honda-civic-type-r",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 201,
+      "sale_price": 35000,
+      "sale_type": "sold",
+      "page_title": "2019 Honda Civic Type R"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/36G855Xy/2019-honda-civic-type-r",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 35000,
+    "sale_type": "sold",
+    "page_title": "2019 Honda Civic Type R",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "detail": 2,
+    "exterior": 194,
+    "interior": 7
+  },
+  "candidate_sections": {
+    "unsectioned": 58,
+    "application": 93,
+    "other": 49,
+    "exterior": 1
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/application/s-Qwy1wRn/edit/qDIx_.jpg?t=179492501236",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2019 Honda Civic Type R",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 247974
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/application/s-KbIbhAs/edit/5gJvF.jpg?t=179492537871",
+      "labels": [
+        "interior"
+      ],
+      "section": "2019 Honda Civic Type R",
+      "width": 512,
+      "height": 341,
+      "bytes": 186500
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/f969502ac4f2b873603567dedb8f1060f9a1d25b/photos/3O8wxjyk-1xC_6Uk.jpeg",
+      "labels": [
+        "detail",
+        "exterior"
+      ],
+      "error": "Too small: 12777 bytes"
+    },
+    {
+      "path": "exterior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/application/s-6Wm_a80/edit/oWM9d.jpg?t=179492522326",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2019 Honda Civic Type R",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 234271
+    },
+    {
+      "path": "interior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/3Rp0Nk01-rLXE1ZG/edit/QlGyq.jpg?t=179492539405",
+      "labels": [
+        "interior"
+      ],
+      "section": "2019 Honda Civic Type R",
+      "width": 512,
+      "height": 341,
+      "bytes": 130810
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/application/s-Oc1JVYL/edit/KgXFC.jpg?t=179492473294",
+      "labels": [
+        "interior"
+      ],
+      "section": "2019 Honda Civic Type R",
+      "width": 512,
+      "height": 341,
+      "bytes": 93117
+    },
+    {
+      "path": "exterior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/application/s-q5eIJp5/edit/eLLMP.jpg?t=179492524783",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2019 Honda Civic Type R",
+      "width": 512,
+      "height": 341,
+      "bytes": 332581
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/application/s-H23L5NP/edit/9Sp4Q.jpg?t=179492532153",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2019 Honda Civic Type R",
+      "width": 512,
+      "height": 341,
+      "bytes": 222909
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/application/s-cAa4VF6/edit/GfHeU.jpg?t=179492517697",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2019 Honda Civic Type R",
+      "width": 512,
+      "height": 341,
+      "bytes": 204932
+    },
+    {
+      "path": "exterior-10.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f969502ac4f2b873603567dedb8f1060f9a1d25b/photos/application/s-tfxADnU.jpeg?t=179484110787",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2019 Honda Civic Type R",
+      "width": null,
+      "height": null,
+      "bytes": 308221
+    },
+    {
+      "path": "exterior-11.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f969502ac4f2b873603567dedb8f1060f9a1d25b/photos/application/s-e9y25h9.jpeg?t=179484110581",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2019 Honda Civic Type R",
+      "width": null,
+      "height": null,
+      "bytes": 303437
+    },
+    {
+      "path": "exterior-12.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f969502ac4f2b873603567dedb8f1060f9a1d25b/photos/application/s-E2hH4u_.jpeg?t=179484107255",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2019 Honda Civic Type R",
+      "width": null,
+      "height": null,
+      "bytes": 280344
+    },
+    {
+      "path": "exterior-13.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f969502ac4f2b873603567dedb8f1060f9a1d25b/photos/application/s-q_VfM3y.jpeg?t=179484111051",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2019 Honda Civic Type R",
+      "width": null,
+      "height": null,
+      "bytes": 220471
+    },
+    {
+      "path": "exterior-14.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f969502ac4f2b873603567dedb8f1060f9a1d25b/photos/application/s-SOu5gGJ.jpeg?t=179484107272",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2019 Honda Civic Type R",
+      "width": null,
+      "height": null,
+      "bytes": 265992
+    }
+  ],
+  "videos": []
+}
