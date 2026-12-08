@@ -258,13 +258,15 @@ def test_every_car_gets_its_own_image_directory(tmp_path, monkeypatch):
 
     def fake_gather(photo_urls, images_dir, entry, plate_boxes=None):
         seen.append(Path(images_dir))
-        # What the real one returns: relative to the PARENT of the
-        # directory it was handed, so it already names the car. This fake
-        # used to return "manual/front.jpg", which no caller ever sees,
-        # and the test then proved a doubled prefix correct.
+        # What the real one returns, in the words it really uses: a path
+        # relative to the PARENT of the directory it was handed, and a
+        # category from the single-car build's vocabulary. Written with
+        # this module's own slot names instead, this test proved a doubled
+        # path prefix correct, and then proved a lookup correct that
+        # matched nothing in a real build.
         car = Path(images_dir).name
-        return [{"path": f"{car}/manual/front.jpg", "type": "exterior", "category": "front",
-                 "facing_direction": "left"}]
+        return [{"path": f"{car}/manual/front.jpg", "type": "exterior",
+                 "category": "exterior_front", "facing_direction": "left"}]
 
     monkeypatch.setattr(compare, "gather_manual_media", fake_gather)
     cars = compare.parse_cars(json.dumps(_cars(3)))
@@ -899,3 +901,82 @@ def test_a_column_is_headed_by_the_marque_alone(label, expected):
     and came out half the size of "BMW" beside it, which reads as a
     mistake rather than as a longer name."""
     assert compare.short_name(label) == expected
+
+
+def test_the_slots_survive_the_trip_through_gather_manual_media(tmp_path, monkeypatch):
+    """gather_manual_media answers in the single-car build's vocabulary --
+    "exterior_side", "engine_bay" -- and this module asks in slots. Keying
+    on what it returns meant every exterior beat matched nothing and fell
+    through to the one key that did match, so the video opened on three
+    dashboards. The real category names are used here on purpose."""
+    from single_car_short import MANUAL_PHOTO_FIELDS
+
+    def fake_gather(slots, car_dir, entry, plate_boxes=None):
+        out = []
+        for field in slots:
+            path = Path(car_dir) / "manual" / f"{field}.png"
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(b"x")
+            out.append({"path": str(path.relative_to(Path(car_dir).parent)),
+                        "type": "exterior", "category": MANUAL_PHOTO_FIELDS[field],
+                        "facing_direction": "unclear"})
+        return out
+
+    monkeypatch.setattr(compare, "gather_manual_media", fake_gather)
+    monkeypatch.setattr(compare, "listing_photos",
+                        lambda car, index, images_dir, **kw: {s: "u" for s in compare.PHOTO_SLOTS})
+    cars = compare.parse_cars(json.dumps(_cars(2, photos=False)))
+    by_car = compare._photos_by_car(cars, tmp_path / "images")
+    for photos in by_car:
+        assert set(photos) == set(compare.PHOTO_SLOTS), sorted(photos)
+    # And the beats then find what they ask for.
+    assert compare._pick_view(by_car[0], "exterior", set())["category"] == "side"
+    assert compare._pick_view(by_car[0], "engine", set())["category"] == "engine"
+    assert compare._pick_view(by_car[0], "interior", set())["category"] == "interior"
+
+
+# ------------------------------------- the script matches the pictures
+
+def test_a_view_no_car_has_is_not_offered_to_the_script():
+    """"Pop the hoods" over a photo of a door is the script describing a
+    video that was not made. The model cannot see the gallery, so it has
+    to be told."""
+    by_car = [{"front": {}, "side": {}, "interior": {}},
+              {"rear": {}, "interior": {}}]
+    assert compare.available_views(by_car) == {"exterior", "interior"}
+
+
+def test_a_view_only_one_car_has_is_not_a_comparison():
+    """One car's engine bay against two blank bands compares nothing."""
+    by_car = [{"side": {}, "engine": {}}, {"side": {}}, {"side": {}}]
+    assert compare.available_views(by_car) == {"exterior"}
+
+
+def test_a_view_every_car_has_is_offered():
+    by_car = [{"side": {}, "engine": {}, "interior": {}} for _ in range(3)]
+    assert compare.available_views(by_car) == {"exterior", "engine", "interior"}
+
+
+def test_the_prompt_names_the_views_and_forbids_the_rest():
+    cars = compare.parse_cars(json.dumps(_cars(3)))
+    prompt = compare.compare_prompt(cars, compare.COMPARE_STYLES[3],
+                                    views={"exterior", "interior"})
+    assert "PHOTOGRAPHS AVAILABLE: exterior, interior" in prompt
+    assert "no engine photographs" in prompt
+    assert "no interior photographs" not in prompt
+
+
+def test_a_beat_about_pictures_that_do_not_exist_is_caught():
+    cars = compare.parse_cars(json.dumps(_cars(2)))
+    package = _package(cars)
+    package["scenes"][-2]["media_type"] = "engine"
+    problems = compare.compare_violations(package, cars, views={"exterior", "interior"})
+    assert any("no engine photographs" in p for p in problems), problems
+
+
+def test_a_beat_the_photographs_support_is_not_caught():
+    cars = compare.parse_cars(json.dumps(_cars(2)))
+    package = _package(cars)
+    problems = compare.compare_violations(
+        package, cars, views={"exterior", "engine", "interior"})
+    assert not any("photographs of these cars" in p for p in problems), problems

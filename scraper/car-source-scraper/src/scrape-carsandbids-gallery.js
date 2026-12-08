@@ -300,6 +300,47 @@ async function openPhotoGallery(page) {
     if (!opened) return false;
     await new Promise((resolve) => setTimeout(resolve, 2500));
     await autoScroll(page, 10, 350);
+    // Then each section in turn. The gallery loads as it is scrolled, and
+    // Mechanical sits after Exterior and Interior: on a 170-photo listing
+    // the scroll above never reached it, so a gallery that opened
+    // correctly still yielded 276 exteriors and no engine bay at all.
+    // Clicking the tab goes straight there, and the photos already loaded
+    // stay in the page.
+    for (const section of ["Exterior", "Interior", "Mechanical"]) {
+      try {
+        const hit = await page.evaluate((name) => {
+          const match = Array.from(document.querySelectorAll("button, a, li, [role=tab]"))
+            .find((node) => (node.innerText || "").replace(/\s+/g, " ").trim() === name);
+          if (!match) return false;
+          match.click();
+          return true;
+        }, section);
+        if (!hit) continue;
+        await new Promise((resolve) => setTimeout(resolve, 1500));
+        await autoScroll(page, 14, 700);
+        // Tag what is on screen under this tab. The URL cannot be
+        // trusted for it: one listing's photos are filed under
+        // /photos/exterior/ and /photos/mechanical/, the next listing's
+        // are all under /photos/application/, which is not a section at
+        // all. Which tab a photograph appears under is the site's own
+        // answer to the question.
+        await page.evaluate((name) => {
+          window.__cnbSections = window.__cnbSections || {};
+          for (const image of Array.from(document.querySelectorAll("img"))) {
+            // Only what is actually shown: the other tabs' photos stay
+            // in the page, hidden, and tagging those would file every
+            // exterior under whichever tab was clicked last.
+            if (!image.offsetParent || !image.clientHeight) continue;
+            const source = image.currentSrc || image.src || "";
+            if (source && !window.__cnbSections[source]) {
+              window.__cnbSections[source] = name.toLowerCase();
+            }
+          }
+        }, section);
+      } catch {
+        // One tab that will not open is not worth the gallery.
+      }
+    }
     // Did it actually open? The tab strip is the evidence.
     return await page.evaluate(() => /\bMechanical\b|\bAll Photos\b/i.test(
       document.body?.innerText || ""));
@@ -437,17 +478,21 @@ async function extractAuctionGallery(page, auctionUrl, visualHighlight) {
     // Every image in the open gallery, with the section its own URL
     // names. These are the only candidates that can be told apart by
     // anything better than a guess.
+    const tagged = window.__cnbSections || {};
     for (const image of Array.from(document.querySelectorAll("img"))) {
       const source = image.currentSrc || image.src || "";
-      const found = /\/photos\/([a-z]+)\//.exec(source);
-      if (!found) continue;
+      // The tab it was seen under first, and only then the URL, which on
+      // some listings says "application" and means nothing.
+      const found = /\/photos\/(exterior|interior|mechanical|docs)\//.exec(source);
+      const section = tagged[source] || (found ? found[1] : "");
+      if (!section) continue;
       pushCandidate({
         url: source,
         alt: image.alt || "",
         anchorText: "",
         anchorHref: "",
-        context: found[1],
-        section: found[1],
+        context: section,
+        section,
         title: document.querySelector("h1")?.innerText?.trim() || document.title,
       });
     }
@@ -839,8 +884,7 @@ async function main() {
         return counts;
       }, {}),
       candidate_sections: selectedCandidates.reduce((counts, candidate) => {
-        const found = /\/photos\/([a-z]+)\//.exec(candidate.url || "");
-        const key = found ? found[1] : "unsectioned";
+        const key = candidate.section || "unsectioned";
         counts[key] = (counts[key] || 0) + 1;
         return counts;
       }, {}),

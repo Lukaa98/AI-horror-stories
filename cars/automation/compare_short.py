@@ -220,7 +220,31 @@ def _compare_schema(car_count, max_scenes):
     }
 
 
-def compare_prompt(cars, style, theme_hint=""):
+# Which beats each kind of photo can carry. A beat whose pictures do not
+# exist is worse than one fewer beat: "pop the hoods" over a photo of a
+# door is the script describing a video that was not made.
+VIEW_BEATS = {"front": "exterior", "side": "exterior", "rear": "exterior",
+              "engine": "engine", "interior": "interior"}
+
+
+def available_views(by_car):
+    """The media_types every car can actually be shown in."""
+    views = set()
+    for photos in by_car or []:
+        for slot in photos:
+            beat = VIEW_BEATS.get(slot)
+            if beat:
+                views.add(beat)
+    # Only count a view the WHOLE row can show: one car's engine bay
+    # against two blank bands is not a comparison of engines.
+    shared = set(views)
+    for photos in by_car or []:
+        mine = {VIEW_BEATS[slot] for slot in photos if slot in VIEW_BEATS}
+        shared &= mine
+    return shared or views
+
+
+def compare_prompt(cars, style, theme_hint="", views=None):
     """The instruction for one side-by-side comparison script."""
     low, high = style["words"]
     scene_low, scene_high = style["scenes"]
@@ -244,6 +268,19 @@ def compare_prompt(cars, style, theme_hint=""):
             bits.append(f"things to cover, best first: {car['notes']}")
         lines.append("\n  ".join(bits))
     roster = "\n".join(lines)
+    allowed = sorted(views) if views else ["exterior", "engine", "interior"]
+    # Said plainly, because the model cannot see the gallery and will
+    # happily write "pop both hoods" for cars whose bonnets were never
+    # photographed. The pictures decide what the beats can be about.
+    views_line = (
+        "PHOTOGRAPHS AVAILABLE: " + ", ".join(allowed) + ". These are the only values\n"
+        "media_type may take, and the only subjects a beat may be about. "
+        + ("Do not write a beat about the engines: there are no engine photographs, and a "
+           '"pop the hoods" spoken over a photo of a door is the script describing a video '
+           "that was not made.\n" if "engine" not in allowed else "")
+        + ("Do not write a beat about the cabins: there are no interior photographs.\n"
+           if "interior" not in allowed else ""))
+
     theme_line = (f"The theme is: {theme_hint}\n" if theme_hint else
                   "Work out what makes these one comparison -- the class they share, the money "
                   "they cost, the job they do -- and open on that.\n")
@@ -307,6 +344,7 @@ Fill in the "cars" grid first, with the same four facts for every car, and
 write the scenes from it. Every figure you put in that grid must be a real
 researched number for that exact car, and the narration must agree with it.
 
+{views_line}
 Write {low}-{high} words in total across {scene_low}-{scene_high} scenes -- count as you
 go, this is a hard requirement. Each scene's "narration" is the exact words
 spoken over that beat, and all of them joined in order are the whole script,
@@ -394,22 +432,22 @@ def _request_compare_package(prompt, car_count, max_scenes):
     return package
 
 
-def research_comparison(cars, theme_hint="", max_attempts=3):
+def research_comparison(cars, theme_hint="", max_attempts=3, views=None):
     """A verified side-by-side comparison script for these cars."""
     style = COMPARE_STYLES[len(cars)]
-    prompt = compare_prompt(cars, style, theme_hint)
+    prompt = compare_prompt(cars, style, theme_hint, views)
     package = None
     for attempt in range(1, max_attempts + 1):
         package = _request_compare_package(prompt, len(cars), style["scenes"][1])
-        problems = compare_violations(package, cars)
+        problems = compare_violations(package, cars, views)
         if not problems:
             break
         print(f"[compare] Attempt {attempt}: {len(problems)} problem(s) -- " + "; ".join(problems))
         if attempt < max_attempts:
-            prompt = (compare_prompt(cars, style, theme_hint)
+            prompt = (compare_prompt(cars, style, theme_hint, views)
                       + "\n\nYour previous attempt had these problems. Fix every one:\n"
                       + "\n".join(f"- {problem}" for problem in problems))
-    problems = compare_violations(package, cars)
+    problems = compare_violations(package, cars, views)
     if problems:
         # Shipped anyway, loudly, exactly as the single-car build does.
         package["rule_violations"] = problems
@@ -418,7 +456,7 @@ def research_comparison(cars, theme_hint="", max_attempts=3):
     return _plain_dashes_everywhere(package)
 
 
-def compare_violations(package, cars):
+def compare_violations(package, cars, views=None):
     """Everything wrong with a comparison script, in plain words."""
     problems = []
     scenes = (package or {}).get("scenes") or []
@@ -452,6 +490,13 @@ def compare_violations(package, cars):
     types = [scene.get("media_type") for scene in scenes]
     if len(set(types)) < 2:
         problems.append("every scene shows the same view, so the picture never changes")
+    if views:
+        for index, kind in enumerate(types):
+            beat = "exterior" if kind in ("wheel", "detail") else kind
+            if beat and beat not in views:
+                problems.append(
+                    f"scene {index + 1} is about the {kind}, and there are no {kind} "
+                    "photographs of these cars to show while it is said")
     if not re.search(r"\?\s*$", (scenes[-1].get("narration") or "").strip()):
         problems.append("the last scene does not end on a question to the viewer")
     problems.extend(_structure_violations(scenes, cars))
@@ -696,6 +741,19 @@ def caption_slots(downloaded):
     return slots
 
 
+# What gather_manual_media calls each view, and what this module calls
+# it. The single-car build names a category after where the photo came
+# from; a comparison asks for a view by slot.
+CATEGORY_SLOTS = {
+    "exterior_front": "front",
+    "exterior_side": "side",
+    "exterior_rear": "rear",
+    "exterior_full": "side",
+    "engine_bay": "engine",
+    "interior": "interior",
+}
+
+
 def listing_photos(car, index, images_dir, scraper_dir=SCRAPER_DIR, run=None):
     """One car's five slots, scraped straight from its own listing.
 
@@ -763,7 +821,15 @@ def _photos_by_car(cars, images_dir):
             # a band that silently stayed empty, and a finished video of
             # names and prices on a white card with no cars in it.
             item["path"] = f"images/{item['path']}"
-            found.setdefault(item.get("category") or item.get("type"), item)
+            # Back to the five slot names this module asks its questions
+            # in. gather_manual_media answers in the single-car build's
+            # vocabulary -- "exterior_side", "engine_bay" -- so keying on
+            # what it returns meant the exterior beats matched nothing at
+            # all and fell through to the one key that did match. The
+            # video opened on three dashboards.
+            slot = CATEGORY_SLOTS.get(item.get("category"), item.get("category"))
+            item["category"] = slot
+            found.setdefault(slot or item.get("type"), item)
         by_car.append(found)
     return by_car
 
@@ -1034,7 +1100,11 @@ def build_compare(args):
     # car used to die after the script had been written and paid for.
     by_car = _photos_by_car(cars, images_dir)
 
-    package = research_comparison(cars, theme_hint=theme)
+    # The script is written against the photographs that exist, not
+    # against the ones a comparison usually has.
+    views = available_views(by_car)
+    print(f"[compare] Beats available: {', '.join(sorted(views))}.")
+    package = research_comparison(cars, theme_hint=theme, views=views)
     scenes = package["scenes"]
 
     # One composited frame per scene: the whole row stacked in the same

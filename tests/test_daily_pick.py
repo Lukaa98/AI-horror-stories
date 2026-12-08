@@ -970,3 +970,19 @@ def test_a_fallback_comparison_with_no_prices_still_produces_a_video():
 
     plan = daily_pick.plan_day(listings, ask=boom, want="compare")
     assert plan["mode"] == "compare" and len(plan["cars"]) == 2
+
+
+def test_the_planners_theme_never_carries_a_wide_dash():
+    """It writes in prose and reaches for an en dash the way prose does:
+    one run came back with "what would you buy for $35-39K" spelled with
+    an en dash. The theme travels into the script's brief and towards the
+    title, and nothing on this channel uses one."""
+    def dashes(candidates, want="auto"):
+        return {"mode": "compare", "cars": [0, 1],
+                "theme": "three cars – all under — thirty grand",
+                "why": "same – money"}
+
+    plan = daily_pick.plan_day(_candidates(), ask=dashes, want="compare")
+    assert "–" not in plan["theme"] and "—" not in plan["theme"], plan["theme"]
+    assert "–" not in plan["why"], plan["why"]
+    assert "-" in plan["theme"]

@@ -503,6 +503,14 @@ the script should open on, e.g. "three German saloons under thirty grand".
 """
 
 
+def _plain(text):
+    """House style: no em or en dashes in anything a person will read."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from youtube_metadata import plain_dashes
+
+    return plain_dashes(text)
+
+
 def _fallback(candidates, want, why):
     """Today's video when the planner's answer cannot be used.
 
@@ -575,8 +583,12 @@ def plan_day(candidates, ask=None, want="auto"):
     if mode == "compare" and len(indexes) >= 2:
         chosen = [candidates[i] for i in indexes[:3]]
         return {"mode": "compare", "cars": chosen,
-                "theme": (answer.get("theme") or "").strip(),
-                "why": (answer.get("why") or "").strip()}
+                # The planner writes in prose and reaches for an en dash
+                # ("$35-39K") the way prose does. The theme travels into
+                # the script's brief and, through it, towards the title,
+                # and nothing on this channel uses a wide dash.
+                "theme": _plain(answer.get("theme")),
+                "why": _plain(answer.get("why"))}
     if indexes and want != "compare":
         return {"mode": "single", "cars": [candidates[indexes[0]]], "theme": "",
                 "why": (answer or {}).get("why", "")}
