@@ -1089,15 +1089,15 @@ def test_a_table_of_long_figures_shrinks_rather_than_spreading(tmp_path):
     assert max(xs) <= 1080 * nv.COMPARE_TABLE_MAX_WIDTH_RATIO, max(xs)
 
 
-def test_the_voice_is_recorded_once_at_its_own_pace():
-    """It was asked to speak at 1.35 and then slowed back to 0.92 by the
-    time-stretch to get inside the duration window: two transformations
-    stacked on one take, and the pitch wandered across it. The stretch
-    alone preserves pitch, which is what it is for."""
-    import inspect
+def test_the_narration_speed_is_only_a_raw_tts_setting():
+    """NARRATION_ENGINE is gpt-audio, which has no speed control at all,
+    so this number is ignored on the path every build actually takes.
+    Written down because a reading of the voice wandering in pitch was
+    blamed on it, and neither it nor the time-stretch touches the
+    register: gpt-audio picks its own per call, 132 to 160 Hz."""
+    import narrator_script
 
-    source = inspect.getsource(compare.build_compare)
-    assert "FAST_TTS_SPEED" not in source, source[source.find("synthesize_narration") - 200:]
-    assert "speed=1.0" in source
-    # And the stretch is still what hits the target length.
-    assert "normalize_audio_duration" in source
+    assert narrator_script.NARRATION_ENGINE == "gpt-audio"
+    source = __import__("inspect").getsource(narrator_script.synthesize_narration)
+    assert "if NARRATION_ENGINE == \"gpt-audio\"" in source
+    assert "speed=speed" in source or "speed=speed if speed" in source
