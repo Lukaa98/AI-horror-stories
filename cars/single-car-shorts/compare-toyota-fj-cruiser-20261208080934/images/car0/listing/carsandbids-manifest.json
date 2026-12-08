@@ -1,0 +1,245 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-08T08:09:52.057Z",
+  "query": "2008 Toyota FJ Cruiser",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/30MYRL2p/2008-toyota-fj-cruiser",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/30MYRL2p/2008-toyota-fj-cruiser",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 21,
+      "sale_price": 11000,
+      "sale_type": "bid_to",
+      "page_title": "2008 Toyota FJ Cruiser"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/30MYRL2p/2008-toyota-fj-cruiser",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 11000,
+    "sale_type": "bid_to",
+    "page_title": "2008 Toyota FJ Cruiser",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/KV0jDdxL-11hMjiI/edit/7Dv9C.jpg?t=179553443286",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2008 Toyota FJ Cruiser",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 409804
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/interior/KV0jDdxL-A8bSZlp/edit/TcG3O.jpg?t=179553436255",
+      "labels": [
+        "interior"
+      ],
+      "section": "2008 Toyota FJ Cruiser",
+      "width": 512,
+      "height": 341,
+      "bytes": 273667
+    },
+    {
+      "path": "interior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/interior/KV0jDdxL-EtFq4L0/edit/IcRA0.jpg?t=179553433834",
+      "labels": [
+        "interior"
+      ],
+      "section": "2008 Toyota FJ Cruiser",
+      "width": 512,
+      "height": 341,
+      "bytes": 309593
+    },
+    {
+      "path": "interior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/interior/KV0jDdxL-6BJYIQf/edit/RdN0R.jpg?t=179553438548",
+      "labels": [
+        "interior"
+      ],
+      "section": "2008 Toyota FJ Cruiser",
+      "width": 512,
+      "height": 341,
+      "bytes": 246612
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/KV0jDdxL-h6zhegf/edit/wVnc5.jpg?t=179553446197",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2008 Toyota FJ Cruiser",
+      "width": 512,
+      "height": 341,
+      "bytes": 392656
+    },
+    {
+      "path": "exterior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/exterior/KV0jDdxL-7LDHGft/edit/IXH1q.jpg?t=179553448355",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2008 Toyota FJ Cruiser",
+      "width": 512,
+      "height": 341,
+      "bytes": 431603
+    },
+    {
+      "path": "exterior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/KV0jDdxL-h_5bDPa/edit/q_lhi.jpg?t=179553450634",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2008 Toyota FJ Cruiser",
+      "width": 512,
+      "height": 341,
+      "bytes": 415302
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/exterior/KV0jDdxL-wQsKguC/edit/2qx1C.jpg?t=179553456775",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2008 Toyota FJ Cruiser",
+      "width": 512,
+      "height": 341,
+      "bytes": 327583
+    },
+    {
+      "path": "exterior-09.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/fe7df35d320380318859a830e3415d3ea18f103d/attachments/30MYRL2p-v8kHaD_.jpeg?t=179667744240",
+      "labels": [
+        "exterior"
+      ],
+      "section": "Comments & Bids",
+      "width": 180,
+      "height": 389,
+      "bytes": 184494
+    },
+    {
+      "path": "exterior-10.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/fe7df35d320380318859a830e3415d3ea18f103d/attachments/30MYRL2p-dDSQk5l.jpeg?t=179667402185",
+      "labels": [
+        "exterior"
+      ],
+      "section": "Comments & Bids",
+      "width": 180,
+      "height": 259,
+      "bytes": 182069
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/6cdc5f8b5ba876bdb86eb445cad1648c67ebb81f/photos/rGqDOgk2-zRpzACJ.jpeg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 15990 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/photos/9AM7lVl8-mJGOmjW.jpeg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 2787 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/75005da0d0e40b4f830299bbc357c1339f297cdb/photos/3yGZm1X7-lyUMASQ.jpeg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 4954 bytes"
+    },
+    {
+      "path": "exterior-14.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/6382b2b373d81ee66a3fa218c6b82396b8c1d723/photos/3Lw8J6zR-etpym7HgHz.jpeg",
+      "labels": [
+        "exterior"
+      ],
+      "section": "Comments & Bids",
+      "width": 80,
+      "height": 80,
+      "bytes": 31491
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/53310958b1b8e4fe219a2ce981113998/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/53310958b1b8e4fe219a2ce981113998/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2008 Toyota FJ Cruiser",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/53310958b1b8e4fe219a2ce981113998/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/30MYRL2p/2008-toyota-fj-cruiser",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/53310958b1b8e4fe219a2ce981113998/manifest/video.m3u8",
+      "auction_title": "2008 Toyota FJ Cruiser",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/f3971de9989f1839af2ceb84acd958da/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/f3971de9989f1839af2ceb84acd958da/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2008 Toyota FJ Cruiser",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/f3971de9989f1839af2ceb84acd958da/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/30MYRL2p/2008-toyota-fj-cruiser",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/f3971de9989f1839af2ceb84acd958da/manifest/video.m3u8",
+      "auction_title": "2008 Toyota FJ Cruiser",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/297056bfd80ba74ba72a1a2059bd8a9f/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/297056bfd80ba74ba72a1a2059bd8a9f/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2008 Toyota FJ Cruiser",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/297056bfd80ba74ba72a1a2059bd8a9f/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/30MYRL2p/2008-toyota-fj-cruiser",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/297056bfd80ba74ba72a1a2059bd8a9f/manifest/video.m3u8",
+      "auction_title": "2008 Toyota FJ Cruiser",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/32755d6c4c78db80b45b650053728666/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/32755d6c4c78db80b45b650053728666/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2008 Toyota FJ Cruiser",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/32755d6c4c78db80b45b650053728666/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/30MYRL2p/2008-toyota-fj-cruiser",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/32755d6c4c78db80b45b650053728666/manifest/video.m3u8",
+      "auction_title": "2008 Toyota FJ Cruiser",
+      "auction_year": null,
+      "search_score": 100
+    }
+  ]
+}

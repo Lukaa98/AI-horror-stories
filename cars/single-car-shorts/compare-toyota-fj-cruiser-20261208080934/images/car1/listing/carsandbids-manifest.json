@@ -1,0 +1,198 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-08T08:12:27.828Z",
+  "query": "1999 Toyota Land Cruiser",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/9eNXNNAg/1999-toyota-land-cruiser",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/9eNXNNAg/1999-toyota-land-cruiser",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 44,
+      "sale_price": 10300,
+      "sale_type": "bid_to",
+      "page_title": "1999 Toyota Land Cruiser"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/9eNXNNAg/1999-toyota-land-cruiser",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 10300,
+    "sale_type": "bid_to",
+    "page_title": "1999 Toyota Land Cruiser",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ec7d9357eefc506a7c9d6a2de819abf04834c03c/photos/exterior/9QX7P0XE-F_kpy95/edit/SGVYy.jpg?t=179562736336",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1999 Toyota Land Cruiser",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 278022
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ec7d9357eefc506a7c9d6a2de819abf04834c03c/photos/exterior/9QX7P0XE-ZGsSONl/edit/UAxhJ.jpg?t=179562759862",
+      "labels": [
+        "interior"
+      ],
+      "section": "1999 Toyota Land Cruiser",
+      "width": 512,
+      "height": 341,
+      "bytes": 162934
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/ccf50642200dc21a7ec05e8de52515ccd39fa8fd/photos/3pPVWAeY-djPuExF.jpeg",
+      "labels": [
+        "detail",
+        "exterior"
+      ],
+      "error": "Too small: 7744 bytes"
+    },
+    {
+      "path": "interior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ec7d9357eefc506a7c9d6a2de819abf04834c03c/photos/exterior/9QX7P0XE-mDRZDNA/edit/Mc09M.jpg?t=179562761296",
+      "labels": [
+        "interior"
+      ],
+      "section": "1999 Toyota Land Cruiser",
+      "width": 512,
+      "height": 341,
+      "bytes": 199955
+    },
+    {
+      "path": "interior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ec7d9357eefc506a7c9d6a2de819abf04834c03c/photos/interior/9QX7P0XE-vS565BW/edit/H3JYS.jpg?t=179562763152",
+      "labels": [
+        "interior"
+      ],
+      "section": "1999 Toyota Land Cruiser",
+      "width": 512,
+      "height": 341,
+      "bytes": 139992
+    },
+    {
+      "path": "exterior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ec7d9357eefc506a7c9d6a2de819abf04834c03c/photos/exterior/9QX7P0XE-JOTycZG/edit/YAniS.jpg?t=179562739959",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1999 Toyota Land Cruiser",
+      "width": 512,
+      "height": 341,
+      "bytes": 256875
+    },
+    {
+      "path": "exterior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ec7d9357eefc506a7c9d6a2de819abf04834c03c/photos/application/s-UYqRiCb/edit/hi_L5.jpg?t=179562743825",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1999 Toyota Land Cruiser",
+      "width": 512,
+      "height": 341,
+      "bytes": 300676
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ec7d9357eefc506a7c9d6a2de819abf04834c03c/photos/exterior/9QX7P0XE-UJ2nvHc/edit/VvGVw.jpg?t=179562746938",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1999 Toyota Land Cruiser",
+      "width": 512,
+      "height": 341,
+      "bytes": 282960
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ec7d9357eefc506a7c9d6a2de819abf04834c03c/photos/exterior/9QX7P0XE-9-rYiS6/edit/E7TQR.jpg?t=179562755749",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1999 Toyota Land Cruiser",
+      "width": 512,
+      "height": 341,
+      "bytes": 259064
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/91032ad7bbcb6cf72875e8e8207dcfba80173f7c/photos/9AM7lVl8-mJGOmjW.jpeg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 2787 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/ad75c83873decc439c994cdcad79bb0ec63834ff/photos/rGjYJEbN-fsVc3XV.jpeg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 6854 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/df6d2950dd36019d5d6e01f38366f76f5c3012ae/photos/rkOLy01b-roPnG7OQYue.jpg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 9408 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/394fa559efe264e998fafb07bc940beb90f33c09/photos/3OZ7lZY9-DeMMFzwpf.JPG",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 10856 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/ac5b7e8647282826e9b8fd7b77a2cb1ad4db9b8b/photos/3qwWDVgN-SNJXgc0.jpeg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 9208 bytes"
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/32febde5361629785fa2f871e84ec831/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/32febde5361629785fa2f871e84ec831/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "1999 Toyota Land Cruiser",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/32febde5361629785fa2f871e84ec831/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/9eNXNNAg/1999-toyota-land-cruiser",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/32febde5361629785fa2f871e84ec831/manifest/video.m3u8",
+      "auction_title": "1999 Toyota Land Cruiser",
+      "auction_year": null,
+      "search_score": 100
+    }
+  ]
+}
