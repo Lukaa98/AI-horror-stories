@@ -1,0 +1,189 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-08T00:35:16.414Z",
+  "query": "2012 BMW 335i Convertible",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/rEJEwGDP/2012-bmw-335i-convertible",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/rEJEwGDP/2012-bmw-335i-convertible",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 43,
+      "sale_price": 5500,
+      "sale_type": "sold",
+      "page_title": "2012 BMW 335i Convertible"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/rEJEwGDP/2012-bmw-335i-convertible",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 5500,
+    "sale_type": "sold",
+    "page_title": "2012 BMW 335i Convertible",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/3vLPozgk-DkP6Ao0/edit/auFDl.jpg?t=179605100838",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2012 BMW 335i Convertible",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 354221
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/3vLPozgk-xB4one5/edit/7q3FJ.jpg?t=179565659665",
+      "labels": [
+        "interior"
+      ],
+      "section": "2012 BMW 335i Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 290475
+    },
+    {
+      "path": "interior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/3vLPozgk-CZXZBcJ/edit/LKE0u.jpg?t=179565660989",
+      "labels": [
+        "interior"
+      ],
+      "section": "2012 BMW 335i Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 274153
+    },
+    {
+      "path": "interior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/interior/3vLPozgk-bxSt31T/edit/_5rPc.jpg?t=179565662059",
+      "labels": [
+        "interior"
+      ],
+      "section": "2012 BMW 335i Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 260136
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/3vLPozgk-lC9x7ru/edit/sO_On.jpg?t=179565645499",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2012 BMW 335i Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 256312
+    },
+    {
+      "path": "exterior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/3vLPozgk-5SABrsU/edit/SMd4z.jpg?t=179565649737",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2012 BMW 335i Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 313739
+    },
+    {
+      "path": "exterior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/3vLPozgk-Gpm20Mx/edit/ki3dm.jpg?t=179565652728",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2012 BMW 335i Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 319284
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/3vLPozgk-nGJcKa0/edit/O61fr.jpg?t=179565655490",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2012 BMW 335i Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 259676
+    },
+    {
+      "path": "exterior-09.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/34e7dde02f43e3fbf0223832a7234391dfdfb82d/photos/35Gv5RDR-BkbSqTS.jpeg",
+      "labels": [
+        "exterior"
+      ],
+      "section": "Comments & Bids",
+      "width": 80,
+      "height": 80,
+      "bytes": 21430
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/b327863c4a117c278a5b95bf0985a02aa6258e1f/photos/rkqqeGYk-Cy0jdGU.jpeg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 6432 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/d9e102421574656903445606d3b6defce01c0fbf/photos/3zbER4eP-jhYmYB_.jpeg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 13495 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/3658195a6fecdfd500eb5e1464fd7121aa97f4da/photos/rM2Om05m-7M9A3ijLkTW.jpg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 13391 bytes"
+    },
+    {
+      "path": "exterior-13.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/c698bf3fee384f7024f04570b8cd27edeb6be72b/photos/1JMFKsaJT.jpeg",
+      "labels": [
+        "exterior"
+      ],
+      "section": "Comments & Bids",
+      "width": 80,
+      "height": 80,
+      "bytes": 20157
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/416e60963037632a2170ef403734af7639b7a63c/photos/rwB8A6pa-O-zbp4e.jpeg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 7712 bytes"
+    }
+  ],
+  "videos": []
+}

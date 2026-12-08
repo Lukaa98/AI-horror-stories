@@ -1,0 +1,199 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-08T00:33:08.789Z",
+  "query": "2003 Mercedes-Benz SLK320",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/3vVlZmwj/2003-mercedes-benz-slk320",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/3vVlZmwj/2003-mercedes-benz-slk320",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 50,
+      "sale_price": 8700,
+      "sale_type": "sold",
+      "page_title": "2003 Mercedes-Benz SLK320"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/3vVlZmwj/2003-mercedes-benz-slk320",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 8700,
+    "sale_type": "sold",
+    "page_title": "2003 Mercedes-Benz SLK320",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/d32c8dde23a1411d0ef2e05bea168897e96c369b/photos/exterior/rG56WRD2-pFw_P8G/edit/XrGv-.jpg?t=179561656308",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2003 Mercedes-Benz SLK320",
+      "width": 512,
+      "height": 341,
+      "bytes": 301722
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/interior/rG56WRD2-fgJdzRl/edit/vs7ml.jpg?t=179599279745",
+      "labels": [
+        "interior"
+      ],
+      "section": "2003 Mercedes-Benz SLK320",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 292272
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/7ae72d89a9eeeda5af0e4e67d23f897497f41dec/photos/Kmq05vV6-9NuW9_B.jpg",
+      "labels": [
+        "detail",
+        "exterior"
+      ],
+      "error": "Too small: 9242 bytes"
+    },
+    {
+      "path": "interior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/d32c8dde23a1411d0ef2e05bea168897e96c369b/photos/interior/rG56WRD2-phyMLd3/edit/uMiug.jpg?t=179561652366",
+      "labels": [
+        "interior"
+      ],
+      "section": "2003 Mercedes-Benz SLK320",
+      "width": 512,
+      "height": 341,
+      "bytes": 304740
+    },
+    {
+      "path": "interior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/d32c8dde23a1411d0ef2e05bea168897e96c369b/photos/interior/rG56WRD2-eIp5Stl/edit/BUQjW.jpg?t=179561627972",
+      "labels": [
+        "interior"
+      ],
+      "section": "2003 Mercedes-Benz SLK320",
+      "width": 512,
+      "height": 341,
+      "bytes": 228610
+    },
+    {
+      "path": "exterior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/d32c8dde23a1411d0ef2e05bea168897e96c369b/photos/exterior/rG56WRD2-JPmwyIf/edit/4qETu.jpg?t=179561647240",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2003 Mercedes-Benz SLK320",
+      "width": 512,
+      "height": 341,
+      "bytes": 352748
+    },
+    {
+      "path": "exterior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/d32c8dde23a1411d0ef2e05bea168897e96c369b/photos/exterior/rG56WRD2-EVISYPQ/edit/CwDRa.jpg?t=179561662980",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2003 Mercedes-Benz SLK320",
+      "width": 512,
+      "height": 341,
+      "bytes": 235777
+    },
+    {
+      "path": "exterior-08.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/7ae72d89a9eeeda5af0e4e67d23f897497f41dec/attachments/3vVlZmwj-zMOH5zX.jpeg?t=179667294730",
+      "labels": [
+        "exterior"
+      ],
+      "section": "Comments & Bids",
+      "width": 180,
+      "height": 135,
+      "bytes": 120942
+    },
+    {
+      "path": "exterior-09.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/7ae72d89a9eeeda5af0e4e67d23f897497f41dec/attachments/3vVlZmwj-theiABL.jpeg?t=179667294740",
+      "labels": [
+        "exterior"
+      ],
+      "section": "Comments & Bids",
+      "width": 180,
+      "height": 135,
+      "bytes": 133784
+    },
+    {
+      "path": "exterior-10.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/7ae72d89a9eeeda5af0e4e67d23f897497f41dec/attachments/3vVlZmwj-N7L1g03.jpeg?t=179667294890",
+      "labels": [
+        "exterior"
+      ],
+      "section": "Comments & Bids",
+      "width": 180,
+      "height": 135,
+      "bytes": 394330
+    },
+    {
+      "path": "exterior-11.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/7ae72d89a9eeeda5af0e4e67d23f897497f41dec/attachments/3vVlZmwj-D6hQkCU.jpeg?t=179667244078",
+      "labels": [
+        "exterior"
+      ],
+      "section": "Comments & Bids",
+      "width": 180,
+      "height": 135,
+      "bytes": 268576
+    },
+    {
+      "path": "exterior-12.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/7ae72d89a9eeeda5af0e4e67d23f897497f41dec/attachments/3vVlZmwj-nbTIBCk.jpeg?t=179667231643",
+      "labels": [
+        "exterior"
+      ],
+      "section": "Comments & Bids",
+      "width": 180,
+      "height": 135,
+      "bytes": 266395
+    },
+    {
+      "path": "exterior-13.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/7ae72d89a9eeeda5af0e4e67d23f897497f41dec/attachments/3vVlZmwj-p0KGUZV.jpeg?t=179667117906",
+      "labels": [
+        "exterior"
+      ],
+      "section": "Comments & Bids",
+      "width": 180,
+      "height": 135,
+      "bytes": 359021
+    },
+    {
+      "path": "exterior-14.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/7ae72d89a9eeeda5af0e4e67d23f897497f41dec/attachments/3vVlZmwj-qbDEf23.jpeg?t=179666889347",
+      "labels": [
+        "exterior"
+      ],
+      "section": "Comments & Bids",
+      "width": 180,
+      "height": 135,
+      "bytes": 253407
+    }
+  ],
+  "videos": []
+}

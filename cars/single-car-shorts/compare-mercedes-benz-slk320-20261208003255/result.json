@@ -1,0 +1,2166 @@
+{
+  "compare": {
+    "cars": [
+      {
+        "label": "2003 Mercedes-Benz SLK320",
+        "url": "https://carsandbids.com/auctions/3vVlZmwj/2003-mercedes-benz-slk320",
+        "worth": "$8,700"
+      },
+      {
+        "label": "2012 BMW 335i Convertible",
+        "url": "https://carsandbids.com/auctions/rEJEwGDP/2012-bmw-335i-convertible",
+        "worth": "$5,500"
+      },
+      {
+        "label": "2016 Audi S5 Cabriolet",
+        "url": "https://carsandbids.com/auctions/3LeeWNaY/2016-audi-s5-cabriolet",
+        "worth": "$12,300"
+      }
+    ],
+    "theme": "Three German drop-tops for under thirteen grand"
+  },
+  "build_inputs": {
+    "cars": "{\"theme\": \"Three German drop-tops for under thirteen grand\", \"cars\": [{\"url\": \"https://carsandbids.com/auctions/3vVlZmwj/2003-mercedes-benz-slk320\", \"label\": \"2003 Mercedes-Benz SLK320\", \"worth\": \"$8,700\", \"notes\": \"\"}, {\"url\": \"https://carsandbids.com/auctions/rEJEwGDP/2012-bmw-335i-convertible\", \"label\": \"2012 BMW 335i Convertible\", \"worth\": \"$5,500\", \"notes\": \"\"}, {\"url\": \"https://carsandbids.com/auctions/3LeeWNaY/2016-audi-s5-cabriolet\", \"label\": \"2016 Audi S5 Cabriolet\", \"worth\": \"$12,300\", \"notes\": \"\"}]}",
+    "theme": "Three German drop-tops for under thirteen grand",
+    "voice": "onyx"
+  },
+  "title": "Three German drop-tops for under thirteen grand",
+  "youtube_title": "3 German Convertibles Under $13K: Mercedes vs. BMW vs. Audi",
+  "theme": "Three German drop-tops for under thirteen grand",
+  "cars": [
+    {
+      "label": "2003 Mercedes-Benz SLK320",
+      "horsepower": 215,
+      "zero_to_sixty_seconds": 6.6,
+      "price_today": "$8,700 (supplied estimate)",
+      "the_catch": "The only one without a back seat, and it makes the least power. Performance figures are factory ratings. ([ragtop.org](https://ragtop.org/mbbrochures/2003/SLK-Class.pdf?utm_source=openai#page=6))"
+    },
+    {
+      "label": "2012 BMW 335i Convertible",
+      "horsepower": 300,
+      "zero_to_sixty_seconds": 5.7,
+      "price_today": "$5,500 (supplied estimate)",
+      "the_catch": "The cheapest here, but the modified exhaust could keep it from passing emissions testing in some states. Performance figures are stock factory ratings for the automatic. ([carsandbids.com](https://carsandbids.com/auctions/rEJEwGDP/2012-bmw-335i-convertible))"
+    },
+    {
+      "label": "2016 Audi S5 Cabriolet",
+      "horsepower": 333,
+      "zero_to_sixty_seconds": 5.3,
+      "price_today": "$12,300 (supplied estimate)",
+      "the_catch": "The most expensive of the three, and the listing reports accident history. Performance figures are factory ratings. ([carsandbids.com](https://carsandbids.com/auctions/3LeeWNaY/2016-audi-s5-cabriolet))"
+    }
+  ],
+  "scenes": [
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "All Three Fit $13K",
+      "narration": "Mercedes SLK320, BMW 335i Convertible, Audi S5 Cabriolet. All three are under thirteen grand at these estimates. But that budget buys very different things.",
+      "photo_label": null,
+      "stat_label": "Budget",
+      "stat_value": "$13,000",
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "interior",
+      "focus": 1,
+      "headline": "Mercedes Seats Just Two",
+      "narration": "The Mercedes is eight thousand seven hundred dollars, with two hundred fifteen horsepower. That's less than either rival, and it's the only one without a back seat.",
+      "photo_label": "2003 Mercedes-Benz SLK320 | $8,700",
+      "stat_label": "Factory Power",
+      "stat_value": "215 hp",
+      "stat_label_2": "Seats",
+      "stat_value_2": "2",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": null,
+      "headline": "Only Mercedes Skips Boost",
+      "narration": "Pop the hoods. The Mercedes V-six skips the boost, the BMW puts a turbo on its straight six, and the Audi supercharges its V-six.",
+      "photo_label": null,
+      "stat_label": "Cylinders Per Engine",
+      "stat_value": "6",
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": 2,
+      "headline": "BMW Costs The Least",
+      "narration": "At fifty-five hundred dollars, the BMW is the cheapest. It's rated at three hundred horsepower stock, but the modified exhaust could make emissions testing a headache.",
+      "photo_label": "2012 BMW 335i Convertible | $5,500",
+      "stat_label": "Stock Power",
+      "stat_value": "300 hp",
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": 3,
+      "headline": "Audi Costs The Most",
+      "narration": "The Audi brings three hundred thirty-three horsepower and the only all-wheel drive here. It's also the priciest at twelve thousand three hundred dollars, even with accident history.",
+      "photo_label": "2016 Audi S5 Cabriolet | $12,300",
+      "stat_label": "Factory Power",
+      "stat_value": "333 hp",
+      "stat_label_2": "Driven Wheels",
+      "stat_value_2": "4",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "Only Audi Goes Soft",
+      "narration": "The Mercedes and BMW fold away hardtops. The Audi goes with a fabric roof instead.",
+      "photo_label": "Roof-up side profiles",
+      "stat_label": "Hardtops",
+      "stat_value": "2",
+      "stat_label_2": "Soft Tops",
+      "stat_value_2": "1",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "The Keys Are Yours",
+      "narration": "If you had to put one in your driveway, which one would you take?",
+      "photo_label": null,
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    }
+  ],
+  "script": "Mercedes SLK320, BMW 335i Convertible, Audi S5 Cabriolet. All three are under thirteen grand at these estimates. But that budget buys very different things. The Mercedes is eight thousand seven hundred dollars, with two hundred fifteen horsepower. That's less than either rival, and it's the only one without a back seat. Pop the hoods. The Mercedes V-six skips the boost, the BMW puts a turbo on its straight six, and the Audi supercharges its V-six. At fifty-five hundred dollars, the BMW is the cheapest. It's rated at three hundred horsepower stock, but the modified exhaust could make emissions testing a headache. The Audi brings three hundred thirty-three horsepower and the only all-wheel drive here. It's also the priciest at twelve thousand three hundred dollars, even with accident history. The Mercedes and BMW fold away hardtops. The Audi goes with a fabric roof instead. If you had to put one in your driveway, which one would you take?",
+  "voice_preset": "onyx",
+  "tts_speed": null,
+  "narration": {
+    "engine": "gpt-audio",
+    "model": "gpt-audio",
+    "voice": "echo",
+    "pitch": {
+      "measured_hz": 152.38095238095238,
+      "result_hz": 152.38095238095238
+    },
+    "tts_speed": null
+  },
+  "target_duration_seconds": 58.0,
+  "normalized_audio_duration_seconds": 53.901,
+  "audio_path": "/home/runner/work/AI-horror-stories/AI-horror-stories/cars/single-car-shorts/compare-mercedes-benz-slk320-20261208003255/narration.mp3",
+  "duration_seconds": 53.91,
+  "mouth_timeline": [
+    {
+      "start": 0.0,
+      "end": 0.45,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.45,
+      "end": 0.54,
+      "mouth": "small"
+    },
+    {
+      "start": 0.54,
+      "end": 0.63,
+      "mouth": "wide"
+    },
+    {
+      "start": 0.63,
+      "end": 0.72,
+      "mouth": "small"
+    },
+    {
+      "start": 0.72,
+      "end": 0.9,
+      "mouth": "wide"
+    },
+    {
+      "start": 0.9,
+      "end": 1.08,
+      "mouth": "small"
+    },
+    {
+      "start": 1.08,
+      "end": 1.17,
+      "mouth": "closed"
+    },
+    {
+      "start": 1.17,
+      "end": 1.26,
+      "mouth": "wide"
+    },
+    {
+      "start": 1.26,
+      "end": 1.35,
+      "mouth": "small"
+    },
+    {
+      "start": 1.35,
+      "end": 1.44,
+      "mouth": "wide"
+    },
+    {
+      "start": 1.44,
+      "end": 1.71,
+      "mouth": "small"
+    },
+    {
+      "start": 1.71,
+      "end": 1.8,
+      "mouth": "closed"
+    },
+    {
+      "start": 1.8,
+      "end": 1.89,
+      "mouth": "small"
+    },
+    {
+      "start": 1.89,
+      "end": 1.98,
+      "mouth": "closed"
+    },
+    {
+      "start": 1.98,
+      "end": 2.16,
+      "mouth": "small"
+    },
+    {
+      "start": 2.16,
+      "end": 2.52,
+      "mouth": "closed"
+    },
+    {
+      "start": 2.52,
+      "end": 2.7,
+      "mouth": "wide"
+    },
+    {
+      "start": 2.7,
+      "end": 3.15,
+      "mouth": "small"
+    },
+    {
+      "start": 3.15,
+      "end": 3.24,
+      "mouth": "closed"
+    },
+    {
+      "start": 3.24,
+      "end": 3.69,
+      "mouth": "small"
+    },
+    {
+      "start": 3.69,
+      "end": 3.78,
+      "mouth": "wide"
+    },
+    {
+      "start": 3.78,
+      "end": 3.87,
+      "mouth": "small"
+    },
+    {
+      "start": 3.87,
+      "end": 3.96,
+      "mouth": "wide"
+    },
+    {
+      "start": 3.96,
+      "end": 4.05,
+      "mouth": "closed"
+    },
+    {
+      "start": 4.05,
+      "end": 4.41,
+      "mouth": "small"
+    },
+    {
+      "start": 4.41,
+      "end": 4.77,
+      "mouth": "closed"
+    },
+    {
+      "start": 4.77,
+      "end": 4.86,
+      "mouth": "small"
+    },
+    {
+      "start": 4.86,
+      "end": 5.04,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.04,
+      "end": 5.4,
+      "mouth": "small"
+    },
+    {
+      "start": 5.4,
+      "end": 5.49,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.49,
+      "end": 5.58,
+      "mouth": "closed"
+    },
+    {
+      "start": 5.58,
+      "end": 5.67,
+      "mouth": "small"
+    },
+    {
+      "start": 5.67,
+      "end": 5.76,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.76,
+      "end": 6.12,
+      "mouth": "small"
+    },
+    {
+      "start": 6.12,
+      "end": 6.48,
+      "mouth": "closed"
+    },
+    {
+      "start": 6.48,
+      "end": 6.57,
+      "mouth": "small"
+    },
+    {
+      "start": 6.57,
+      "end": 6.66,
+      "mouth": "wide"
+    },
+    {
+      "start": 6.66,
+      "end": 7.02,
+      "mouth": "small"
+    },
+    {
+      "start": 7.02,
+      "end": 7.11,
+      "mouth": "closed"
+    },
+    {
+      "start": 7.11,
+      "end": 7.47,
+      "mouth": "small"
+    },
+    {
+      "start": 7.47,
+      "end": 7.56,
+      "mouth": "closed"
+    },
+    {
+      "start": 7.56,
+      "end": 8.55,
+      "mouth": "small"
+    },
+    {
+      "start": 8.55,
+      "end": 8.91,
+      "mouth": "closed"
+    },
+    {
+      "start": 8.91,
+      "end": 9.27,
+      "mouth": "small"
+    },
+    {
+      "start": 9.27,
+      "end": 9.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 9.36,
+      "end": 9.54,
+      "mouth": "wide"
+    },
+    {
+      "start": 9.54,
+      "end": 9.63,
+      "mouth": "small"
+    },
+    {
+      "start": 9.63,
+      "end": 9.72,
+      "mouth": "closed"
+    },
+    {
+      "start": 9.72,
+      "end": 9.99,
+      "mouth": "small"
+    },
+    {
+      "start": 9.99,
+      "end": 10.08,
+      "mouth": "closed"
+    },
+    {
+      "start": 10.08,
+      "end": 10.17,
+      "mouth": "wide"
+    },
+    {
+      "start": 10.17,
+      "end": 10.89,
+      "mouth": "small"
+    },
+    {
+      "start": 10.89,
+      "end": 11.16,
+      "mouth": "closed"
+    },
+    {
+      "start": 11.16,
+      "end": 11.52,
+      "mouth": "small"
+    },
+    {
+      "start": 11.52,
+      "end": 11.61,
+      "mouth": "wide"
+    },
+    {
+      "start": 11.61,
+      "end": 11.7,
+      "mouth": "small"
+    },
+    {
+      "start": 11.7,
+      "end": 11.88,
+      "mouth": "closed"
+    },
+    {
+      "start": 11.88,
+      "end": 11.97,
+      "mouth": "small"
+    },
+    {
+      "start": 11.97,
+      "end": 12.06,
+      "mouth": "closed"
+    },
+    {
+      "start": 12.06,
+      "end": 12.69,
+      "mouth": "small"
+    },
+    {
+      "start": 12.69,
+      "end": 12.78,
+      "mouth": "wide"
+    },
+    {
+      "start": 12.78,
+      "end": 13.32,
+      "mouth": "small"
+    },
+    {
+      "start": 13.32,
+      "end": 13.68,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.68,
+      "end": 13.77,
+      "mouth": "small"
+    },
+    {
+      "start": 13.77,
+      "end": 13.86,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.86,
+      "end": 13.95,
+      "mouth": "small"
+    },
+    {
+      "start": 13.95,
+      "end": 14.04,
+      "mouth": "wide"
+    },
+    {
+      "start": 14.04,
+      "end": 14.76,
+      "mouth": "small"
+    },
+    {
+      "start": 14.76,
+      "end": 14.85,
+      "mouth": "closed"
+    },
+    {
+      "start": 14.85,
+      "end": 15.03,
+      "mouth": "small"
+    },
+    {
+      "start": 15.03,
+      "end": 15.3,
+      "mouth": "closed"
+    },
+    {
+      "start": 15.3,
+      "end": 15.66,
+      "mouth": "small"
+    },
+    {
+      "start": 15.66,
+      "end": 15.75,
+      "mouth": "wide"
+    },
+    {
+      "start": 15.75,
+      "end": 16.02,
+      "mouth": "small"
+    },
+    {
+      "start": 16.02,
+      "end": 16.11,
+      "mouth": "closed"
+    },
+    {
+      "start": 16.11,
+      "end": 16.38,
+      "mouth": "small"
+    },
+    {
+      "start": 16.38,
+      "end": 16.47,
+      "mouth": "wide"
+    },
+    {
+      "start": 16.47,
+      "end": 16.74,
+      "mouth": "small"
+    },
+    {
+      "start": 16.74,
+      "end": 16.83,
+      "mouth": "closed"
+    },
+    {
+      "start": 16.83,
+      "end": 17.1,
+      "mouth": "small"
+    },
+    {
+      "start": 17.1,
+      "end": 17.19,
+      "mouth": "closed"
+    },
+    {
+      "start": 17.19,
+      "end": 17.37,
+      "mouth": "small"
+    },
+    {
+      "start": 17.37,
+      "end": 17.46,
+      "mouth": "wide"
+    },
+    {
+      "start": 17.46,
+      "end": 17.91,
+      "mouth": "small"
+    },
+    {
+      "start": 17.91,
+      "end": 18.0,
+      "mouth": "wide"
+    },
+    {
+      "start": 18.0,
+      "end": 18.27,
+      "mouth": "small"
+    },
+    {
+      "start": 18.27,
+      "end": 18.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.36,
+      "end": 18.54,
+      "mouth": "small"
+    },
+    {
+      "start": 18.54,
+      "end": 18.81,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.81,
+      "end": 18.9,
+      "mouth": "small"
+    },
+    {
+      "start": 18.9,
+      "end": 18.99,
+      "mouth": "wide"
+    },
+    {
+      "start": 18.99,
+      "end": 19.08,
+      "mouth": "closed"
+    },
+    {
+      "start": 19.08,
+      "end": 19.35,
+      "mouth": "small"
+    },
+    {
+      "start": 19.35,
+      "end": 19.44,
+      "mouth": "closed"
+    },
+    {
+      "start": 19.44,
+      "end": 19.53,
+      "mouth": "small"
+    },
+    {
+      "start": 19.53,
+      "end": 19.71,
+      "mouth": "closed"
+    },
+    {
+      "start": 19.71,
+      "end": 20.07,
+      "mouth": "small"
+    },
+    {
+      "start": 20.07,
+      "end": 20.16,
+      "mouth": "wide"
+    },
+    {
+      "start": 20.16,
+      "end": 21.69,
+      "mouth": "small"
+    },
+    {
+      "start": 21.69,
+      "end": 21.87,
+      "mouth": "closed"
+    },
+    {
+      "start": 21.87,
+      "end": 22.14,
+      "mouth": "small"
+    },
+    {
+      "start": 22.14,
+      "end": 22.23,
+      "mouth": "wide"
+    },
+    {
+      "start": 22.23,
+      "end": 22.32,
+      "mouth": "small"
+    },
+    {
+      "start": 22.32,
+      "end": 22.41,
+      "mouth": "wide"
+    },
+    {
+      "start": 22.41,
+      "end": 23.04,
+      "mouth": "small"
+    },
+    {
+      "start": 23.04,
+      "end": 23.31,
+      "mouth": "wide"
+    },
+    {
+      "start": 23.31,
+      "end": 23.76,
+      "mouth": "small"
+    },
+    {
+      "start": 23.76,
+      "end": 23.85,
+      "mouth": "wide"
+    },
+    {
+      "start": 23.85,
+      "end": 24.3,
+      "mouth": "small"
+    },
+    {
+      "start": 24.3,
+      "end": 24.48,
+      "mouth": "closed"
+    },
+    {
+      "start": 24.48,
+      "end": 24.75,
+      "mouth": "small"
+    },
+    {
+      "start": 24.75,
+      "end": 24.93,
+      "mouth": "wide"
+    },
+    {
+      "start": 24.93,
+      "end": 25.56,
+      "mouth": "small"
+    },
+    {
+      "start": 25.56,
+      "end": 25.65,
+      "mouth": "wide"
+    },
+    {
+      "start": 25.65,
+      "end": 26.64,
+      "mouth": "small"
+    },
+    {
+      "start": 26.64,
+      "end": 26.82,
+      "mouth": "closed"
+    },
+    {
+      "start": 26.82,
+      "end": 27.0,
+      "mouth": "small"
+    },
+    {
+      "start": 27.0,
+      "end": 27.09,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.09,
+      "end": 27.18,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.18,
+      "end": 27.27,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.27,
+      "end": 27.36,
+      "mouth": "small"
+    },
+    {
+      "start": 27.36,
+      "end": 27.54,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.54,
+      "end": 27.81,
+      "mouth": "small"
+    },
+    {
+      "start": 27.81,
+      "end": 27.99,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.99,
+      "end": 28.17,
+      "mouth": "small"
+    },
+    {
+      "start": 28.17,
+      "end": 28.35,
+      "mouth": "closed"
+    },
+    {
+      "start": 28.35,
+      "end": 28.71,
+      "mouth": "small"
+    },
+    {
+      "start": 28.71,
+      "end": 28.8,
+      "mouth": "wide"
+    },
+    {
+      "start": 28.8,
+      "end": 28.89,
+      "mouth": "small"
+    },
+    {
+      "start": 28.89,
+      "end": 28.98,
+      "mouth": "wide"
+    },
+    {
+      "start": 28.98,
+      "end": 29.79,
+      "mouth": "small"
+    },
+    {
+      "start": 29.79,
+      "end": 30.24,
+      "mouth": "closed"
+    },
+    {
+      "start": 30.24,
+      "end": 30.6,
+      "mouth": "small"
+    },
+    {
+      "start": 30.6,
+      "end": 30.69,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.69,
+      "end": 30.87,
+      "mouth": "small"
+    },
+    {
+      "start": 30.87,
+      "end": 31.05,
+      "mouth": "closed"
+    },
+    {
+      "start": 31.05,
+      "end": 31.5,
+      "mouth": "small"
+    },
+    {
+      "start": 31.5,
+      "end": 31.59,
+      "mouth": "wide"
+    },
+    {
+      "start": 31.59,
+      "end": 31.77,
+      "mouth": "small"
+    },
+    {
+      "start": 31.77,
+      "end": 31.86,
+      "mouth": "wide"
+    },
+    {
+      "start": 31.86,
+      "end": 32.04,
+      "mouth": "small"
+    },
+    {
+      "start": 32.04,
+      "end": 32.13,
+      "mouth": "wide"
+    },
+    {
+      "start": 32.13,
+      "end": 32.22,
+      "mouth": "small"
+    },
+    {
+      "start": 32.22,
+      "end": 32.49,
+      "mouth": "closed"
+    },
+    {
+      "start": 32.49,
+      "end": 32.85,
+      "mouth": "small"
+    },
+    {
+      "start": 32.85,
+      "end": 33.03,
+      "mouth": "wide"
+    },
+    {
+      "start": 33.03,
+      "end": 33.12,
+      "mouth": "small"
+    },
+    {
+      "start": 33.12,
+      "end": 33.21,
+      "mouth": "wide"
+    },
+    {
+      "start": 33.21,
+      "end": 33.48,
+      "mouth": "small"
+    },
+    {
+      "start": 33.48,
+      "end": 33.57,
+      "mouth": "wide"
+    },
+    {
+      "start": 33.57,
+      "end": 33.66,
+      "mouth": "small"
+    },
+    {
+      "start": 33.66,
+      "end": 33.75,
+      "mouth": "closed"
+    },
+    {
+      "start": 33.75,
+      "end": 34.56,
+      "mouth": "small"
+    },
+    {
+      "start": 34.56,
+      "end": 34.65,
+      "mouth": "closed"
+    },
+    {
+      "start": 34.65,
+      "end": 35.46,
+      "mouth": "small"
+    },
+    {
+      "start": 35.46,
+      "end": 35.82,
+      "mouth": "closed"
+    },
+    {
+      "start": 35.82,
+      "end": 36.09,
+      "mouth": "small"
+    },
+    {
+      "start": 36.09,
+      "end": 36.27,
+      "mouth": "wide"
+    },
+    {
+      "start": 36.27,
+      "end": 36.72,
+      "mouth": "small"
+    },
+    {
+      "start": 36.72,
+      "end": 36.81,
+      "mouth": "closed"
+    },
+    {
+      "start": 36.81,
+      "end": 37.17,
+      "mouth": "small"
+    },
+    {
+      "start": 37.17,
+      "end": 37.26,
+      "mouth": "closed"
+    },
+    {
+      "start": 37.26,
+      "end": 37.8,
+      "mouth": "small"
+    },
+    {
+      "start": 37.8,
+      "end": 37.89,
+      "mouth": "wide"
+    },
+    {
+      "start": 37.89,
+      "end": 38.25,
+      "mouth": "small"
+    },
+    {
+      "start": 38.25,
+      "end": 38.52,
+      "mouth": "closed"
+    },
+    {
+      "start": 38.52,
+      "end": 38.7,
+      "mouth": "small"
+    },
+    {
+      "start": 38.7,
+      "end": 38.79,
+      "mouth": "closed"
+    },
+    {
+      "start": 38.79,
+      "end": 38.88,
+      "mouth": "wide"
+    },
+    {
+      "start": 38.88,
+      "end": 39.24,
+      "mouth": "small"
+    },
+    {
+      "start": 39.24,
+      "end": 39.33,
+      "mouth": "wide"
+    },
+    {
+      "start": 39.33,
+      "end": 39.42,
+      "mouth": "small"
+    },
+    {
+      "start": 39.42,
+      "end": 39.6,
+      "mouth": "wide"
+    },
+    {
+      "start": 39.6,
+      "end": 39.69,
+      "mouth": "small"
+    },
+    {
+      "start": 39.69,
+      "end": 39.78,
+      "mouth": "wide"
+    },
+    {
+      "start": 39.78,
+      "end": 39.87,
+      "mouth": "small"
+    },
+    {
+      "start": 39.87,
+      "end": 39.96,
+      "mouth": "closed"
+    },
+    {
+      "start": 39.96,
+      "end": 40.14,
+      "mouth": "small"
+    },
+    {
+      "start": 40.14,
+      "end": 40.41,
+      "mouth": "closed"
+    },
+    {
+      "start": 40.41,
+      "end": 40.59,
+      "mouth": "small"
+    },
+    {
+      "start": 40.59,
+      "end": 40.68,
+      "mouth": "closed"
+    },
+    {
+      "start": 40.68,
+      "end": 40.77,
+      "mouth": "wide"
+    },
+    {
+      "start": 40.77,
+      "end": 41.04,
+      "mouth": "small"
+    },
+    {
+      "start": 41.04,
+      "end": 41.13,
+      "mouth": "closed"
+    },
+    {
+      "start": 41.13,
+      "end": 41.22,
+      "mouth": "small"
+    },
+    {
+      "start": 41.22,
+      "end": 41.31,
+      "mouth": "wide"
+    },
+    {
+      "start": 41.31,
+      "end": 41.58,
+      "mouth": "small"
+    },
+    {
+      "start": 41.58,
+      "end": 41.76,
+      "mouth": "closed"
+    },
+    {
+      "start": 41.76,
+      "end": 42.12,
+      "mouth": "small"
+    },
+    {
+      "start": 42.12,
+      "end": 42.21,
+      "mouth": "wide"
+    },
+    {
+      "start": 42.21,
+      "end": 42.3,
+      "mouth": "small"
+    },
+    {
+      "start": 42.3,
+      "end": 42.48,
+      "mouth": "wide"
+    },
+    {
+      "start": 42.48,
+      "end": 42.66,
+      "mouth": "small"
+    },
+    {
+      "start": 42.66,
+      "end": 42.75,
+      "mouth": "closed"
+    },
+    {
+      "start": 42.75,
+      "end": 43.11,
+      "mouth": "small"
+    },
+    {
+      "start": 43.11,
+      "end": 43.2,
+      "mouth": "wide"
+    },
+    {
+      "start": 43.2,
+      "end": 43.29,
+      "mouth": "small"
+    },
+    {
+      "start": 43.29,
+      "end": 43.74,
+      "mouth": "closed"
+    },
+    {
+      "start": 43.74,
+      "end": 43.92,
+      "mouth": "wide"
+    },
+    {
+      "start": 43.92,
+      "end": 44.19,
+      "mouth": "small"
+    },
+    {
+      "start": 44.19,
+      "end": 44.28,
+      "mouth": "wide"
+    },
+    {
+      "start": 44.28,
+      "end": 44.82,
+      "mouth": "small"
+    },
+    {
+      "start": 44.82,
+      "end": 45.18,
+      "mouth": "closed"
+    },
+    {
+      "start": 45.18,
+      "end": 45.54,
+      "mouth": "small"
+    },
+    {
+      "start": 45.54,
+      "end": 45.63,
+      "mouth": "wide"
+    },
+    {
+      "start": 45.63,
+      "end": 46.08,
+      "mouth": "small"
+    },
+    {
+      "start": 46.08,
+      "end": 46.17,
+      "mouth": "wide"
+    },
+    {
+      "start": 46.17,
+      "end": 46.53,
+      "mouth": "small"
+    },
+    {
+      "start": 46.53,
+      "end": 46.62,
+      "mouth": "closed"
+    },
+    {
+      "start": 46.62,
+      "end": 46.98,
+      "mouth": "wide"
+    },
+    {
+      "start": 46.98,
+      "end": 47.25,
+      "mouth": "small"
+    },
+    {
+      "start": 47.25,
+      "end": 47.34,
+      "mouth": "closed"
+    },
+    {
+      "start": 47.34,
+      "end": 47.61,
+      "mouth": "small"
+    },
+    {
+      "start": 47.61,
+      "end": 47.79,
+      "mouth": "closed"
+    },
+    {
+      "start": 47.79,
+      "end": 48.06,
+      "mouth": "small"
+    },
+    {
+      "start": 48.06,
+      "end": 48.24,
+      "mouth": "wide"
+    },
+    {
+      "start": 48.24,
+      "end": 48.42,
+      "mouth": "small"
+    },
+    {
+      "start": 48.42,
+      "end": 48.51,
+      "mouth": "wide"
+    },
+    {
+      "start": 48.51,
+      "end": 48.78,
+      "mouth": "small"
+    },
+    {
+      "start": 48.78,
+      "end": 48.87,
+      "mouth": "closed"
+    },
+    {
+      "start": 48.87,
+      "end": 49.05,
+      "mouth": "wide"
+    },
+    {
+      "start": 49.05,
+      "end": 49.32,
+      "mouth": "small"
+    },
+    {
+      "start": 49.32,
+      "end": 49.41,
+      "mouth": "wide"
+    },
+    {
+      "start": 49.41,
+      "end": 49.95,
+      "mouth": "small"
+    },
+    {
+      "start": 49.95,
+      "end": 50.31,
+      "mouth": "closed"
+    },
+    {
+      "start": 50.31,
+      "end": 50.67,
+      "mouth": "small"
+    },
+    {
+      "start": 50.67,
+      "end": 50.76,
+      "mouth": "wide"
+    },
+    {
+      "start": 50.76,
+      "end": 50.94,
+      "mouth": "small"
+    },
+    {
+      "start": 50.94,
+      "end": 51.03,
+      "mouth": "wide"
+    },
+    {
+      "start": 51.03,
+      "end": 51.12,
+      "mouth": "small"
+    },
+    {
+      "start": 51.12,
+      "end": 51.21,
+      "mouth": "wide"
+    },
+    {
+      "start": 51.21,
+      "end": 51.48,
+      "mouth": "small"
+    },
+    {
+      "start": 51.48,
+      "end": 51.66,
+      "mouth": "wide"
+    },
+    {
+      "start": 51.66,
+      "end": 51.93,
+      "mouth": "small"
+    },
+    {
+      "start": 51.93,
+      "end": 52.2,
+      "mouth": "closed"
+    },
+    {
+      "start": 52.2,
+      "end": 52.38,
+      "mouth": "wide"
+    },
+    {
+      "start": 52.38,
+      "end": 52.47,
+      "mouth": "small"
+    },
+    {
+      "start": 52.47,
+      "end": 52.74,
+      "mouth": "wide"
+    },
+    {
+      "start": 52.74,
+      "end": 53.01,
+      "mouth": "small"
+    },
+    {
+      "start": 53.01,
+      "end": 53.91,
+      "mouth": "closed"
+    }
+  ],
+  "word_timeline": [
+    {
+      "word": "Mercedes",
+      "start": 0.0,
+      "end": 1.0399999618530273
+    },
+    {
+      "word": "SLK",
+      "start": 1.0399999618530273,
+      "end": 1.7200000286102295
+    },
+    {
+      "word": "320",
+      "start": 1.7200000286102295,
+      "end": 2.200000047683716
+    },
+    {
+      "word": "BMW",
+      "start": 2.680000066757202,
+      "end": 3.0399999618530273
+    },
+    {
+      "word": "335i",
+      "start": 3.0399999618530273,
+      "end": 4.059999942779541
+    },
+    {
+      "word": "Convertible",
+      "start": 4.059999942779541,
+      "end": 4.5
+    },
+    {
+      "word": "Audi",
+      "start": 5.019999980926514,
+      "end": 5.119999885559082
+    },
+    {
+      "word": "S5",
+      "start": 5.119999885559082,
+      "end": 5.599999904632568
+    },
+    {
+      "word": "Cabriolet",
+      "start": 5.599999904632568,
+      "end": 6.159999847412109
+    },
+    {
+      "word": "all",
+      "start": 6.340000152587891,
+      "end": 6.71999979019165
+    },
+    {
+      "word": "three",
+      "start": 6.71999979019165,
+      "end": 7.079999923706055
+    },
+    {
+      "word": "under",
+      "start": 7.079999923706055,
+      "end": 7.340000152587891
+    },
+    {
+      "word": "13",
+      "start": 7.340000152587891,
+      "end": 7.760000228881836
+    },
+    {
+      "word": "grand",
+      "start": 7.760000228881836,
+      "end": 7.960000038146973
+    },
+    {
+      "word": "at",
+      "start": 7.960000038146973,
+      "end": 8.180000305175781
+    },
+    {
+      "word": "these",
+      "start": 8.180000305175781,
+      "end": 8.359999656677246
+    },
+    {
+      "word": "estimates",
+      "start": 8.359999656677246,
+      "end": 8.65999984741211
+    },
+    {
+      "word": "But",
+      "start": 9.020000457763672,
+      "end": 9.100000381469727
+    },
+    {
+      "word": "that",
+      "start": 9.100000381469727,
+      "end": 9.420000076293945
+    },
+    {
+      "word": "budget",
+      "start": 9.420000076293945,
+      "end": 9.680000305175781
+    },
+    {
+      "word": "buys",
+      "start": 9.680000305175781,
+      "end": 9.9399995803833
+    },
+    {
+      "word": "very",
+      "start": 9.9399995803833,
+      "end": 10.380000114440918
+    },
+    {
+      "word": "different",
+      "start": 10.380000114440918,
+      "end": 10.640000343322754
+    },
+    {
+      "word": "things",
+      "start": 10.640000343322754,
+      "end": 10.899999618530273
+    },
+    {
+      "word": "The",
+      "start": 11.239999771118164,
+      "end": 11.380000114440918
+    },
+    {
+      "word": "Mercedes",
+      "start": 11.380000114440918,
+      "end": 11.720000267028809
+    },
+    {
+      "word": "is",
+      "start": 11.720000267028809,
+      "end": 11.979999542236328
+    },
+    {
+      "word": "8",
+      "start": 11.979999542236328,
+      "end": 12.5
+    },
+    {
+      "word": "700",
+      "start": 12.5,
+      "end": 13.0600004196167
+    },
+    {
+      "word": "with",
+      "start": 13.0600004196167,
+      "end": 13.800000190734863
+    },
+    {
+      "word": "215",
+      "start": 13.800000190734863,
+      "end": 14.619999885559082
+    },
+    {
+      "word": "horsepower",
+      "start": 14.619999885559082,
+      "end": 14.979999542236328
+    },
+    {
+      "word": "That's",
+      "start": 15.380000114440918,
+      "end": 15.680000305175781
+    },
+    {
+      "word": "less",
+      "start": 15.680000305175781,
+      "end": 15.880000114440918
+    },
+    {
+      "word": "than",
+      "start": 15.880000114440918,
+      "end": 16.040000915527344
+    },
+    {
+      "word": "either",
+      "start": 16.040000915527344,
+      "end": 16.360000610351562
+    },
+    {
+      "word": "rival",
+      "start": 16.360000610351562,
+      "end": 16.65999984741211
+    },
+    {
+      "word": "and",
+      "start": 16.799999237060547,
+      "end": 17.0
+    },
+    {
+      "word": "it's",
+      "start": 17.0,
+      "end": 17.15999984741211
+    },
+    {
+      "word": "the",
+      "start": 17.15999984741211,
+      "end": 17.360000610351562
+    },
+    {
+      "word": "only",
+      "start": 17.360000610351562,
+      "end": 17.65999984741211
+    },
+    {
+      "word": "one",
+      "start": 17.65999984741211,
+      "end": 17.860000610351562
+    },
+    {
+      "word": "without",
+      "start": 17.860000610351562,
+      "end": 18.040000915527344
+    },
+    {
+      "word": "a",
+      "start": 18.040000915527344,
+      "end": 18.239999771118164
+    },
+    {
+      "word": "backseat",
+      "start": 18.239999771118164,
+      "end": 18.600000381469727
+    },
+    {
+      "word": "Pop",
+      "start": 19.020000457763672,
+      "end": 19.059999465942383
+    },
+    {
+      "word": "the",
+      "start": 19.059999465942383,
+      "end": 19.399999618530273
+    },
+    {
+      "word": "hoods",
+      "start": 19.399999618530273,
+      "end": 19.719999313354492
+    },
+    {
+      "word": "The",
+      "start": 19.719999313354492,
+      "end": 19.8799991607666
+    },
+    {
+      "word": "Mercedes",
+      "start": 19.8799991607666,
+      "end": 20.280000686645508
+    },
+    {
+      "word": "V6",
+      "start": 20.280000686645508,
+      "end": 20.8799991607666
+    },
+    {
+      "word": "skips",
+      "start": 20.8799991607666,
+      "end": 21.15999984741211
+    },
+    {
+      "word": "the",
+      "start": 21.15999984741211,
+      "end": 21.479999542236328
+    },
+    {
+      "word": "boost",
+      "start": 21.479999542236328,
+      "end": 21.579999923706055
+    },
+    {
+      "word": "The",
+      "start": 21.899999618530273,
+      "end": 22.079999923706055
+    },
+    {
+      "word": "BMW",
+      "start": 22.079999923706055,
+      "end": 22.5
+    },
+    {
+      "word": "puts",
+      "start": 22.5,
+      "end": 22.81999969482422
+    },
+    {
+      "word": "a",
+      "start": 22.81999969482422,
+      "end": 23.1200008392334
+    },
+    {
+      "word": "turbo",
+      "start": 23.1200008392334,
+      "end": 23.219999313354492
+    },
+    {
+      "word": "on",
+      "start": 23.219999313354492,
+      "end": 23.479999542236328
+    },
+    {
+      "word": "its",
+      "start": 23.479999542236328,
+      "end": 23.700000762939453
+    },
+    {
+      "word": "straight",
+      "start": 23.700000762939453,
+      "end": 23.959999084472656
+    },
+    {
+      "word": "six",
+      "start": 23.959999084472656,
+      "end": 24.239999771118164
+    },
+    {
+      "word": "and",
+      "start": 24.3799991607666,
+      "end": 24.579999923706055
+    },
+    {
+      "word": "the",
+      "start": 24.579999923706055,
+      "end": 25.020000457763672
+    },
+    {
+      "word": "Audi",
+      "start": 25.020000457763672,
+      "end": 25.020000457763672
+    },
+    {
+      "word": "supercharges",
+      "start": 25.020000457763672,
+      "end": 25.760000228881836
+    },
+    {
+      "word": "its",
+      "start": 25.760000228881836,
+      "end": 26.100000381469727
+    },
+    {
+      "word": "V6",
+      "start": 26.100000381469727,
+      "end": 26.579999923706055
+    },
+    {
+      "word": "At",
+      "start": 26.579999923706055,
+      "end": 27.0
+    },
+    {
+      "word": "5",
+      "start": 27.0,
+      "end": 27.31999969482422
+    },
+    {
+      "word": "500",
+      "start": 27.31999969482422,
+      "end": 27.739999771118164
+    },
+    {
+      "word": "the",
+      "start": 28.399999618530273,
+      "end": 28.6200008392334
+    },
+    {
+      "word": "BMW",
+      "start": 28.6200008392334,
+      "end": 29.079999923706055
+    },
+    {
+      "word": "is",
+      "start": 29.079999923706055,
+      "end": 29.399999618530273
+    },
+    {
+      "word": "the",
+      "start": 29.399999618530273,
+      "end": 29.65999984741211
+    },
+    {
+      "word": "cheapest",
+      "start": 29.65999984741211,
+      "end": 30.0
+    },
+    {
+      "word": "It's",
+      "start": 30.31999969482422,
+      "end": 30.520000457763672
+    },
+    {
+      "word": "rated",
+      "start": 30.520000457763672,
+      "end": 30.780000686645508
+    },
+    {
+      "word": "at",
+      "start": 30.780000686645508,
+      "end": 30.979999542236328
+    },
+    {
+      "word": "300",
+      "start": 30.979999542236328,
+      "end": 31.420000076293945
+    },
+    {
+      "word": "horsepower",
+      "start": 31.420000076293945,
+      "end": 31.860000610351562
+    },
+    {
+      "word": "stock",
+      "start": 31.860000610351562,
+      "end": 32.2599983215332
+    },
+    {
+      "word": "but",
+      "start": 32.36000061035156,
+      "end": 32.63999938964844
+    },
+    {
+      "word": "the",
+      "start": 32.63999938964844,
+      "end": 32.880001068115234
+    },
+    {
+      "word": "modified",
+      "start": 32.880001068115234,
+      "end": 33.2599983215332
+    },
+    {
+      "word": "exhaust",
+      "start": 33.2599983215332,
+      "end": 33.68000030517578
+    },
+    {
+      "word": "could",
+      "start": 33.68000030517578,
+      "end": 33.900001525878906
+    },
+    {
+      "word": "make",
+      "start": 33.900001525878906,
+      "end": 34.08000183105469
+    },
+    {
+      "word": "emissions",
+      "start": 34.08000183105469,
+      "end": 34.58000183105469
+    },
+    {
+      "word": "testing",
+      "start": 34.58000183105469,
+      "end": 34.97999954223633
+    },
+    {
+      "word": "a",
+      "start": 34.97999954223633,
+      "end": 35.29999923706055
+    },
+    {
+      "word": "headache",
+      "start": 35.29999923706055,
+      "end": 35.52000045776367
+    },
+    {
+      "word": "The",
+      "start": 35.84000015258789,
+      "end": 36.060001373291016
+    },
+    {
+      "word": "Audi",
+      "start": 36.060001373291016,
+      "end": 36.31999969482422
+    },
+    {
+      "word": "brings",
+      "start": 36.31999969482422,
+      "end": 36.65999984741211
+    },
+    {
+      "word": "333",
+      "start": 36.65999984741211,
+      "end": 37.68000030517578
+    },
+    {
+      "word": "horsepower",
+      "start": 37.68000030517578,
+      "end": 38.18000030517578
+    },
+    {
+      "word": "and",
+      "start": 38.34000015258789,
+      "end": 38.619998931884766
+    },
+    {
+      "word": "the",
+      "start": 38.619998931884766,
+      "end": 38.7599983215332
+    },
+    {
+      "word": "only",
+      "start": 38.7599983215332,
+      "end": 39.15999984741211
+    },
+    {
+      "word": "all",
+      "start": 39.15999984741211,
+      "end": 39.540000915527344
+    },
+    {
+      "word": "wheel",
+      "start": 39.540000915527344,
+      "end": 39.540000915527344
+    },
+    {
+      "word": "drive",
+      "start": 39.540000915527344,
+      "end": 39.900001525878906
+    },
+    {
+      "word": "here",
+      "start": 39.900001525878906,
+      "end": 40.13999938964844
+    },
+    {
+      "word": "It's",
+      "start": 40.2400016784668,
+      "end": 40.63999938964844
+    },
+    {
+      "word": "also",
+      "start": 40.63999938964844,
+      "end": 40.97999954223633
+    },
+    {
+      "word": "the",
+      "start": 40.97999954223633,
+      "end": 41.52000045776367
+    },
+    {
+      "word": "priciest",
+      "start": 41.52000045776367,
+      "end": 41.52000045776367
+    },
+    {
+      "word": "at",
+      "start": 41.52000045776367,
+      "end": 41.939998626708984
+    },
+    {
+      "word": "12",
+      "start": 41.939998626708984,
+      "end": 42.36000061035156
+    },
+    {
+      "word": "300",
+      "start": 42.36000061035156,
+      "end": 43.099998474121094
+    },
+    {
+      "word": "even",
+      "start": 43.65999984741211,
+      "end": 43.959999084472656
+    },
+    {
+      "word": "with",
+      "start": 43.959999084472656,
+      "end": 44.29999923706055
+    },
+    {
+      "word": "accident",
+      "start": 44.29999923706055,
+      "end": 44.560001373291016
+    },
+    {
+      "word": "history",
+      "start": 44.560001373291016,
+      "end": 44.900001525878906
+    },
+    {
+      "word": "The",
+      "start": 45.20000076293945,
+      "end": 45.34000015258789
+    },
+    {
+      "word": "Mercedes",
+      "start": 45.34000015258789,
+      "end": 45.70000076293945
+    },
+    {
+      "word": "and",
+      "start": 45.70000076293945,
+      "end": 45.959999084472656
+    },
+    {
+      "word": "BMW",
+      "start": 45.959999084472656,
+      "end": 46.439998626708984
+    },
+    {
+      "word": "fold",
+      "start": 46.439998626708984,
+      "end": 46.84000015258789
+    },
+    {
+      "word": "away",
+      "start": 46.84000015258789,
+      "end": 47.060001373291016
+    },
+    {
+      "word": "hardtops",
+      "start": 47.060001373291016,
+      "end": 47.560001373291016
+    },
+    {
+      "word": "The",
+      "start": 47.84000015258789,
+      "end": 48.060001373291016
+    },
+    {
+      "word": "Audi",
+      "start": 48.060001373291016,
+      "end": 48.29999923706055
+    },
+    {
+      "word": "goes",
+      "start": 48.29999923706055,
+      "end": 48.58000183105469
+    },
+    {
+      "word": "with",
+      "start": 48.58000183105469,
+      "end": 48.7599983215332
+    },
+    {
+      "word": "a",
+      "start": 48.7599983215332,
+      "end": 49.060001373291016
+    },
+    {
+      "word": "fabric",
+      "start": 49.060001373291016,
+      "end": 49.2400016784668
+    },
+    {
+      "word": "roof",
+      "start": 49.2400016784668,
+      "end": 49.52000045776367
+    },
+    {
+      "word": "instead",
+      "start": 49.52000045776367,
+      "end": 49.97999954223633
+    },
+    {
+      "word": "If",
+      "start": 50.099998474121094,
+      "end": 50.459999084472656
+    },
+    {
+      "word": "you",
+      "start": 50.459999084472656,
+      "end": 50.619998931884766
+    },
+    {
+      "word": "had",
+      "start": 50.619998931884766,
+      "end": 50.81999969482422
+    },
+    {
+      "word": "to",
+      "start": 50.81999969482422,
+      "end": 51.0
+    },
+    {
+      "word": "put",
+      "start": 51.0,
+      "end": 51.08000183105469
+    },
+    {
+      "word": "one",
+      "start": 51.08000183105469,
+      "end": 51.2599983215332
+    },
+    {
+      "word": "in",
+      "start": 51.2599983215332,
+      "end": 51.34000015258789
+    },
+    {
+      "word": "your",
+      "start": 51.34000015258789,
+      "end": 51.560001373291016
+    },
+    {
+      "word": "driveway",
+      "start": 51.560001373291016,
+      "end": 51.84000015258789
+    },
+    {
+      "word": "which",
+      "start": 52.119998931884766,
+      "end": 52.439998626708984
+    },
+    {
+      "word": "one",
+      "start": 52.439998626708984,
+      "end": 52.63999938964844
+    },
+    {
+      "word": "would",
+      "start": 52.63999938964844,
+      "end": 52.7599983215332
+    },
+    {
+      "word": "you",
+      "start": 52.7599983215332,
+      "end": 52.959999084472656
+    },
+    {
+      "word": "take",
+      "start": 52.959999084472656,
+      "end": 53.119998931884766
+    }
+  ],
+  "word_alignment_failed": null,
+  "media": [
+    {
+      "path": "images/_compare/scene-00-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-01-interior.png",
+      "type": "interior",
+      "category": "interior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-02-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-03-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-04-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-05-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-06-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    }
+  ],
+  "photo_sections": []
+}
