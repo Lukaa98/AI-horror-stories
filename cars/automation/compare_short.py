@@ -240,7 +240,12 @@ def compare_prompt(cars, style, theme_hint=""):
         if car["url"]:
             bits.append(f"listing: {car['url']}")
         if car["worth"]:
-            bits.append(f"what it is worth today: {car['worth']}")
+            # Stated as the fact it is. Offered as "what it is worth
+            # today" the model hedged every one into "$8,700 (supplied
+            # estimate)", and that string went onto the screen under the
+            # car's name, three times a frame.
+            bits.append(f"sold at auction for {car['worth']} -- a real recorded sale, "
+                        "not an estimate. Use this figure as it is and never qualify it.")
         if car["notes"]:
             bits.append(f"things to cover, best first: {car['notes']}")
         lines.append("\n  ".join(bits))
@@ -304,11 +309,37 @@ or quote any creator. Give every scene a headline of two to five words that
 is a complete claim a stranger can read on its own -- "THREE WAYS TO 500 HP"
 works, "AMG" does not.
 
+In the "cars" grid, "price_today" is a short spoken price and nothing
+else: "$8,700", or "from $5,500". No brackets, no hedging, no sources --
+it is printed under the car's name on screen, where there is room for a
+price and not for a sentence.
+
 Set stat_label/stat_value (and the _2 pair when there is a second worth
 showing) to the hard numbers for that beat. Leave rival_make, rival_model,
 main_horsepower, rival_horsepower and both quarter-mile fields null on every
 scene.
 """
+
+
+# A price, and nothing after it. The model hedges in brackets when it
+# cannot verify a figure, which is honest and unusable: the string is
+# printed under a car's name on a frame that has room for a price.
+_PRICE = re.compile(r"(?:from\s+|about\s+|around\s+|under\s+)?[$£€]\s?[\d,]+(?:k\b)?",
+                    re.IGNORECASE)
+
+
+def _price_only(value):
+    found = _PRICE.search(value or "")
+    if found:
+        return found.group(0).strip()
+    # No recognisable price: drop anything bracketed and keep it short,
+    # rather than printing a sentence under the car.
+    cleaned = re.sub(r"\s*[\(\[].*?[\)\]]", "", value or "").strip(" .,-")
+    if len(cleaned) <= 24:
+        return cleaned
+    # On a word, not through one: half a word under a car reads as a
+    # rendering fault rather than a short label.
+    return cleaned[:24].rsplit(" ", 1)[0].strip(" .,-")
 
 
 def _request_compare_package(prompt, car_count, max_scenes):
@@ -327,6 +358,14 @@ def _request_compare_package(prompt, car_count, max_scenes):
     package = json.loads(response.output_text.strip())
     for scene in package["scenes"]:
         scene["narration"] = _strip_citations(scene["narration"])
+    # The grid too. Web search puts its sources inline, and the catch
+    # came back carrying a bracketed markdown link with a tracking
+    # parameter in it -- fine in a transcript, not in a video.
+    for fact in package.get("cars") or []:
+        for key in ("price_today", "the_catch", "label"):
+            if isinstance(fact.get(key), str):
+                fact[key] = _strip_citations(fact[key])
+        fact["price_today"] = _price_only(fact.get("price_today", ""))
     package["script"] = " ".join(scene["narration"] for scene in package["scenes"])
     return package
 
@@ -471,8 +510,13 @@ def _fact_violations(package, cars):
         return [f"the car grid has {len(facts)} car(s) in it, not {len(cars)}"]
     for index, fact in enumerate(facts):
         where = f"car {index + 1} ({cars[index].get('label') or '?'})"
-        if not (fact.get("price_today") or "").strip():
+        price = (fact.get("price_today") or "").strip()
+        if not price:
             problems.append(f"{where} has no price in the grid, so there is nothing to compare")
+        elif len(price) > 24 or "(" in price:
+            problems.append(
+                f"{where}'s price is \"{price}\", which is a sentence rather than a price, "
+                "and it is printed under the car's name on screen")
         if not (fact.get("the_catch") or "").strip():
             problems.append(f"{where} has no catch in the grid, which makes it an advert")
         if not fact.get("horsepower"):

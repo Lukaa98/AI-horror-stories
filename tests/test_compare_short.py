@@ -615,3 +615,43 @@ def test_a_cars_photos_are_found_where_they_were_put(tmp_path, monkeypatch):
     for found in by_car:
         for item in found.values():
             assert (images.parent / item["path"]).exists(), item["path"]
+
+
+# -------------------------------------------------- what reaches the screen
+
+@pytest.mark.parametrize("given,expected", [
+    ("$8,700 (supplied estimate)", "$8,700"),
+    ("around $12,300", "around $12,300"),
+    ("from $5,500", "from $5,500"),
+    ("$8,700", "$8,700"),
+    ("about £1,500", "about £1,500"),
+    ("roughly 9k, depending on condition ([a](b))", "roughly 9k, depending"),
+])
+def test_a_price_badge_is_a_price_not_a_sentence(given, expected):
+    """Offered the sold price as "what it is worth today", the model
+    hedged every one into "$8,700 (supplied estimate)" -- and that string
+    went onto the screen under the car's name, three times a frame."""
+    assert compare._price_only(given) == expected
+
+
+def test_the_grid_is_stripped_of_the_sources_web_search_leaves_behind():
+    """The catch came back carrying a bracketed markdown link with a
+    tracking parameter in it. Fine in a transcript, not in a video."""
+    cleaned = compare._strip_citations(
+        "The only one without a back seat ([ragtop.org](https://x/y?utm_source=openai))")
+    assert "ragtop" not in cleaned and "http" not in cleaned
+
+
+def test_a_price_that_is_really_a_sentence_is_caught():
+    cars = compare.parse_cars(json.dumps(_cars(2)))
+    package = _package(cars)
+    package["cars"][0]["price_today"] = "$8,700 (supplied estimate, unverified)"
+    problems = compare.compare_violations(package, cars)
+    assert any("rather than a price" in p for p in problems), problems
+
+
+def test_the_prompt_says_the_sale_price_is_a_fact():
+    cars = compare.parse_cars(json.dumps(_cars(2)))
+    prompt = compare.compare_prompt(cars, compare.COMPARE_STYLES[2])
+    assert "a real recorded sale" in prompt
+    assert "never qualify it" in prompt
