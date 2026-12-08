@@ -1,4 +1,4 @@
-"""Build a countdown Short that ranks two or three cars against one theme.
+"""Build a Short comparing two or three cars under one theme.
 
 A different shape of video from single_car_short's, and deliberately a
 separate entry point rather than a flag on it: build_short is single-car to
@@ -9,7 +9,7 @@ them were written for.
 
 Almost nothing here is new work. The renderer takes a flat list of photo
 paths and a manifest whose scenes are each "some narration, a headline, and
-one picture", which is exactly what a countdown is; the narration, the word
+one picture"; the narration, the word
 alignment, the mouth timeline, the photo handling, the plate blurring and
 the start-up clip are all imported and behave as they always have. What is
 new is two things: a script that counts down instead of touring one car,
@@ -49,12 +49,12 @@ from single_car_short import (CANVAS, FAST_TTS_SPEED, OUTPUT_ROOT, SCRAPER_DIR,
                               transcribe_word_timeline)
 
 
-# How long a countdown runs, and how many words that is, by how many cars
+# How long a comparison runs, and how many words that is, by how many cars
 # are in it.
 #
 # The reference video is three cars in about sixty seconds. That is not the
-# same arithmetic as the single-car styles: a countdown spends words on
-# structure ("number three", "now the catch") that a tour does not, and
+# same arithmetic as the single-car styles: a comparison spends words on
+# structure ("and the cheapest of the three") that a tour does not, and
 # every car needs its own engine, its own number and its own price or the
 # beat is not worth including. Two cars get proportionally less rather than
 # half, because the hook and the catch are paid for once however many cars
@@ -79,7 +79,7 @@ def parse_cars(raw):
     """The --cars payload, validated into a list of 2 or 3 car dicts.
 
     Raises SystemExit rather than returning something half-formed: a
-    countdown built from two cars when three were asked for is a different
+    comparison built from two cars when three were asked for is a different
     video, not a degraded one, and it would not be noticed until it was
     watched.
     """
@@ -99,7 +99,7 @@ def parse_cars(raw):
         raise SystemExit("[compare] --cars must be a list of cars, or {theme, cars: [...]}.")
     if len(cars) not in COMPARE_STYLES:
         raise SystemExit(
-            f"[compare] A countdown takes two or three cars; {len(cars)} were given. "
+            f"[compare] A comparison takes two or three cars; {len(cars)} were given. "
             f"Supported: {sorted(COMPARE_STYLES)}.")
     cleaned = []
     for index, car in enumerate(cars):
@@ -118,7 +118,7 @@ def parse_cars(raw):
         if not entry["url"] and not entry["label"]:
             raise SystemExit(
                 f"[compare] Car {index + 1} has neither a listing URL nor a name. "
-                "Every car in a countdown needs one or the other.")
+                "Every car in a comparison needs one or the other.")
         cleaned.append(entry)
     return cleaned
 
@@ -564,7 +564,13 @@ def _photos_by_car(cars, images_dir):
         gathered = gather_manual_media(slots, car_dir, entry, plate_boxes=car.get("blur"))
         found = {}
         for item in gathered:
-            item["path"] = f"images/car{index}/{item['path']}"
+            # gather_manual_media reports a path relative to the PARENT of
+            # the directory it was handed, and it was handed car<n>, so it
+            # already says "car0/manual/side.jpg". Prefixing the car again
+            # produced images/car0/car0/... -- a path that never resolved,
+            # a band that silently stayed empty, and a finished video of
+            # names and prices on a white card with no cars in it.
+            item["path"] = f"images/{item['path']}"
             found.setdefault(item.get("category") or item.get("type"), item)
         by_car.append(found)
     return by_car
@@ -631,6 +637,15 @@ def comparison_frames(scenes, by_car, cars, output_dir, media_box, facts=None):
             item = _pick_view(by_car[car_index], media_type, used)
             if item:
                 used.add(item["path"])
+                # A photo that was downloaded a moment ago and cannot be
+                # found now is a wiring mistake, not a missing view. The
+                # frame itself tolerates an unreadable file on purpose,
+                # which is what hid the doubled path above all the way to
+                # a finished upload.
+                if not (output_dir / item["path"]).exists():
+                    raise SystemExit(
+                        f"[compare] Car {car_index + 1}'s photo is not where the build "
+                        f"says it is: {item['path']}. Every scene would render empty.")
             chosen[car_index] = item
         out = frames_dir / f"scene-{index:02d}-{media_type}.png"
         if focused is not None:
@@ -717,7 +732,7 @@ def compare_metadata(manifest, cars):
 
 
 def build_compare(args):
-    """Research, narrate and render one countdown."""
+    """Research, narrate and render one comparison."""
     funded, reason = credits_available()
     print(f"[compare] OpenAI balance: {'answers a paid call' if funded else 'empty'}.")
     if not funded:
@@ -776,9 +791,13 @@ def build_compare(args):
         normalized_duration = pad_tail_silence(
             audio_path, float(word_timeline[-1].get("end") or 0))
 
-    engine_clip = next((car["engine_clip"] for car in
-                        [cars[winner]] + [car for car in cars if car is not cars[winner]]
-                        if car["engine_clip"]), None)
+    # The first car that has one. As a countdown this reached for the
+    # winner's clip first and the rest in order, which is why it still
+    # mentioned a winner after the ranking was taken out -- and why it
+    # crashed on every comparison, after the script had been paid for.
+    # Nothing is ranked here, so the clip belongs to the car the video
+    # opens on: the top of the row.
+    engine_clip = next((car["engine_clip"] for car in cars if car["engine_clip"]), None)
     engine_clip_path, engine_clip_length = None, 0.0
     if engine_clip:
         fetched = fetch_engine_clip(engine_clip, output_dir / "engine_clip.mp4")
@@ -797,7 +816,7 @@ def build_compare(args):
             "theme": package.get("theme", ""),
         },
         "build_inputs": {"cars": args.cars, "theme": theme, "voice": args.voice},
-        "title": package.get("theme", "Countdown"),
+        "title": package.get("theme", "Which one would you take?"),
         "youtube_title": package.get("youtube_title", package.get("theme", "")),
         **package,
         "voice_preset": args.voice,
@@ -848,7 +867,7 @@ def build_compare(args):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Build a two- or three-car countdown Short.")
+    parser = argparse.ArgumentParser(description="Build a two- or three-car comparison Short.")
     parser.add_argument("--cars", required=True,
                         help="JSON list of 2 or 3 cars: url, label, worth, notes, photos, engine_clip.")
     parser.add_argument("--short-id", required=True)

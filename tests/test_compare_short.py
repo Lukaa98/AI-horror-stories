@@ -258,7 +258,12 @@ def test_every_car_gets_its_own_image_directory(tmp_path, monkeypatch):
 
     def fake_gather(photo_urls, images_dir, entry, plate_boxes=None):
         seen.append(Path(images_dir))
-        return [{"path": "manual/front.jpg", "type": "exterior", "category": "front",
+        # What the real one returns: relative to the PARENT of the
+        # directory it was handed, so it already names the car. This fake
+        # used to return "manual/front.jpg", which no caller ever sees,
+        # and the test then proved a doubled prefix correct.
+        car = Path(images_dir).name
+        return [{"path": f"{car}/manual/front.jpg", "type": "exterior", "category": "front",
                  "facing_direction": "left"}]
 
     monkeypatch.setattr(compare, "gather_manual_media", fake_gather)
@@ -571,3 +576,42 @@ def test_a_two_word_make_is_not_treated_as_a_foreign_one():
               / "scrape-carsandbids-gallery.js").read_text()
     assert "makeRoot" in source, "the first-word fallback is gone"
     assert "foreignMake === makeToken || foreignMake === makeRoot" in source, source[:0]
+
+
+def test_a_photo_the_build_cannot_find_stops_it(tmp_path):
+    """The frame tolerates one unreadable file on purpose, which is what
+    let a doubled path through: every band rendered empty and the build
+    finished, uploading a video of names and prices on a white card with
+    no cars in it."""
+    output = tmp_path / "build"
+    (output / "images").mkdir(parents=True)
+    by_car = [{"front": {"path": "images/car0/nope.png"}},
+              {"front": {"path": "images/car1/nope.png"}}]
+    cars = compare.parse_cars(json.dumps(_cars(2)))
+    with pytest.raises(SystemExit) as error:
+        compare.comparison_frames([_scene("exterior")], by_car, cars, output, (0, 0, 1063, 879))
+    assert "not where the build says it is" in str(error.value)
+
+
+def test_a_cars_photos_are_found_where_they_were_put(tmp_path, monkeypatch):
+    """gather_manual_media reports a path relative to the PARENT of the
+    directory it is handed, and it is handed car<n>, so it already names
+    the car. Naming it again produced images/car0/car0/..."""
+    images = tmp_path / "images"
+
+    def fake_gather(slots, car_dir, entry, plate_boxes=None):
+        dest = Path(car_dir) / "manual"
+        dest.mkdir(parents=True, exist_ok=True)
+        out = []
+        for slot in slots:
+            (dest / f"{slot}.png").write_bytes(b"x")
+            out.append({"path": str((dest / f"{slot}.png").relative_to(Path(car_dir).parent)),
+                        "type": "exterior", "category": slot, "facing_direction": "unclear"})
+        return out
+
+    monkeypatch.setattr(compare, "gather_manual_media", fake_gather)
+    cars = compare.parse_cars(json.dumps(_cars(2)))
+    by_car = compare._photos_by_car(cars, images)
+    for found in by_car:
+        for item in found.values():
+            assert (images.parent / item["path"]).exists(), item["path"]
