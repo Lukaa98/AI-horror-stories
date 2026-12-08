@@ -986,6 +986,45 @@ def short_name(label):
     return ""
 
 
+def model_name(label):
+    """"2012 BMW 335i Convertible" -> "335I": the word after the marque.
+
+    What tells two cars of the same make apart. Body styles are dropped
+    with the year, because "Convertible" is not what distinguishes a
+    335i from an M4 in a video where all three are convertibles.
+    """
+    words = [word for word in str(label or "").split()
+             if not re.fullmatch(r"(19|20)\d\d", word)]
+    for word in words[1:]:
+        if word.lower() in BODY_WORDS:
+            continue
+        return word.upper()
+    return ""
+
+
+# Body styles, which never tell two cars apart in a comparison: they are
+# usually what the cars have in common.
+BODY_WORDS = {"convertible", "cabriolet", "coupe", "sedan", "saloon", "wagon", "avant",
+              "roadster", "hatchback", "estate", "spyder", "spider", "targa", "cabrio"}
+
+
+def column_names(labels):
+    """One short, UNAMBIGUOUS name per car, for the table and thumbnail.
+
+    The marque, normally. Two BMWs in one comparison headed two columns
+    "BMW" and "BMW", which tells the viewer nothing and quietly makes
+    the table unreadable, so a repeated marque gives way to the model.
+    """
+    marques = [short_name(label) for label in labels]
+    names = []
+    for index, marque in enumerate(marques):
+        if marques.count(marque) > 1:
+            names.append(model_name(labels[index]) or f"{marque} {index + 1}".strip())
+        else:
+            names.append(marque or f"CAR {index + 1}")
+    return names
+
+
 def compare_specs(package, cars):
     """The table: a row per figure, a column per car.
 
@@ -996,8 +1035,7 @@ def compare_specs(package, cars):
     facts = (package or {}).get("cars") or []
     if not facts:
         return {}
-    names = [short_name(car.get("label")) or f"CAR {index + 1}"
-             for index, car in enumerate(cars)]
+    names = column_names([car.get("label") for car in cars])
     rows = [
         {"field": "horsepower", "title": "Power",
          "values": [f"{fact.get('horsepower')} hp" if fact.get("horsepower") else ""
@@ -1006,8 +1044,13 @@ def compare_specs(package, cars):
          "values": [f"{fact['zero_to_sixty_seconds']:.1f}s"
                     if fact.get("zero_to_sixty_seconds") else ""
                     for fact in facts]},
+        # The table shows the figure alone. "around" belongs in the
+        # narration, where there is room for it; in a column a third of
+        # the table wide it is a word that shrinks the number.
         {"field": "price", "title": "Price",
-         "values": [fact.get("price_today") or "" for fact in facts]},
+         "values": [re.sub(r"^(?:around|about|roughly|from|under)\s+", "",
+                           fact.get("price_today") or "", flags=re.IGNORECASE)
+                    for fact in facts]},
     ]
     return {"cars": names, "rows": [row for row in rows if any(row["values"])]}
 

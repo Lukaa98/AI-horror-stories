@@ -1070,9 +1070,17 @@ def _draw_spec_table(rows, size, output_path):
 # the same left edge and the same height, because it is the same table in
 # the viewer's eye -- the one that has been bottom-left of every video on
 # this channel.
-COMPARE_TABLE_WIDTH_RATIO = 0.62
+# Wide enough for three columns, narrow enough to clear the character.
+# At 0.62 it ran straight across his head: the single-car table is 0.33
+# and he stands at about the middle of the frame, so anything past about
+# 0.46 is drawing on top of him.
+COMPARE_TABLE_WIDTH_RATIO = 0.46
 # How much of it the row's name takes before the cars' columns start.
-COMPARE_TABLE_LABEL_SHARE = 0.34
+COMPARE_TABLE_LABEL_SHARE = 0.30
+# Tighter than the single-car table's rows. That one has six rows of one
+# number; this has three of three, so the same row height left bands of
+# white between them and pushed the table further down the frame.
+COMPARE_TABLE_ROW_RATIO = 0.80
 
 
 def _compare_rows(table):
@@ -1097,8 +1105,9 @@ def _draw_compare_table(names, rows, size, output_path):
         return None
     width, height = size
     table_w = int(width * COMPARE_TABLE_WIDTH_RATIO)
-    row_h = int(height * SPEC_TABLE_ROW_HEIGHT_RATIO * SPEC_TABLE_SINGLE_ROW_RATIO)
-    header_h = int(height * SPEC_TABLE_ROW_HEIGHT_RATIO * 0.62)
+    row_h = int(height * SPEC_TABLE_ROW_HEIGHT_RATIO
+                * SPEC_TABLE_SINGLE_ROW_RATIO * COMPARE_TABLE_ROW_RATIO)
+    header_h = int(height * SPEC_TABLE_ROW_HEIGHT_RATIO * 0.52)
     table_x, table_y = int(width * SPEC_TABLE_X_RATIO), int(height * SPEC_TABLE_TOP_RATIO)
 
     frame = Image.new("RGBA", size, (0, 0, 0, 0))

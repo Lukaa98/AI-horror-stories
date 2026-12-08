@@ -171,9 +171,9 @@ def _make_text(manifest):
 def _compare_names(manifest):
     """["BMW", "MERCEDES", "AUDI"] for a comparison, or [] for one car."""
     cars = ((manifest.get("compare") or {}).get("cars")) or []
-    from compare_short import short_name
+    from compare_short import column_names
 
-    return [name for name in (short_name(car.get("label")) for car in cars) if name]
+    return [name for name in column_names([car.get("label") for car in cars]) if name]
 
 
 def _title_text(manifest):

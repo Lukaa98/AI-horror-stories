@@ -95,6 +95,11 @@ def build_motion_plan(manifest, duration, scene_boundaries, size=(1080, 1920), f
         boundaries = [(t, min(t + 6, duration)) for t in range(0, math.ceil(duration), 6)]
     shots, expressions, gestures = [], [], []
     side = "right"
+    # A comparison's table is nearly half the frame wide, where a single
+    # car's is a third, so the framings that stand the character in the
+    # middle put him behind it. He keeps to the right for the whole
+    # video instead: the table is a fixed element and the camera is not.
+    keep_right = bool(manifest.get("compare_specs"))
     for index, (start, end) in enumerate(boundaries):
         start, end = max(0.0, float(start)), min(duration, float(end))
         if end <= start:
@@ -107,6 +112,8 @@ def build_motion_plan(manifest, duration, scene_boundaries, size=(1080, 1920), f
         is_detail = scene.get("media_type") in {"engine", "interior", "detail", "wheel"}
         if index == len(boundaries) - 1 and index > 0 and not scene.get("headline"):
             layout, framing = "bottom-center", "half"
+        if keep_right and layout.endswith("center"):
+            layout = layout.replace("center", "right")
         elif is_detail or scene.get("rival_make"):
             # Hands-visible, and the side the character is already on.
             layout, framing = "bottom-" + side, "half"
@@ -134,6 +141,10 @@ def build_motion_plan(manifest, duration, scene_boundaries, size=(1080, 1920), f
                             "aim": _aim(shots[-1]["layout"] if shots else "bottom-right",
                                         safe_top, media_center),
                             "brows": bool(scene.get("headline"))})
+    if keep_right:
+        # Including the overrides above, which have their own opinions.
+        for shot in shots:
+            shot["layout"] = shot["layout"].replace("center", "right")
     if not shots:
         shots = [{"start": 0.0, "layout": "bottom-right", "framing": "half"}]
     shots[0]["start"] = 0.0

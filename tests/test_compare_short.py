@@ -849,7 +849,12 @@ def test_the_table_and_the_narration_come_from_one_grid():
     package = _package(cars)
     table = compare.compare_specs(package, cars)
     prices = [row for row in table["rows"] if row["field"] == "price"][0]["values"]
-    assert prices == [fact["price_today"] for fact in package["cars"]]
+    # The same figures, minus the approximation word the column has no
+    # room for: what is drawn cannot be a different number from what is
+    # said.
+    for drawn, spoken in zip(prices, (fact["price_today"] for fact in package["cars"])):
+        assert drawn in spoken, (drawn, spoken)
+        assert any(ch.isdigit() for ch in drawn), drawn
 
 
 def test_a_comparison_renders_the_comparison_table_not_the_single_car_one():
@@ -875,11 +880,14 @@ def test_the_table_draws_with_three_columns(tmp_path):
     assert out is not None and out.is_file()
     with Image.open(out) as frame:
         assert frame.size == (1080, 1920)
-        # Ink across the table's whole width, not just a left-hand strip.
         frame = frame.convert("RGBA")
-        xs = [x for x in range(0, 1080, 4) for y in range(1300, 1500, 4)
+        xs = [x for x in range(0, 1080, 4) for y in range(1300, 1560, 4)
               if frame.getpixel((x, y))[3] > 100]
-    assert max(xs) > 1080 * 0.55, max(xs)
+    # Wide enough that three columns are really drawn, and no wider than
+    # the character's own half of the frame: at 0.62 the table ran
+    # straight across his head.
+    assert max(xs) > 1080 * 0.40, max(xs)
+    assert max(xs) < 1080 * 0.52, max(xs)
 
 
 def test_an_empty_table_draws_nothing(tmp_path):
@@ -980,3 +988,45 @@ def test_a_beat_the_photographs_support_is_not_caught():
     problems = compare.compare_violations(
         package, cars, views={"exterior", "engine", "interior"})
     assert not any("photographs of these cars" in p for p in problems), problems
+
+
+@pytest.mark.parametrize("labels,expected", [
+    (["2012 BMW 335i Convertible", "2016 Audi S5 Cabriolet", "2017 BMW M4 Convertible"],
+     ["335I", "AUDI", "M4"]),
+    (["2019 Honda Civic Type R", "2020 Ford F-150 Raptor", "2017 BMW M4 Convertible"],
+     ["HONDA", "FORD", "BMW"]),
+    (["2003 Mercedes-Benz SLK320", "2005 Mercedes-Benz SLK350"], ["SLK320", "SLK350"]),
+])
+def test_two_cars_of_one_make_do_not_share_a_column_heading(labels, expected):
+    """Two BMWs headed two columns "BMW" and "BMW", which tells the
+    viewer nothing and quietly makes the whole table unreadable."""
+    assert compare.column_names(labels) == expected
+
+
+def test_a_body_style_never_stands_in_for_a_model():
+    """In a video about three convertibles, "Convertible" is what they
+    have in common, not what tells them apart."""
+    assert compare.model_name("2012 BMW 335i Convertible") == "335I"
+    assert compare.model_name("2017 BMW Convertible M4") == "M4"
+
+
+def test_the_table_headings_come_out_unambiguous():
+    cars = compare.parse_cars(json.dumps([
+        {"label": "2012 BMW 335i Convertible", "url": "u1"},
+        {"label": "2016 Audi S5 Cabriolet", "url": "u2"},
+        {"label": "2017 BMW M4 Convertible", "url": "u3"}]))
+    package = _package(cars)
+    assert compare.compare_specs(package, cars)["cars"] == ["335I", "AUDI", "M4"]
+
+
+def test_the_table_prints_the_price_without_the_approximation():
+    """"around" belongs in the narration, where there is room for it. In
+    a column a third of the table wide it is a word that shrinks the
+    number."""
+    cars = compare.parse_cars(json.dumps(_cars(2)))
+    package = _package(cars)
+    package["cars"][0]["price_today"] = "around $9,000"
+    package["cars"][1]["price_today"] = "from $12K"
+    prices = [row for row in compare.compare_specs(package, cars)["rows"]
+              if row["field"] == "price"][0]["values"]
+    assert prices == ["$9,000", "$12K"]
