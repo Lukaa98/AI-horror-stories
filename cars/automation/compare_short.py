@@ -64,12 +64,6 @@ COMPARE_STYLES = {
     3: {"seconds": 58.0, "window": (53.0, 64.0), "words": (148, 166), "scenes": (7, 9)},
 }
 
-# Photos per car. The single-car build gathers up to ten because one car
-# carries the whole video; here three cars share the same runtime, so each
-# one is on screen for about fifteen seconds and a fourth photo would never
-# be reached.
-MAX_PHOTOS_PER_CAR = 3
-
 # The five slots a car can have a photo in, same names and same meaning as
 # the single-car form, so the dashboard's photo row is reusable as it is.
 PHOTO_SLOTS = ("front", "side", "rear", "engine", "interior")
@@ -240,12 +234,12 @@ def compare_prompt(cars, style, theme_hint=""):
         if car["url"]:
             bits.append(f"listing: {car['url']}")
         if car["worth"]:
-            # Stated as the fact it is. Offered as "what it is worth
-            # today" the model hedged every one into "$8,700 (supplied
-            # estimate)", and that string went onto the screen under the
-            # car's name, three times a frame.
-            bits.append(f"sold at auction for {car['worth']} -- a real recorded sale, "
-                        "not an estimate. Use this figure as it is and never qualify it.")
+            # Rounded, and described as the market rather than as this
+            # car. Given the exact hammer price the script said "fifty
+            # five hundred dollars", which is what one example made on
+            # one Tuesday, not what the model costs.
+            bits.append(f"what this model goes for: {_about(car['worth'])}. Say roughly this, "
+                        "never an exact figure, and never qualify it.")
         if car["notes"]:
             bits.append(f"things to cover, best first: {car['notes']}")
         lines.append("\n  ".join(bits))
@@ -260,6 +254,20 @@ The cars:
 {roster}
 
 Use web search and verify every number you state. Never invent a figure.
+
+THIS IS A COMPARISON OF MODELS, NOT OF THREE PARTICULAR CARS. The
+listings are where the photographs and a sense of the money came from,
+and nothing else. Never mention anything that is true only of one
+example: its accident history, its modifications, its service records,
+its mileage, its paperwork, whether it sold or what it sold for, or
+what a listing did or did not state. A viewer shopping for one of these
+cannot buy the car in the photograph, so a video about that car's
+exhaust tells them nothing. Faults belong in only as what the MODEL is
+known for -- "the timing chain is the one to check on these" -- never as
+what this one has.
+
+Prices are approximate and about the model: "these go for around five
+grand", not "it sold for fifty-five hundred dollars".
 
 HOW THIS VIDEO LOOKS, which decides how it has to be written. Every scene
 is one picture, and `focus` chooses which of two kinds it is:
@@ -340,6 +348,22 @@ def _price_only(value):
     # On a word, not through one: half a word under a car reads as a
     # rendering fault rather than a short label.
     return cleaned[:24].rsplit(" ", 1)[0].strip(" .,-")
+
+
+def _about(worth):
+    """A price as a range the model trades in, not one hammer price.
+
+    "$5,500" is what one example made on one Tuesday. Rounded, it is
+    what the car costs, which is the only version of the number a
+    viewer can act on.
+    """
+    from cars_and_bids import format_current_value
+
+    digits = re.sub(r"[^\d]", "", worth or "")
+    if not digits:
+        return worth or ""
+    rounded = format_current_value(int(digits))
+    return f"around {rounded}" if rounded else (worth or "")
 
 
 def _request_compare_package(prompt, car_count, max_scenes):
@@ -447,6 +471,30 @@ COMPARATIVE_CUES = (
 )
 
 
+# Things that are true of the example in the photographs and of nothing
+# else. The first finished comparison talked about one car's accident
+# history and another's aftermarket exhaust, and a third video said a
+# Land Cruiser "did not sell" -- facts about an auction, in a video about
+# what to buy.
+LISTING_ONLY = {
+    "accident history": "one car's paperwork",
+    "did not sell": "how one auction ended",
+    "didn't sell": "how one auction ended",
+    "no reserve": "how one auction was run",
+    "the listing": "the advert",
+    "this example": "one car",
+    "service records": "one car's paperwork",
+    "window sticker": "one car's paperwork",
+    "clean title": "one car's paperwork",
+    "salvage title": "one car's paperwork",
+    "sold for": "one sale",
+    "it sold at": "one sale",
+    "the seller": "one advert",
+    "current owner": "one car",
+    "supplied estimate": "a hedge",
+}
+
+
 def _structure_violations(scenes, cars):
     """What is wrong with the shape of the video, as opposed to its words."""
     problems = []
@@ -495,6 +543,13 @@ def _structure_violations(scenes, cars):
     # Nothing is ranked here, and a script that says "number two" has
     # quietly turned back into the countdown this replaced.
     joined = " ".join((scene.get("narration") or "") for scene in scenes).lower()
+    # Anything true of one example and not of the model. A viewer
+    # shopping for one of these cannot buy the car in the photograph.
+    for phrase, what in LISTING_ONLY.items():
+        if phrase in joined:
+            problems.append(
+                f'the script says "{phrase}", which is about {what} rather than about the car')
+
     for phrase in ("number one", "number two", "number three", "in third", "in second"):
         if phrase in joined:
             problems.append(f'the script says "{phrase}" -- nothing in this video is ranked')
@@ -541,6 +596,106 @@ GALLERY_LABEL_SLOTS = {
 }
 
 
+SLOT_SCHEMA = {
+    "type": "object", "additionalProperties": False,
+    "required": list(PHOTO_SLOTS),
+    "properties": {slot: {"type": ["integer", "null"]} for slot in PHOTO_SLOTS},
+}
+
+SLOT_PROMPT = """These are photographs from one {label} listing, numbered from 0.
+
+Pick the best photograph for each of these five views, by number:
+
+  front    - the car seen from the front or front three-quarter
+  side     - the whole car in profile, side on
+  rear     - the car from behind or rear three-quarter
+  engine   - under the bonnet: the engine bay
+  interior - inside the cabin: dashboard, seats, console
+
+Rules. A number may be used once at most. Choose the photo where the car
+fills the frame and the view is unmistakable. If no photograph shows a
+view, answer null for it rather than offering a near miss: an empty
+engine slot is handled, a dashboard labelled as an engine bay is not.
+Documents, wheels alone, badges and close-up details belong to no slot.
+"""
+
+
+def classify_slots(images, label, ask=None):
+    """{slot: url} for one car, from one look at its whole gallery.
+
+    One call for the car, not one per photograph. The single-car build
+    reviews every image separately, which on three cars would be forty
+    calls; this asks once, with every photo attached at low detail, and
+    costs about as much as a sentence.
+
+    It exists because captions cannot answer the question. Cars & Bids
+    files engine bays under "mechanical", and on a real listing forty-one
+    of fifty images carried no section in their URL at all, so every one
+    of them fell through to "exterior". A beat written as "pop both
+    hoods" was then spoken over a photo of a door.
+    """
+    if not images:
+        return {}
+    try:
+        answer = (ask or _ask_slots)(images, label)
+    except Exception as error:  # noqa: BLE001 - captions are a usable second best
+        print(f"[compare] Could not sort {label}'s photos ({error}); using the captions.")
+        return {}
+    slots, taken = {}, set()
+    for slot in PHOTO_SLOTS:
+        index = (answer or {}).get(slot)
+        if not isinstance(index, int) or not (0 <= index < len(images)) or index in taken:
+            continue
+        taken.add(index)
+        slots[slot] = images[index]["url"]
+    return slots
+
+
+def _ask_slots(images, label):
+    from openai import OpenAI
+
+    from cars_and_bids import _data_url
+    from openai_models import with_text_model
+    from openai_retry import with_openai_retry
+
+    content = [{"type": "input_text", "text": SLOT_PROMPT.format(label=label or "car")}]
+    for image in images:
+        # Low detail: the question is "which view is this", which a
+        # thumbnail answers. High detail would cost twenty times as much
+        # to tell a bonnet from a dashboard.
+        content.append({"type": "input_image", "image_url": _data_url(Path(image["path"])),
+                        "detail": "low"})
+    response = with_text_model(lambda chosen: with_openai_retry(lambda: OpenAI().responses.create(
+        model=chosen,
+        input=[{"role": "user", "content": content}],
+        text={"format": {"type": "json_schema", "name": "photo_slots",
+                         "strict": True, "schema": SLOT_SCHEMA}},
+    )))
+    return json.loads(response.output_text.strip())
+
+
+def caption_slots(downloaded):
+    """{slot: url} from the labels the listing's own captions carried.
+
+    Free, and the fallback when the model cannot be reached. Coarse: a
+    gallery whose images carry no section at all comes back as five
+    exteriors and nothing else.
+    """
+    slots = {}
+    for item in downloaded or []:
+        url = (item or {}).get("url")
+        if not url:
+            continue
+        labels = [str(item.get("primary_label") or "")] + list(item.get("labels") or [])
+        stem = str(item.get("path") or "").split("-")[0]
+        for name in [stem] + labels:
+            slot = GALLERY_LABEL_SLOTS.get(name)
+            if slot and slot not in slots:
+                slots[slot] = url
+                break
+    return slots
+
+
 def listing_photos(car, index, images_dir, scraper_dir=SCRAPER_DIR, run=None):
     """One car's five slots, scraped straight from its own listing.
 
@@ -567,20 +722,13 @@ def listing_photos(car, index, images_dir, scraper_dir=SCRAPER_DIR, run=None):
     if not manifest_path.exists():
         return {}
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-    slots = {}
-    for item in manifest.get("downloaded_images") or []:
-        url = (item or {}).get("url")
-        if not url:
-            continue
-        # primaryLabel is what the file was named after, and the labels
-        # list is what the caption actually matched; either will do.
-        labels = [str(item.get("primary_label") or "")] + list(item.get("labels") or [])
-        stem = str(item.get("path") or "").split("-")[0]
-        for name in [stem] + labels:
-            slot = GALLERY_LABEL_SLOTS.get(name)
-            if slot and slot not in slots:
-                slots[slot] = url
-                break
+    downloaded = manifest.get("downloaded_images") or []
+    images = [{"path": dest / item["path"], "url": item["url"]}
+              for item in downloaded
+              if item.get("path") and item.get("url") and (dest / item["path"]).is_file()]
+    slots = classify_slots(images, car.get("label") or "")
+    if not slots:
+        slots = caption_slots(downloaded)
     print(f"[compare] Car {index + 1}: {len(slots)} slot(s) from the listing "
           + "(" + ", ".join(sorted(slots)) + ")")
     return slots
@@ -620,22 +768,34 @@ def _photos_by_car(cars, images_dir):
     return by_car
 
 
-# Which of a car's photos stands in for each kind of beat, best first. A
-# comparison asks for the same view of every car, and a car that has no
-# engine bay should still appear on the engine beat -- as its side, which
-# is wrong but recognisable -- rather than vanish and leave the viewer
-# counting two cars where there were three.
+# Which of a car's photos stands in for each kind of beat, best first.
+#
+# Exterior beats list only exteriors. The opening shot used to fall
+# through to "interior" for any car whose side shot had already been
+# spent, so a video that opens on three cars opened on one Mercedes and
+# two dashboards -- and a viewer cannot tell three convertibles apart
+# from their cup holders.
 VIEW_ORDER = {
-    "exterior": ("side", "front", "rear", "interior", "engine"),
-    "engine": ("engine", "front", "side", "rear"),
-    "interior": ("interior", "front", "side", "rear"),
-    "wheel": ("side", "front", "rear", "interior"),
-    "detail": ("front", "rear", "side", "interior"),
+    "exterior": ("side", "front", "rear"),
+    "engine": ("engine",),
+    "interior": ("interior",),
+    "wheel": ("side", "front", "rear"),
+    "detail": ("front", "rear", "side"),
 }
+
+# When a car genuinely has nothing of the kind a beat asked for. Better a
+# recognisable car in the wrong view than a hole where the third car was,
+# which leaves the viewer counting two.
+LAST_RESORT = ("side", "front", "rear", "interior", "engine")
 
 
 def _pick_view(photos, media_type, used):
-    """One car's photo for this beat, preferring one not shown yet."""
+    """One car's photo for this beat, preferring one not shown yet.
+
+    Not shown yet matters as much as the kind: with the same side shot
+    in the opening row and again in the car's own close-up, the cut
+    between them reads as the video freezing.
+    """
     order = VIEW_ORDER.get(media_type, VIEW_ORDER["exterior"])
     for want in order:
         item = photos.get(want)
@@ -644,6 +804,10 @@ def _pick_view(photos, media_type, used):
     for want in order:
         item = photos.get(want)
         if item:
+            return item
+    for want in LAST_RESORT:
+        item = photos.get(want)
+        if item and item["path"] not in used:
             return item
     return next(iter(photos.values()), None)
 
@@ -711,6 +875,75 @@ def comparison_frames(scenes, by_car, cars, output_dir, media_box, facts=None):
             "type": media_type, "category": media_type, "facing_direction": "unclear",
         })
     return media
+
+
+# Taller than the video's media box: a thumbnail stacks the cars with no
+# names beside them, so each one gets the full width and the row is read
+# at a glance rather than studied.
+THUMBNAIL_HERO = (1080, 1080)
+
+
+def thumbnail_hero(by_car, cars, output_dir):
+    """One image of every car, stacked, for the thumbnail. Or None.
+
+    The exteriors, cut out, in the order they appear in the video, so the
+    thumbnail and the first frame show the same three cars the same way
+    round.
+    """
+    paths = []
+    for photos in by_car:
+        item = _pick_view(photos, "exterior", set())
+        full = output_dir / item["path"] if item else None
+        paths.append(full if full and full.is_file() else None)
+    if not any(paths):
+        return None
+    out = output_dir / "images" / "_compare" / "thumbnail-hero.png"
+    # No labels: the names are the thumbnail's own headline, and a second
+    # set beside the cars would be read twice and believed once.
+    write_comparison(paths, out, size=THUMBNAIL_HERO)
+    return out
+
+
+def short_name(label):
+    """"2003 Mercedes-Benz SLK320" -> "MERCEDES".
+
+    The marque alone, and only its first part: given a whole column to
+    itself "MERCEDES-BENZ" was shrunk to fit and came out half the size
+    of "BMW" beside it, which reads as a mistake rather than as a longer
+    name. The year goes too -- four digits tell a viewer scanning a
+    thumbnail nothing.
+    """
+    for word in str(label or "").split():
+        if re.fullmatch(r"(19|20)\d\d", word):
+            continue
+        return re.split(r"[-/]", word)[0].upper()
+    return ""
+
+
+def compare_specs(package, cars):
+    """The table: a row per figure, a column per car.
+
+    Built from the same grid the script was written from, so the numbers
+    on screen and the numbers being spoken cannot drift apart. Short
+    names, because three full labels would not fit three columns.
+    """
+    facts = (package or {}).get("cars") or []
+    if not facts:
+        return {}
+    names = [short_name(car.get("label")) or f"CAR {index + 1}"
+             for index, car in enumerate(cars)]
+    rows = [
+        {"field": "horsepower", "title": "Power",
+         "values": [f"{fact.get('horsepower')} hp" if fact.get("horsepower") else ""
+                    for fact in facts]},
+        {"field": "zero_to_sixty", "title": "0-60",
+         "values": [f"{fact['zero_to_sixty_seconds']:.1f}s"
+                    if fact.get("zero_to_sixty_seconds") else ""
+                    for fact in facts]},
+        {"field": "price", "title": "Price",
+         "values": [fact.get("price_today") or "" for fact in facts]},
+    ]
+    return {"cars": names, "rows": [row for row in rows if any(row["values"])]}
 
 
 def compare_metadata(manifest, cars):
@@ -859,6 +1092,7 @@ def build_compare(args):
                      for car in cars],
             "theme": package.get("theme", ""),
         },
+        "compare_specs": compare_specs(package, cars),
         "build_inputs": {"cars": args.cars, "theme": theme, "voice": args.voice},
         "title": package.get("theme", "Which one would you take?"),
         "youtube_title": package.get("youtube_title", package.get("theme", "")),
@@ -893,7 +1127,12 @@ def build_compare(args):
     # draw must never lose a video that is already rendered.
     thumbnail_name = None
     try:
-        thumbnail_name = build_thumbnail(manifest, output_dir, output_dir / "thumbnail.jpg").name
+        # All the cars in the thumbnail, not one of them. A thumbnail for
+        # a three-car video that shows a single car is advertising a
+        # video that does not exist.
+        hero = thumbnail_hero(by_car, cars, output_dir)
+        thumbnail_name = build_thumbnail(manifest, output_dir, output_dir / "thumbnail.jpg",
+                                         hero=hero).name
     except Exception as error:  # noqa: BLE001 - a thumbnail is not worth the build
         print(f"[compare] Thumbnail failed ({error}); the video is unaffected.")
 

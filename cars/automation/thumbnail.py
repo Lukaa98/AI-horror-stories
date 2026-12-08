@@ -157,11 +157,23 @@ def _make_text(manifest):
     what a viewer scanning a grid recognises first, so it gets its own line
     rather than being crammed into the title.
     """
+    if _compare_names(manifest):
+        # The title line already names all of them; a marque under the
+        # cars would be a fourth name with nothing to attach to.
+        return ""
     car = manifest.get("car") or {}
     make = str(car.get("make") or "").strip()
     model = str(car.get("model") or "").strip()
     # Nothing to add when the title already had to fall back to the make.
     return make.upper() if (make and model) else ""
+
+
+def _compare_names(manifest):
+    """["BMW", "MERCEDES", "AUDI"] for a comparison, or [] for one car."""
+    cars = ((manifest.get("compare") or {}).get("cars")) or []
+    from compare_short import short_name
+
+    return [name for name in (short_name(car.get("label")) for car in cars) if name]
 
 
 def _title_text(manifest):
@@ -170,6 +182,10 @@ def _title_text(manifest):
     manifest["title"] is a scene headline and reads as a fragment out of
     context; run #214's was "Turbocharged Performance", which names no car.
     """
+    names = _compare_names(manifest)
+    if names:
+        # The cars, in the order they are stacked underneath.
+        return " vs ".join(names)
     car = manifest.get("car") or {}
     model = str(car.get("model") or "").strip()
     make = str(car.get("make") or "").strip()
@@ -451,13 +467,17 @@ def _draw_specs(frame, manifest, origin, width):
     return total_h
 
 
-def build_thumbnail(manifest, build_dir, out_path, size=THUMBNAIL_SIZE):
+def build_thumbnail(manifest, build_dir, out_path, size=THUMBNAIL_SIZE, hero=None):
     """Compose the thumbnail. Returns the path, or None with nothing to draw.
 
     Stacked rather than side by side, because the frame is taller than it is
     wide: the model across the top, the car through the middle at the size
     that actually sells it, and the numbers and the narrator sharing the
     bottom band.
+
+    `hero` replaces the single car in the middle. A comparison passes all
+    of its cars stacked into one image: a thumbnail for a three-car video
+    that shows one car is advertising the wrong video.
     """
     width, height = size
     frame = Image.new("RGB", size, BACKGROUND)
@@ -466,7 +486,7 @@ def build_thumbnail(manifest, build_dir, out_path, size=THUMBNAIL_SIZE):
     # The model is set in the car's own paint, so a red Ferrari and a green
     # AMG look like different videos rather than one template. A black,
     # white or silver car has no hue to borrow and keeps the channel red.
-    hero = _hero_path(manifest, build_dir)
+    hero = Path(hero) if hero else _hero_path(manifest, build_dir)
     accent = dominant_paint_color(hero, default=ACCENT_COLOR) if hero else ACCENT_COLOR
 
     # A detail shot and its own headline when the build has one, the model

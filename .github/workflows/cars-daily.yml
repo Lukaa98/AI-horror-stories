@@ -21,17 +21,18 @@ run-name: "daily: ${{ inputs.format || 'auto' }} from ${{ inputs.page || 'past-a
 # invisible in the logs and obvious in the file.
 on:
   schedule:
-    # Twice a day, timed so the VIDEO is live around noon and around 7pm
-    # Eastern -- not so the run starts then. A build is about 25 minutes
-    # and the upload waits another 30 before going public, so each run
-    # starts just under an hour ahead of where it should land.
+    # These only have to be EARLY ENOUGH. The video's publish time is a
+    # fixed Eastern clock slot -- 12:30 and 19:30, see publish_slot.py --
+    # so the build aims at the next one and waits. That is why cron being
+    # UTC, ignorant of daylight saving and routinely late does not move
+    # the video any more.
     #
-    # Cron is UTC and has no idea about daylight saving, so these drift an
-    # hour later in summer: 16:05 UTC is 11:05 Eastern in winter and 12:05
-    # in summer. Close enough to "around", and the alternative is a second
-    # schedule nobody remembers to switch.
-    - cron: "5 16 * * *"   # video lands about 12:00 Eastern
-    - cron: "5 23 * * *"   # video lands about 19:00 Eastern
+    # An hour and a half of headroom: a build is about 25 minutes, and
+    # GitHub has started these well over an hour behind schedule.
+    # Off the hour: minute zero is when every other scheduled job on the
+    # platform starts, and the queue shows it.
+    - cron: "11 15 * * *"   # 10:11 Eastern in winter, 11:11 in summer
+    - cron: "11 22 * * *"   # 17:11 Eastern in winter, 18:11 in summer
   workflow_dispatch:
     inputs:
       format:
@@ -372,7 +373,12 @@ jobs:
           # there was no way to look at a build except by downloading it.
           ARGS=(--build-id "${{ steps.name.outputs.build_id }}")
           if [ "$PUBLISH" = "true" ]; then
-            ARGS+=(--publish-at "$(date -u -d '+30 minutes' +%Y-%m-%dT%H:%M:%S+00:00)")
+            # A fixed slot, not "half an hour from now". The old version
+            # made the publish time a consequence of when GitHub got
+            # round to starting the run, and cron here has been hours
+            # late: two videos meant for lunchtime and the evening went
+            # out at midnight and again before dawn.
+            ARGS+=(--publish-at "$(python cars/automation/publish_slot.py)")
           fi
           python -m youtube_tools.upload_build "${ARGS[@]}"
 

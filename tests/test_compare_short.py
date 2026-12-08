@@ -650,8 +650,252 @@ def test_a_price_that_is_really_a_sentence_is_caught():
     assert any("rather than a price" in p for p in problems), problems
 
 
-def test_the_prompt_says_the_sale_price_is_a_fact():
+# ------------------------------------------------------- which view, when
+
+def _views(by_car, media_type, used=None):
+    used = set() if used is None else used
+    return [(compare._pick_view(photos, media_type, used) or {}).get("category")
+            for photos in by_car]
+
+
+def _full_car(index):
+    return {slot: {"path": f"car{index}/{slot}.png", "category": slot}
+            for slot in compare.PHOTO_SLOTS}
+
+
+def test_the_opening_shot_is_three_exteriors():
+    """It opened on one Mercedes and two dashboards: the exterior order
+    fell through to "interior" for any car whose side shot was already
+    spent. A viewer cannot tell three convertibles apart from their cup
+    holders."""
+    by_car = [_full_car(i) for i in range(3)]
+    used = set()
+    picked = [compare._pick_view(photos, "exterior", used) for photos in by_car]
+    for item in picked:
+        used.add(item["path"])
+    assert [item["category"] for item in picked] == ["side", "side", "side"]
+
+
+def test_an_engine_beat_shows_engines():
+    """"Pop both hoods" was spoken over a photo of a door."""
+    by_car = [_full_car(i) for i in range(3)]
+    assert _views(by_car, "engine") == ["engine"] * 3
+
+
+def test_an_interior_beat_shows_interiors():
+    by_car = [_full_car(i) for i in range(3)]
+    assert _views(by_car, "interior") == ["interior"] * 3
+
+
+def test_a_cars_close_up_is_not_the_photo_it_was_just_shown_in():
+    """If the opening row was all fronts, the close-up should not be the
+    same front again: cutting from a photo to itself reads as the video
+    freezing."""
+    photos = _full_car(0)
+    used = set()
+    first = compare._pick_view(photos, "exterior", used)
+    used.add(first["path"])
+    second = compare._pick_view(photos, "exterior", used)
+    assert second["path"] != first["path"]
+    assert second["category"] in ("front", "rear")
+
+
+def test_a_car_with_no_engine_photo_still_appears_on_the_engine_beat():
+    """A hole where the third car was leaves the viewer counting two."""
+    photos = {"side": {"path": "a/side.png", "category": "side"}}
+    assert compare._pick_view(photos, "engine", set())["category"] == "side"
+
+
+def test_the_scraper_opens_the_photo_gallery():
+    """The listing page shows a handful of photographs and only the
+    gallery behind them carries the section each belongs to. On one
+    listing the page gave 50 images, 41 with no section at all; the
+    gallery gave 102 properly sectioned, 31 of them under mechanical --
+    which is where the engine bay lives, and why no build had ever shown
+    one.
+
+    Source-level: the scraper is a script with no exports and no runner.
+    """
+    source = (ROOT / "scraper" / "car-source-scraper" / "src"
+              / "scrape-carsandbids-gallery.js").read_text()
+    assert "async function openPhotoGallery" in source
+    assert "mechanical" in source, "the engine bay's own section is not recognised"
+    assert "gallery_opened" in source, "a listing that fell back to the page would be invisible"
+
+
+# ------------------------------------------- a comparison of models, not cars
+
+def test_prices_are_about_the_model_not_one_hammer_price():
+    """"Fifty five hundred dollars" is what one example made on one
+    Tuesday. Rounded, it is what the car costs, which is the only
+    version of the number a viewer can act on."""
+    assert compare._about("$5,500") == "around $6K"
+    assert compare._about("$12,300") == "around $12K"
+    assert compare._about("") == ""
+
+
+def test_the_prompt_forbids_everything_true_of_only_one_car():
+    cars = compare.parse_cars(json.dumps(_cars(3)))
+    prompt = compare.compare_prompt(cars, compare.COMPARE_STYLES[3])
+    assert "COMPARISON OF MODELS" in prompt
+    assert "accident history" in prompt
+    assert "cannot buy the car in the photograph" in prompt
+    # And the roster must not hand it an exact hammer price to repeat.
+    assert "$20,000" not in prompt and "around" in prompt
+
+
+@pytest.mark.parametrize("line", [
+    "The Audi is the priciest here, even with accident history.",
+    "It was bid to ten grand and did not sell.",
+    "The listing says the exhaust is aftermarket.",
+    "This example has full service records.",
+])
+def test_talking_about_one_car_instead_of_the_model_is_caught(line):
+    """A viewer shopping for one of these cannot buy the car in the
+    photograph, so its exhaust tells them nothing."""
     cars = compare.parse_cars(json.dumps(_cars(2)))
-    prompt = compare.compare_prompt(cars, compare.COMPARE_STYLES[2])
-    assert "a real recorded sale" in prompt
-    assert "never qualify it" in prompt
+    package = _package(cars)
+    package["scenes"][1]["narration"] = line
+    package["script"] = " ".join(s["narration"] for s in package["scenes"])
+    problems = compare.compare_violations(package, cars)
+    assert any("rather than about the car" in p for p in problems), (line, problems)
+
+
+def test_a_model_wide_fault_is_still_allowed():
+    """"The timing chain is the one to check on these" is what the model
+    is known for, and belongs in."""
+    cars = compare.parse_cars(json.dumps(_cars(2)))
+    package = _package(cars)
+    package["scenes"][1]["narration"] = (
+        "The BMW is the cheapest here, but the timing chain is the one to check on these.")
+    package["script"] = " ".join(s["narration"] for s in package["scenes"])
+    assert not any("rather than about the car" in p
+                   for p in compare.compare_violations(package, cars))
+
+
+# ------------------------------------------------------------- thumbnail
+
+def test_the_thumbnail_shows_every_car(tmp_path):
+    """A thumbnail for a three-car video that shows one car is
+    advertising a video that does not exist."""
+    from PIL import Image
+
+    output = tmp_path / "build"
+    for index, colour in enumerate([(220, 30, 30, 255), (30, 200, 30, 255), (30, 30, 220, 255)]):
+        _photo_file(output / "images" / f"car{index}", "side.png", colour)
+    by_car = [{"side": {"path": f"images/car{i}/side.png", "category": "side"}}
+              for i in range(3)]
+    cars = compare.parse_cars(json.dumps(_cars(3)))
+    hero = compare.thumbnail_hero(by_car, cars, output)
+    assert hero is not None and hero.is_file()
+    with Image.open(hero) as frame:
+        frame = frame.convert("RGBA")
+        found = [c for n, c in (frame.getcolors(maxcolors=1_000_000) or []) if c[3] > 200]
+    for channel in range(3):
+        assert any(c[channel] > 150 and sum(c[:3]) - c[channel] < 150 for c in found), (
+            f"car {channel + 1} is not in the thumbnail")
+
+
+def test_a_comparison_thumbnail_is_titled_with_the_cars():
+    import thumbnail as thumb
+
+    manifest = {"compare": {"cars": [{"label": "2012 BMW 335i Convertible"},
+                                     {"label": "2003 Mercedes-Benz SLK320"},
+                                     {"label": "2016 Audi S5 Cabriolet"}]}}
+    assert thumb._title_text(manifest) == "BMW vs MERCEDES vs AUDI"
+    # And no marque underneath: the title already names all three.
+    assert thumb._make_text(manifest) == ""
+
+
+def test_a_single_car_thumbnail_is_unchanged():
+    import thumbnail as thumb
+
+    manifest = {"car": {"make": "Porsche", "model": "911 Targa 4 GTS"}}
+    assert thumb._title_text(manifest) == "911 TARGA 4 GTS"
+    assert "PORSCHE" in thumb._make_text(manifest).upper()
+
+
+# ----------------------------------------------------------- the table
+
+def test_the_table_has_a_column_per_car_and_a_row_per_figure():
+    """The single-car table prints a label and one value. Three cars
+    cannot be read that way: the viewer has to compare across."""
+    cars = compare.parse_cars(json.dumps(_cars(3)))
+    package = _package(cars)
+    table = compare.compare_specs(package, cars)
+    assert table["cars"] == ["MERCEDES", "BMW", "AUDI"]
+    titles = [row["title"] for row in table["rows"]]
+    assert titles == ["Power", "0-60", "Price"]
+    for row in table["rows"]:
+        assert len(row["values"]) == 3, row
+    assert table["rows"][0]["values"] == ["300 hp", "310 hp", "320 hp"]
+
+
+def test_the_table_drops_a_row_no_car_has_a_figure_for():
+    cars = compare.parse_cars(json.dumps(_cars(2)))
+    package = _package(cars)
+    for fact in package["cars"]:
+        fact["zero_to_sixty_seconds"] = None
+    titles = [row["title"] for row in compare.compare_specs(package, cars)["rows"]]
+    assert "0-60" not in titles and "Power" in titles
+
+
+def test_the_table_and_the_narration_come_from_one_grid():
+    """So the number on screen and the number being spoken cannot
+    drift apart."""
+    cars = compare.parse_cars(json.dumps(_cars(2)))
+    package = _package(cars)
+    table = compare.compare_specs(package, cars)
+    prices = [row for row in table["rows"] if row["field"] == "price"][0]["values"]
+    assert prices == [fact["price_today"] for fact in package["cars"]]
+
+
+def test_a_comparison_renders_the_comparison_table_not_the_single_car_one():
+    import inspect
+
+    import narrator_video
+
+    source = inspect.getsource(narrator_video.render_narrator_video)
+    assert "compare_specs" in source
+    assert "_compare_table_clips" in source
+
+
+def test_the_table_draws_with_three_columns(tmp_path):
+    from PIL import Image
+
+    import narrator_video
+
+    out = narrator_video._draw_compare_table(
+        ["MERCEDES", "BMW", "AUDI"],
+        [("horsepower", "POWER", ["215 hp", "300 hp", "333 hp"]),
+         ("price", "PRICE", ["around $9K", "around $6K", "around $12K"])],
+        (1080, 1920), tmp_path / "table.png")
+    assert out is not None and out.is_file()
+    with Image.open(out) as frame:
+        assert frame.size == (1080, 1920)
+        # Ink across the table's whole width, not just a left-hand strip.
+        frame = frame.convert("RGBA")
+        xs = [x for x in range(0, 1080, 4) for y in range(1300, 1500, 4)
+              if frame.getpixel((x, y))[3] > 100]
+    assert max(xs) > 1080 * 0.55, max(xs)
+
+
+def test_an_empty_table_draws_nothing(tmp_path):
+    import narrator_video
+
+    assert narrator_video._draw_compare_table([], [], (1080, 1920), tmp_path / "x.png") is None
+    assert narrator_video._draw_compare_table(["A"], [], (1080, 1920), tmp_path / "x.png") is None
+
+
+@pytest.mark.parametrize("label,expected", [
+    ("2003 Mercedes-Benz SLK320", "MERCEDES"),
+    ("2012 BMW 335i Convertible", "BMW"),
+    ("2016 Audi S5 Cabriolet", "AUDI"),
+    ("1998 Toyota Land Cruiser", "TOYOTA"),
+    ("", ""),
+])
+def test_a_column_is_headed_by_the_marque_alone(label, expected):
+    """Given a whole column to itself "MERCEDES-BENZ" was shrunk to fit
+    and came out half the size of "BMW" beside it, which reads as a
+    mistake rather than as a longer name."""
+    assert compare.short_name(label) == expected

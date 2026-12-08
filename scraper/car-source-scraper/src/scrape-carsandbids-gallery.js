@@ -135,7 +135,11 @@ function classifyCandidate(candidate, visualHighlight = "") {
   };
 
   addIf("interior", ["interior", "cabin", "cockpit", "seat", "dashboard", "gauge"]);
-  addIf("engine", ["engine", "frunk", "trunk", "bay"]);
+  // "mechanical" is what Cars & Bids calls the engine bay, in the photo
+  // section and in the image URL itself (/photos/mechanical/...). Without
+  // it no listing on that site ever produced an engine photo, so a beat
+  // written as "pop both hoods" was spoken over whatever was left.
+  addIf("engine", ["engine", "mechanical", "frunk", "trunk", "bay"]);
   addIf("rear", [" rear", "taillight", "taillamp", "back ", "spoiler"]);
   addIf("front", [" front", "nose", "grille", "headlight", "bumper"]);
   addIf("wheel", ["wheel", "rim", "brake"]);
@@ -271,10 +275,47 @@ async function collectAuctionEntries(page, searchUrl, queryTokens, startYear, en
     .slice(0, limit);
 }
 
+// The listing page shows a handful of photographs. The gallery behind
+// them holds all of them, tabbed Exterior / Interior / Mechanical / Docs,
+// and only there do the image URLs carry the section they belong to.
+//
+// On one listing the page gave 50 images, 41 of which carried no section
+// at all and so were classified as "exterior" by default. The same
+// listing's gallery gave 102, properly sectioned, including 31 under
+// mechanical -- which is where the engine bay lives, and why no build had
+// ever shown one.
+async function openPhotoGallery(page) {
+  try {
+    const opened = await page.evaluate(() => {
+      // The hero is the biggest image on the page, and clicking it is
+      // what opens the gallery. There is no button to look for.
+      const biggest = Array.from(document.querySelectorAll("img"))
+        .map((image) => ({ image, area: image.clientWidth * image.clientHeight }))
+        .sort((a, b) => b.area - a.area)[0];
+      if (!biggest?.area) return false;
+      biggest.image.click();
+      biggest.image.closest("a,button,[role=button]")?.click();
+      return true;
+    });
+    if (!opened) return false;
+    await new Promise((resolve) => setTimeout(resolve, 2500));
+    await autoScroll(page, 10, 350);
+    // Did it actually open? The tab strip is the evidence.
+    return await page.evaluate(() => /\bMechanical\b|\bAll Photos\b/i.test(
+      document.body?.innerText || ""));
+  } catch {
+    return false;
+  }
+}
+
 async function extractAuctionGallery(page, auctionUrl, visualHighlight) {
   await page.goto(auctionUrl, { waitUntil: "networkidle2", timeout: 90000 });
   await page.waitForSelector("img", { timeout: 30000 });
   await autoScroll(page, 12, 450);
+  // Before the sweep below, so it sees every photograph rather than the
+  // few the page puts on show. A listing whose gallery will not open is
+  // still scraped, from the page, exactly as it was.
+  const galleryOpened = await openPhotoGallery(page);
 
   const raw = await page.evaluate(() => {
     const headingText = (node) => {
@@ -393,6 +434,24 @@ async function extractAuctionGallery(page, auctionUrl, visualHighlight) {
       });
     };
 
+    // Every image in the open gallery, with the section its own URL
+    // names. These are the only candidates that can be told apart by
+    // anything better than a guess.
+    for (const image of Array.from(document.querySelectorAll("img"))) {
+      const source = image.currentSrc || image.src || "";
+      const found = /\/photos\/([a-z]+)\//.exec(source);
+      if (!found) continue;
+      pushCandidate({
+        url: source,
+        alt: image.alt || "",
+        anchorText: "",
+        anchorHref: "",
+        context: found[1],
+        section: found[1],
+        title: document.querySelector("h1")?.innerText?.trim() || document.title,
+      });
+    }
+
     for (const node of Array.from(document.querySelectorAll(
       "iframe[src], video[src], video source[src], a[href], [data-video-id], [data-video-uid]"
     ))) {
@@ -465,6 +524,7 @@ async function extractAuctionGallery(page, auctionUrl, visualHighlight) {
   });
 
   return {
+    galleryOpened,
     pageMeta: raw.pageMeta,
     candidates: raw.candidates
       .map((candidate) => ({
@@ -682,6 +742,7 @@ async function main() {
     const auctionsUsed = [];
     const discoveredVideos = [];
     let bestSelectionScore = Number.NEGATIVE_INFINITY;
+    let galleryOpenedAnywhere = false;
     // Video-only test runs skip image downloads entirely, so the only cost
     // of visiting more candidate auctions is page-load time - worth it,
     // since videos are unevenly distributed across same-score listings and
@@ -689,6 +750,7 @@ async function main() {
     const auctionsToVisit = skipImages ? auctions : auctions.slice(0, 4);
     for (const auction of auctionsToVisit) {
       const gallery = await extractAuctionGallery(page, auction.url, visualHighlight);
+      galleryOpenedAnywhere = galleryOpenedAnywhere || Boolean(gallery.galleryOpened);
       for (const video of gallery.videoCandidates || []) {
         discoveredVideos.push({
           ...video,
@@ -700,7 +762,10 @@ async function main() {
       }
       const usable = gallery.candidates.filter((candidate) => {
         const haystack = `${candidate.url} ${candidate.alt} ${candidate.anchorText} ${candidate.context} ${candidate.section}`.toLowerCase();
-        if (/logo|icon|avatar|dougscore|shipping|carfax/i.test(haystack)) return false;
+        // "docs" is the listing's paperwork section: title, service
+        // records, window sticker. Photographs of documents, in a video
+        // about cars.
+        if (/logo|icon|avatar|dougscore|shipping|carfax|\/photos\/docs\//i.test(haystack)) return false;
         return candidateLooksRelevant(candidate, {
           auctionId: extractAuctionId(auction.url),
           makeToken,
@@ -765,6 +830,20 @@ async function main() {
       auctions_considered: auctions,
       auctions_used: auctionsUsed,
       selected_auction: selectedAuction,
+      // What the whole usable pool looked like, not just the slice that
+      // was downloaded. Without this, "this build has no engine photo"
+      // cannot be told apart from "this listing has no engine photo".
+      gallery_opened: galleryOpenedAnywhere,
+      candidate_labels: selectedCandidates.reduce((counts, candidate) => {
+        for (const label of candidate.labels || []) counts[label] = (counts[label] || 0) + 1;
+        return counts;
+      }, {}),
+      candidate_sections: selectedCandidates.reduce((counts, candidate) => {
+        const found = /\/photos\/([a-z]+)\//.exec(candidate.url || "");
+        const key = found ? found[1] : "unsectioned";
+        counts[key] = (counts[key] || 0) + 1;
+        return counts;
+      }, {}),
       downloaded_images: downloaded,
       videos: discoveredVideos
         .sort((a, b) => {

@@ -1065,6 +1065,124 @@ def _draw_spec_table(rows, size, output_path):
     return output_path
 
 
+# A comparison's table needs room for three values where a single car's
+# needs room for one, so it takes more of the width. It still starts at
+# the same left edge and the same height, because it is the same table in
+# the viewer's eye -- the one that has been bottom-left of every video on
+# this channel.
+COMPARE_TABLE_WIDTH_RATIO = 0.62
+# How much of it the row's name takes before the cars' columns start.
+COMPARE_TABLE_LABEL_SHARE = 0.34
+
+
+def _compare_rows(table):
+    """(field, title, values) for every row that has something in it."""
+    rows = []
+    for row in (table or {}).get("rows") or []:
+        values = [str(value or "").strip() for value in row.get("values") or []]
+        if any(values):
+            rows.append((row.get("field") or "", str(row.get("title") or "").upper(), values))
+    return rows
+
+
+def _draw_compare_table(names, rows, size, output_path):
+    """One table, specs down the side and a car per column.
+
+    The single-car table prints a label and one value. Three cars cannot
+    be read that way -- the viewer has to compare across, so the numbers
+    are in columns under the car they belong to, and every column is the
+    same width whatever the figures are.
+    """
+    if not rows or not names:
+        return None
+    width, height = size
+    table_w = int(width * COMPARE_TABLE_WIDTH_RATIO)
+    row_h = int(height * SPEC_TABLE_ROW_HEIGHT_RATIO * SPEC_TABLE_SINGLE_ROW_RATIO)
+    header_h = int(height * SPEC_TABLE_ROW_HEIGHT_RATIO * 0.62)
+    table_x, table_y = int(width * SPEC_TABLE_X_RATIO), int(height * SPEC_TABLE_TOP_RATIO)
+
+    frame = Image.new("RGBA", size, (0, 0, 0, 0))
+    draw = ImageDraw.Draw(frame)
+    pad = max(8, int(table_w * 0.025))
+    label_w = int(table_w * COMPARE_TABLE_LABEL_SHARE)
+    column_w = (table_w - label_w) / max(1, len(names))
+
+    def _fitted(text, limit, start):
+        font = _font(start)
+        while draw.textlength(text, font=font) > limit and font.size > SPEC_TABLE_MIN_FONT_SIZE:
+            font = _font(font.size - 1)
+        return font
+
+    table_h = header_h + row_h * len(rows)
+    draw.rectangle((table_x, table_y, table_x + table_w, table_y + table_h),
+                   fill=STAT_TABLE_BG_COLOR, outline=TABLE_COLOR, width=3)
+    draw.rectangle((table_x, table_y, table_x + table_w, table_y + header_h),
+                   fill=(*TABLE_COLOR, 255))
+    # The cars name the columns, so the header says nothing else: a
+    # "KEY SPECS" label here would cost one of three column widths.
+    for index, name in enumerate(names):
+        centre = table_x + label_w + column_w * (index + 0.5)
+        font = _fitted(name, column_w - pad, int(SPEC_TABLE_FONT_SIZE * 0.78))
+        draw.text((centre, table_y + header_h / 2), name, font=font,
+                  fill=(255, 255, 255, 255), anchor="mm")
+
+    top = table_y + header_h
+    label_font = _font(int(SPEC_TABLE_FONT_SIZE * 0.82))
+    for index, (_field, title, values) in enumerate(rows):
+        if index % 2:
+            draw.rectangle((table_x + 3, top, table_x + table_w - 3, top + row_h), fill=TABLE_TINT)
+        draw.rectangle((table_x + 3, top, table_x + int(table_w * 0.01), top + row_h),
+                       fill=(*TABLE_COLOR, 255))
+        if index:
+            draw.line((table_x + pad, top, table_x + table_w - pad, top),
+                      fill=STAT_TABLE_DIVIDER_COLOR, width=1)
+        middle = top + row_h / 2
+        fitted_label = _fitted(title, label_w - 2 * pad, label_font.size)
+        draw.text((table_x + pad, middle), title, font=fitted_label,
+                  fill=(*TABLE_COLOR, 255), anchor="lm")
+        for column, value in enumerate(values[:len(names)]):
+            if not value:
+                continue
+            centre = table_x + label_w + column_w * (column + 0.5)
+            font = _fitted(value, column_w - pad, SPEC_TABLE_FONT_SIZE)
+            # Centred under its car, not right-aligned: a column read
+            # against the car's name above it, rather than down a rule.
+            draw.text((centre, middle), value, font=font,
+                      fill=STAT_TABLE_VALUE_COLOR, anchor="mm")
+        top += row_h
+    frame.save(output_path)
+    return output_path
+
+
+def _compare_table_clips(table, size, output_dir, duration, scenes, boundaries):
+    """The comparison table, a row at a time as the narration reaches it."""
+    rows = _compare_rows(table)
+    if not rows:
+        return []
+    names = [str(name).upper() for name in (table or {}).get("cars") or []]
+    # Matched on the row's figures joined, so a row lands when any of the
+    # cars' numbers for it is spoken, not only the first car's.
+    flattened = [(field, title, " ".join(values)) for field, title, values in rows]
+    ordered = _spec_reveal_times(flattened, scenes, boundaries, duration)
+    by_field = {field: row for row, field in zip(rows, (r[0] for r in flattened))}
+    clips = []
+    for index, (row, start) in enumerate(ordered):
+        end = ordered[index + 1][1] if index + 1 < len(ordered) else duration
+        if end <= start:
+            continue
+        shown = [by_field[earlier[0]] for earlier, _t in ordered[:index + 1]
+                 if earlier[0] in by_field]
+        path = _draw_compare_table(names, shown, size,
+                                   output_dir / f"compare-table-{index}.png")
+        if path is None:
+            continue
+        clips.append(
+            ImageClip(str(path), transparent=True)
+            .set_start(start).set_duration(end - start).set_position((0, 0))
+        )
+    return clips
+
+
 # What counts as the narration "getting to" each spec. The value's own
 # leading number is the strongest signal ("690 hp" in the table, "690
 # horsepower" in the script), with the unit words as a fallback for a beat
@@ -1401,7 +1519,64 @@ def _scene_time_boundaries(scenes, word_timeline, duration):
     return list(zip(cut_points, cut_points[1:]))
 
 
-def _car_track(media_paths, box_size, duration, boundaries=None):
+# How far the named car's band lifts, as a share of its own height, and
+# how long the lift takes. Enough to catch the eye on a phone, not enough
+# to look like a fault.
+BAND_LIFT_RATIO = 0.085
+BAND_LIFT_SECONDS = 0.55
+
+
+def _band_motion(manifest, scenes, boundaries, word_timeline):
+    """{scene index: {bands, cues}} - when each car is named out loud.
+
+    Three cars stacked in one frame, and a sentence naming all three, is
+    a picture the viewer has to match to the words by guessing. Lifting
+    the band of the car being spoken about answers it while the sentence
+    is still going.
+
+    Only on the beats that show the whole row: a car alone on screen
+    needs no pointing at.
+    """
+    names = [str(name) for name in ((manifest.get("compare_specs") or {}).get("cars") or [])]
+    if len(names) < 2 or not word_timeline:
+        return {}
+    motion = {}
+    for index, (scene, (start, end)) in enumerate(zip(scenes, boundaries)):
+        if scene.get("focus") is not None:
+            continue
+        cues = {}
+        for band, name in enumerate(names):
+            target = _WORD_NORM_RE.sub("", name.lower())
+            if not target:
+                continue
+            for word in word_timeline:
+                spoken = _WORD_NORM_RE.sub("", str(word.get("word") or "").lower())
+                if not spoken or spoken != target:
+                    continue
+                at = float(word.get("start") or 0.0)
+                if start <= at < end:
+                    # The first time it is named in this beat. Later
+                    # mentions in the same sentence would read as a
+                    # twitch rather than as an answer.
+                    cues[band] = at - start
+                    break
+        if cues:
+            motion[index] = {"bands": len(names), "cues": cues}
+    return motion
+
+
+def _lift_at(elapsed, cue, height):
+    """How far this band sits above its resting place, in pixels."""
+    if cue is None:
+        return 0.0
+    progress = (elapsed - cue) / BAND_LIFT_SECONDS
+    if not 0.0 <= progress <= 1.0:
+        return 0.0
+    # Up and back down once, with the peak in the middle.
+    return height * BAND_LIFT_RATIO * math.sin(math.pi * progress)
+
+
+def _car_track(media_paths, box_size, duration, boundaries=None, band_motion=None):
     """Renders the car media into a box of exactly box_size -- the caller
     positions that box within the inset media band (see
     _media_zone_geometry), so this only needs to fit/center content and
@@ -1436,10 +1611,27 @@ def _car_track(media_paths, box_size, duration, boundaries=None):
             x - max(0, 1 - t / 0.55) * box_w if i == 0 else x,
             y + 4 * math.sin(t * 1.7),
         ))
-        clips.append(CompositeVideoClip([
-            ColorClip(size=(box_w, box_h), color=(255, 255, 255)).set_duration(per_media),
-            moving,
-        ], size=(box_w, box_h)).set_duration(per_media))
+        layers = [ColorClip(size=(box_w, box_h), color=(255, 255, 255)).set_duration(per_media)]
+        motion = (band_motion or {}).get(index)
+        if motion and motion.get("bands", 0) > 1 and fitted.h > motion["bands"]:
+            # The stacked frame cut into one strip per car, so the car
+            # being named can move without the others. Equal strips: the
+            # bands are equal by construction, and each strip carries its
+            # own band plus a sliver of the gap under it.
+            count = motion["bands"]
+            for band in range(count):
+                top = round(fitted.h * band / count)
+                bottom = round(fitted.h * (band + 1) / count)
+                strip = fitted.crop(y1=top, y2=bottom).set_duration(per_media)
+                layers.append(strip.set_position(
+                    lambda t, i=index, x=base_x, y=base_y, o=top, h=bottom - top,
+                    cue=motion["cues"].get(band): (
+                        x - max(0, 1 - t / 0.55) * box_w if i == 0 else x,
+                        y + o + 4 * math.sin(t * 1.7) - _lift_at(t, cue, h),
+                    )))
+        else:
+            layers.append(moving)
+        clips.append(CompositeVideoClip(layers, size=(box_w, box_h)).set_duration(per_media))
 
     track = concatenate_videoclips(clips, method="compose")
     # concatenate_videoclips' total can drift slightly from `duration`
@@ -2000,7 +2192,9 @@ def render_narrator_video(car_media_paths, manifest, output_path):
         # Every chapter picture failed to build (all the photos were dead
         # links), so fall back to the ordinary one-photo-per-scene track
         # rather than shipping an empty media box.
-        car_clip = _car_track(car_media_paths, (int(media_w), int(media_h)), duration, scene_boundaries)
+        car_clip = _car_track(
+            car_media_paths, (int(media_w), int(media_h)), duration, scene_boundaries,
+            band_motion=_band_motion(manifest, scenes, scene_boundaries, word_timeline))
     car_positioned = car_clip.set_position((media_x, media_y))
     # A pop the instant each new car photo slides in, timed to the same
     # per-scene boundaries the photo itself uses -- not an even split,
@@ -2109,7 +2303,12 @@ def render_narrator_video(car_media_paths, manifest, output_path):
         decorative_clips.extend(race_clips)
         decorative_sfx.extend(race_sfx)
 
-    spec_clips = _spec_table_clips(
+    # One table or the other. A comparison has no single car whose
+    # numbers a "KEY SPECS" table could be about.
+    compare_table = manifest.get("compare_specs") or {}
+    spec_clips = _compare_table_clips(
+        compare_table, size, output_path.parent / "_frames",
+        duration, scenes, scene_boundaries) if compare_table else _spec_table_clips(
         manifest.get("key_specs") or {}, size, output_path.parent / "_frames",
         duration, scenes, scene_boundaries,
     )
