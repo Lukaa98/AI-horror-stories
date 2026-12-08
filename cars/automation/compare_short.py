@@ -32,7 +32,8 @@ from pathlib import Path
 
 from openai import OpenAI
 
-from narrator_video import render_narrator_video, _media_zone_geometry
+from narrator_video import (COMPARE_TOP_STACK_RATIO, render_narrator_video,
+                            _media_zone_geometry)
 from compare_frame import write_comparison, write_spotlight
 from narrator_script import (_extract_wav, build_mouth_timeline, narration_settings,
                              synthesize_narration)
@@ -1025,6 +1026,41 @@ def column_names(labels):
     return names
 
 
+# How much of the script the transcript has to account for before its
+# timings can be trusted. A partial transcript is the dangerous shape:
+# the scene walk runs out of words part way through, every later scene
+# inherits the previous one's span, and the pictures stop changing while
+# the narration carries on. One build came back with 85 timings for a
+# 158-word script and showed the pickup while it talked about the Lexus,
+# the Porsche and the pickup's own engine bay in turn.
+MIN_TIMELINE_COVERAGE = 0.85
+
+
+def _aligned_timeline(audio_path, script, transcribe=None):
+    """(word_timeline, error). An empty timeline means estimated timing."""
+    transcribe = transcribe or transcribe_word_timeline
+    spoken = max(1, len(str(script or "").split()))
+    best, error = [], None
+    for attempt in (1, 2):
+        try:
+            found = transcribe(audio_path) or []
+        except Exception as exc:  # noqa: BLE001 - estimated timing beats no build
+            error, found = str(exc), []
+        if len(found) > len(best):
+            best = found
+        if len(best) >= spoken * MIN_TIMELINE_COVERAGE:
+            return best, None
+        if attempt == 1:
+            print(f"[compare] The transcript covered {len(best)} of {spoken} words; "
+                  "asking once more.")
+    if not best:
+        error = error or "the transcript came back empty"
+    else:
+        error = (f"the transcript covered only {len(best)} of {spoken} words, which would "
+                 "freeze the pictures part way through")
+    return [], error
+
+
 def compare_specs(package, cars):
     """The table: a row per figure, a column per car.
 
@@ -1154,7 +1190,7 @@ def build_compare(args):
     # order throughout, or, on a beat the script marked with a focus,
     # that one car filling the box. The renderer is handed one picture
     # per scene exactly as it always is.
-    _, media_box, _ = _media_zone_geometry(CANVAS)
+    _, media_box, _ = _media_zone_geometry(CANVAS, COMPARE_TOP_STACK_RATIO)
     media = comparison_frames(scenes, by_car, cars, output_dir, media_box,
                               facts=package.get("cars"))
     photo_sections = collect_photo_sections(media)
@@ -1173,14 +1209,7 @@ def build_compare(args):
         audio_path, target=style["seconds"],
         minimum=style["window"][0], maximum=style["window"][1])
 
-    alignment_error = None
-    try:
-        word_timeline = transcribe_word_timeline(audio_path)
-        if not word_timeline:
-            alignment_error = "the transcript came back empty"
-    except Exception as exc:  # noqa: BLE001 - estimated timing beats no build
-        alignment_error = str(exc)
-        word_timeline = []
+    word_timeline, alignment_error = _aligned_timeline(audio_path, package["script"])
     if alignment_error:
         print(f"[compare] The voice could not be aligned, so captions and photo changes are on "
               f"estimated timing rather than the voice: {alignment_error}")

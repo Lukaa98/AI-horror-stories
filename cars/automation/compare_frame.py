@@ -28,7 +28,9 @@ from generate_sample import _font
 # fraction of the band's height. Without a gap two photographs of the same
 # silver car read as one tall picture.
 BAND_GAP_RATIO = 0.04
-BAND_PAD_RATIO = 0.04
+# Was 0.04 top and bottom, which spent eight per cent of a band's height
+# on nothing. The gap between bands already separates them.
+BAND_PAD_RATIO = 0.012
 
 # How much of a band's width the photo may take before the label is
 # squeezed. A photo wider than this is allowed to grow into the label's
@@ -47,8 +49,35 @@ PHOTO_WIDTH_SHARE = 0.68
 # to one, so ink at x = width is ink against the edge of the card.
 EDGE_MARGIN_RATIO = 0.03
 
+# At most two lines, because a name is read at a glance or not at all,
+# and below this size it is not read at any number of lines.
+LABEL_MAX_LINES = 2
+LABEL_MIN_SIZE = 20
+
 LABEL_COLOR = (23, 23, 28, 255)
 SUBLABEL_COLOR = (93, 93, 107, 255)
+
+
+def wrap_label(text, font, limit, max_lines=LABEL_MAX_LINES):
+    """`text` as at most `max_lines` lines, each no wider than `limit`."""
+    words = str(text or "").split()
+    if not words:
+        return []
+    lines, current = [], words[0]
+    for word in words[1:]:
+        candidate = f"{current} {word}"
+        if font.getlength(candidate) <= limit or len(lines) + 1 >= max_lines:
+            current = candidate
+        else:
+            lines.append(current)
+            current = word
+    lines.append(current)
+    return lines[:max_lines]
+
+
+def _wrapped_width(text, font, limit):
+    """The widest line `text` makes once wrapped to `limit`."""
+    return max((font.getlength(line) for line in wrap_label(text, font, limit)), default=0)
 
 
 def band_boxes(size, count, gap_ratio=BAND_GAP_RATIO):
@@ -64,6 +93,23 @@ def band_boxes(size, count, gap_ratio=BAND_GAP_RATIO):
     band_h = (height - gap * (count - 1)) / count
     return [(0, round(index * (band_h + gap)), width, round(band_h))
             for index in range(count)]
+
+
+def _trim(image):
+    """The picture without its empty margin.
+
+    Exteriors arrive with their backgrounds removed, on the original
+    photograph's canvas: measured across one build the cars filled 1726
+    x 751 of an 1800 x 1199 frame, so more than a third of the height
+    was transparency. A band is limited by its height, so fitting the
+    untrimmed image shrank every car to fit a margin that was not there.
+    Trimming first made the same car 1.6 times longer on screen.
+
+    A photograph with no transparency -- an interior, an engine bay --
+    has no margin to lose and comes back unchanged.
+    """
+    box = image.getbbox()
+    return image.crop(box) if box and box != (0, 0, image.width, image.height) else image
 
 
 def _fit(image, box_w, box_h):
@@ -86,7 +132,7 @@ def _fitted_photos(photo_paths, boxes):
         if path:
             try:
                 with Image.open(path) as opened:
-                    photo = _fit(opened.convert("RGBA"), bw * PHOTO_WIDTH_SHARE, inner_h)
+                    photo = _fit(_trim(opened.convert("RGBA")), bw * PHOTO_WIDTH_SHARE, inner_h)
             except Exception:  # noqa: BLE001 - a missing photo is an empty band
                 photo = None
         photos.append(photo)
@@ -140,9 +186,16 @@ def compose_comparison(photo_paths, labels=None, size=(1063, 879), sublabels=Non
     # "Diablo" came out larger than "Lamborghini Murcielago LP640" beside
     # it, and a row of names at three different sizes reads as a mistake
     # rather than as a list.
-    font = _font(max(18, int(band_h * 0.17)))
-    while labels and font.size > 18 and max(
-            (font.getlength(text) for text in labels if text), default=0) > available:
+    #
+    # Two lines are allowed before the type shrinks any further. Once the
+    # cars were given the room they deserved there was less of it beside
+    # them, and "2014 Jeep Wrangler Unlimited Sport 4X4" on one line at a
+    # size that fitted would have been unreadable -- it ran off the frame
+    # instead. The bands are tall enough for a second line.
+    font = _font(max(LABEL_MIN_SIZE, int(band_h * 0.17)))
+    while font.size > LABEL_MIN_SIZE and max(
+            (_wrapped_width(text, font, available) for text in labels if text),
+            default=0) > available:
         font = _font(font.size - 2)
     sub_font = _font(max(15, int(font.size * 0.72)))
     while sublabels and sub_font.size > 15 and max(
@@ -159,12 +212,16 @@ def compose_comparison(photo_paths, labels=None, size=(1063, 879), sublabels=Non
         label = labels[index] if index < len(labels) else ""
         if not label:
             continue
-        text_y = by + bh / 2 - font.size * (0.95 if sublabels else 0.55)
-        draw.text((int(bx + text_x), text_y), label, font=font, fill=LABEL_COLOR)
+        lines = wrap_label(label, font, available)
+        block_h = font.size * 1.12 * len(lines) + (sub_font.size * 1.2 if sublabels else 0)
+        text_y = by + (bh - block_h) / 2
+        for line in lines:
+            draw.text((int(bx + text_x), text_y), line, font=font, fill=LABEL_COLOR)
+            text_y += font.size * 1.12
 
         sub = sublabels[index] if index < len(sublabels) else ""
         if sub:
-            draw.text((int(bx + text_x), text_y + font.size * 1.15), sub,
+            draw.text((int(bx + text_x), text_y + font.size * 0.08), sub,
                       font=sub_font, fill=SUBLABEL_COLOR)
     return frame
 
@@ -225,7 +282,7 @@ def compose_spotlight(photo_path, label="", sublabel="", badge="", size=(1063, 8
     if photo_path:
         try:
             with Image.open(photo_path) as opened:
-                photo = _fit(opened.convert("RGBA"), width, max(1, height - top))
+                photo = _fit(_trim(opened.convert("RGBA")), width, max(1, height - top))
         except Exception:  # noqa: BLE001 - a missing photo is a named empty frame
             photo = None
         if photo is not None:

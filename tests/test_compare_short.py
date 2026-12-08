@@ -1101,3 +1101,64 @@ def test_the_narration_speed_is_only_a_raw_tts_setting():
     source = __import__("inspect").getsource(narrator_script.synthesize_narration)
     assert "if NARRATION_ENGINE == \"gpt-audio\"" in source
     assert "speed=speed" in source or "speed=speed if speed" in source
+
+
+# ------------------------------------------- pictures that follow the words
+
+def test_a_partial_transcript_is_not_trusted():
+    """The dangerous shape. The scene walk runs out of words part way
+    through, every later scene inherits the previous one's span, and the
+    pictures stop changing while the narration carries on: one build
+    came back with 85 timings for a 158-word script and showed the
+    pickup while it talked about the Lexus, the Porsche, and the
+    pickup's own engine bay in turn."""
+    script = " ".join(f"word{i}" for i in range(158))
+    half = [{"word": f"word{i}", "start": i * 0.2, "end": i * 0.2 + 0.1} for i in range(85)]
+    timeline, error = _aligned_timeline_for(script, [half, half])
+    assert timeline == []
+    assert "85 of 158" in error, error
+
+
+def test_a_transcript_that_covers_the_script_is_used():
+    script = " ".join(f"word{i}" for i in range(100))
+    full = [{"word": f"word{i}", "start": i * 0.2, "end": i * 0.2 + 0.1} for i in range(100)]
+    timeline, error = _aligned_timeline_for(script, [full])
+    assert len(timeline) == 100 and error is None
+
+
+def test_a_short_transcript_is_asked_for_again_before_being_given_up_on():
+    """Transcription is not deterministic, and a second attempt is
+    cheaper than a video whose pictures are wrong."""
+    script = " ".join(f"word{i}" for i in range(100))
+    short = [{"word": f"word{i}", "start": i * 0.2, "end": i * 0.2} for i in range(40)]
+    full = [{"word": f"word{i}", "start": i * 0.2, "end": i * 0.2} for i in range(98)]
+    timeline, error = _aligned_timeline_for(script, [short, full])
+    assert len(timeline) == 98 and error is None
+
+
+def _aligned_timeline_for(script, answers):
+    calls = iter(answers)
+    return compare._aligned_timeline("x.mp3", script, transcribe=lambda path: next(calls))
+
+
+def test_without_timings_each_scene_gets_time_in_proportion_to_its_words():
+    """A seven-word closing question does not take as long as a
+    twenty-eight-word opening, and giving them the same slice puts every
+    picture after the first one late."""
+    import narrator_video
+
+    scenes = [{"narration": "one two three four five six seven eight"},
+              {"narration": "nine ten"},
+              {"narration": "eleven twelve thirteen fourteen"}]
+    spans = narrator_video._scene_time_boundaries(scenes, [], 14.0)
+    assert len(spans) == 3
+    assert spans[0][0] == 0.0
+    assert abs(spans[-1][1] - 14.0) < 1e-6
+    lengths = [end - start for start, end in spans]
+    # Eight words, two words, four words: 8/14, 2/14, 4/14 of the time.
+    assert abs(lengths[0] - 8.0) < 1e-6, lengths
+    assert abs(lengths[1] - 2.0) < 1e-6, lengths
+    assert abs(lengths[2] - 4.0) < 1e-6, lengths
+    # And they run on from one another without gaps or overlaps.
+    for earlier, later in zip(spans, spans[1:]):
+        assert abs(earlier[1] - later[0]) < 1e-9

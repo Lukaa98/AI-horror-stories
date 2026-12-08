@@ -248,10 +248,14 @@ def test_value_at_falls_back_to_default_outside_all_intervals():
     assert _value_at(intervals, 1.5, "closed") == "closed"
 
 
-def test_scene_time_boundaries_falls_back_to_even_split_without_word_timeline():
+def test_scene_time_boundaries_falls_back_to_a_split_by_word_count():
+    """Without real timings the split follows how much each scene has to
+    say. It used to be an equal share, which put every picture after the
+    first one late: a seven-word closing question does not take as long
+    as a twenty-eight-word opening."""
     scenes = [{"narration": "a b c"}, {"narration": "d e"}]
     boundaries = _scene_time_boundaries(scenes, [], 10.0)
-    assert boundaries == [(0.0, 5.0), (5.0, 10.0)]
+    assert boundaries == [(0.0, 6.0), (6.0, 10.0)]
 
 
 def test_scene_time_boundaries_cuts_at_the_pause_midpoint_between_scenes():

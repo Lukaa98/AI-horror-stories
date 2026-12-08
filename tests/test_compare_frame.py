@@ -111,10 +111,18 @@ def test_labels_are_all_one_size(count, tmp_path):
     text_left = int(compare_frame.label_column(SIZE, photos))
     heights = []
     for (bx, by, bw, bh) in boxes:
-        rows = [y for y in range(by, by + bh)
-                for x in range(text_left, SIZE[0], 3)
-                if frame.getpixel((x, y))[3] > 120]
-        heights.append((max(rows) - min(rows)) if rows else 0)
+        rows = sorted({y for y in range(by, by + bh)
+                       for x in range(text_left, SIZE[0], 3)
+                       if frame.getpixel((x, y))[3] > 120})
+        # The FIRST line only. A long name wraps onto a second line now,
+        # so the ink from top to bottom of a label is how many lines it
+        # took, not what size it was set in.
+        first = []
+        for row in rows:
+            if first and row - first[-1] > 2:
+                break
+            first.append(row)
+        heights.append((first[-1] - first[0]) if first else 0)
     assert all(h > 0 for h in heights), heights
     assert max(heights) - min(heights) <= 3, heights
 
@@ -228,3 +236,76 @@ def test_nothing_is_drawn_against_the_edge_of_the_frame(tmp_path):
     frame = compare_frame.compose_comparison(photos, labels=names, size=SIZE)
     edge = [y for y in range(SIZE[1]) if frame.getpixel((SIZE[0] - 2, y))[3] > 120]
     assert not edge, f"a name reaches the right edge at rows {edge[:5]}"
+
+
+def test_a_long_name_wraps_rather_than_shrinking_away(tmp_path):
+    """Once the cars were given the room they deserved there was less of
+    it beside them. "2014 Jeep Wrangler Unlimited Sport 4X4" at a size
+    that fitted on one line would have been unreadable, so it ran off
+    the frame instead. The bands are tall enough for a second line."""
+    photos = [_photo(tmp_path, f"{i}.png", (200, 200, 200, 255), size=(1600, 700))
+              for i in range(3)]
+    names = ["2014 Jeep Wrangler Unlimited Sport 4X4", "2013 Porsche Cayenne S",
+             "2001 Lexus LX 470"]
+    frame = compare_frame.compose_comparison(photos, labels=names,
+                                             sublabels=["$10K", "$11K", "$16K"], size=SIZE)
+    # The right edge only: the photographs start hard against the left
+    # one by design, and it is the names that used to run off.
+    edge = [y for y in range(SIZE[1]) if frame.getpixel((SIZE[0] - 2, y))[3] > 120]
+    assert not edge, edge[:5]
+    # And it really did need two lines, or this proves nothing.
+    font = compare_frame._font(compare_frame.LABEL_MIN_SIZE)
+    column = compare_frame.label_column(SIZE, photos)
+    assert len(compare_frame.wrap_label(names[0], font, SIZE[0] - column)) == 2
+
+
+def test_wrapping_breaks_on_a_word_and_keeps_every_one():
+    font = compare_frame._font(28)
+    lines = compare_frame.wrap_label("2014 Jeep Wrangler Unlimited Sport 4X4", font, 220)
+    assert len(lines) == 2, lines
+    assert " ".join(lines).split() == "2014 Jeep Wrangler Unlimited Sport 4X4".split()
+    assert all(line == line.strip() for line in lines)
+
+
+def test_a_name_that_fits_is_left_on_one_line():
+    font = compare_frame._font(28)
+    assert compare_frame.wrap_label("2001 Lexus LX 470", font, 900) == ["2001 Lexus LX 470"]
+
+
+def test_wrapping_never_runs_past_two_lines():
+    """A name is read at a glance or not at all."""
+    font = compare_frame._font(28)
+    lines = compare_frame.wrap_label(" ".join(f"word{i}" for i in range(20)), font, 120)
+    assert len(lines) <= compare_frame.LABEL_MAX_LINES
+
+
+def test_trimming_makes_a_cut_out_car_fill_its_band(tmp_path):
+    """Exteriors arrive with their backgrounds removed, on the original
+    photograph's canvas: measured across one build the cars filled 1726
+    x 751 of an 1800 x 1199 frame. A band is limited by its height, so
+    fitting the untrimmed image shrank every car to fit a margin that
+    was not there."""
+    canvas = Image.new("RGBA", (1800, 1200), (0, 0, 0, 0))
+    canvas.paste(Image.new("RGBA", (1700, 700), (40, 90, 200, 255)), (50, 250))
+    path = tmp_path / "cutout.png"
+    canvas.save(path)
+
+    def car_height(image):
+        pixels = [(x, y) for x in range(0, SIZE[0], 2) for y in range(0, SIZE[1], 2)
+                  if image.getpixel((x, y))[3] > 200]
+        return max(y for _, y in pixels) - min(y for _, y in pixels)
+
+    trimmed = compare_frame.compose_comparison([path, None, None], size=SIZE)
+    original = compare_frame._trim
+    compare_frame._trim = lambda image: image
+    try:
+        untrimmed = compare_frame.compose_comparison([path, None, None], size=SIZE)
+    finally:
+        compare_frame._trim = original
+    assert car_height(trimmed) > car_height(untrimmed) * 1.4, (
+        car_height(untrimmed), car_height(trimmed))
+
+
+def test_a_photograph_with_no_margin_is_left_alone():
+    solid = Image.new("RGBA", (400, 300), (10, 10, 10, 255))
+    assert compare_frame._trim(solid).size == (400, 300)

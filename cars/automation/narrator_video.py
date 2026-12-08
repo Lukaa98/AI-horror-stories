@@ -1303,7 +1303,18 @@ def _spec_table_clips(key_specs, size, output_dir, duration, scenes, boundaries)
     return clips
 
 
-def _media_zone_geometry(size):
+# How far down the frame a comparison's picture band may reach.
+#
+# A single car's photo is one picture in a 0.61 stack and the band below
+# it is empty white down to the spec table. Three cars share that same
+# band, a third of it each, and a car in a third of it is small: the
+# cars measured about 145 pixels tall on a 1920-pixel frame. A
+# comparison takes the empty space instead, and its caption moves down
+# with it.
+COMPARE_TOP_STACK_RATIO = 0.69
+
+
+def _media_zone_geometry(size, top_stack=None):
     """Pixel geometry for the headline/media/caption stack.
 
     Returns (headline_center_y, media_box, caption_center_y) where
@@ -1313,7 +1324,7 @@ def _media_zone_geometry(size):
     """
     headline_h = size[1] * HEADLINE_ZONE_RATIO
     caption_h = size[1] * CAPTION_ZONE_RATIO
-    band_h = size[1] * TOP_STACK_RATIO - headline_h - caption_h
+    band_h = size[1] * (top_stack or TOP_STACK_RATIO) - headline_h - caption_h
     media_w = size[0] * (1 - 2 * MEDIA_INSET_RATIO)
     media_h = band_h * (1 - 2 * MEDIA_INSET_RATIO)
     media_x = (size[0] - media_w) / 2
@@ -1534,8 +1545,18 @@ def _scene_time_boundaries(scenes, word_timeline, duration):
     if not scenes:
         return []
     if not word_timeline:
-        n = len(scenes)
-        return [(duration * i / n, duration * (i + 1) / n) for i in range(n)]
+        # Proportional to what each scene has to say, not an equal share.
+        # A seven-word closing question does not take as long as a
+        # twenty-eight-word opening, and giving them the same slice puts
+        # every picture after the first one late.
+        counts = [max(1, len(str(scene.get("narration") or "").split())) for scene in scenes]
+        total = sum(counts)
+        spans, elapsed = [], 0.0
+        for count in counts:
+            share = duration * count / total
+            spans.append((elapsed, elapsed + share))
+            elapsed += share
+        return spans
 
     spans = []
     word_index = 0
@@ -2129,7 +2150,10 @@ def render_narrator_video(car_media_paths, manifest, output_path):
     duration = audio.duration
 
     accent = accent_for(car_media_paths)
-    headline_center_y, media_box, caption_center_y = _media_zone_geometry(size)
+    # A comparison's pictures take the empty band above the spec table,
+    # because three cars share one picture and each gets a third of it.
+    headline_center_y, media_box, caption_center_y = _media_zone_geometry(
+        size, COMPARE_TOP_STACK_RATIO if manifest.get("compare_specs") else None)
     media_x, media_y, media_w, media_h = media_box
     scenes = list(manifest.get("scenes") or [])
     word_timeline = list(manifest.get("word_timeline") or [])
