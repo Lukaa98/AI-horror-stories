@@ -1030,3 +1030,74 @@ def test_the_table_prints_the_price_without_the_approximation():
     prices = [row for row in compare.compare_specs(package, cars)["rows"]
               if row["field"] == "price"][0]["values"]
     assert prices == ["$9,000", "$12K"]
+
+
+def test_the_table_is_sized_from_its_contents_not_from_the_frame(tmp_path):
+    """Laid out to fixed ratios it had a band of white between "PRICE"
+    and the first figure, and bands of empty blue above and below every
+    number. A table measured from the widest label and the widest figure
+    in each column is as small as it can be and no smaller."""
+    from PIL import Image
+
+    import narrator_video as nv
+
+    def extent(rows, names=("BMW", "AUDI", "M4")):
+        out = nv._draw_compare_table(list(names), rows, (1080, 1920),
+                                     tmp_path / f"t{len(rows)}{len(names)}.png")
+        with Image.open(out) as frame:
+            frame = frame.convert("RGBA")
+            xs = [x for x in range(0, 1080, 2) for y in range(1300, 1700, 3)
+                  if frame.getpixel((x, y))[3] > 100]
+            ys = [y for y in range(1200, 1800, 2) for x in range(0, 1080, 5)
+                  if frame.getpixel((x, y))[3] > 100]
+        return max(xs), max(ys) - min(ys)
+
+    short = [("price", "PRICE", ["$6K", "$12K", "$39K"])]
+    tall = short + [("horsepower", "POWER", ["300 hp", "333 hp", "425 hp"]),
+                    ("zero_to_sixty", "0-60", ["5.7s", "5.3s", "4.2s"])]
+    narrow_w, short_h = extent(short)
+    wide_w, tall_h = extent(tall)
+    # Three rows are two rows taller than one: the height follows the
+    # content, and the header is not counted again per row.
+    added = tall_h - short_h
+    assert added > 40, (short_h, tall_h)
+    assert short_h > added / 2, (short_h, added)
+    # Two cars take less room than three, rather than the table always
+    # growing to whatever it is allowed.
+    two_w, _ = extent(tall[:1], names=("BMW", "AUDI"))
+    assert two_w < wide_w, (two_w, wide_w)
+    # And none of them reaches the character's side of the frame.
+    for measured in (narrow_w, wide_w, two_w):
+        assert measured <= 1080 * nv.COMPARE_TABLE_MAX_WIDTH_RATIO, measured
+
+
+def test_a_table_of_long_figures_shrinks_rather_than_spreading(tmp_path):
+    """It may not cross the line where it starts drawing on the
+    character, whatever it is asked to print."""
+    from PIL import Image
+
+    import narrator_video as nv
+
+    out = nv._draw_compare_table(
+        ["MERCEDES", "LAMBORGHINI", "ASTON"],
+        [("engine", "ENGINE", ["6.2L supercharged V8", "6.5L V12", "5.2L twin-turbo V12"])],
+        (1080, 1920), tmp_path / "long.png")
+    with Image.open(out) as frame:
+        frame = frame.convert("RGBA")
+        xs = [x for x in range(0, 1080, 2) for y in range(1300, 1700, 3)
+              if frame.getpixel((x, y))[3] > 100]
+    assert max(xs) <= 1080 * nv.COMPARE_TABLE_MAX_WIDTH_RATIO, max(xs)
+
+
+def test_the_voice_is_recorded_once_at_its_own_pace():
+    """It was asked to speak at 1.35 and then slowed back to 0.92 by the
+    time-stretch to get inside the duration window: two transformations
+    stacked on one take, and the pitch wandered across it. The stretch
+    alone preserves pitch, which is what it is for."""
+    import inspect
+
+    source = inspect.getsource(compare.build_compare)
+    assert "FAST_TTS_SPEED" not in source, source[source.find("synthesize_narration") - 200:]
+    assert "speed=1.0" in source
+    # And the stretch is still what hits the target length.
+    assert "normalize_audio_duration" in source

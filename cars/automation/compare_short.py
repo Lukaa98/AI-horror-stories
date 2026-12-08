@@ -42,7 +42,7 @@ from photo_story import collect_photo_sections
 from thumbnail import build_thumbnail
 from youtube_metadata import (DESCRIPTION_LIMIT, FIXED_TAGS, TAGS_TOTAL_LIMIT, TITLE_LIMIT,
                               fix_name, photo_credit, plain_dashes)
-from single_car_short import (CANVAS, FAST_TTS_SPEED, OUTPUT_ROOT, SCRAPER_DIR,
+from single_car_short import (CANVAS, OUTPUT_ROOT, SCRAPER_DIR,
                               _plain_dashes_everywhere, _strip_citations,
                               add_narration_lead_in, fetch_engine_clip, gather_manual_media,
                               normalize_audio_duration, pad_tail_silence, prepend_engine_clip,
@@ -1160,7 +1160,13 @@ def build_compare(args):
     photo_sections = collect_photo_sections(media)
 
     audio_path = output_dir / "narration.mp3"
-    synthesize_narration(package["script"], audio_path, preset=args.voice, speed=FAST_TTS_SPEED)
+    # Recorded at the voice's own pace, not at 1.35. The speed-up the
+    # single-car build asks the API for was then being UNDONE here: a
+    # 157-word script came back short of the window, so the time-stretch
+    # below slowed it to 0.92 to get back inside. Two transformations
+    # stacked on one take, and the voice wandered in pitch across it.
+    # One stretch, pitch-preserving, is what atempo is for.
+    synthesize_narration(package["script"], audio_path, preset=args.voice, speed=1.0)
     add_narration_lead_in(audio_path)
     normalized_duration = normalize_audio_duration(
         audio_path, target=style["seconds"],
@@ -1211,7 +1217,7 @@ def build_compare(args):
         "youtube_title": package.get("youtube_title", package.get("theme", "")),
         **package,
         "voice_preset": args.voice,
-        "tts_speed": FAST_TTS_SPEED if narration_settings()["engine"] == "tts" else None,
+        "tts_speed": 1.0 if narration_settings()["engine"] == "tts" else None,
         "narration": narration_settings(),
         "target_duration_seconds": style["seconds"],
         "normalized_audio_duration_seconds": round(normalized_duration, 3),

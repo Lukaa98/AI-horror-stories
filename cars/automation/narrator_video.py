@@ -1070,17 +1070,13 @@ def _draw_spec_table(rows, size, output_path):
 # the same left edge and the same height, because it is the same table in
 # the viewer's eye -- the one that has been bottom-left of every video on
 # this channel.
-# Wide enough for three columns, narrow enough to clear the character.
-# At 0.62 it ran straight across his head: the single-car table is 0.33
-# and he stands at about the middle of the frame, so anything past about
-# 0.46 is drawing on top of him.
-COMPARE_TABLE_WIDTH_RATIO = 0.46
-# How much of it the row's name takes before the cars' columns start.
-COMPARE_TABLE_LABEL_SHARE = 0.30
-# Tighter than the single-car table's rows. That one has six rows of one
-# number; this has three of three, so the same row height left bands of
-# white between them and pushed the table further down the frame.
-COMPARE_TABLE_ROW_RATIO = 0.80
+# The table is as wide as its contents need and no wider. This is the
+# line it may not cross: at 0.62 of the frame it ran straight across the
+# character's head, and the single-car table that never did is 0.33.
+COMPARE_TABLE_MAX_WIDTH_RATIO = 0.42
+# Row height as a multiple of the type in it. Tied to the frame's height
+# instead, every figure sat in a band of empty blue.
+COMPARE_TABLE_ROW_RATIO = 1.85
 
 
 def _compare_rows(table):
@@ -1096,31 +1092,68 @@ def _compare_rows(table):
 def _draw_compare_table(names, rows, size, output_path):
     """One table, specs down the side and a car per column.
 
-    The single-car table prints a label and one value. Three cars cannot
-    be read that way -- the viewer has to compare across, so the numbers
-    are in columns under the car they belong to, and every column is the
-    same width whatever the figures are.
+    Sized from its own contents rather than to a fixed share of the
+    frame. Laid out to a ratio it had a band of white between "PRICE"
+    and the first figure, and still reached across the character; a
+    table measured from the widest label and the widest number in each
+    column is as small as it can be and no smaller.
     """
     if not rows or not names:
         return None
     width, height = size
-    table_w = int(width * COMPARE_TABLE_WIDTH_RATIO)
-    row_h = int(height * SPEC_TABLE_ROW_HEIGHT_RATIO
-                * SPEC_TABLE_SINGLE_ROW_RATIO * COMPARE_TABLE_ROW_RATIO)
-    header_h = int(height * SPEC_TABLE_ROW_HEIGHT_RATIO * 0.52)
-    table_x, table_y = int(width * SPEC_TABLE_X_RATIO), int(height * SPEC_TABLE_TOP_RATIO)
-
     frame = Image.new("RGBA", size, (0, 0, 0, 0))
     draw = ImageDraw.Draw(frame)
-    pad = max(8, int(table_w * 0.025))
-    label_w = int(table_w * COMPARE_TABLE_LABEL_SHARE)
-    column_w = (table_w - label_w) / max(1, len(names))
 
-    def _fitted(text, limit, start):
-        font = _font(start)
-        while draw.textlength(text, font=font) > limit and font.size > SPEC_TABLE_MIN_FONT_SIZE:
+    def _lay_out(font_size):
+        """(label_w, column_w, table_w) at this type size, or None if wide."""
+        value_font = _font(font_size)
+        label_font = _font(max(SPEC_TABLE_MIN_FONT_SIZE, int(font_size * 0.82)))
+        head_font = _font(max(SPEC_TABLE_MIN_FONT_SIZE, int(font_size * 0.78)))
+        pad = max(6, int(font_size * 0.55))
+        label_w = max(draw.textlength(title, font=label_font)
+                      for _f, title, _v in rows) + 2 * pad
+        widest = 0.0
+        for index in range(len(names)):
+            widest = max(widest, draw.textlength(names[index], font=head_font))
+            for _f, _t, values in rows:
+                if index < len(values) and values[index]:
+                    widest = max(widest, draw.textlength(values[index], font=value_font))
+        column_w = widest + 2 * pad
+        return label_w, column_w, label_w + column_w * len(names), pad, \
+            value_font, label_font, head_font
+
+    table_x = int(width * SPEC_TABLE_X_RATIO)
+    # The RIGHT EDGE is what can land on the character, so that is what
+    # the limit is about: the table starts inset from the left, and a
+    # limit on its width alone let it finish further across than meant.
+    room = width * COMPARE_TABLE_MAX_WIDTH_RATIO - table_x
+    font_size = SPEC_TABLE_FONT_SIZE
+    layout = _lay_out(font_size)
+    while layout[2] > room and font_size > SPEC_TABLE_MIN_FONT_SIZE:
+        font_size -= 1
+        layout = _lay_out(font_size)
+    label_w, column_w, table_w, pad, value_font, label_font, head_font = layout
+    if table_w > room:
+        # Even the smallest type did not fit, which takes a figure like
+        # "6.2L supercharged V8". Squeeze the columns and let each entry
+        # find its own size inside one, rather than draw past the line.
+        label_w = min(label_w, room * 0.34)
+        column_w = max(1.0, (room - label_w) / max(1, len(names)))
+        table_w = label_w + column_w * len(names)
+
+    def _in_column(text, font):
+        """`font`, or the largest smaller one whose text fits a column."""
+        limit = column_w - pad
+        while draw.textlength(text, font=font) > limit and font.size > 8:
             font = _font(font.size - 1)
         return font
+
+    # Rows sized from the type, not from the frame: tied to the frame
+    # they carried a band of empty blue above and below every figure.
+    row_h = int(value_font.size * COMPARE_TABLE_ROW_RATIO)
+    header_h = int(head_font.size * COMPARE_TABLE_ROW_RATIO)
+    table_y = int(height * SPEC_TABLE_TOP_RATIO)
+    table_w = int(table_w)
 
     table_h = header_h + row_h * len(rows)
     draw.rectangle((table_x, table_y, table_x + table_w, table_y + table_h),
@@ -1131,32 +1164,32 @@ def _draw_compare_table(names, rows, size, output_path):
     # "KEY SPECS" label here would cost one of three column widths.
     for index, name in enumerate(names):
         centre = table_x + label_w + column_w * (index + 0.5)
-        font = _fitted(name, column_w - pad, int(SPEC_TABLE_FONT_SIZE * 0.78))
-        draw.text((centre, table_y + header_h / 2), name, font=font,
+        draw.text((centre, table_y + header_h / 2), name, font=_in_column(name, head_font),
                   fill=(255, 255, 255, 255), anchor="mm")
 
     top = table_y + header_h
-    label_font = _font(int(SPEC_TABLE_FONT_SIZE * 0.82))
     for index, (_field, title, values) in enumerate(rows):
         if index % 2:
             draw.rectangle((table_x + 3, top, table_x + table_w - 3, top + row_h), fill=TABLE_TINT)
-        draw.rectangle((table_x + 3, top, table_x + int(table_w * 0.01), top + row_h),
+        draw.rectangle((table_x + 3, top, table_x + int(table_w * 0.012), top + row_h),
                        fill=(*TABLE_COLOR, 255))
         if index:
             draw.line((table_x + pad, top, table_x + table_w - pad, top),
                       fill=STAT_TABLE_DIVIDER_COLOR, width=1)
         middle = top + row_h / 2
-        fitted_label = _fitted(title, label_w - 2 * pad, label_font.size)
+        fitted_label = label_font
+        while (draw.textlength(title, font=fitted_label) > label_w - pad
+               and fitted_label.size > 8):
+            fitted_label = _font(fitted_label.size - 1)
         draw.text((table_x + pad, middle), title, font=fitted_label,
                   fill=(*TABLE_COLOR, 255), anchor="lm")
         for column, value in enumerate(values[:len(names)]):
             if not value:
                 continue
             centre = table_x + label_w + column_w * (column + 0.5)
-            font = _fitted(value, column_w - pad, SPEC_TABLE_FONT_SIZE)
             # Centred under its car, not right-aligned: a column read
             # against the car's name above it, rather than down a rule.
-            draw.text((centre, middle), value, font=font,
+            draw.text((centre, middle), value, font=_in_column(value, value_font),
                       fill=STAT_TABLE_VALUE_COLOR, anchor="mm")
         top += row_h
     frame.save(output_path)
