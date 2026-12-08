@@ -1,0 +1,199 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-08T04:53:43.799Z",
+  "query": "1997 BMW 540i Sedan",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/rxXnJdnW/1997-bmw-540i-sedan",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/rxXnJdnW/1997-bmw-540i-sedan",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 52,
+      "sale_price": 4500,
+      "sale_type": "sold",
+      "page_title": "1997 BMW 540i Sedan"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/rxXnJdnW/1997-bmw-540i-sedan",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 4500,
+    "sale_type": "sold",
+    "page_title": "1997 BMW 540i Sedan",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/exterior/9QzOwG8d-PSUTO2u/edit/L9ezk.jpg?t=179563471494",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1997 BMW 540i Sedan",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 468283
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/interior/9QzOwG8d-HeQCQb1/edit/EfWBI.jpg?t=179563505830",
+      "labels": [
+        "interior"
+      ],
+      "section": "1997 BMW 540i Sedan",
+      "width": 512,
+      "height": 341,
+      "bytes": 253452
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/32df9c3142260f0a1e0a6d0127152c0dce54c9d7/photos/92b1djoA-1Ls4K3Q.jpeg",
+      "labels": [
+        "detail",
+        "exterior"
+      ],
+      "error": "Too small: 4428 bytes"
+    },
+    {
+      "path": "interior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/interior/9QzOwG8d-KvvNvxq/edit/2j7Uj.jpg?t=179563508842",
+      "labels": [
+        "interior"
+      ],
+      "section": "1997 BMW 540i Sedan",
+      "width": 512,
+      "height": 341,
+      "bytes": 314278
+    },
+    {
+      "path": "interior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/interior/9QzOwG8d-4Ob3TYX/edit/88KVy.jpg?t=179563510846",
+      "labels": [
+        "interior"
+      ],
+      "section": "1997 BMW 540i Sedan",
+      "width": 512,
+      "height": 341,
+      "bytes": 194667
+    },
+    {
+      "path": "exterior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/9QzOwG8d-m7nm1QX/edit/CH37U.jpg?t=179563474679",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1997 BMW 540i Sedan",
+      "width": 512,
+      "height": 341,
+      "bytes": 225557
+    },
+    {
+      "path": "exterior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/9QzOwG8d-kDycNRp/edit/3kgcr.jpg?t=179563496543",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1997 BMW 540i Sedan",
+      "width": 512,
+      "height": 341,
+      "bytes": 404265
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/exterior/9QzOwG8d-0zTfJA4/edit/n_OkR.jpg?t=179563483524",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1997 BMW 540i Sedan",
+      "width": 512,
+      "height": 341,
+      "bytes": 366236
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/9QzOwG8d-U2OU7lQ/edit/nhuOK.jpg?t=179563486313",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1997 BMW 540i Sedan",
+      "width": 512,
+      "height": 341,
+      "bytes": 264907
+    },
+    {
+      "path": "exterior-10.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/32df9c3142260f0a1e0a6d0127152c0dce54c9d7/attachments/rxXnJdnW-yt00_UY.jpeg?t=179623282275",
+      "labels": [
+        "exterior"
+      ],
+      "section": "Comments & Bids",
+      "width": 180,
+      "height": 342,
+      "bytes": 138261
+    },
+    {
+      "path": "exterior-11.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/32df9c3142260f0a1e0a6d0127152c0dce54c9d7/attachments/rxXnJdnW-n9LaKp0.jpeg?t=179647095404",
+      "labels": [
+        "exterior"
+      ],
+      "section": "Comments & Bids",
+      "width": 180,
+      "height": 312,
+      "bytes": 120529
+    },
+    {
+      "path": "exterior-12.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/32df9c3142260f0a1e0a6d0127152c0dce54c9d7/attachments/rxXnJdnW-WrC112K.jpeg?t=179665343569",
+      "labels": [
+        "exterior"
+      ],
+      "section": "Comments & Bids",
+      "width": 180,
+      "height": 135,
+      "bytes": 115174
+    },
+    {
+      "path": "exterior-13.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/32df9c3142260f0a1e0a6d0127152c0dce54c9d7/attachments/rxXnJdnW-hYKsUMT.jpeg?t=179665343582",
+      "labels": [
+        "exterior"
+      ],
+      "section": "Comments & Bids",
+      "width": 180,
+      "height": 135,
+      "bytes": 242559
+    },
+    {
+      "path": "exterior-14.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/32df9c3142260f0a1e0a6d0127152c0dce54c9d7/attachments/rxXnJdnW-6I3Yd6D.jpeg?t=179665343837",
+      "labels": [
+        "exterior"
+      ],
+      "section": "Comments & Bids",
+      "width": 180,
+      "height": 135,
+      "bytes": 220423
+    }
+  ],
+  "videos": []
+}

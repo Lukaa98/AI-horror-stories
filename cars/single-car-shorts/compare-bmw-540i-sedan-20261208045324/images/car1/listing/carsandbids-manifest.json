@@ -1,0 +1,218 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-08T04:55:29.447Z",
+  "query": "1998 BMW 740IL",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/9WvVBWxB/1998-bmw-740il",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/9WvVBWxB/1998-bmw-740il",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 17,
+      "sale_price": 5300,
+      "sale_type": "sold",
+      "page_title": "1998 BMW 740iL"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/9WvVBWxB/1998-bmw-740il",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 5300,
+    "sale_type": "sold",
+    "page_title": "1998 BMW 740iL",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/438ad923cef6d8239e95d61e7d6849486bae11d9/photos/KZyj081A-RYLbG5L/edit/6ko6c.jpg?t=179582351768",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1998 BMW 740iL",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 337821
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/r4okowmp-H9aSKi6/edit/eNrKg.jpg?t=179513570063",
+      "labels": [
+        "interior"
+      ],
+      "section": "1998 BMW 740iL",
+      "width": 512,
+      "height": 341,
+      "bytes": 238835
+    },
+    {
+      "path": "interior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/r4okowmp-XhHTBfp/edit/nEpOn.jpg?t=179513570063",
+      "labels": [
+        "interior"
+      ],
+      "section": "1998 BMW 740iL",
+      "width": 512,
+      "height": 341,
+      "bytes": 235478
+    },
+    {
+      "path": "interior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/r4okowmp-nIz09ui/edit/lZF_j.jpg?t=179513570063",
+      "labels": [
+        "interior"
+      ],
+      "section": "1998 BMW 740iL",
+      "width": 512,
+      "height": 341,
+      "bytes": 249546
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/438ad923cef6d8239e95d61e7d6849486bae11d9/photos/KZyj081A-TMN23se/edit/g11RD.jpg?t=179582351768",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1998 BMW 740iL",
+      "width": 512,
+      "height": 341,
+      "bytes": 281956
+    },
+    {
+      "path": "exterior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/438ad923cef6d8239e95d61e7d6849486bae11d9/photos/KZyj081A-AWqfOYb/edit/gNOD2.jpg?t=179582351768",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1998 BMW 740iL",
+      "width": 512,
+      "height": 341,
+      "bytes": 314005
+    },
+    {
+      "path": "exterior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/438ad923cef6d8239e95d61e7d6849486bae11d9/photos/KZyj081A-Ag97FNk/edit/vPJq_.jpg?t=179582351768",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1998 BMW 740iL",
+      "width": 512,
+      "height": 341,
+      "bytes": 281878
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/438ad923cef6d8239e95d61e7d6849486bae11d9/photos/KZyj081A-ppHNBsR/edit/qEzB0.jpg?t=179582351768",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1998 BMW 740iL",
+      "width": 512,
+      "height": 341,
+      "bytes": 237568
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/efbc0c48680443cc278f72e051e38ab6f53a1f25/photos/9amoGJYX-6PnjPWL.jpg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 12046 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/eea158fe36ba597e7d36f21fbb97094f3d122aa3/photos/30wP6G7L-AnJtr-t.jpeg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 9087 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/98dabe95849c388579dc54c6d50eea10a22fc028/photos/rNDz1jkG-jB1Zp_T.jpg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 9569 bytes"
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/d1d08da2ab60630d57cfa849aa8626a5cdbbc2b9/photos/3gy4jXJR-ip1gUh6.jpg",
+      "labels": [
+        "exterior"
+      ],
+      "error": "Too small: 3951 bytes"
+    },
+    {
+      "path": "interior-13.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/438ad923cef6d8239e95d61e7d6849486bae11d9/photos/KZyj081A-pA7Is-q/edit/YqHxx.jpg?t=179582351768",
+      "labels": [
+        "interior"
+      ],
+      "section": "1998 BMW 740iL",
+      "width": 512,
+      "height": 341,
+      "bytes": 285014
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/7ea2b303e95b94be7fce3aef69920222/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/7ea2b303e95b94be7fce3aef69920222/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "1998 BMW 740iL",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/7ea2b303e95b94be7fce3aef69920222/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/9WvVBWxB/1998-bmw-740il",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/7ea2b303e95b94be7fce3aef69920222/manifest/video.m3u8",
+      "auction_title": "1998 BMW 740iL",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/c0be3e8b237d1e922574168d29300069/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/c0be3e8b237d1e922574168d29300069/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "1998 BMW 740iL",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/c0be3e8b237d1e922574168d29300069/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/9WvVBWxB/1998-bmw-740il",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/c0be3e8b237d1e922574168d29300069/manifest/video.m3u8",
+      "auction_title": "1998 BMW 740iL",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/515bc0c4c2c0c1af906abd65c45143ad/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/515bc0c4c2c0c1af906abd65c45143ad/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "1998 BMW 740iL",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/515bc0c4c2c0c1af906abd65c45143ad/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/9WvVBWxB/1998-bmw-740il",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/515bc0c4c2c0c1af906abd65c45143ad/manifest/video.m3u8",
+      "auction_title": "1998 BMW 740iL",
+      "auction_year": null,
+      "search_score": 100
+    }
+  ]
+}
