@@ -1,0 +1,212 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-08T19:25:59.875Z",
+  "query": "2013 Porsche Cayenne S",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/3OANG1ay/2013-porsche-cayenne-s",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/3OANG1ay/2013-porsche-cayenne-s",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 106,
+      "sale_price": 11000,
+      "sale_type": "bid_to",
+      "page_title": "2013 Porsche Cayenne S"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/3OANG1ay/2013-porsche-cayenne-s",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 11000,
+    "sale_type": "bid_to",
+    "page_title": "2013 Porsche Cayenne S",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "exterior": 67,
+    "interior": 33,
+    "engine": 6
+  },
+  "candidate_sections": {
+    "Comments & Bids": 12,
+    "2013 Porsche Cayenne S": 80,
+    "exterior": 14
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/exterior/37LJ2ENR-GF-heM3/edit/crD7t.jpg?t=179557834257",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2013 Porsche Cayenne S",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 268525
+    },
+    {
+      "path": "engine-02.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/82e472b7ff3e454ce73b64b1af513b4dbd0be40c/photos/mechanical/37LJ2ENR-AI2gkVq.jpeg?t=179555759077",
+      "labels": [
+        "engine"
+      ],
+      "section": "2013 Porsche Cayenne S",
+      "width": 2080,
+      "height": 2773,
+      "bytes": 494217
+    },
+    {
+      "path": "interior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/82e472b7ff3e454ce73b64b1af513b4dbd0be40c/photos/interior/37LJ2ENR-Huf1p_G.jpg?t=179557870957",
+      "labels": [
+        "interior"
+      ],
+      "section": "2013 Porsche Cayenne S",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 171144
+    },
+    {
+      "path": "engine-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/82e472b7ff3e454ce73b64b1af513b4dbd0be40c/photos/mechanical/37LJ2ENR-L8GB4kh.jpg?t=179555759077",
+      "labels": [
+        "engine"
+      ],
+      "section": "2013 Porsche Cayenne S",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 280256
+    },
+    {
+      "path": "interior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/37LJ2ENR-xii4m-X/edit/5cAaW.jpg?t=179557898601",
+      "labels": [
+        "interior"
+      ],
+      "section": "2013 Porsche Cayenne S",
+      "width": 512,
+      "height": 341,
+      "bytes": 167928
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/interior/37LJ2ENR-bqdYgTL/edit/hL-FY.jpg?t=179557899809",
+      "labels": [
+        "interior"
+      ],
+      "section": "2013 Porsche Cayenne S",
+      "width": 512,
+      "height": 341,
+      "bytes": 213958
+    },
+    {
+      "path": "exterior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/exterior/37LJ2ENR-2-5Z_wQ/edit/sX6lk.jpg?t=179557836585",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2013 Porsche Cayenne S",
+      "width": 512,
+      "height": 341,
+      "bytes": 247033
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/exterior/37LJ2ENR-uQawyFY/edit/r9yOq.jpg?t=179557838036",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2013 Porsche Cayenne S",
+      "width": 512,
+      "height": 341,
+      "bytes": 330711
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/exterior/37LJ2ENR-XHmONEX/edit/MlYwW.jpg?t=179557840050",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2013 Porsche Cayenne S",
+      "width": 512,
+      "height": 341,
+      "bytes": 303223
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/exterior/37LJ2ENR-1AKoBDu/edit/4J-Po.jpg?t=179557847506",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2013 Porsche Cayenne S",
+      "width": 512,
+      "height": 341,
+      "bytes": 254737
+    },
+    {
+      "path": "engine-11.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/82e472b7ff3e454ce73b64b1af513b4dbd0be40c/photos/mechanical/37LJ2ENR-AoOoveC.jpeg?t=179555759077",
+      "labels": [
+        "engine"
+      ],
+      "section": "2013 Porsche Cayenne S",
+      "width": null,
+      "height": null,
+      "bytes": 460094
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/82e472b7ff3e454ce73b64b1af513b4dbd0be40c/photos/exterior/37LJ2ENR-QyghiCv.jpg?t=179557799070",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2013 Porsche Cayenne S",
+      "width": null,
+      "height": null,
+      "bytes": 276044
+    },
+    {
+      "path": "exterior-13.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/82e472b7ff3e454ce73b64b1af513b4dbd0be40c/photos/exterior/37LJ2ENR--zbTGp-.jpg?t=179555759077",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2013 Porsche Cayenne S",
+      "width": null,
+      "height": null,
+      "bytes": 363571
+    },
+    {
+      "path": "exterior-14.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/82e472b7ff3e454ce73b64b1af513b4dbd0be40c/photos/exterior/37LJ2ENR-5b9xLts.jpg?t=179555759077",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2013 Porsche Cayenne S",
+      "width": null,
+      "height": null,
+      "bytes": 403518
+    }
+  ],
+  "videos": []
+}

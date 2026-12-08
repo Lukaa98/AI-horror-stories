@@ -1,0 +1,239 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-08T19:23:12.053Z",
+  "query": "2014 Jeep Wrangler Unlimited Sport 4X4",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/36Ll2AYB/2014-jeep-wrangler-unlimited-sport-4x4",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/36Ll2AYB/2014-jeep-wrangler-unlimited-sport-4x4",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 107,
+      "sale_price": 10000,
+      "sale_type": "sold",
+      "page_title": "2014 Jeep Wrangler Unlimited Sport 4x4"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/36Ll2AYB/2014-jeep-wrangler-unlimited-sport-4x4",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 10000,
+    "sale_type": "sold",
+    "page_title": "2014 Jeep Wrangler Unlimited Sport 4x4",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "exterior": 80,
+    "interior": 24,
+    "engine": 3
+  },
+  "candidate_sections": {
+    "Comments & Bids": 15,
+    "2014 Jeep Wrangler Unlimited Sport 4x4": 81,
+    "exterior": 11
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/2f7189d22675737a3683d1b7a0968d1a0c44a615/photos/exterior/3g1wwpGb-7K829YE.jpeg?t=179366061895",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2014 Jeep Wrangler Unlimited Sport 4x4",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 424805
+    },
+    {
+      "path": "engine-02.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/2f7189d22675737a3683d1b7a0968d1a0c44a615/photos/mechanical/3g1wwpGb-Y5aFCOc.jpeg?t=179366061895",
+      "labels": [
+        "engine"
+      ],
+      "section": "2014 Jeep Wrangler Unlimited Sport 4x4",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 385385
+    },
+    {
+      "path": "interior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/171ab1e538119e13fa98382f268326fc825fdc20/photos/3g1wwpGb-fBFyIjS/edit/FjNOk.jpg?t=179581730508",
+      "labels": [
+        "interior"
+      ],
+      "section": "2014 Jeep Wrangler Unlimited Sport 4x4",
+      "width": 512,
+      "height": 341,
+      "bytes": 258605
+    },
+    {
+      "path": "exterior-04.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/2f7189d22675737a3683d1b7a0968d1a0c44a615/photos/exterior/3g1wwpGb-u8Qpww8.jpeg?t=179366061895",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2014 Jeep Wrangler Unlimited Sport 4x4",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 292441
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/171ab1e538119e13fa98382f268326fc825fdc20/photos/exterior/3g1wwpGb-3xycuJy/edit/THqx0.jpg?t=179581679366",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2014 Jeep Wrangler Unlimited Sport 4x4",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 464742
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/171ab1e538119e13fa98382f268326fc825fdc20/photos/exterior/3g1wwpGb-DDNSh62/edit/GIMtw.jpg?t=179581732494",
+      "labels": [
+        "interior"
+      ],
+      "section": "2014 Jeep Wrangler Unlimited Sport 4x4",
+      "width": 512,
+      "height": 341,
+      "bytes": 259949
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/171ab1e538119e13fa98382f268326fc825fdc20/photos/3g1wwpGb--enjuE0/edit/CpQKL.jpg?t=179581754389",
+      "labels": [
+        "interior"
+      ],
+      "section": "2014 Jeep Wrangler Unlimited Sport 4x4",
+      "width": 512,
+      "height": 341,
+      "bytes": 115961
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/171ab1e538119e13fa98382f268326fc825fdc20/photos/3g1wwpGb-y1Vb48M/edit/OUccv.jpg?t=179581694905",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2014 Jeep Wrangler Unlimited Sport 4x4",
+      "width": 512,
+      "height": 341,
+      "bytes": 382878
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/171ab1e538119e13fa98382f268326fc825fdc20/photos/exterior/3g1wwpGb-LUc9xWZ/edit/b2tY8.jpg?t=179581701329",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2014 Jeep Wrangler Unlimited Sport 4x4",
+      "width": 512,
+      "height": 341,
+      "bytes": 487624
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/171ab1e538119e13fa98382f268326fc825fdc20/photos/exterior/3g1wwpGb-wErOWz5/edit/rqtzL.jpg?t=179581713055",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2014 Jeep Wrangler Unlimited Sport 4x4",
+      "width": 512,
+      "height": 341,
+      "bytes": 352434
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/171ab1e538119e13fa98382f268326fc825fdc20/photos/3g1wwpGb-Ue3C9IC/edit/fkthB.jpg?t=179581725169",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2014 Jeep Wrangler Unlimited Sport 4x4",
+      "width": 512,
+      "height": 341,
+      "bytes": 324798
+    },
+    {
+      "path": "engine-12.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/2f7189d22675737a3683d1b7a0968d1a0c44a615/photos/mechanical/3g1wwpGb-7VvHZl7.jpeg?t=179366061895",
+      "labels": [
+        "engine"
+      ],
+      "section": "2014 Jeep Wrangler Unlimited Sport 4x4",
+      "width": null,
+      "height": null,
+      "bytes": 354551
+    },
+    {
+      "path": "exterior-13.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/2f7189d22675737a3683d1b7a0968d1a0c44a615/photos/exterior/3g1wwpGb-teN4Eaq.jpeg?t=179366061895",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2014 Jeep Wrangler Unlimited Sport 4x4",
+      "width": null,
+      "height": null,
+      "bytes": 556665
+    },
+    {
+      "path": "exterior-14.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/2f7189d22675737a3683d1b7a0968d1a0c44a615/photos/exterior/3g1wwpGb-TO1xjSL.jpeg?t=179366061895",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2014 Jeep Wrangler Unlimited Sport 4x4",
+      "width": null,
+      "height": null,
+      "bytes": 532674
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/d599770349064216880c2e9f7663f7ce/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/d599770349064216880c2e9f7663f7ce/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2014 Jeep Wrangler Unlimited Sport 4x4",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/d599770349064216880c2e9f7663f7ce/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/36Ll2AYB/2014-jeep-wrangler-unlimited-sport-4x4",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/d599770349064216880c2e9f7663f7ce/manifest/video.m3u8",
+      "auction_title": "2014 Jeep Wrangler Unlimited Sport 4x4",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/4fda36b1b0a88460f87209b48b1e12ea/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/4fda36b1b0a88460f87209b48b1e12ea/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2014 Jeep Wrangler Unlimited Sport 4x4",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/4fda36b1b0a88460f87209b48b1e12ea/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/36Ll2AYB/2014-jeep-wrangler-unlimited-sport-4x4",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/4fda36b1b0a88460f87209b48b1e12ea/manifest/video.m3u8",
+      "auction_title": "2014 Jeep Wrangler Unlimited Sport 4x4",
+      "auction_year": null,
+      "search_score": 100
+    }
+  ]
+}

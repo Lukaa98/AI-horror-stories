@@ -1,0 +1,212 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-08T19:27:48.820Z",
+  "query": "2001 Lexus LX 470",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/rkeD4wwl/2001-lexus-lx-470",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/rkeD4wwl/2001-lexus-lx-470",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 156,
+      "sale_price": 16000,
+      "sale_type": "sold",
+      "page_title": "2001 Lexus LX 470"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/rkeD4wwl/2001-lexus-lx-470",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 16000,
+    "sale_type": "sold",
+    "page_title": "2001 Lexus LX 470",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "detail": 2,
+    "exterior": 148,
+    "interior": 8
+  },
+  "candidate_sections": {
+    "Highlights": 2,
+    "Sold to": 1,
+    "Comments & Bids": 25,
+    "2001 Lexus LX 470": 116,
+    "exterior": 12
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/fd9df567db46461cda1285a08d735ceb5be228c5/photos/application/s-FyXXgwd.jpeg?t=179540572173",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 Lexus LX 470",
+      "width": 2080,
+      "height": 1387,
+      "bytes": 197394
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/application/s-Lc5Cnz8/edit/W30B8.jpg?t=179570239954",
+      "labels": [
+        "interior"
+      ],
+      "section": "2001 Lexus LX 470",
+      "width": 512,
+      "height": 341,
+      "bytes": 199653
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/fd9df567db46461cda1285a08d735ceb5be228c5/photos/9llWBbkm-_R-AvZO.jpeg",
+      "labels": [
+        "detail",
+        "exterior"
+      ],
+      "error": "Too small: 9608 bytes"
+    },
+    {
+      "path": "exterior-04.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/fd9df567db46461cda1285a08d735ceb5be228c5/photos/application/s-XphH0gQ.jpeg?t=179540650630",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 Lexus LX 470",
+      "width": 2080,
+      "height": 1387,
+      "bytes": 260435
+    },
+    {
+      "path": "exterior-05.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/fd9df567db46461cda1285a08d735ceb5be228c5/photos/application/s-lZLe7BI.jpeg?t=179540533614",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 Lexus LX 470",
+      "width": 2080,
+      "height": 1387,
+      "bytes": 236243
+    },
+    {
+      "path": "exterior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/application/s-46eWRAG/edit/_UWxe.jpg?t=179570182350",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 Lexus LX 470",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 293535
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/application/s-WK26hcP/edit/UEoWs.jpg?t=179570247647",
+      "labels": [
+        "interior"
+      ],
+      "section": "2001 Lexus LX 470",
+      "width": 512,
+      "height": 341,
+      "bytes": 137863
+    },
+    {
+      "path": "interior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/application/s-h2rTTeT/edit/VlUHc.jpg?t=179570244376",
+      "labels": [
+        "interior"
+      ],
+      "section": "2001 Lexus LX 470",
+      "width": 512,
+      "height": 341,
+      "bytes": 155293
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/6ecff324d6a35c8b07adf7704b062aa5f7d497a5/photos/application/s-WxO-nDX/edit/IPYYg.jpg?t=179556252537",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 Lexus LX 470",
+      "width": 512,
+      "height": 341,
+      "bytes": 200460
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/application/s-iUFXif-/edit/UZcxP.jpg?t=179570185002",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 Lexus LX 470",
+      "width": 512,
+      "height": 341,
+      "bytes": 258956
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/application/s-dPUBH1y/edit/DAcD8.jpg?t=179570187477",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 Lexus LX 470",
+      "width": 512,
+      "height": 341,
+      "bytes": 225077
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/6ecff324d6a35c8b07adf7704b062aa5f7d497a5/photos/application/s-ywEFTmQ/edit/1HMo7.jpg?t=179556249239",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 Lexus LX 470",
+      "width": 512,
+      "height": 341,
+      "bytes": 186931
+    },
+    {
+      "path": "exterior-13.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/fd9df567db46461cda1285a08d735ceb5be228c5/photos/application/s-WxO-nDX.jpeg?t=179540523767",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 Lexus LX 470",
+      "width": null,
+      "height": null,
+      "bytes": 270630
+    },
+    {
+      "path": "exterior-14.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/fd9df567db46461cda1285a08d735ceb5be228c5/photos/application/s-EbAiV-z.jpeg?t=179540533490",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 Lexus LX 470",
+      "width": null,
+      "height": null,
+      "bytes": 283562
+    }
+  ],
+  "videos": []
+}
