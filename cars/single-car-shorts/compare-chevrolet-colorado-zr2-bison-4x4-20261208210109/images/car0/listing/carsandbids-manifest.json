@@ -1,0 +1,217 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-08T21:02:10.934Z",
+  "query": "2021 Chevrolet Colorado ZR2 Bison 4X4",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/KmAVkZjY/2021-chevrolet-colorado-zr2-bison-4x4",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/KmAVkZjY/2021-chevrolet-colorado-zr2-bison-4x4",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 148,
+      "sale_price": 18900,
+      "sale_type": "bid_to",
+      "page_title": "2021 Chevrolet Colorado ZR2 Bison 4x4"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/KmAVkZjY/2021-chevrolet-colorado-zr2-bison-4x4",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 18900,
+    "sale_type": "bid_to",
+    "page_title": "2021 Chevrolet Colorado ZR2 Bison 4x4",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "detail": 2,
+    "exterior": 104,
+    "interior": 30,
+    "engine": 16
+  },
+  "candidate_sections": {
+    "Highlights": 2,
+    "Reserve not met, bid to": 1,
+    "Comments & Bids": 27,
+    "2021 Chevrolet Colorado ZR2 Bison 4x4": 109,
+    "exterior": 9
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/5f1d03f289e9d4c5f8df8643a383589d92381a56/photos/exterior/KZajgk2o-oP64S-6.jpeg?t=179577301401",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2021 Chevrolet Colorado ZR2 Bison 4x4",
+      "width": 2080,
+      "height": 1388,
+      "bytes": 205658
+    },
+    {
+      "path": "engine-02.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/5f1d03f289e9d4c5f8df8643a383589d92381a56/photos/mechanical/KZajgk2o-ITdpvlY.jpeg?t=179577301401",
+      "labels": [
+        "engine"
+      ],
+      "section": "2021 Chevrolet Colorado ZR2 Bison 4x4",
+      "width": 2080,
+      "height": 1388,
+      "bytes": 260677
+    },
+    {
+      "path": "interior-03.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/5f1d03f289e9d4c5f8df8643a383589d92381a56/photos/mechanical/KZajgk2o-ETZPqZz.jpeg?t=179577301401",
+      "labels": [
+        "interior",
+        "engine"
+      ],
+      "section": "2021 Chevrolet Colorado ZR2 Bison 4x4",
+      "width": 512,
+      "height": 341,
+      "bytes": 200057
+    },
+    {
+      "path": "detail-04.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/5f1d03f289e9d4c5f8df8643a383589d92381a56/photos/92L2RMV6-SwuxhCh.jpeg",
+      "labels": [
+        "detail",
+        "exterior"
+      ],
+      "section": "Highlights",
+      "width": 80,
+      "height": 80,
+      "bytes": 21302
+    },
+    {
+      "path": "engine-05.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/5f1d03f289e9d4c5f8df8643a383589d92381a56/photos/mechanical/KZajgk2o-eKwgVZm.jpeg?t=179577301401",
+      "labels": [
+        "engine"
+      ],
+      "section": "2021 Chevrolet Colorado ZR2 Bison 4x4",
+      "width": 2080,
+      "height": 1388,
+      "bytes": 247718
+    },
+    {
+      "path": "exterior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/exterior/KZajgk2o-zfeV22K/edit/B2iIe.jpg?t=179587345970",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2021 Chevrolet Colorado ZR2 Bison 4x4",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 320819
+    },
+    {
+      "path": "interior-07.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/5f1d03f289e9d4c5f8df8643a383589d92381a56/photos/interior/KZajgk2o-VaAaZaa.jpeg?t=179577301401",
+      "labels": [
+        "interior"
+      ],
+      "section": "2021 Chevrolet Colorado ZR2 Bison 4x4",
+      "width": 512,
+      "height": 341,
+      "bytes": 237755
+    },
+    {
+      "path": "interior-08.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/5f1d03f289e9d4c5f8df8643a383589d92381a56/photos/interior/KZajgk2o-Mlr6hBW.jpeg?t=179577301401",
+      "labels": [
+        "interior"
+      ],
+      "section": "2021 Chevrolet Colorado ZR2 Bison 4x4",
+      "width": 512,
+      "height": 341,
+      "bytes": 189178
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/exterior/KZajgk2o-TH162gF/edit/xi5LY.jpg?t=179587354987",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2021 Chevrolet Colorado ZR2 Bison 4x4",
+      "width": 512,
+      "height": 341,
+      "bytes": 248768
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/exterior/KZajgk2o-zR7vnAk/edit/KRp7O.jpg?t=179587359859",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2021 Chevrolet Colorado ZR2 Bison 4x4",
+      "width": 512,
+      "height": 341,
+      "bytes": 357789
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/exterior/KZajgk2o-SvInIxR/edit/0Gm1E.jpg?t=179587383032",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2021 Chevrolet Colorado ZR2 Bison 4x4",
+      "width": 512,
+      "height": 341,
+      "bytes": 330762
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/exterior/KZajgk2o-GFm-5cP/edit/5-NZG.jpg?t=179587386508",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2021 Chevrolet Colorado ZR2 Bison 4x4",
+      "width": 512,
+      "height": 341,
+      "bytes": 265927
+    },
+    {
+      "path": "engine-13.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/5f1d03f289e9d4c5f8df8643a383589d92381a56/photos/mechanical/KZajgk2o-Ib0jpEu.jpeg?t=179577301401",
+      "labels": [
+        "engine"
+      ],
+      "section": "2021 Chevrolet Colorado ZR2 Bison 4x4",
+      "width": null,
+      "height": null,
+      "bytes": 233682
+    },
+    {
+      "path": "exterior-14.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/5f1d03f289e9d4c5f8df8643a383589d92381a56/photos/exterior/KZajgk2o-oqsEFuh.jpeg?t=179577301401",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2021 Chevrolet Colorado ZR2 Bison 4x4",
+      "width": null,
+      "height": null,
+      "bytes": 436507
+    }
+  ],
+  "videos": []
+}
