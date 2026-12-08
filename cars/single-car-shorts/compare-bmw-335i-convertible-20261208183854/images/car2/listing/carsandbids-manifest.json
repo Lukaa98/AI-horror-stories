@@ -1,0 +1,290 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-08T18:46:28.731Z",
+  "query": "2017 BMW M4 Convertible",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/3gq0nXjP/2017-bmw-m4-convertible",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/3gq0nXjP/2017-bmw-m4-convertible",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 124,
+      "sale_price": 39000,
+      "sale_type": "sold",
+      "page_title": "2017 BMW M4 Convertible"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/3gq0nXjP/2017-bmw-m4-convertible",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 39000,
+    "sale_type": "sold",
+    "page_title": "2017 BMW M4 Convertible",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "exterior": 116,
+    "interior": 8
+  },
+  "candidate_sections": {
+    "Comments & Bids": 22,
+    "2017 BMW M4 Convertible": 92,
+    "exterior": 10
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/be4758b5919efdf0dc0bacecf065f26f6e3d9735/photos/BMWM42017008.jpg?t=179426205818",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 BMW M4 Convertible",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 444226
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/be4758b5919efdf0dc0bacecf065f26f6e3d9735/photos/BMWM42017052.jpg?t=179426205818",
+      "labels": [
+        "interior"
+      ],
+      "section": "2017 BMW M4 Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 254210
+    },
+    {
+      "path": "exterior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/be4758b5919efdf0dc0bacecf065f26f6e3d9735/photos/BMWM42017021.jpg?t=179426205818",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 BMW M4 Convertible",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 266477
+    },
+    {
+      "path": "exterior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/be4758b5919efdf0dc0bacecf065f26f6e3d9735/photos/BMWM42017048.jpg?t=179426205818",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 BMW M4 Convertible",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 328437
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/be4758b5919efdf0dc0bacecf065f26f6e3d9735/photos/BMWM42017049.jpg?t=179426205818",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 BMW M4 Convertible",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 312287
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/be4758b5919efdf0dc0bacecf065f26f6e3d9735/photos/BMWM42017059.jpg?t=179426205818",
+      "labels": [
+        "interior"
+      ],
+      "section": "2017 BMW M4 Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 254531
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/be4758b5919efdf0dc0bacecf065f26f6e3d9735/photos/BMWM42017056.jpg?t=179426205818",
+      "labels": [
+        "interior"
+      ],
+      "section": "2017 BMW M4 Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 252595
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/be4758b5919efdf0dc0bacecf065f26f6e3d9735/photos/BMWM42017001.jpg?t=179426205818",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 BMW M4 Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 368531
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/be4758b5919efdf0dc0bacecf065f26f6e3d9735/photos/BMWM42017003.jpg?t=179426205818",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 BMW M4 Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 491778
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/be4758b5919efdf0dc0bacecf065f26f6e3d9735/photos/BMWM42017006.jpg?t=179426205818",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 BMW M4 Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 450965
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/be4758b5919efdf0dc0bacecf065f26f6e3d9735/photos/BMWM42017005.jpg?t=179426205818",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 BMW M4 Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 399508
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/be4758b5919efdf0dc0bacecf065f26f6e3d9735/photos/BMWM42017007.jpg?t=179426205818",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 BMW M4 Convertible",
+      "width": null,
+      "height": null,
+      "bytes": 503163
+    },
+    {
+      "path": "exterior-13.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/be4758b5919efdf0dc0bacecf065f26f6e3d9735/photos/BMWM42017004.jpg?t=179426205818",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 BMW M4 Convertible",
+      "width": null,
+      "height": null,
+      "bytes": 461365
+    },
+    {
+      "path": "exterior-14.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/be4758b5919efdf0dc0bacecf065f26f6e3d9735/photos/BMWM42017002.jpg?t=179426205818",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 BMW M4 Convertible",
+      "width": null,
+      "height": null,
+      "bytes": 459822
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/a93559e57ed182391f91844fcc4ec2ff/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/a93559e57ed182391f91844fcc4ec2ff/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2017 BMW M4 Convertible",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/a93559e57ed182391f91844fcc4ec2ff/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/3gq0nXjP/2017-bmw-m4-convertible",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/a93559e57ed182391f91844fcc4ec2ff/manifest/video.m3u8",
+      "auction_title": "2017 BMW M4 Convertible",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/bf95114dd84b28de1c0ecc802f1313fc/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/bf95114dd84b28de1c0ecc802f1313fc/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2017 BMW M4 Convertible",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/bf95114dd84b28de1c0ecc802f1313fc/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/3gq0nXjP/2017-bmw-m4-convertible",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/bf95114dd84b28de1c0ecc802f1313fc/manifest/video.m3u8",
+      "auction_title": "2017 BMW M4 Convertible",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/1bab331d589264743310495ff656a2dc/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/1bab331d589264743310495ff656a2dc/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2017 BMW M4 Convertible",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/1bab331d589264743310495ff656a2dc/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/3gq0nXjP/2017-bmw-m4-convertible",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/1bab331d589264743310495ff656a2dc/manifest/video.m3u8",
+      "auction_title": "2017 BMW M4 Convertible",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/9cae6b16c95a4c8532a2c6970db04e82/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/9cae6b16c95a4c8532a2c6970db04e82/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2017 BMW M4 Convertible",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/9cae6b16c95a4c8532a2c6970db04e82/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/3gq0nXjP/2017-bmw-m4-convertible",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/9cae6b16c95a4c8532a2c6970db04e82/manifest/video.m3u8",
+      "auction_title": "2017 BMW M4 Convertible",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/5d81b26ef5d9df83309e9c0e0978873d/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/5d81b26ef5d9df83309e9c0e0978873d/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2017 BMW M4 Convertible",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/5d81b26ef5d9df83309e9c0e0978873d/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/3gq0nXjP/2017-bmw-m4-convertible",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/5d81b26ef5d9df83309e9c0e0978873d/manifest/video.m3u8",
+      "auction_title": "2017 BMW M4 Convertible",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/40f44d4749001801ce6b792f8a9c22de/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/40f44d4749001801ce6b792f8a9c22de/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2017 BMW M4 Convertible",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/40f44d4749001801ce6b792f8a9c22de/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/3gq0nXjP/2017-bmw-m4-convertible",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/40f44d4749001801ce6b792f8a9c22de/manifest/video.m3u8",
+      "auction_title": "2017 BMW M4 Convertible",
+      "auction_year": null,
+      "search_score": 100
+    }
+  ]
+}
