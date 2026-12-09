@@ -3745,7 +3745,7 @@ def _facing_direction_for_photo(path, entry):
         return "unclear"
 
 
-def gather_manual_media(photo_urls, images_dir, entry, plate_boxes=None):
+def gather_manual_media(photo_urls, images_dir, entry, plate_boxes=None, need_facing=True):
     """Build the media list straight from user-pasted photo URLs instead of
     searching/scraping Cars & Bids -- the whole point is to skip the slow
     Puppeteer search+review pass when the user already has the exact
@@ -3763,7 +3763,13 @@ def gather_manual_media(photo_urls, images_dir, entry, plate_boxes=None):
             failed.append((field, url))
             continue
         shot_type = _SHOT_TYPE_BY_CATEGORY.get(category, "exterior")
-        facing_direction = _facing_direction_for_photo(path, entry) if shot_type == "exterior" else "unclear"
+        # One vision call per exterior photo, and the only thing it
+        # answers is which way the car points -- which the drag race and
+        # the doodles need to orient a cutout. A caller that does
+        # neither pays for nine of these on a three-car build and reads
+        # none of them.
+        facing_direction = (_facing_direction_for_photo(path, entry)
+                            if need_facing and shot_type == "exterior" else "unclear")
         # A box drawn by hand first, then the automatic pass -- which can
         # still find a second plate the hand missed, and costs nothing when
         # there is none.

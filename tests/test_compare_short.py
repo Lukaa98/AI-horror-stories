@@ -256,7 +256,7 @@ def test_every_car_gets_its_own_image_directory(tmp_path, monkeypatch):
     between them and build the whole comparison from the last car."""
     seen = []
 
-    def fake_gather(photo_urls, images_dir, entry, plate_boxes=None):
+    def fake_gather(photo_urls, images_dir, entry, plate_boxes=None, need_facing=True):
         seen.append(Path(images_dir))
         # What the real one returns, in the words it really uses: a path
         # relative to the PARENT of the directory it was handed, and a
@@ -601,7 +601,7 @@ def test_a_cars_photos_are_found_where_they_were_put(tmp_path, monkeypatch):
     the car. Naming it again produced images/car0/car0/..."""
     images = tmp_path / "images"
 
-    def fake_gather(slots, car_dir, entry, plate_boxes=None):
+    def fake_gather(slots, car_dir, entry, plate_boxes=None, need_facing=True):
         dest = Path(car_dir) / "manual"
         dest.mkdir(parents=True, exist_ok=True)
         out = []
@@ -922,7 +922,7 @@ def test_the_slots_survive_the_trip_through_gather_manual_media(tmp_path, monkey
     dashboards. The real category names are used here on purpose."""
     from single_car_short import MANUAL_PHOTO_FIELDS
 
-    def fake_gather(slots, car_dir, entry, plate_boxes=None):
+    def fake_gather(slots, car_dir, entry, plate_boxes=None, need_facing=True):
         out = []
         for field in slots:
             path = Path(car_dir) / "manual" / f"{field}.png"
@@ -1196,3 +1196,85 @@ def test_a_transcript_that_stops_short_does_not_freeze_the_pictures():
     for earlier, later in zip(spans, spans[1:]):
         assert later[0] > earlier[0], spans
     assert abs(spans[-1][1] - 20.0) < 0.01, spans
+
+
+def test_a_comparison_says_what_it_spent():
+    """The single-car build has printed its usage since the meter was
+    written. A comparison recorded the same numbers and threw them away,
+    so the only way to see where its tokens went was to read the month's
+    invoice and subtract."""
+    import inspect
+
+    assert "openai_usage.print_summary()" in inspect.getsource(compare.build_compare)
+
+
+def test_sorting_photos_into_slots_uses_the_cheap_model():
+    """"Which of these is the engine bay" is a classification job, and
+    it was being asked of the model that writes the scripts."""
+    import inspect
+
+    source = inspect.getsource(compare._ask_slots)
+    assert "with_cheap_model" in source
+    assert "with_text_model" not in source
+
+
+def test_a_comparison_does_not_pay_to_ask_which_way_a_car_points(tmp_path, monkeypatch):
+    """One vision call per exterior photo, and the only thing it answers
+    is which way the car points, for the drag race and the doodles to
+    orient a cutout. A comparison does neither: nine calls a build, all
+    discarded."""
+    import single_car_short
+
+    asked = []
+    monkeypatch.setattr(single_car_short, "_facing_direction_for_photo",
+                        lambda path, entry: asked.append(path) or "left")
+    monkeypatch.setattr(single_car_short, "_download_car_photo",
+                        lambda url, dest, stem: _written(dest, stem))
+    monkeypatch.setattr(single_car_short, "blur_box", lambda *a, **k: False)
+    monkeypatch.setattr(single_car_short, "blur_license_plates", lambda *a, **k: None)
+    monkeypatch.setattr(single_car_short, "remove_background", lambda path: path)
+
+    entry = {"make": "BMW", "model": "", "start_year": None, "end_year": None}
+    slots = {"front": "u1", "side": "u2", "interior": "u3"}
+    single_car_short.gather_manual_media(slots, tmp_path / "car0", entry, need_facing=False)
+    assert asked == [], asked
+
+    single_car_short.gather_manual_media(slots, tmp_path / "car1", entry)
+    assert len(asked) == 2, "the single-car build still asks for its exteriors"
+
+
+def _written(dest, stem):
+    from pathlib import Path as _Path
+
+    path = _Path(dest) / f"{stem}.jpg"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(b"x")
+    return path
+
+
+def test_every_column_heading_is_the_same_size(tmp_path):
+    """Sized per column, "MAZDASPEED6" came out at half the size of
+    "PORSCHE" and "BMW" beside it, which reads as a mistake rather than
+    as a longer name."""
+    from PIL import Image
+
+    import narrator_video as nv
+
+    out = nv._draw_compare_table(
+        ["MAZDASPEED6", "PORSCHE", "BMW"],
+        [("horsepower", "POWER", ["274 hp", "143 hp", "282 hp"])],
+        (1080, 1920), tmp_path / "head.png")
+    with Image.open(out) as frame:
+        frame = frame.convert("RGBA")
+        # The header band is the top of the table; measure the ink each
+        # heading spans down the frame, which follows its type size.
+        top = int(1920 * nv.SPEC_TABLE_TOP_RATIO)
+        heights = []
+        for left, right in ((0.14, 0.22), (0.23, 0.30), (0.31, 0.37)):
+            rows = [y for y in range(top, top + 60)
+                    for x in range(int(1080 * left), int(1080 * right), 2)
+                    if frame.getpixel((x, y))[:3] == (255, 255, 255)
+                    and frame.getpixel((x, y))[3] > 120]
+            heights.append((max(rows) - min(rows)) if rows else 0)
+    assert all(h > 0 for h in heights), heights
+    assert max(heights) - min(heights) <= 3, heights

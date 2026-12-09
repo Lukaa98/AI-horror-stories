@@ -1167,9 +1167,18 @@ def _draw_compare_table(names, rows, size, output_path):
                    fill=(*TABLE_COLOR, 255))
     # The cars name the columns, so the header says nothing else: a
     # "KEY SPECS" label here would cost one of three column widths.
+    # One size for every heading, taken from the longest. Sized per
+    # column, "MAZDASPEED6" came out at half the size of "PORSCHE" and
+    # "BMW" beside it, which reads as a mistake rather than as a longer
+    # name -- the same lesson the band labels learned.
+    heading_font = head_font
+    for name in names:
+        fitted = _in_column(name, heading_font)
+        if fitted.size < heading_font.size:
+            heading_font = fitted
     for index, name in enumerate(names):
         centre = table_x + label_w + column_w * (index + 0.5)
-        draw.text((centre, table_y + header_h / 2), name, font=_in_column(name, head_font),
+        draw.text((centre, table_y + header_h / 2), name, font=heading_font,
                   fill=(255, 255, 255, 255), anchor="mm")
 
     top = table_y + header_h

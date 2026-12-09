@@ -34,6 +34,8 @@ from openai import OpenAI
 
 from narrator_video import (COMPARE_TOP_STACK_RATIO, render_narrator_video,
                             _media_zone_geometry)
+import openai_usage
+
 from compare_frame import write_comparison, write_spotlight
 from narrator_script import (_extract_wav, build_mouth_timeline, narration_settings,
                              synthesize_narration)
@@ -701,7 +703,7 @@ def _ask_slots(images, label):
     from openai import OpenAI
 
     from cars_and_bids import _data_url
-    from openai_models import with_text_model
+    from openai_models import with_cheap_model
     from openai_retry import with_openai_retry
 
     content = [{"type": "input_text", "text": SLOT_PROMPT.format(label=label or "car")}]
@@ -711,7 +713,10 @@ def _ask_slots(images, label):
         # to tell a bonnet from a dashboard.
         content.append({"type": "input_image", "image_url": _data_url(Path(image["path"])),
                         "detail": "low"})
-    response = with_text_model(lambda chosen: with_openai_retry(lambda: OpenAI().responses.create(
+    # The cheap ladder, not the writing one. "Which of these is the
+    # engine bay" is a classification job, and it was being asked of the
+    # model that writes the scripts.
+    response = with_cheap_model(lambda chosen: with_openai_retry(lambda: OpenAI().responses.create(
         model=chosen,
         input=[{"role": "user", "content": content}],
         text={"format": {"type": "json_schema", "name": "photo_slots",
@@ -812,7 +817,11 @@ def _photos_by_car(cars, images_dir):
                 "listing. Every car is on screen for most of a comparison, so every car "
                 "needs at least one.")
         entry = {"make": car["label"], "model": "", "start_year": None, "end_year": None}
-        gathered = gather_manual_media(slots, car_dir, entry, plate_boxes=car.get("blur"))
+        # No facing direction: a comparison composites the photographs
+        # as they are and never flips one, so the vision call that works
+        # out which way a car points would be paid for and thrown away.
+        gathered = gather_manual_media(slots, car_dir, entry, plate_boxes=car.get("blur"),
+                                       need_facing=False)
         found = {}
         for item in gathered:
             # gather_manual_media reports a path relative to the PARENT of
@@ -1301,6 +1310,12 @@ def build_compare(args):
     }, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"[compare] Wrote {video_path.name}, {upload_path.name}"
           + (f" and {thumbnail_name}" if thumbnail_name else ""))
+    # What this build spent, by model. The single-car build has printed
+    # this since the meter was written; a comparison recorded the same
+    # numbers and threw them away, so the only way to see where a
+    # comparison's tokens went was to read the month's invoice and
+    # subtract.
+    openai_usage.print_summary()
     return manifest
 
 
