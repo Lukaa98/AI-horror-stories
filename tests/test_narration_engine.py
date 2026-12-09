@@ -23,13 +23,16 @@ def test_narration_comes_from_the_conversational_model():
     assert "audio.speech.create" in source
 
 
-def test_the_take_is_recorded_once_and_kept(monkeypatch, tmp_path):
+def test_a_take_is_not_rejected_for_the_register_it_chose(monkeypatch, tmp_path):
     """Two attempts were made at evening out the register gpt-audio picks:
     shifting the pitch, which sounded processed because it is a
     time-stretch, and re-recording anything outside a band, which kept the
     voice honest but spent two extra generations a build to reject a read
-    the model meant. The take is the performance. A script is the thing to
-    change when a video is not good enough."""
+    the model meant. The take is the performance.
+
+    That still holds for how high or low a take is. What is re-recorded
+    now is a take that changes key in the MIDDLE, which is heard as a
+    fault rather than as a read -- see test_narration_register.py."""
     takes = []
     monkeypatch.setattr(narrator_script, "_one_take",
                         lambda text, path: takes.append(1) or path.write_bytes(b"x" * 30_000) or path)

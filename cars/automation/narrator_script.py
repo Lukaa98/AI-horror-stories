@@ -65,6 +65,11 @@ AUDIO_DELIVERY = (
     "Speak like an American car-YouTube host who is deliberately talking fast to fit a "
     "lot into a short clip. Rapid, urgent, high energy, barely pausing between "
     "sentences. Keep every word clear, but move. "
+    # Added after a viewer heard the register lurch mid-sentence: the
+    # model changes key between one sentence and the next unless it is
+    # told not to.
+    "Hold one register from the first word to the last: stay in the same part of your "
+    "voice throughout, and never drop or lift into a different one. "
     "Say the user's message back word for word. Add nothing and skip nothing."
 )
 DEFAULT_VOICE_PRESET = "trailer_hype"
@@ -178,6 +183,13 @@ def median_f0(audio_path, floor_hz=60, ceiling_hz=300):
     import numpy as np
 
     samples, rate = _decode_mono(audio_path)
+    return _median_f0_of(samples, rate, floor_hz, ceiling_hz)
+
+
+def _median_f0_of(samples, rate, floor_hz=60, ceiling_hz=300, min_frames=50):
+    """median_f0 over samples already decoded, so a window can reuse it."""
+    import numpy as np
+
     window, hop = int(0.04 * rate), int(0.02 * rate)
     low, high = int(rate / ceiling_hz), int(rate / floor_hz)
     pitches = []
@@ -196,9 +208,59 @@ def median_f0(audio_path, floor_hz=60, ceiling_hz=300):
             continue
         pitches.append(rate / lag)
     # A second or so of voiced speech before the median means anything.
-    if len(pitches) < 50:
+    if len(pitches) < min_frames:
         return None
     return float(np.median(pitches))
+
+
+# The biggest step a take's register may take between one two-second
+# window and the next before another take is worth asking for.
+#
+# A STEP, not a range: every take wanders, and across four shipped
+# builds the range was 42 to 64 Hz with no complaint about most of
+# them. What a viewer actually hears is one sentence starting in a
+# different part of the voice from the last -- "like the guy hits
+# puberty". Measured on those same four builds the window-to-window
+# step is 7 to 15 Hz most of the time; the one complained about had two
+# steps over 30 Hz and a biggest of 41, where the two nobody mentioned
+# peaked at 34 and 29. The line sits between them.
+MAX_PITCH_STEP_HZ = 38.0
+# The window each reading is taken over. Short enough to catch a change
+# between two sentences, long enough that one is a real measurement.
+PITCH_WINDOW_SECONDS = 2.0
+
+
+def pitch_profile(audio_path, window_seconds=PITCH_WINDOW_SECONDS):
+    """The take's register over time: one reading per window, Nones out.
+
+    median_f0 answers for a whole file, which says nothing about a take
+    that starts high and drops. This walks the same measurement across
+    it.
+    """
+    import numpy as np
+
+    samples, rate = _decode_mono(audio_path)
+    step = max(1, int(window_seconds * rate))
+    readings = []
+    for start in range(0, len(samples), step):
+        chunk = np.asarray(samples[start:start + step])
+        if len(chunk) < step // 2:
+            break
+        readings.append(_median_f0_of(chunk, rate, min_frames=20))
+    return readings
+
+
+def pitch_step(profile):
+    """The biggest jump between one reading and the next, in hertz.
+
+    None when there is not enough voiced audio to say. Gaps are stepped
+    over rather than treated as a change, because an unvoiced window is
+    a silence, not a new register.
+    """
+    heard = [reading for reading in profile or [] if reading]
+    if len(heard) < 2:
+        return None
+    return max(abs(later - earlier) for earlier, later in zip(heard, heard[1:]))
 
 
 def measure_pitch(audio_path):
@@ -251,9 +313,40 @@ def _one_take(text, output_path):
     return output_path
 
 
-def _synthesize_with_audio_model(text, output_path):
-    """Record the script once and keep what comes back."""
-    _one_take(text, output_path)
+def _synthesize_with_audio_model(text, output_path, record=None):
+    """Record the script, and ask for one more take if that one lurches.
+
+    The model's register is its own, and a take that is merely low is
+    fine: shifting it afterwards was tried and sounded processed. A take
+    that moves four semitones mid-sentence is a different complaint --
+    "like the guy hits puberty" -- and it is heard as a fault rather
+    than as a read. That one is asked for again, once, and the steadier
+    of the two ships. A steady take costs nothing extra.
+    """
+    record = record or _one_take
+    takes = []
+    for attempt in (1, 2):
+        spare = output_path.with_name(f"{output_path.stem}-take{attempt}{output_path.suffix}")
+        record(text, spare)
+        try:
+            step = pitch_step(pitch_profile(spare))
+        except Exception as error:  # noqa: BLE001 - a build beats a measurement
+            print(f"[narration] Could not measure the register ({error}).", flush=True)
+            step = None
+        takes.append((spare, step))
+        if step is None or step <= MAX_PITCH_STEP_HZ:
+            break
+        if attempt == 1:
+            print(f"[narration] The register steps {step:.0f} Hz mid-take; "
+                  "asking for one more.", flush=True)
+    # The steadiest measured take, or the first if none could be measured.
+    measured = [(path, step) for path, step in takes if step is not None]
+    chosen, step = min(measured, key=lambda item: item[1]) if measured else takes[0]
+    if step is not None:
+        print(f"[narration] Biggest register step in the take: {step:.0f} Hz.", flush=True)
+    output_path.write_bytes(Path(chosen).read_bytes())
+    for path, _swing in takes:
+        Path(path).unlink(missing_ok=True)
     return measure_pitch(output_path)
 
 
