@@ -1569,11 +1569,30 @@ def _scene_time_boundaries(scenes, word_timeline, duration):
         if chunk:
             spans.append((float(chunk[0]["start"]), float(chunk[-1]["end"])))
         else:
-            # Ran out of real words (a mismatch between narration text and
-            # the transcribed audio) -- keep the previous scene's span
-            # rather than collapsing to a zero-length window.
-            spans.append(spans[-1] if spans else (0.0, 0.0))
+            # Ran out of real words: the transcript did not account for
+            # the whole script. Repeating the previous scene's span here
+            # is what froze the pictures -- one build showed a pickup
+            # while the narration moved on to a Lexus and then a
+            # Porsche. Left unknown and filled in below instead.
+            spans.append(None)
         word_index += word_count
+
+    # Whatever the transcript could not reach, spread across what is left
+    # of the runtime in proportion to how much each of those scenes has
+    # to say. Most of the video stays timed to the voice; only the tail
+    # it could not hear is estimated.
+    if any(span is None for span in spans):
+        timed = [span for span in spans if span is not None]
+        elapsed = timed[-1][1] if timed else 0.0
+        missing = [index for index, span in enumerate(spans) if span is None]
+        counts = [max(1, len(str(scenes[index].get("narration") or "").split()))
+                  for index in missing]
+        remaining = max(0.5, duration - elapsed)
+        total = sum(counts)
+        for index, count in zip(missing, counts):
+            share = remaining * count / total
+            spans[index] = (elapsed, elapsed + share)
+            elapsed += share
 
     cut_points = [0.0]
     for (_, prev_end), (next_start, _) in zip(spans, spans[1:]):

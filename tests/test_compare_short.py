@@ -1113,10 +1113,20 @@ def test_a_partial_transcript_is_not_trusted():
     pickup while it talked about the Lexus, the Porsche, and the
     pickup's own engine bay in turn."""
     script = " ".join(f"word{i}" for i in range(158))
-    half = [{"word": f"word{i}", "start": i * 0.2, "end": i * 0.2 + 0.1} for i in range(85)]
-    timeline, error = _aligned_timeline_for(script, [half, half])
+    few = [{"word": f"word{i}", "start": i * 0.2, "end": i * 0.2 + 0.1} for i in range(40)]
+    timeline, error = _aligned_timeline_for(script, [few, few])
     assert timeline == []
-    assert "85 of 158" in error, error
+    assert "40 of 158" in error, error
+
+
+def test_a_transcript_that_reaches_most_of_the_script_is_still_used():
+    """A few missing words should not cost the video. The scene walk
+    shares out whatever the transcript could not reach, so most of the
+    pictures stay timed to the voice and only the tail is estimated."""
+    script = " ".join(f"word{i}" for i in range(116))
+    most = [{"word": f"word{i}", "start": i * 0.2, "end": i * 0.2 + 0.1} for i in range(87)]
+    timeline, error = _aligned_timeline_for(script, [most, most])
+    assert len(timeline) == 87 and error is None
 
 
 def test_a_transcript_that_covers_the_script_is_used():
@@ -1130,7 +1140,7 @@ def test_a_short_transcript_is_asked_for_again_before_being_given_up_on():
     """Transcription is not deterministic, and a second attempt is
     cheaper than a video whose pictures are wrong."""
     script = " ".join(f"word{i}" for i in range(100))
-    short = [{"word": f"word{i}", "start": i * 0.2, "end": i * 0.2} for i in range(40)]
+    short = [{"word": f"word{i}", "start": i * 0.2, "end": i * 0.2} for i in range(18)]
     full = [{"word": f"word{i}", "start": i * 0.2, "end": i * 0.2} for i in range(98)]
     timeline, error = _aligned_timeline_for(script, [short, full])
     assert len(timeline) == 98 and error is None
@@ -1162,3 +1172,24 @@ def test_without_timings_each_scene_gets_time_in_proportion_to_its_words():
     # And they run on from one another without gaps or overlaps.
     for earlier, later in zip(spans, spans[1:]):
         assert abs(earlier[1] - later[0]) < 1e-9
+
+
+def test_a_transcript_that_stops_short_does_not_freeze_the_pictures():
+    """Repeating the previous scene's span is what showed a pickup while
+    the narration moved on to a Lexus and then a Porsche. The scenes the
+    transcript could not reach share out what is left of the runtime."""
+    import narrator_video
+
+    scenes = [{"narration": "one two three"}, {"narration": "four five six"},
+              {"narration": "seven eight"}, {"narration": "nine ten"}]
+    # The transcript heard the first two scenes and then stopped.
+    timeline = [{"word": w, "start": i * 1.0, "end": i * 1.0 + 0.8}
+                for i, w in enumerate("one two three four five six".split())]
+    spans = narrator_video._scene_time_boundaries(scenes, timeline, 20.0)
+    assert len(spans) == 4
+    starts = [start for start, _ in spans]
+    assert starts == sorted(starts), spans
+    # No two scenes share a window, and the last one reaches the end.
+    for earlier, later in zip(spans, spans[1:]):
+        assert later[0] > earlier[0], spans
+    assert abs(spans[-1][1] - 20.0) < 0.01, spans

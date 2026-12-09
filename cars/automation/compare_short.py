@@ -1033,7 +1033,13 @@ def column_names(labels):
 # the narration carries on. One build came back with 85 timings for a
 # 158-word script and showed the pickup while it talked about the Lexus,
 # the Porsche and the pickup's own engine bay in turn.
-MIN_TIMELINE_COVERAGE = 0.85
+# Below this the transcript is not describing the same audio and its
+# timings cannot be trusted at all. Above it, a partial transcript is
+# used for as far as it reaches and the rest of the runtime is shared
+# out by word count, so a video is not lost to a few missing words --
+# the scene walk no longer freezes when it runs out, which is what made
+# a partial transcript dangerous in the first place.
+MIN_TIMELINE_COVERAGE = 0.4
 
 
 def _aligned_timeline(audio_path, script, transcribe=None):
@@ -1056,8 +1062,8 @@ def _aligned_timeline(audio_path, script, transcribe=None):
     if not best:
         error = error or "the transcript came back empty"
     else:
-        error = (f"the transcript covered only {len(best)} of {spoken} words, which would "
-                 "freeze the pictures part way through")
+        error = (f"the transcript covered only {len(best)} of {spoken} words, too little of "
+                 "the script to time anything by")
     return [], error
 
 
