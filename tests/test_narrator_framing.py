@@ -26,14 +26,15 @@ SCENES = [{"media_type": "exterior", "headline": "A"},
 BOUNDARIES = [(i * 8.0, i * 8.0 + 8.0) for i in range(6)]
 
 
-def test_a_comparison_keeps_the_character_clear_of_its_table():
-    """The table is nearly half the frame wide, where a single car's is a
-    third, so the framings that stand him in the middle put him behind
-    it. It covered his head."""
+def test_a_comparison_uses_the_whole_cycle_too():
+    """He was held to the right while the table was nearly half the
+    frame wide, because the centre framings put him behind it. The table
+    is measured from its contents now and stops short of the furthest
+    left he reaches, so he has those shots back."""
     plan = motion.build_motion_plan(_manifest(SCENES, compare=True), 48.0, BOUNDARIES)
     layouts = [shot["layout"] for shot in plan["shots"]]
     assert layouts, plan
-    assert not any("center" in layout for layout in layouts), layouts
+    assert any("center" in layout for layout in layouts), layouts
 
 
 def test_a_single_car_video_still_uses_the_whole_frame():
@@ -44,9 +45,9 @@ def test_a_single_car_video_still_uses_the_whole_frame():
     assert any("center" in layout for layout in layouts), layouts
 
 
-def test_the_closing_shot_obeys_it_too():
-    """The last scene has an override of its own that asks for centre."""
-    scenes = SCENES[:1] + [{"media_type": "exterior", "headline": ""}]
-    plan = motion.build_motion_plan(_manifest(scenes, compare=True), 16.0,
-                                    [(0.0, 8.0), (8.0, 16.0)])
-    assert not any("center" in shot["layout"] for shot in plan["shots"]), plan["shots"]
+def test_the_table_stops_short_of_where_the_character_reaches():
+    """The number that lets him move again. 0.389 is the furthest left
+    he was measured reaching, on a gesture during a centre shot."""
+    import narrator_video
+
+    assert narrator_video.COMPARE_TABLE_MAX_WIDTH_RATIO < 0.389

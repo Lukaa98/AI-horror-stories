@@ -1073,7 +1073,12 @@ def _draw_spec_table(rows, size, output_path):
 # The table is as wide as its contents need and no wider. This is the
 # line it may not cross: at 0.62 of the frame it ran straight across the
 # character's head, and the single-car table that never did is 0.33.
-COMPARE_TABLE_MAX_WIDTH_RATIO = 0.42
+# Measured against the character rather than guessed at: across the
+# framings the shot cycle uses, the furthest left he ever reaches is
+# 0.389 of the frame, and that is a gesturing hand during one of the
+# centre shots. The table stops short of it so he can have those shots
+# back -- at 0.62 it covered his head, which is what started this.
+COMPARE_TABLE_MAX_WIDTH_RATIO = 0.37
 # Row height as a multiple of the type in it. Tied to the frame's height
 # instead, every figure sat in a band of empty blue.
 COMPARE_TABLE_ROW_RATIO = 1.85

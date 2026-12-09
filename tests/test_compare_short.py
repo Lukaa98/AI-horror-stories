@@ -883,11 +883,14 @@ def test_the_table_draws_with_three_columns(tmp_path):
         frame = frame.convert("RGBA")
         xs = [x for x in range(0, 1080, 4) for y in range(1300, 1560, 4)
               if frame.getpixel((x, y))[3] > 100]
-    # Wide enough that three columns are really drawn, and no wider than
-    # the character's own half of the frame: at 0.62 the table ran
-    # straight across his head.
-    assert max(xs) > 1080 * 0.40, max(xs)
-    assert max(xs) < 1080 * 0.52, max(xs)
+    # Wide enough that three columns are really drawn, and stopping
+    # short of the furthest left the character reaches (0.389 of the
+    # frame, on a gesture): at 0.62 the table ran across his head.
+    import narrator_video
+
+    assert max(xs) > 1080 * 0.30, max(xs)
+    assert max(xs) <= 1080 * narrator_video.COMPARE_TABLE_MAX_WIDTH_RATIO, max(xs)
+    assert max(xs) < 1080 * 0.389, max(xs)
 
 
 def test_an_empty_table_draws_nothing(tmp_path):

@@ -95,11 +95,12 @@ def build_motion_plan(manifest, duration, scene_boundaries, size=(1080, 1920), f
         boundaries = [(t, min(t + 6, duration)) for t in range(0, math.ceil(duration), 6)]
     shots, expressions, gestures = [], [], []
     side = "right"
-    # A comparison's table is nearly half the frame wide, where a single
-    # car's is a third, so the framings that stand the character in the
-    # middle put him behind it. He keeps to the right for the whole
-    # video instead: the table is a fixed element and the camera is not.
-    keep_right = bool(manifest.get("compare_specs"))
+    # The character used to be held to the right for the whole of a
+    # comparison, because its table was nearly half the frame wide and
+    # the centre framings put him behind it. The table is measured from
+    # its contents now and stops at 0.37, short of the 0.389 his
+    # furthest-left gesture reaches, so he gets the whole cycle back.
+    keep_right = False
     for index, (start, end) in enumerate(boundaries):
         start, end = max(0.0, float(start)), min(duration, float(end))
         if end <= start:
