@@ -1,0 +1,213 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-09T16:37:54.921Z",
+  "query": "1984 Porsche 944",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/rNMdkpgW/1984-porsche-944",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/rNMdkpgW/1984-porsche-944",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 136,
+      "sale_price": 6250,
+      "sale_type": "sold",
+      "page_title": "1984 Porsche 944"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/rNMdkpgW/1984-porsche-944",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 6250,
+    "sale_type": "sold",
+    "page_title": "1984 Porsche 944",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "detail": 2,
+    "exterior": 112,
+    "interior": 19,
+    "engine": 5
+  },
+  "candidate_sections": {
+    "Highlights": 2,
+    "Reserve not met, bid to": 1,
+    "Comments & Bids": 25,
+    "1984 Porsche 944": 93,
+    "exterior": 15
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/85dadb93b7de9b74c3962a5114388160fe50bfc4/photos/application/s-Xbh5jpz.jpeg?t=179423718039",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1984 Porsche 944",
+      "width": 2080,
+      "height": 2773,
+      "bytes": 400322
+    },
+    {
+      "path": "engine-02.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/85dadb93b7de9b74c3962a5114388160fe50bfc4/photos/mechanical/Km22jA6Y-eRoDh7y.jpeg?t=179545022368",
+      "labels": [
+        "engine"
+      ],
+      "section": "1984 Porsche 944",
+      "width": 2080,
+      "height": 2773,
+      "bytes": 685442
+    },
+    {
+      "path": "interior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/interior/Km22jA6Y-zWz_Bu4/edit/X4oj3.jpg?t=179557540886",
+      "labels": [
+        "interior"
+      ],
+      "section": "1984 Porsche 944",
+      "width": 512,
+      "height": 341,
+      "bytes": 260261
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/85dadb93b7de9b74c3962a5114388160fe50bfc4/photos/rke6LR6g-JLsZ9kmhw.jpeg",
+      "labels": [
+        "detail",
+        "exterior"
+      ],
+      "error": "Too small: 12580 bytes"
+    },
+    {
+      "path": "engine-05.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/85dadb93b7de9b74c3962a5114388160fe50bfc4/photos/mechanical/Km22jA6Y-1_TUBF5.jpeg?t=179545022368",
+      "labels": [
+        "engine"
+      ],
+      "section": "1984 Porsche 944",
+      "width": 2080,
+      "height": 2773,
+      "bytes": 652795
+    },
+    {
+      "path": "exterior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/exterior/Km22jA6Y-iyVeJwL/edit/iJ7tq.jpg?t=179557506597",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1984 Porsche 944",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 467942
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/interior/Km22jA6Y-V0FKmVb/edit/LupBj.jpg?t=179557543397",
+      "labels": [
+        "interior"
+      ],
+      "section": "1984 Porsche 944",
+      "width": 512,
+      "height": 341,
+      "bytes": 221998
+    },
+    {
+      "path": "interior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/interior/Km22jA6Y-O_WNHis/edit/9MZFk.jpg?t=179557545704",
+      "labels": [
+        "interior"
+      ],
+      "section": "1984 Porsche 944",
+      "width": 512,
+      "height": 341,
+      "bytes": 199768
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4615f7df60f9e7da8f33568c1727091ab1eb1c0d/photos/exterior/Km22jA6Y-6hYA8vn/edit/jAHVr.jpg?t=179571907885",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1984 Porsche 944",
+      "width": 512,
+      "height": 341,
+      "bytes": 359057
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/exterior/Km22jA6Y-xIV50fA/edit/fmWJz.jpg?t=179557509159",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1984 Porsche 944",
+      "width": 512,
+      "height": 341,
+      "bytes": 544930
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/application/s-YYmE_hu/edit/WscIH.jpg?t=179557511062",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1984 Porsche 944",
+      "width": 512,
+      "height": 341,
+      "bytes": 387878
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4615f7df60f9e7da8f33568c1727091ab1eb1c0d/photos/exterior/Km22jA6Y-pCaQHab/edit/efaZk.jpg?t=179571907885",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1984 Porsche 944",
+      "width": 512,
+      "height": 341,
+      "bytes": 412965
+    },
+    {
+      "path": "engine-13.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/85dadb93b7de9b74c3962a5114388160fe50bfc4/photos/mechanical/Km22jA6Y-fXuhdkM.jpeg?t=179545022368",
+      "labels": [
+        "engine"
+      ],
+      "section": "1984 Porsche 944",
+      "width": null,
+      "height": null,
+      "bytes": 983706
+    },
+    {
+      "path": "exterior-14.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/85dadb93b7de9b74c3962a5114388160fe50bfc4/photos/exterior/Km22jA6Y-6JQIJ7R.jpeg?t=179545022368",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1984 Porsche 944",
+      "width": null,
+      "height": null,
+      "bytes": 695799
+    }
+  ],
+  "videos": []
+}

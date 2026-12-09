@@ -1,0 +1,213 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-09T16:34:14.710Z",
+  "query": "2006 Mazdaspeed6 Sport",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/3OQvPBWY/2006-mazdaspeed6-sport",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/3OQvPBWY/2006-mazdaspeed6-sport",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 122,
+      "sale_price": 6200,
+      "sale_type": "sold",
+      "page_title": "2006 Mazdaspeed6 Sport"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/3OQvPBWY/2006-mazdaspeed6-sport",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 6200,
+    "sale_type": "sold",
+    "page_title": "2006 Mazdaspeed6 Sport",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "exterior": 90,
+    "interior": 24,
+    "engine": 8
+  },
+  "candidate_sections": {
+    "Sold to": 2,
+    "Comments & Bids": 22,
+    "2006 Mazdaspeed6 Sport": 86,
+    "exterior": 12
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/37b15f6da9a3a5559de6df0178b5bdc805d06653/photos/3Bj5pAXV-eJIcZMy.jpeg?t=179581636889",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2006 Mazdaspeed6 Sport",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 177937
+    },
+    {
+      "path": "engine-02.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/37b15f6da9a3a5559de6df0178b5bdc805d06653/photos/mechanical/3Bj5pAXV-3x5-yLi.jpeg?t=179577301562",
+      "labels": [
+        "engine"
+      ],
+      "section": "2006 Mazdaspeed6 Sport",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 317948
+    },
+    {
+      "path": "interior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/interior/3Bj5pAXV-NoEQNwy/edit/PnJ1i.jpg?t=179597384055",
+      "labels": [
+        "interior"
+      ],
+      "section": "2006 Mazdaspeed6 Sport",
+      "width": 512,
+      "height": 341,
+      "bytes": 222317
+    },
+    {
+      "path": "engine-04.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/37b15f6da9a3a5559de6df0178b5bdc805d06653/photos/mechanical/3Bj5pAXV-Ux90TPt.jpeg?t=179577301562",
+      "labels": [
+        "engine"
+      ],
+      "section": "2006 Mazdaspeed6 Sport",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 333913
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4615f7df60f9e7da8f33568c1727091ab1eb1c0d/photos/application/s-j4MkKuk/edit/1YcHp.jpg?t=179614282108",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2006 Mazdaspeed6 Sport",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 408498
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/interior/3Bj5pAXV-OFC3z-4/edit/9EJxX.jpg?t=179597382221",
+      "labels": [
+        "interior"
+      ],
+      "section": "2006 Mazdaspeed6 Sport",
+      "width": 512,
+      "height": 341,
+      "bytes": 181867
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/interior/3Bj5pAXV-OCzVlaV/edit/HoCFL.jpg?t=179597387836",
+      "labels": [
+        "interior"
+      ],
+      "section": "2006 Mazdaspeed6 Sport",
+      "width": 512,
+      "height": 341,
+      "bytes": 160657
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/3Bj5pAXV-IXTNPRB/edit/asLk6.jpg?t=179597348228",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2006 Mazdaspeed6 Sport",
+      "width": 512,
+      "height": 341,
+      "bytes": 314194
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/3Bj5pAXV-OXZLTN8/edit/XAlq7.jpg?t=179597573672",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2006 Mazdaspeed6 Sport",
+      "width": 512,
+      "height": 341,
+      "bytes": 277667
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/exterior/3Bj5pAXV-4eMOP2J/edit/ou8NP.jpg?t=179597358858",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2006 Mazdaspeed6 Sport",
+      "width": 512,
+      "height": 341,
+      "bytes": 328332
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/exterior/3Bj5pAXV-4tx4Mai/edit/jVa_V.jpg?t=179597374217",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2006 Mazdaspeed6 Sport",
+      "width": 512,
+      "height": 341,
+      "bytes": 251050
+    },
+    {
+      "path": "engine-12.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/37b15f6da9a3a5559de6df0178b5bdc805d06653/photos/mechanical/3Bj5pAXV-JB6ERq_.jpeg?t=179577301562",
+      "labels": [
+        "engine"
+      ],
+      "section": "2006 Mazdaspeed6 Sport",
+      "width": null,
+      "height": null,
+      "bytes": 284642
+    },
+    {
+      "path": "exterior-13.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/37b15f6da9a3a5559de6df0178b5bdc805d06653/photos/exterior/3Bj5pAXV-13omYUf.jpeg?t=179577301562",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2006 Mazdaspeed6 Sport",
+      "width": null,
+      "height": null,
+      "bytes": 445979
+    },
+    {
+      "path": "exterior-14.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/3Bj5pAXV-Bap0JLB/edit/YmA_L.jpg?t=179597344687",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2006 Mazdaspeed6 Sport",
+      "width": null,
+      "height": null,
+      "bytes": 326839
+    }
+  ],
+  "videos": []
+}
