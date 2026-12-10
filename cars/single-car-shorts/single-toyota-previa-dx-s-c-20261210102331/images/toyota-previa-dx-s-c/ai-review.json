@@ -1,0 +1,359 @@
+{
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "review_count": 14,
+  "reviews": [
+    {
+      "is_target_vehicle": true,
+      "detected_make": "toyota",
+      "detected_model": "previa",
+      "detected_generation_or_year": "1996",
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [
+        "Toyota branding",
+        "Engine layout consistent with Previa"
+      ],
+      "generation_match_confidence": 9,
+      "variant_match_confidence": 5,
+      "shot_type": "engine",
+      "scene_fit_tags": [
+        "engine",
+        "detail"
+      ],
+      "quality_score": 7,
+      "composition_score": 6,
+      "target_match_confidence": 8,
+      "reject": false,
+      "reason": "",
+      "path": "detail-04.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "Toyota",
+      "detected_model": "Previa",
+      "detected_generation_or_year": "1996",
+      "detected_variant_or_engine": "DX S C",
+      "visible_match_evidence": [
+        "unique Previa shape",
+        "distinctive front design",
+        "Toyota badge"
+      ],
+      "generation_match_confidence": 9,
+      "variant_match_confidence": 7,
+      "shot_type": "front_3q",
+      "scene_fit_tags": [
+        "exterior",
+        "front"
+      ],
+      "quality_score": 8,
+      "composition_score": 7,
+      "target_match_confidence": 8,
+      "reject": false,
+      "reason": "",
+      "path": "engine-01.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "toyota",
+      "detected_model": "previa",
+      "detected_generation_or_year": "1996",
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [
+        "Toyota branding",
+        "previa body shape",
+        "engine bay layout"
+      ],
+      "generation_match_confidence": 8,
+      "variant_match_confidence": 5,
+      "shot_type": "engine",
+      "scene_fit_tags": [
+        "engine"
+      ],
+      "quality_score": 7,
+      "composition_score": 6,
+      "target_match_confidence": 8,
+      "reject": false,
+      "reason": "",
+      "path": "engine-05.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "toyota",
+      "detected_model": "previa",
+      "detected_generation_or_year": "1996",
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [
+        "Toyota badge",
+        "Minivan body style",
+        "Front grille design"
+      ],
+      "generation_match_confidence": 9,
+      "variant_match_confidence": 5,
+      "shot_type": "front",
+      "scene_fit_tags": [
+        "exterior",
+        "front"
+      ],
+      "quality_score": 8,
+      "composition_score": 7,
+      "target_match_confidence": 8,
+      "reject": false,
+      "reason": "",
+      "path": "engine-08.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "toyota",
+      "detected_model": "previa",
+      "detected_generation_or_year": "1996",
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [
+        "bodywork shape",
+        "side profile",
+        "overall proportions"
+      ],
+      "generation_match_confidence": 8,
+      "variant_match_confidence": 5,
+      "shot_type": "side",
+      "scene_fit_tags": [
+        "exterior",
+        "hero"
+      ],
+      "quality_score": 7,
+      "composition_score": 6,
+      "target_match_confidence": 8,
+      "reject": false,
+      "reason": "",
+      "path": "engine-10.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "toyota",
+      "detected_model": "previa",
+      "detected_generation_or_year": "1996",
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [
+        "bodywork shape",
+        "rear design",
+        "model badges"
+      ],
+      "generation_match_confidence": 9,
+      "variant_match_confidence": 5,
+      "shot_type": "rear_3q",
+      "scene_fit_tags": [
+        "exterior",
+        "rear"
+      ],
+      "quality_score": 8,
+      "composition_score": 7,
+      "target_match_confidence": 8,
+      "reject": false,
+      "reason": "",
+      "path": "engine-11.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "toyota",
+      "detected_model": "previa",
+      "detected_generation_or_year": "1996",
+      "detected_variant_or_engine": "DX S C",
+      "visible_match_evidence": [
+        "visible Toyota badge",
+        "Previa badge",
+        "shape and design consistent with Previa"
+      ],
+      "generation_match_confidence": 9,
+      "variant_match_confidence": 7,
+      "shot_type": "rear",
+      "scene_fit_tags": [
+        "exterior",
+        "rear"
+      ],
+      "quality_score": 8,
+      "composition_score": 7,
+      "target_match_confidence": 8,
+      "reject": false,
+      "reason": "",
+      "path": "engine-12.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "toyota",
+      "detected_model": "previa",
+      "detected_generation_or_year": "1996",
+      "detected_variant_or_engine": "DX S C",
+      "visible_match_evidence": [
+        "Toyota badge",
+        "PREVIA badge",
+        "distinctive body shape"
+      ],
+      "generation_match_confidence": 9,
+      "variant_match_confidence": 7,
+      "shot_type": "rear_3q",
+      "scene_fit_tags": [
+        "exterior",
+        "rear"
+      ],
+      "quality_score": 8,
+      "composition_score": 7,
+      "target_match_confidence": 8,
+      "reject": false,
+      "reason": "",
+      "path": "engine-13.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "toyota",
+      "detected_model": "previa",
+      "detected_generation_or_year": "1996",
+      "detected_variant_or_engine": "DX S C",
+      "visible_match_evidence": [
+        "generation-specific bodywork",
+        "proportions match",
+        "rear tail light design"
+      ],
+      "generation_match_confidence": 9,
+      "variant_match_confidence": 7,
+      "shot_type": "side",
+      "scene_fit_tags": [
+        "exterior",
+        "hero",
+        "side"
+      ],
+      "quality_score": 8,
+      "composition_score": 7,
+      "target_match_confidence": 8,
+      "reject": false,
+      "reason": "",
+      "path": "engine-14.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "toyota",
+      "detected_model": "previa",
+      "detected_generation_or_year": "1996",
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [
+        "bodywork",
+        "interior design"
+      ],
+      "generation_match_confidence": 8,
+      "variant_match_confidence": 5,
+      "shot_type": "interior",
+      "scene_fit_tags": [
+        "interior",
+        "detail"
+      ],
+      "quality_score": 7,
+      "composition_score": 6,
+      "target_match_confidence": 8,
+      "reject": false,
+      "reason": "",
+      "path": "highlight-03.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "toyota",
+      "detected_model": "previa",
+      "detected_generation_or_year": "1996",
+      "detected_variant_or_engine": "DX S C",
+      "visible_match_evidence": [
+        "interior design features typical of 1996 Toyota Previa",
+        "dashboard layout consistent with Previa models",
+        "Toyota branding on steering wheel"
+      ],
+      "generation_match_confidence": 9,
+      "variant_match_confidence": 8,
+      "shot_type": "interior",
+      "scene_fit_tags": [
+        "interior",
+        "detail"
+      ],
+      "quality_score": 8,
+      "composition_score": 7,
+      "target_match_confidence": 9,
+      "reject": false,
+      "reason": "",
+      "path": "interior-02.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": false,
+      "detected_make": null,
+      "detected_model": null,
+      "detected_generation_or_year": null,
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [],
+      "generation_match_confidence": 1,
+      "variant_match_confidence": 1,
+      "shot_type": "interior",
+      "scene_fit_tags": [
+        "interior"
+      ],
+      "quality_score": 4,
+      "composition_score": 5,
+      "target_match_confidence": 1,
+      "reject": true,
+      "reason": "Image does not show the target vehicle.",
+      "path": "interior-06.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "toyota",
+      "detected_model": "previa",
+      "detected_generation_or_year": "1996",
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [
+        "interior design",
+        "seating layout",
+        "vehicle type"
+      ],
+      "generation_match_confidence": 8,
+      "variant_match_confidence": 5,
+      "shot_type": "interior",
+      "scene_fit_tags": [
+        "interior",
+        "detail"
+      ],
+      "quality_score": 7,
+      "composition_score": 6,
+      "target_match_confidence": 8,
+      "reject": false,
+      "reason": "",
+      "path": "interior-07.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": false,
+      "detected_make": null,
+      "detected_model": null,
+      "detected_generation_or_year": null,
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [],
+      "generation_match_confidence": 1,
+      "variant_match_confidence": 1,
+      "shot_type": "interior",
+      "scene_fit_tags": [
+        "interior"
+      ],
+      "quality_score": 5,
+      "composition_score": 4,
+      "target_match_confidence": 1,
+      "reject": true,
+      "reason": "The image does not show the exterior of the target vehicle and does not provide evidence of make or model.",
+      "path": "interior-09.jpg",
+      "provider": "openai"
+    }
+  ]
+}
