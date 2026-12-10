@@ -1,0 +1,608 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-10T05:47:01.502Z",
+  "query": "Nissan Vanette Fire Truck",
+  "visual_highlight": "engine bay turbo horsepower wheel brake exhaust tailpipe detail",
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/3LDevNqy/1999-nissan-vanette-fire-truck",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/3LDevNqy/1999-nissan-vanette-fire-truck",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 89,
+      "sale_price": 6500,
+      "sale_type": "sold",
+      "page_title": "1999 Nissan Vanette Fire Truck"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/3LDevNqy/1999-nissan-vanette-fire-truck",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 6500,
+    "sale_type": "sold",
+    "page_title": "1999 Nissan Vanette Fire Truck",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "engine": 89,
+    "wheel": 89,
+    "detail": 89,
+    "highlight": 89,
+    "interior": 8
+  },
+  "candidate_sections": {
+    "Highlights": 2,
+    "Sold to": 1,
+    "Comments & Bids": 16,
+    "1999 Nissan Vanette Fire Truck": 61,
+    "exterior": 9
+  },
+  "downloaded_images": [
+    {
+      "path": "engine-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ab2039511e36cfc9d5148a26ab6fa7c4c8479a6f/photos/3R087ERr-f-T1d7O.jpg?t=179556583021",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "1999 Nissan Vanette Fire Truck",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 288864
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ab2039511e36cfc9d5148a26ab6fa7c4c8479a6f/photos/application/s-7iCO5Iq.jpg?t=179513353100",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "1999 Nissan Vanette Fire Truck",
+      "width": 512,
+      "height": 341,
+      "bytes": 187997
+    },
+    {
+      "path": "highlight-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ab2039511e36cfc9d5148a26ab6fa7c4c8479a6f/photos/3R087ERr-RydtCa8.jpg?t=179556583021",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "1999 Nissan Vanette Fire Truck",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 581356
+    },
+    {
+      "path": "detail-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ab2039511e36cfc9d5148a26ab6fa7c4c8479a6f/photos/application/s-iuLVxlH.jpg?t=179513348110",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "1999 Nissan Vanette Fire Truck",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 180891
+    },
+    {
+      "path": "engine-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ab2039511e36cfc9d5148a26ab6fa7c4c8479a6f/photos/application/s-91FhwFX.jpg?t=179513351246",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "1999 Nissan Vanette Fire Truck",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 134119
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ab2039511e36cfc9d5148a26ab6fa7c4c8479a6f/photos/application/s-Vfeiu4l.jpg?t=179513353537",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "1999 Nissan Vanette Fire Truck",
+      "width": 512,
+      "height": 341,
+      "bytes": 173116
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ab2039511e36cfc9d5148a26ab6fa7c4c8479a6f/photos/application/s-I1YzDmD.jpg?t=179513351791",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "1999 Nissan Vanette Fire Truck",
+      "width": 512,
+      "height": 341,
+      "bytes": 54133
+    },
+    {
+      "path": "engine-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ab2039511e36cfc9d5148a26ab6fa7c4c8479a6f/photos/3R087ERr-O-C5scS.jpg?t=179579850143",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "1999 Nissan Vanette Fire Truck",
+      "width": 512,
+      "height": 384,
+      "bytes": 474727
+    },
+    {
+      "path": "interior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ab2039511e36cfc9d5148a26ab6fa7c4c8479a6f/photos/application/s-o-UhrGa.jpg?t=179513351899",
+      "labels": [
+        "interior",
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "1999 Nissan Vanette Fire Truck",
+      "width": 512,
+      "height": 341,
+      "bytes": 108285
+    },
+    {
+      "path": "engine-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ab2039511e36cfc9d5148a26ab6fa7c4c8479a6f/photos/application/s-Tim7CO0.jpg?t=179513348461",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "1999 Nissan Vanette Fire Truck",
+      "width": 512,
+      "height": 341,
+      "bytes": 184961
+    },
+    {
+      "path": "engine-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ab2039511e36cfc9d5148a26ab6fa7c4c8479a6f/photos/application/s-WH2xjeF.jpg?t=179513350191",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "1999 Nissan Vanette Fire Truck",
+      "width": 512,
+      "height": 341,
+      "bytes": 176415
+    },
+    {
+      "path": "engine-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ab2039511e36cfc9d5148a26ab6fa7c4c8479a6f/photos/3R087ERr-Kw5Exes.jpg?t=179556583021",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "1999 Nissan Vanette Fire Truck",
+      "width": 512,
+      "height": 341,
+      "bytes": 197433
+    },
+    {
+      "path": "engine-13.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ab2039511e36cfc9d5148a26ab6fa7c4c8479a6f/photos/application/s-td6cYTi.jpg?t=179513346705",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "1999 Nissan Vanette Fire Truck",
+      "width": null,
+      "height": null,
+      "bytes": 203262
+    },
+    {
+      "path": "engine-14.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ab2039511e36cfc9d5148a26ab6fa7c4c8479a6f/photos/application/s-1aJDgla.jpg?t=179513346553",
+      "labels": [
+        "engine",
+        "wheel",
+        "detail",
+        "highlight"
+      ],
+      "section": "1999 Nissan Vanette Fire Truck",
+      "width": null,
+      "height": null,
+      "bytes": 192730
+    }
+  ],
+  "videos": [],
+  "ai_review": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "review_count": 14,
+    "reviews": [
+      {
+        "is_target_vehicle": true,
+        "detected_make": "nissan",
+        "detected_model": "vanette",
+        "detected_generation_or_year": "1999",
+        "detected_variant_or_engine": "Fire Truck",
+        "visible_match_evidence": [
+          "bodywork shape",
+          "front design",
+          "manufacturer logo"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 7,
+        "shot_type": "front_3q",
+        "scene_fit_tags": [
+          "exterior",
+          "front"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "none",
+        "path": "detail-04.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": null,
+        "detected_model": null,
+        "detected_generation_or_year": null,
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [],
+        "generation_match_confidence": 1,
+        "variant_match_confidence": 1,
+        "shot_type": "engine",
+        "scene_fit_tags": [
+          "engine"
+        ],
+        "quality_score": 3,
+        "composition_score": 4,
+        "target_match_confidence": 1,
+        "reject": true,
+        "reason": "image does not show the target vehicle.",
+        "path": "engine-01.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": null,
+        "detected_model": null,
+        "detected_generation_or_year": null,
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [],
+        "generation_match_confidence": 1,
+        "variant_match_confidence": 1,
+        "shot_type": "interior",
+        "scene_fit_tags": [],
+        "quality_score": 3,
+        "composition_score": 4,
+        "target_match_confidence": 1,
+        "reject": true,
+        "reason": "Image does not show the target vehicle; it focuses on the interior door panel.",
+        "path": "engine-05.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "nissan",
+        "detected_model": "vanette",
+        "detected_generation_or_year": "1999",
+        "detected_variant_or_engine": "Fire Truck",
+        "visible_match_evidence": [
+          "red color",
+          "body style",
+          "truck design"
+        ],
+        "generation_match_confidence": 8,
+        "variant_match_confidence": 7,
+        "shot_type": "side",
+        "scene_fit_tags": [
+          "exterior",
+          "wheel"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "engine-08.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "nissan",
+        "detected_model": "vanette",
+        "detected_generation_or_year": "1999",
+        "detected_variant_or_engine": "Fire Truck",
+        "visible_match_evidence": [
+          "distinctive front design",
+          "Nissan badge",
+          "color scheme typical for fire trucks"
+        ],
+        "generation_match_confidence": 8,
+        "variant_match_confidence": 7,
+        "shot_type": "front",
+        "scene_fit_tags": [
+          "exterior",
+          "front"
+        ],
+        "quality_score": 9,
+        "composition_score": 8,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "engine-10.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "Nissan",
+        "detected_model": "Vanette",
+        "detected_generation_or_year": "1999",
+        "detected_variant_or_engine": "Fire Truck",
+        "visible_match_evidence": [
+          "bodywork",
+          "lights",
+          "proportions"
+        ],
+        "generation_match_confidence": 8,
+        "variant_match_confidence": 7,
+        "shot_type": "rear_3q",
+        "scene_fit_tags": [
+          "exterior",
+          "rear"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "engine-11.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "nissan",
+        "detected_model": "vanette",
+        "detected_generation_or_year": "1999",
+        "detected_variant_or_engine": "Fire Truck",
+        "visible_match_evidence": [
+          "distinctive rear bodywork",
+          "specific tail light design",
+          "overall proportions characteristic of the Vanette"
+        ],
+        "generation_match_confidence": 8,
+        "variant_match_confidence": 7,
+        "shot_type": "rear",
+        "scene_fit_tags": [
+          "exterior",
+          "rear"
+        ],
+        "quality_score": 9,
+        "composition_score": 8,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "engine-12.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "nissan",
+        "detected_model": "vanette",
+        "detected_generation_or_year": "1999",
+        "detected_variant_or_engine": "Fire Truck",
+        "visible_match_evidence": [
+          "distinctive front design",
+          "Nissan logo on the front",
+          "body proportions consistent with Vanette"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 7,
+        "shot_type": "front",
+        "scene_fit_tags": [
+          "exterior",
+          "front"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "engine-13.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "nissan",
+        "detected_model": "vanette",
+        "detected_generation_or_year": "1999",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "Nissan badge",
+          "body design",
+          "proportions"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 5,
+        "shot_type": "front_3q",
+        "scene_fit_tags": [
+          "exterior",
+          "hero"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 9,
+        "reject": false,
+        "reason": "",
+        "path": "engine-14.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": null,
+        "detected_model": null,
+        "detected_generation_or_year": null,
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [],
+        "generation_match_confidence": 1,
+        "variant_match_confidence": 1,
+        "shot_type": "detail",
+        "scene_fit_tags": [],
+        "quality_score": 3,
+        "composition_score": 2,
+        "target_match_confidence": 1,
+        "reject": true,
+        "reason": "Image is a detail shot of an exhaust system, not the target vehicle.",
+        "path": "highlight-03.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "nissan",
+        "detected_model": "vanette",
+        "detected_generation_or_year": "1999",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "interior design",
+          "dashboard layout",
+          "steering wheel"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 5,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "detail"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "interior-02.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "nissan",
+        "detected_model": "vanette",
+        "detected_generation_or_year": "1999",
+        "detected_variant_or_engine": "Fire Truck",
+        "visible_match_evidence": [
+          "seating design",
+          "interior layout",
+          "brand logo"
+        ],
+        "generation_match_confidence": 8,
+        "variant_match_confidence": 7,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "detail"
+        ],
+        "quality_score": 7,
+        "composition_score": 6,
+        "target_match_confidence": 7,
+        "reject": false,
+        "reason": "Valid target vehicle with identifiable features.",
+        "path": "interior-06.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": null,
+        "detected_model": null,
+        "detected_generation_or_year": null,
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [],
+        "generation_match_confidence": 1,
+        "variant_match_confidence": 1,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior"
+        ],
+        "quality_score": 5,
+        "composition_score": 4,
+        "target_match_confidence": 1,
+        "reject": true,
+        "reason": "Image does not depict the target vehicle.",
+        "path": "interior-07.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": "nissan",
+        "detected_model": "vanette",
+        "detected_generation_or_year": "1999",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "odometer reading",
+          "gauge design"
+        ],
+        "generation_match_confidence": 8,
+        "variant_match_confidence": 5,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "detail"
+        ],
+        "quality_score": 7,
+        "composition_score": 6,
+        "target_match_confidence": 7,
+        "reject": false,
+        "reason": "Evidence matches the target vehicle's interior features.",
+        "path": "interior-09.jpg",
+        "provider": "openai"
+      }
+    ]
+  }
+}

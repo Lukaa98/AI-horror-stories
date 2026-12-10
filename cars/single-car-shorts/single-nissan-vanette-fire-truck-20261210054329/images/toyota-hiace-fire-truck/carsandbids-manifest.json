@@ -1,0 +1,547 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-10T05:53:32.402Z",
+  "query": "Toyota HiAce Fire Truck",
+  "visual_highlight": null,
+  "search_url": "https://carsandbids.com/search/toyota/hiace?start_year=1999&end_year=1999&csort=10",
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/35MZPBN3/1999-toyota-grand-hiace",
+      "title": "1999 Toyota Grand Hiace",
+      "text": "Sold for $5,300",
+      "titleYear": 1999,
+      "score": 70
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/35MZPBN3/1999-toyota-grand-hiace",
+      "title": "1999 Toyota Grand Hiace",
+      "text": "Sold for $5,300",
+      "titleYear": 1999,
+      "score": 70,
+      "usable_image_count": 231,
+      "sale_price": 5300,
+      "sale_type": "sold",
+      "page_title": "1999 Toyota Grand HiAce"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/35MZPBN3/1999-toyota-grand-hiace",
+    "title": "1999 Toyota Grand Hiace",
+    "text": "Sold for $5,300",
+    "titleYear": 1999,
+    "score": 70,
+    "sale_price": 5300,
+    "sale_type": "sold",
+    "page_title": "1999 Toyota Grand HiAce",
+    "year": 1999,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "exterior": 166,
+    "interior": 36,
+    "engine": 35
+  },
+  "candidate_sections": {
+    "Doug's Take": 2,
+    "Sold to": 1,
+    "Comments & Bids": 11,
+    "1999 Toyota Grand HiAce": 208,
+    "exterior": 9
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/3vJ8lm4b-VxQ-I2f/edit/RBKGJ.jpg?t=174114451331",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1999 Toyota Grand HiAce",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 210539
+    },
+    {
+      "path": "engine-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/mechanical/3vJ8lm4b-Qsmw5jX/edit/VcFCy.jpg?t=174114436437",
+      "labels": [
+        "interior",
+        "engine"
+      ],
+      "section": "1999 Toyota Grand HiAce",
+      "width": 512,
+      "height": 341,
+      "bytes": 168238
+    },
+    {
+      "path": "interior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/mechanical/3vJ8lm4b-Q-TBaL-/edit/IyMRr.jpg?t=174114445608",
+      "labels": [
+        "interior",
+        "engine"
+      ],
+      "section": "1999 Toyota Grand HiAce",
+      "width": 512,
+      "height": 341,
+      "bytes": 185587
+    },
+    {
+      "path": "exterior-04.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/a54b3c3622dcdc9ae8b3eec290634156cd50b67e/photos/3vJ8lm4b-ETdo9HT.jpeg?t=173922199939",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1999 Toyota Grand HiAce",
+      "width": 2080,
+      "height": 1170,
+      "bytes": 207432
+    },
+    {
+      "path": "exterior-05.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/a54b3c3622dcdc9ae8b3eec290634156cd50b67e/photos/3vJ8lm4b-TF7iq81.jpeg?t=173922191118",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1999 Toyota Grand HiAce",
+      "width": 2080,
+      "height": 1170,
+      "bytes": 276363
+    },
+    {
+      "path": "exterior-06.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/a54b3c3622dcdc9ae8b3eec290634156cd50b67e/photos/3vJ8lm4b-tQUwISr.jpeg?t=173922191981",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1999 Toyota Grand HiAce",
+      "width": 2080,
+      "height": 1170,
+      "bytes": 200512
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/mechanical/3vJ8lm4b-q93UUUH/edit/1YvQu.jpg?t=174114434753",
+      "labels": [
+        "interior",
+        "engine"
+      ],
+      "section": "1999 Toyota Grand HiAce",
+      "width": 512,
+      "height": 341,
+      "bytes": 141673
+    },
+    {
+      "path": "interior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/3vJ8lm4b-KUIZmea/edit/ud0gd.jpg?t=174114439640",
+      "labels": [
+        "interior"
+      ],
+      "section": "1999 Toyota Grand HiAce",
+      "width": 512,
+      "height": 341,
+      "bytes": 290030
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/3vJ8lm4b-rNthCvx/edit/XAg1c.jpg?t=174114421070",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1999 Toyota Grand HiAce",
+      "width": 512,
+      "height": 341,
+      "bytes": 181205
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/3vJ8lm4b-Qs7e145/edit/fsuUl.jpg?t=174114429756",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1999 Toyota Grand HiAce",
+      "width": 512,
+      "height": 341,
+      "bytes": 262777
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/3vJ8lm4b-bNQDuEp/edit/nsv9h.jpg?t=174114425656",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1999 Toyota Grand HiAce",
+      "width": 512,
+      "height": 341,
+      "bytes": 208835
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/3vJ8lm4b--GHNpFL/edit/il4NQ.jpg?t=174114423863",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1999 Toyota Grand HiAce",
+      "width": 512,
+      "height": 341,
+      "bytes": 161295
+    },
+    {
+      "path": "engine-13.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/a54b3c3622dcdc9ae8b3eec290634156cd50b67e/photos/mechanical/3vJ8lm4b-HMfY2Wd.jpeg?t=173859644066",
+      "labels": [
+        "engine"
+      ],
+      "section": "1999 Toyota Grand HiAce",
+      "width": null,
+      "height": null,
+      "bytes": 133468
+    },
+    {
+      "path": "engine-14.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/a54b3c3622dcdc9ae8b3eec290634156cd50b67e/photos/mechanical/3vJ8lm4b-QJfbq_g.jpeg?t=173859644175",
+      "labels": [
+        "engine"
+      ],
+      "section": "1999 Toyota Grand HiAce",
+      "width": null,
+      "height": null,
+      "bytes": 162146
+    }
+  ],
+  "videos": [],
+  "ai_review": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "review_count": 14,
+    "reviews": [
+      {
+        "is_target_vehicle": true,
+        "detected_make": "toyota",
+        "detected_model": "hiace",
+        "detected_generation_or_year": "1999",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "Toyota badge",
+          "steering wheel design"
+        ],
+        "generation_match_confidence": 8,
+        "variant_match_confidence": 5,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "detail"
+        ],
+        "quality_score": 7,
+        "composition_score": 6,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "engine-02.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": null,
+        "detected_model": null,
+        "detected_generation_or_year": null,
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [],
+        "generation_match_confidence": 1,
+        "variant_match_confidence": 1,
+        "shot_type": "other",
+        "scene_fit_tags": [],
+        "quality_score": 2,
+        "composition_score": 2,
+        "target_match_confidence": 1,
+        "reject": true,
+        "reason": "Image does not depict the target vehicle.",
+        "path": "engine-13.jpeg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "toyota",
+        "detected_model": "hiace",
+        "detected_generation_or_year": "1999",
+        "detected_variant_or_engine": "Fire Truck",
+        "visible_match_evidence": [
+          "front fog light design",
+          "overall body shape"
+        ],
+        "generation_match_confidence": 8,
+        "variant_match_confidence": 6,
+        "shot_type": "front",
+        "scene_fit_tags": [
+          "exterior",
+          "front"
+        ],
+        "quality_score": 7,
+        "composition_score": 6,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "engine-14.jpeg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": "toyota",
+        "detected_model": "hiace",
+        "detected_generation_or_year": "not_1999",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "shape_similar",
+          "badge_present"
+        ],
+        "generation_match_confidence": 5,
+        "variant_match_confidence": 1,
+        "shot_type": "front_3q",
+        "scene_fit_tags": [
+          "exterior",
+          "front"
+        ],
+        "quality_score": 7,
+        "composition_score": 6,
+        "target_match_confidence": 4,
+        "reject": true,
+        "reason": "not the correct generation, potential mismatch with expected context",
+        "path": "exterior-01.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": null,
+        "detected_model": null,
+        "detected_generation_or_year": null,
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [],
+        "generation_match_confidence": 1,
+        "variant_match_confidence": 1,
+        "shot_type": "other",
+        "scene_fit_tags": [],
+        "quality_score": 2,
+        "composition_score": 2,
+        "target_match_confidence": 1,
+        "reject": true,
+        "reason": "Image does not depict the target vehicle.",
+        "path": "exterior-04.jpeg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": null,
+        "detected_model": null,
+        "detected_generation_or_year": null,
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [],
+        "generation_match_confidence": 1,
+        "variant_match_confidence": 1,
+        "shot_type": "engine",
+        "scene_fit_tags": [
+          "engine"
+        ],
+        "quality_score": 5,
+        "composition_score": 4,
+        "target_match_confidence": 1,
+        "reject": true,
+        "reason": "Image does not show the target vehicle, only the engine.",
+        "path": "exterior-05.jpeg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": null,
+        "detected_model": null,
+        "detected_generation_or_year": null,
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [],
+        "generation_match_confidence": 1,
+        "variant_match_confidence": 1,
+        "shot_type": "engine",
+        "scene_fit_tags": [],
+        "quality_score": 2,
+        "composition_score": 3,
+        "target_match_confidence": 1,
+        "reject": true,
+        "reason": "Image of an engine compartment does not clearly show the target vehicle or provide identifiable features.",
+        "path": "exterior-06.jpeg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": "toyota",
+        "detected_model": "hiace",
+        "detected_generation_or_year": "unknown",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "Toyota badge",
+          "Similar bodyshape"
+        ],
+        "generation_match_confidence": 4,
+        "variant_match_confidence": 1,
+        "shot_type": "front",
+        "scene_fit_tags": [
+          "exterior",
+          "front"
+        ],
+        "quality_score": 6,
+        "composition_score": 5,
+        "target_match_confidence": 3,
+        "reject": true,
+        "reason": "Visibly wrong generation or variant; does not confirm specific model.",
+        "path": "exterior-09.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": "toyota",
+        "detected_model": "hiace",
+        "detected_generation_or_year": "1999",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "body design",
+          "proportions"
+        ],
+        "generation_match_confidence": 8,
+        "variant_match_confidence": 1,
+        "shot_type": "side",
+        "scene_fit_tags": [
+          "exterior"
+        ],
+        "quality_score": 7,
+        "composition_score": 6,
+        "target_match_confidence": 8,
+        "reject": true,
+        "reason": "Target variant is not clearly identifiable; cannot confirm as Fire Truck.",
+        "path": "exterior-10.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "toyota",
+        "detected_model": "hiace",
+        "detected_generation_or_year": "1999",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "Toyota badge",
+          "HiAce badging",
+          "rear design consistent with 1999 model"
+        ],
+        "generation_match_confidence": 8,
+        "variant_match_confidence": 5,
+        "shot_type": "rear_3q",
+        "scene_fit_tags": [
+          "exterior",
+          "rear",
+          "hero"
+        ],
+        "quality_score": 7,
+        "composition_score": 6,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "exterior-11.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "toyota",
+        "detected_model": "hiace",
+        "detected_generation_or_year": "1999",
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [
+          "Toyota badge",
+          "HiAce badging",
+          "Rear shape and proportions typical of HiAce generation"
+        ],
+        "generation_match_confidence": 9,
+        "variant_match_confidence": 5,
+        "shot_type": "rear",
+        "scene_fit_tags": [
+          "exterior",
+          "rear"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 8,
+        "reject": false,
+        "reason": "",
+        "path": "exterior-12.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": true,
+        "detected_make": "toyota",
+        "detected_model": "hiace",
+        "detected_generation_or_year": "1999",
+        "detected_variant_or_engine": "Fire Truck",
+        "visible_match_evidence": [
+          "interior design",
+          "seat layout",
+          "dashboard features"
+        ],
+        "generation_match_confidence": 7,
+        "variant_match_confidence": 5,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior",
+          "detail"
+        ],
+        "quality_score": 8,
+        "composition_score": 7,
+        "target_match_confidence": 6,
+        "reject": false,
+        "reason": "",
+        "path": "interior-03.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": null,
+        "detected_model": null,
+        "detected_generation_or_year": null,
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [],
+        "generation_match_confidence": 1,
+        "variant_match_confidence": 1,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior"
+        ],
+        "quality_score": 5,
+        "composition_score": 5,
+        "target_match_confidence": 1,
+        "reject": true,
+        "reason": "Image does not feature the target vehicle; it shows the dashboard instrumentation instead.",
+        "path": "interior-07.jpg",
+        "provider": "openai"
+      },
+      {
+        "is_target_vehicle": false,
+        "detected_make": null,
+        "detected_model": null,
+        "detected_generation_or_year": null,
+        "detected_variant_or_engine": null,
+        "visible_match_evidence": [],
+        "generation_match_confidence": 1,
+        "variant_match_confidence": 1,
+        "shot_type": "interior",
+        "scene_fit_tags": [
+          "interior"
+        ],
+        "quality_score": 6,
+        "composition_score": 5,
+        "target_match_confidence": 1,
+        "reject": true,
+        "reason": "Image shows interior, does not feature target vehicle.",
+        "path": "interior-08.jpg",
+        "provider": "openai"
+      }
+    ]
+  }
+}
