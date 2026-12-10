@@ -233,6 +233,25 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ffmpeg
 
+      - name: Can we still publish?
+        if: ${{ inputs.publish == null || inputs.publish }}
+        continue-on-error: true
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          set -euo pipefail
+          # Asked here rather than after the build. While the Google app
+          # is in Testing its refresh tokens last seven days, and when
+          # one dies every step still passes until the upload at the very
+          # end: two scheduled runs spent twenty-five minutes and a real
+          # bill each to produce a video that could not be published.
+          # It does not stop the build -- the video is committed to the
+          # output branch and uploads the moment the token is renewed.
+          pip install --quiet google-api-python-client google-auth google-auth-oauthlib
+          python -m youtube_tools.check_token
+
       - name: Name the build
         id: name
         env:
@@ -355,6 +374,10 @@ jobs:
           exit 1
 
       - name: Publish it
+        id: publish
+        # A dead token must not fail the run: the video is built, checked
+        # and committed, and the summary says how to send it up later.
+        continue-on-error: true
         if: ${{ steps.gate.outcome == 'success' }}
         env:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
@@ -387,7 +410,13 @@ jobs:
         run: |
           build_id="${{ steps.name.outputs.build_id }}"
           if [ "${{ steps.gate.outcome }}" = "success" ]; then
-            if [ "${{ inputs.publish }}" = "false" ]; then
+            if [ "${{ steps.publish.outcome }}" != "success" ]; then
+              echo "### Built ${build_id}, but it did not reach the channel" >> "$GITHUB_STEP_SUMMARY"
+              echo "The video is finished and committed to cars-output. The upload failed:" >> "$GITHUB_STEP_SUMMARY"
+              echo "see the \"Can we still publish?\" step, which usually means the refresh" >> "$GITHUB_STEP_SUMMARY"
+              echo "token expired. Run \"YouTube - Re-authorise (Manual)\", then" >> "$GITHUB_STEP_SUMMARY"
+              echo "\"YouTube - Upload a build (Manual)\" with build_id \`${build_id}\`." >> "$GITHUB_STEP_SUMMARY"
+            elif [ "${{ inputs.publish }}" = "false" ]; then
               echo "### Uploaded ${build_id}, private" >> "$GITHUB_STEP_SUMMARY"
               echo "It is on the channel but not scheduled, so nobody else can see it." >> "$GITHUB_STEP_SUMMARY"
             else
