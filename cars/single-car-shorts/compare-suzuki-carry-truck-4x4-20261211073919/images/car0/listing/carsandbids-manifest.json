@@ -1,0 +1,212 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-11T07:40:19.770Z",
+  "query": "2001 Suzuki Carry Truck 4X4",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/9QM5p0Nd/2001-suzuki-carry-truck-4x4",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/9QM5p0Nd/2001-suzuki-carry-truck-4x4",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 129,
+      "sale_price": 5900,
+      "sale_type": "sold",
+      "page_title": "2001 Suzuki Carry Truck 4x4"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/9QM5p0Nd/2001-suzuki-carry-truck-4x4",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 5900,
+    "sale_type": "sold",
+    "page_title": "2001 Suzuki Carry Truck 4x4",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "detail": 2,
+    "exterior": 121,
+    "interior": 8
+  },
+  "candidate_sections": {
+    "Highlights": 2,
+    "Sold to": 3,
+    "Comments & Bids": 14,
+    "2001 Suzuki Carry Truck 4x4": 97,
+    "exterior": 13
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/60f3f9cdc9bc05b3cf238825d00dd0bc15ffe451/photos/application/s-fNr1Z4E.jpeg?t=179486597804",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 Suzuki Carry Truck 4x4",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 341569
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/application/s-NRIfHmg/edit/or93H.jpg?t=179615115873",
+      "labels": [
+        "interior"
+      ],
+      "section": "2001 Suzuki Carry Truck 4x4",
+      "width": 512,
+      "height": 341,
+      "bytes": 286979
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/60f3f9cdc9bc05b3cf238825d00dd0bc15ffe451/photos/37LJBpwk-PYtkVnwneHO.jpeg",
+      "labels": [
+        "detail",
+        "exterior"
+      ],
+      "error": "Too small: 8840 bytes"
+    },
+    {
+      "path": "exterior-04.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/60f3f9cdc9bc05b3cf238825d00dd0bc15ffe451/photos/application/s-yB80FiI.jpeg?t=179486606232",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 Suzuki Carry Truck 4x4",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 356714
+    },
+    {
+      "path": "exterior-05.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/60f3f9cdc9bc05b3cf238825d00dd0bc15ffe451/photos/application/s-eVEeegB.jpeg?t=179486605890",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 Suzuki Carry Truck 4x4",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 329574
+    },
+    {
+      "path": "exterior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/application/s-qAgclSJ/edit/UaU3U.jpg?t=179615071157",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 Suzuki Carry Truck 4x4",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 393340
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/application/s-d2h-WtP/edit/fcJio.jpg?t=179615117609",
+      "labels": [
+        "interior"
+      ],
+      "section": "2001 Suzuki Carry Truck 4x4",
+      "width": 512,
+      "height": 341,
+      "bytes": 297213
+    },
+    {
+      "path": "interior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/application/s-QVoOKEr/edit/zX99e.jpg?t=179615120322",
+      "labels": [
+        "interior"
+      ],
+      "section": "2001 Suzuki Carry Truck 4x4",
+      "width": 512,
+      "height": 341,
+      "bytes": 184482
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/application/s-Jd6km13/edit/oezxd.jpg?t=179615074210",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 Suzuki Carry Truck 4x4",
+      "width": 512,
+      "height": 341,
+      "bytes": 387389
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/application/s-gdKQQTV/edit/a60lx.jpg?t=179615077854",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 Suzuki Carry Truck 4x4",
+      "width": 512,
+      "height": 341,
+      "bytes": 434077
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/application/s-fHUE-uw/edit/ZZLBs.jpg?t=179615082578",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 Suzuki Carry Truck 4x4",
+      "width": 512,
+      "height": 341,
+      "bytes": 408944
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/application/s-0Vv8Ig0/edit/ssPja.jpg?t=179615085785",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 Suzuki Carry Truck 4x4",
+      "width": 512,
+      "height": 341,
+      "bytes": 370751
+    },
+    {
+      "path": "exterior-13.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/60f3f9cdc9bc05b3cf238825d00dd0bc15ffe451/photos/application/s-S1R4uhw.jpeg?t=179486589078",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 Suzuki Carry Truck 4x4",
+      "width": null,
+      "height": null,
+      "bytes": 518899
+    },
+    {
+      "path": "exterior-14.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/60f3f9cdc9bc05b3cf238825d00dd0bc15ffe451/photos/application/s-45Na0ZX.jpeg?t=179486589638",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 Suzuki Carry Truck 4x4",
+      "width": null,
+      "height": null,
+      "bytes": 495503
+    }
+  ],
+  "videos": []
+}
