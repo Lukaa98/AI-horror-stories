@@ -1,0 +1,215 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-11T11:36:06.008Z",
+  "query": "2013 Volkswagen Touareg TDI",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/3Bl4plj6/2013-volkswagen-touareg-tdi",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/3Bl4plj6/2013-volkswagen-touareg-tdi",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 214,
+      "sale_price": 7522,
+      "sale_type": "sold",
+      "page_title": "2013 Volkswagen Touareg TDI"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/3Bl4plj6/2013-volkswagen-touareg-tdi",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 7522,
+    "sale_type": "sold",
+    "page_title": "2013 Volkswagen Touareg TDI",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "detail": 2,
+    "exterior": 118,
+    "interior": 74,
+    "engine": 24
+  },
+  "candidate_sections": {
+    "Highlights": 2,
+    "Sold to": 1,
+    "Pinned Comments": 1,
+    "Comments & Bids": 6,
+    "2013 Volkswagen Touareg TDI": 195,
+    "exterior": 9
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/27c64f1edd2864698b1b1f8188158943a2bf2155/photos/exterior/rMgnqdZR-qQ4wCQy.jpeg?t=179579628324",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2013 Volkswagen Touareg TDI",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 296600
+    },
+    {
+      "path": "engine-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/mechanical/rMgnqdZR-X9nakRi/edit/4rNKI.jpg?t=179606082898",
+      "labels": [
+        "interior",
+        "engine"
+      ],
+      "section": "2013 Volkswagen Touareg TDI",
+      "width": 512,
+      "height": 341,
+      "bytes": 263420
+    },
+    {
+      "path": "interior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/interior/rMgnqdZR-9aDP8W5/edit/BDE_j.jpg?t=179608428004",
+      "labels": [
+        "interior"
+      ],
+      "section": "2013 Volkswagen Touareg TDI",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 350738
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/27c64f1edd2864698b1b1f8188158943a2bf2155/photos/3RqWMNy1-PxKuOWe.jpeg",
+      "labels": [
+        "detail",
+        "exterior"
+      ],
+      "error": "Too small: 1745 bytes"
+    },
+    {
+      "path": "exterior-05.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/27c64f1edd2864698b1b1f8188158943a2bf2155/photos/rMgnqdZR-zNEeRjk.jpeg?t=179581039546",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2013 Volkswagen Touareg TDI",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 339864
+    },
+    {
+      "path": "exterior-06.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/27c64f1edd2864698b1b1f8188158943a2bf2155/photos/rMgnqdZR-bIkdAkq.jpeg?t=179581039546",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2013 Volkswagen Touareg TDI",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 353527
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/interior/rMgnqdZR-H3h608Z/edit/lKOH6.jpg?t=179606075016",
+      "labels": [
+        "interior"
+      ],
+      "section": "2013 Volkswagen Touareg TDI",
+      "width": 512,
+      "height": 341,
+      "bytes": 119791
+    },
+    {
+      "path": "interior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/interior/rMgnqdZR-Q16OTsT/edit/Kb2db.jpg?t=179606079339",
+      "labels": [
+        "interior"
+      ],
+      "section": "2013 Volkswagen Touareg TDI",
+      "width": 512,
+      "height": 341,
+      "bytes": 188810
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/exterior/rMgnqdZR-IouX9Ct/edit/Nmfwl.jpg?t=179606076499",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2013 Volkswagen Touareg TDI",
+      "width": 512,
+      "height": 341,
+      "bytes": 137701
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/exterior/rMgnqdZR-4jo6Zhk/edit/za1Z_.jpg?t=179606077891",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2013 Volkswagen Touareg TDI",
+      "width": 512,
+      "height": 341,
+      "bytes": 215499
+    },
+    {
+      "path": "engine-11.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/27c64f1edd2864698b1b1f8188158943a2bf2155/photos/mechanical/rMgnqdZR-bL27rZK.jpeg?t=179579628324",
+      "labels": [
+        "engine"
+      ],
+      "section": "2013 Volkswagen Touareg TDI",
+      "width": null,
+      "height": null,
+      "bytes": 293477
+    },
+    {
+      "path": "engine-12.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/27c64f1edd2864698b1b1f8188158943a2bf2155/photos/mechanical/rMgnqdZR-xVzwkBP.jpeg?t=179579628324",
+      "labels": [
+        "engine"
+      ],
+      "section": "2013 Volkswagen Touareg TDI",
+      "width": null,
+      "height": null,
+      "bytes": 181738
+    },
+    {
+      "path": "exterior-13.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/27c64f1edd2864698b1b1f8188158943a2bf2155/photos/exterior/rMgnqdZR-ebTKU90.jpeg?t=179579628324",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2013 Volkswagen Touareg TDI",
+      "width": null,
+      "height": null,
+      "bytes": 238097
+    },
+    {
+      "path": "exterior-14.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/27c64f1edd2864698b1b1f8188158943a2bf2155/photos/exterior/rMgnqdZR-5vBSouA.jpeg?t=179579628324",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2013 Volkswagen Touareg TDI",
+      "width": null,
+      "height": null,
+      "bytes": 182732
+    }
+  ],
+  "videos": []
+}

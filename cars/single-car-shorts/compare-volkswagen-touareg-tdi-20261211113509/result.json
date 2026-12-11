@@ -1,0 +1,1570 @@
+{
+  "compare": {
+    "cars": [
+      {
+        "label": "2013 Volkswagen Touareg TDI",
+        "url": "https://carsandbids.com/auctions/3Bl4plj6/2013-volkswagen-touareg-tdi",
+        "worth": "$7,522"
+      },
+      {
+        "label": "2011 Porsche Cayenne S",
+        "url": "https://carsandbids.com/auctions/3RYWPBjX/2011-porsche-cayenne-s",
+        "worth": "$6,100"
+      }
+    ],
+    "theme": "Two luxury SUVs under $8,000: diesel Touareg or V8 Cayenne?"
+  },
+  "compare_specs": {
+    "cars": [
+      "VOLKSWAGEN",
+      "PORSCHE"
+    ],
+    "rows": [
+      {
+        "field": "horsepower",
+        "title": "Power",
+        "values": [
+          "240 hp",
+          "400 hp"
+        ]
+      },
+      {
+        "field": "zero_to_sixty",
+        "title": "0-60",
+        "values": [
+          "6.9s",
+          "5.5s"
+        ]
+      },
+      {
+        "field": "price",
+        "title": "Price",
+        "values": [
+          "$8K",
+          "$6K"
+        ]
+      }
+    ]
+  },
+  "build_inputs": {
+    "cars": "{\"theme\": \"Two luxury SUVs under $8,000: diesel Touareg or V8 Cayenne?\", \"cars\": [{\"url\": \"https://carsandbids.com/auctions/3Bl4plj6/2013-volkswagen-touareg-tdi\", \"label\": \"2013 Volkswagen Touareg TDI\", \"worth\": \"$7,522\", \"notes\": \"\"}, {\"url\": \"https://carsandbids.com/auctions/3RYWPBjX/2011-porsche-cayenne-s\", \"label\": \"2011 Porsche Cayenne S\", \"worth\": \"$6,100\", \"notes\": \"\"}]}",
+    "theme": "Two luxury SUVs under $8,000: diesel Touareg or V8 Cayenne?",
+    "voice": "onyx"
+  },
+  "title": "Two luxury SUVs under $8,000: diesel Touareg or V8 Cayenne?",
+  "youtube_title": "Diesel Touareg vs. V8 Cayenne: The Porsche Costs Less",
+  "theme": "Two luxury SUVs under $8,000: diesel Touareg or V8 Cayenne?",
+  "cars": [
+    {
+      "label": "2013 Volkswagen Touareg TDI",
+      "horsepower": 240,
+      "zero_to_sixty_seconds": 6.9,
+      "price_today": "$8K",
+      "the_catch": "Check the diesel emissions system, including the exhaust fluid system. Road-test specs and used pricing:"
+    },
+    {
+      "label": "2011 Porsche Cayenne S",
+      "horsepower": 400,
+      "zero_to_sixty_seconds": 5.5,
+      "price_today": "$6K",
+      "the_catch": "Check whether the camshaft adjuster bolt recall applies and whether it was completed. Road-test specs and used pricing:"
+    }
+  ],
+  "scenes": [
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "These SUVs Are Cousins",
+      "narration": "The Volkswagen Touareg TDI keeps it understated. The Porsche Cayenne S looks sportier, but these luxury SUVs share a platform, and the Porsche costs less.",
+      "photo_label": null,
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": 1,
+      "headline": "The Diesel Is Slower",
+      "narration": "The Touareg goes for around eight grand. It's the slower one with 240 horsepower, and unlike the Porsche, it's got diesel emissions gear to check.",
+      "photo_label": null,
+      "stat_label": "Horsepower",
+      "stat_value": "240 hp",
+      "stat_label_2": "Tested 0 - 60 mph",
+      "stat_value_2": "6.9 sec",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": 2,
+      "headline": "The Porsche Is Quicker",
+      "narration": "The Cayenne S goes for around six grand. It's cheaper and quicker with 400 horsepower, but check for the camshaft bolt recall before you buy.",
+      "photo_label": null,
+      "stat_label": "Horsepower",
+      "stat_value": "400 hp",
+      "stat_label_2": "Tested 0 - 60 mph",
+      "stat_value_2": "5.5 sec",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": null,
+      "headline": "The Diesel Makes More Torque",
+      "narration": "Pop both hoods and here's the twist. The VW's turbo diesel V6 makes more torque than the Porsche's bigger gas V8.",
+      "photo_label": null,
+      "stat_label": "Touareg Torque",
+      "stat_value": "406 lb-ft",
+      "stat_label_2": "Cayenne Torque",
+      "stat_value_2": "369 lb-ft",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "Only One Comes Home",
+      "narration": "If you had to buy one and drive it every day, which one would you take, the Touareg or the Cayenne?",
+      "photo_label": null,
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    }
+  ],
+  "script": "The Volkswagen Touareg TDI keeps it understated. The Porsche Cayenne S looks sportier, but these luxury SUVs share a platform, and the Porsche costs less. The Touareg goes for around eight grand. It's the slower one with 240 horsepower, and unlike the Porsche, it's got diesel emissions gear to check. The Cayenne S goes for around six grand. It's cheaper and quicker with 400 horsepower, but check for the camshaft bolt recall before you buy. Pop both hoods and here's the twist. The VW's turbo diesel V6 makes more torque than the Porsche's bigger gas V8. If you had to buy one and drive it every day, which one would you take, the Touareg or the Cayenne?",
+  "voice_preset": "onyx",
+  "tts_speed": null,
+  "narration": {
+    "engine": "gpt-audio",
+    "model": "gpt-audio",
+    "voice": "echo",
+    "pitch": {
+      "measured_hz": 140.35087719298247,
+      "result_hz": 140.35087719298247
+    },
+    "tts_speed": null
+  },
+  "target_duration_seconds": 45.0,
+  "normalized_audio_duration_seconds": 39.878,
+  "audio_path": "/home/runner/work/AI-horror-stories/AI-horror-stories/cars/single-car-shorts/compare-volkswagen-touareg-tdi-20261211113509/narration.mp3",
+  "duration_seconds": 39.96,
+  "mouth_timeline": [
+    {
+      "start": 0.0,
+      "end": 0.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.36,
+      "end": 0.45,
+      "mouth": "small"
+    },
+    {
+      "start": 0.45,
+      "end": 0.54,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.54,
+      "end": 0.63,
+      "mouth": "wide"
+    },
+    {
+      "start": 0.63,
+      "end": 0.81,
+      "mouth": "small"
+    },
+    {
+      "start": 0.81,
+      "end": 0.9,
+      "mouth": "wide"
+    },
+    {
+      "start": 0.9,
+      "end": 1.53,
+      "mouth": "small"
+    },
+    {
+      "start": 1.53,
+      "end": 1.62,
+      "mouth": "closed"
+    },
+    {
+      "start": 1.62,
+      "end": 2.07,
+      "mouth": "small"
+    },
+    {
+      "start": 2.07,
+      "end": 2.16,
+      "mouth": "closed"
+    },
+    {
+      "start": 2.16,
+      "end": 2.88,
+      "mouth": "small"
+    },
+    {
+      "start": 2.88,
+      "end": 2.97,
+      "mouth": "closed"
+    },
+    {
+      "start": 2.97,
+      "end": 3.06,
+      "mouth": "small"
+    },
+    {
+      "start": 3.06,
+      "end": 3.42,
+      "mouth": "closed"
+    },
+    {
+      "start": 3.42,
+      "end": 3.51,
+      "mouth": "small"
+    },
+    {
+      "start": 3.51,
+      "end": 3.6,
+      "mouth": "closed"
+    },
+    {
+      "start": 3.6,
+      "end": 5.31,
+      "mouth": "small"
+    },
+    {
+      "start": 5.31,
+      "end": 5.58,
+      "mouth": "closed"
+    },
+    {
+      "start": 5.58,
+      "end": 6.03,
+      "mouth": "small"
+    },
+    {
+      "start": 6.03,
+      "end": 6.12,
+      "mouth": "wide"
+    },
+    {
+      "start": 6.12,
+      "end": 6.3,
+      "mouth": "small"
+    },
+    {
+      "start": 6.3,
+      "end": 6.39,
+      "mouth": "wide"
+    },
+    {
+      "start": 6.39,
+      "end": 7.02,
+      "mouth": "small"
+    },
+    {
+      "start": 7.02,
+      "end": 7.11,
+      "mouth": "closed"
+    },
+    {
+      "start": 7.11,
+      "end": 7.2,
+      "mouth": "small"
+    },
+    {
+      "start": 7.2,
+      "end": 7.38,
+      "mouth": "wide"
+    },
+    {
+      "start": 7.38,
+      "end": 7.74,
+      "mouth": "small"
+    },
+    {
+      "start": 7.74,
+      "end": 8.1,
+      "mouth": "closed"
+    },
+    {
+      "start": 8.1,
+      "end": 8.28,
+      "mouth": "small"
+    },
+    {
+      "start": 8.28,
+      "end": 8.37,
+      "mouth": "closed"
+    },
+    {
+      "start": 8.37,
+      "end": 8.73,
+      "mouth": "small"
+    },
+    {
+      "start": 8.73,
+      "end": 8.82,
+      "mouth": "closed"
+    },
+    {
+      "start": 8.82,
+      "end": 9.54,
+      "mouth": "small"
+    },
+    {
+      "start": 9.54,
+      "end": 9.81,
+      "mouth": "closed"
+    },
+    {
+      "start": 9.81,
+      "end": 9.99,
+      "mouth": "small"
+    },
+    {
+      "start": 9.99,
+      "end": 10.35,
+      "mouth": "wide"
+    },
+    {
+      "start": 10.35,
+      "end": 10.44,
+      "mouth": "closed"
+    },
+    {
+      "start": 10.44,
+      "end": 10.53,
+      "mouth": "small"
+    },
+    {
+      "start": 10.53,
+      "end": 10.62,
+      "mouth": "wide"
+    },
+    {
+      "start": 10.62,
+      "end": 11.07,
+      "mouth": "small"
+    },
+    {
+      "start": 11.07,
+      "end": 11.25,
+      "mouth": "closed"
+    },
+    {
+      "start": 11.25,
+      "end": 11.34,
+      "mouth": "small"
+    },
+    {
+      "start": 11.34,
+      "end": 11.43,
+      "mouth": "closed"
+    },
+    {
+      "start": 11.43,
+      "end": 11.7,
+      "mouth": "small"
+    },
+    {
+      "start": 11.7,
+      "end": 11.97,
+      "mouth": "closed"
+    },
+    {
+      "start": 11.97,
+      "end": 12.51,
+      "mouth": "small"
+    },
+    {
+      "start": 12.51,
+      "end": 12.69,
+      "mouth": "wide"
+    },
+    {
+      "start": 12.69,
+      "end": 12.78,
+      "mouth": "small"
+    },
+    {
+      "start": 12.78,
+      "end": 12.87,
+      "mouth": "wide"
+    },
+    {
+      "start": 12.87,
+      "end": 13.05,
+      "mouth": "small"
+    },
+    {
+      "start": 13.05,
+      "end": 13.14,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.14,
+      "end": 13.68,
+      "mouth": "small"
+    },
+    {
+      "start": 13.68,
+      "end": 13.77,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.77,
+      "end": 14.22,
+      "mouth": "small"
+    },
+    {
+      "start": 14.22,
+      "end": 14.31,
+      "mouth": "closed"
+    },
+    {
+      "start": 14.31,
+      "end": 14.49,
+      "mouth": "small"
+    },
+    {
+      "start": 14.49,
+      "end": 14.76,
+      "mouth": "closed"
+    },
+    {
+      "start": 14.76,
+      "end": 14.85,
+      "mouth": "small"
+    },
+    {
+      "start": 14.85,
+      "end": 14.94,
+      "mouth": "closed"
+    },
+    {
+      "start": 14.94,
+      "end": 15.12,
+      "mouth": "small"
+    },
+    {
+      "start": 15.12,
+      "end": 15.21,
+      "mouth": "wide"
+    },
+    {
+      "start": 15.21,
+      "end": 15.84,
+      "mouth": "small"
+    },
+    {
+      "start": 15.84,
+      "end": 15.93,
+      "mouth": "closed"
+    },
+    {
+      "start": 15.93,
+      "end": 16.2,
+      "mouth": "small"
+    },
+    {
+      "start": 16.2,
+      "end": 16.38,
+      "mouth": "closed"
+    },
+    {
+      "start": 16.38,
+      "end": 17.1,
+      "mouth": "small"
+    },
+    {
+      "start": 17.1,
+      "end": 17.19,
+      "mouth": "closed"
+    },
+    {
+      "start": 17.19,
+      "end": 17.64,
+      "mouth": "small"
+    },
+    {
+      "start": 17.64,
+      "end": 18.0,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.0,
+      "end": 19.08,
+      "mouth": "small"
+    },
+    {
+      "start": 19.08,
+      "end": 19.17,
+      "mouth": "closed"
+    },
+    {
+      "start": 19.17,
+      "end": 20.07,
+      "mouth": "small"
+    },
+    {
+      "start": 20.07,
+      "end": 20.43,
+      "mouth": "closed"
+    },
+    {
+      "start": 20.43,
+      "end": 20.61,
+      "mouth": "small"
+    },
+    {
+      "start": 20.61,
+      "end": 20.7,
+      "mouth": "closed"
+    },
+    {
+      "start": 20.7,
+      "end": 21.24,
+      "mouth": "small"
+    },
+    {
+      "start": 21.24,
+      "end": 21.33,
+      "mouth": "closed"
+    },
+    {
+      "start": 21.33,
+      "end": 21.78,
+      "mouth": "small"
+    },
+    {
+      "start": 21.78,
+      "end": 21.87,
+      "mouth": "closed"
+    },
+    {
+      "start": 21.87,
+      "end": 21.96,
+      "mouth": "small"
+    },
+    {
+      "start": 21.96,
+      "end": 22.05,
+      "mouth": "wide"
+    },
+    {
+      "start": 22.05,
+      "end": 22.86,
+      "mouth": "small"
+    },
+    {
+      "start": 22.86,
+      "end": 23.13,
+      "mouth": "closed"
+    },
+    {
+      "start": 23.13,
+      "end": 23.22,
+      "mouth": "small"
+    },
+    {
+      "start": 23.22,
+      "end": 23.31,
+      "mouth": "closed"
+    },
+    {
+      "start": 23.31,
+      "end": 24.39,
+      "mouth": "small"
+    },
+    {
+      "start": 24.39,
+      "end": 24.48,
+      "mouth": "closed"
+    },
+    {
+      "start": 24.48,
+      "end": 25.29,
+      "mouth": "small"
+    },
+    {
+      "start": 25.29,
+      "end": 25.38,
+      "mouth": "closed"
+    },
+    {
+      "start": 25.38,
+      "end": 25.92,
+      "mouth": "small"
+    },
+    {
+      "start": 25.92,
+      "end": 26.28,
+      "mouth": "closed"
+    },
+    {
+      "start": 26.28,
+      "end": 26.37,
+      "mouth": "small"
+    },
+    {
+      "start": 26.37,
+      "end": 26.46,
+      "mouth": "wide"
+    },
+    {
+      "start": 26.46,
+      "end": 26.55,
+      "mouth": "small"
+    },
+    {
+      "start": 26.55,
+      "end": 26.64,
+      "mouth": "closed"
+    },
+    {
+      "start": 26.64,
+      "end": 26.82,
+      "mouth": "wide"
+    },
+    {
+      "start": 26.82,
+      "end": 27.0,
+      "mouth": "small"
+    },
+    {
+      "start": 27.0,
+      "end": 27.09,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.09,
+      "end": 27.18,
+      "mouth": "small"
+    },
+    {
+      "start": 27.18,
+      "end": 27.27,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.27,
+      "end": 27.54,
+      "mouth": "small"
+    },
+    {
+      "start": 27.54,
+      "end": 27.63,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.63,
+      "end": 27.81,
+      "mouth": "small"
+    },
+    {
+      "start": 27.81,
+      "end": 27.9,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.9,
+      "end": 28.26,
+      "mouth": "small"
+    },
+    {
+      "start": 28.26,
+      "end": 28.53,
+      "mouth": "closed"
+    },
+    {
+      "start": 28.53,
+      "end": 28.89,
+      "mouth": "small"
+    },
+    {
+      "start": 28.89,
+      "end": 29.07,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.07,
+      "end": 29.52,
+      "mouth": "small"
+    },
+    {
+      "start": 29.52,
+      "end": 29.7,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.7,
+      "end": 29.88,
+      "mouth": "small"
+    },
+    {
+      "start": 29.88,
+      "end": 30.06,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.06,
+      "end": 30.24,
+      "mouth": "small"
+    },
+    {
+      "start": 30.24,
+      "end": 30.33,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.33,
+      "end": 30.42,
+      "mouth": "small"
+    },
+    {
+      "start": 30.42,
+      "end": 30.51,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.51,
+      "end": 30.69,
+      "mouth": "small"
+    },
+    {
+      "start": 30.69,
+      "end": 30.96,
+      "mouth": "closed"
+    },
+    {
+      "start": 30.96,
+      "end": 31.32,
+      "mouth": "small"
+    },
+    {
+      "start": 31.32,
+      "end": 31.41,
+      "mouth": "wide"
+    },
+    {
+      "start": 31.41,
+      "end": 31.59,
+      "mouth": "small"
+    },
+    {
+      "start": 31.59,
+      "end": 31.68,
+      "mouth": "wide"
+    },
+    {
+      "start": 31.68,
+      "end": 32.67,
+      "mouth": "small"
+    },
+    {
+      "start": 32.67,
+      "end": 32.76,
+      "mouth": "wide"
+    },
+    {
+      "start": 32.76,
+      "end": 33.03,
+      "mouth": "small"
+    },
+    {
+      "start": 33.03,
+      "end": 33.12,
+      "mouth": "wide"
+    },
+    {
+      "start": 33.12,
+      "end": 33.66,
+      "mouth": "small"
+    },
+    {
+      "start": 33.66,
+      "end": 33.93,
+      "mouth": "closed"
+    },
+    {
+      "start": 33.93,
+      "end": 34.2,
+      "mouth": "small"
+    },
+    {
+      "start": 34.2,
+      "end": 34.38,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.38,
+      "end": 34.56,
+      "mouth": "small"
+    },
+    {
+      "start": 34.56,
+      "end": 34.74,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.74,
+      "end": 34.83,
+      "mouth": "small"
+    },
+    {
+      "start": 34.83,
+      "end": 34.92,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.92,
+      "end": 35.19,
+      "mouth": "small"
+    },
+    {
+      "start": 35.19,
+      "end": 35.55,
+      "mouth": "wide"
+    },
+    {
+      "start": 35.55,
+      "end": 36.0,
+      "mouth": "small"
+    },
+    {
+      "start": 36.0,
+      "end": 36.27,
+      "mouth": "closed"
+    },
+    {
+      "start": 36.27,
+      "end": 36.36,
+      "mouth": "wide"
+    },
+    {
+      "start": 36.36,
+      "end": 36.45,
+      "mouth": "small"
+    },
+    {
+      "start": 36.45,
+      "end": 36.54,
+      "mouth": "wide"
+    },
+    {
+      "start": 36.54,
+      "end": 36.63,
+      "mouth": "small"
+    },
+    {
+      "start": 36.63,
+      "end": 36.72,
+      "mouth": "wide"
+    },
+    {
+      "start": 36.72,
+      "end": 37.08,
+      "mouth": "small"
+    },
+    {
+      "start": 37.08,
+      "end": 37.35,
+      "mouth": "closed"
+    },
+    {
+      "start": 37.35,
+      "end": 37.62,
+      "mouth": "small"
+    },
+    {
+      "start": 37.62,
+      "end": 37.98,
+      "mouth": "wide"
+    },
+    {
+      "start": 37.98,
+      "end": 38.07,
+      "mouth": "small"
+    },
+    {
+      "start": 38.07,
+      "end": 38.25,
+      "mouth": "closed"
+    },
+    {
+      "start": 38.25,
+      "end": 38.43,
+      "mouth": "wide"
+    },
+    {
+      "start": 38.43,
+      "end": 38.52,
+      "mouth": "small"
+    },
+    {
+      "start": 38.52,
+      "end": 38.7,
+      "mouth": "wide"
+    },
+    {
+      "start": 38.7,
+      "end": 38.88,
+      "mouth": "small"
+    },
+    {
+      "start": 38.88,
+      "end": 39.96,
+      "mouth": "closed"
+    }
+  ],
+  "word_timeline": [
+    {
+      "word": "The",
+      "start": 0.0,
+      "end": 0.5
+    },
+    {
+      "word": "Volkswagen",
+      "start": 0.5,
+      "end": 1.0800000429153442
+    },
+    {
+      "word": "Touareg",
+      "start": 1.0800000429153442,
+      "end": 1.600000023841858
+    },
+    {
+      "word": "TDI",
+      "start": 1.600000023841858,
+      "end": 2.059999942779541
+    },
+    {
+      "word": "keeps",
+      "start": 2.059999942779541,
+      "end": 2.4000000953674316
+    },
+    {
+      "word": "it",
+      "start": 2.4000000953674316,
+      "end": 2.700000047683716
+    },
+    {
+      "word": "understated",
+      "start": 2.700000047683716,
+      "end": 3.1600000858306885
+    },
+    {
+      "word": "The",
+      "start": 3.619999885559082,
+      "end": 3.6600000858306885
+    },
+    {
+      "word": "Porsche",
+      "start": 3.6600000858306885,
+      "end": 3.9000000953674316
+    },
+    {
+      "word": "Cayenne",
+      "start": 3.9000000953674316,
+      "end": 4.300000190734863
+    },
+    {
+      "word": "S",
+      "start": 4.300000190734863,
+      "end": 4.559999942779541
+    },
+    {
+      "word": "looks",
+      "start": 4.559999942779541,
+      "end": 4.860000133514404
+    },
+    {
+      "word": "sportier",
+      "start": 4.860000133514404,
+      "end": 5.360000133514404
+    },
+    {
+      "word": "but",
+      "start": 5.679999828338623,
+      "end": 5.760000228881836
+    },
+    {
+      "word": "these",
+      "start": 5.760000228881836,
+      "end": 6.019999980926514
+    },
+    {
+      "word": "luxury",
+      "start": 6.019999980926514,
+      "end": 6.460000038146973
+    },
+    {
+      "word": "SUVs",
+      "start": 6.460000038146973,
+      "end": 7.179999828338623
+    },
+    {
+      "word": "share",
+      "start": 7.179999828338623,
+      "end": 7.380000114440918
+    },
+    {
+      "word": "a",
+      "start": 7.380000114440918,
+      "end": 7.940000057220459
+    },
+    {
+      "word": "platform",
+      "start": 7.940000057220459,
+      "end": 7.940000057220459
+    },
+    {
+      "word": "and",
+      "start": 8.119999885559082,
+      "end": 8.220000267028809
+    },
+    {
+      "word": "the",
+      "start": 8.220000267028809,
+      "end": 8.65999984741211
+    },
+    {
+      "word": "Porsche",
+      "start": 8.65999984741211,
+      "end": 8.65999984741211
+    },
+    {
+      "word": "costs",
+      "start": 8.65999984741211,
+      "end": 9.15999984741211
+    },
+    {
+      "word": "less",
+      "start": 9.15999984741211,
+      "end": 9.5
+    },
+    {
+      "word": "The",
+      "start": 9.920000076293945,
+      "end": 9.9399995803833
+    },
+    {
+      "word": "Touareg",
+      "start": 9.9399995803833,
+      "end": 10.479999542236328
+    },
+    {
+      "word": "goes",
+      "start": 10.479999542236328,
+      "end": 10.680000305175781
+    },
+    {
+      "word": "for",
+      "start": 10.680000305175781,
+      "end": 10.859999656677246
+    },
+    {
+      "word": "around",
+      "start": 10.859999656677246,
+      "end": 11.180000305175781
+    },
+    {
+      "word": "8",
+      "start": 11.180000305175781,
+      "end": 11.520000457763672
+    },
+    {
+      "word": "000",
+      "start": 11.520000457763672,
+      "end": 11.520000457763672
+    },
+    {
+      "word": "It's",
+      "start": 11.880000114440918,
+      "end": 12.180000305175781
+    },
+    {
+      "word": "the",
+      "start": 12.180000305175781,
+      "end": 12.5
+    },
+    {
+      "word": "slower",
+      "start": 12.5,
+      "end": 12.699999809265137
+    },
+    {
+      "word": "one",
+      "start": 12.699999809265137,
+      "end": 12.920000076293945
+    },
+    {
+      "word": "with",
+      "start": 12.920000076293945,
+      "end": 13.119999885559082
+    },
+    {
+      "word": "240",
+      "start": 13.119999885559082,
+      "end": 13.920000076293945
+    },
+    {
+      "word": "horsepower",
+      "start": 13.920000076293945,
+      "end": 14.4399995803833
+    },
+    {
+      "word": "and",
+      "start": 14.680000305175781,
+      "end": 14.979999542236328
+    },
+    {
+      "word": "unlike",
+      "start": 14.979999542236328,
+      "end": 15.300000190734863
+    },
+    {
+      "word": "the",
+      "start": 15.300000190734863,
+      "end": 15.779999732971191
+    },
+    {
+      "word": "Porsche",
+      "start": 15.779999732971191,
+      "end": 15.779999732971191
+    },
+    {
+      "word": "it's",
+      "start": 15.920000076293945,
+      "end": 16.079999923706055
+    },
+    {
+      "word": "got",
+      "start": 16.079999923706055,
+      "end": 16.360000610351562
+    },
+    {
+      "word": "diesel",
+      "start": 16.360000610351562,
+      "end": 16.68000030517578
+    },
+    {
+      "word": "emissions",
+      "start": 16.68000030517578,
+      "end": 17.079999923706055
+    },
+    {
+      "word": "gear",
+      "start": 17.079999923706055,
+      "end": 17.34000015258789
+    },
+    {
+      "word": "to",
+      "start": 17.34000015258789,
+      "end": 17.520000457763672
+    },
+    {
+      "word": "check",
+      "start": 17.520000457763672,
+      "end": 17.739999771118164
+    },
+    {
+      "word": "The",
+      "start": 18.059999465942383,
+      "end": 18.260000228881836
+    },
+    {
+      "word": "Cayenne",
+      "start": 18.260000228881836,
+      "end": 18.579999923706055
+    },
+    {
+      "word": "S",
+      "start": 18.579999923706055,
+      "end": 18.860000610351562
+    },
+    {
+      "word": "goes",
+      "start": 18.860000610351562,
+      "end": 19.079999923706055
+    },
+    {
+      "word": "for",
+      "start": 19.079999923706055,
+      "end": 19.280000686645508
+    },
+    {
+      "word": "around",
+      "start": 19.280000686645508,
+      "end": 19.6200008392334
+    },
+    {
+      "word": "6",
+      "start": 19.6200008392334,
+      "end": 20.0
+    },
+    {
+      "word": "000",
+      "start": 20.0,
+      "end": 20.0
+    },
+    {
+      "word": "It's",
+      "start": 20.420000076293945,
+      "end": 20.780000686645508
+    },
+    {
+      "word": "cheaper",
+      "start": 20.780000686645508,
+      "end": 21.040000915527344
+    },
+    {
+      "word": "and",
+      "start": 21.040000915527344,
+      "end": 21.34000015258789
+    },
+    {
+      "word": "quicker",
+      "start": 21.34000015258789,
+      "end": 21.559999465942383
+    },
+    {
+      "word": "with",
+      "start": 21.559999465942383,
+      "end": 21.84000015258789
+    },
+    {
+      "word": "400",
+      "start": 21.84000015258789,
+      "end": 22.360000610351562
+    },
+    {
+      "word": "horsepower",
+      "start": 22.360000610351562,
+      "end": 22.81999969482422
+    },
+    {
+      "word": "but",
+      "start": 23.059999465942383,
+      "end": 23.360000610351562
+    },
+    {
+      "word": "check",
+      "start": 23.360000610351562,
+      "end": 23.579999923706055
+    },
+    {
+      "word": "for",
+      "start": 23.579999923706055,
+      "end": 23.760000228881836
+    },
+    {
+      "word": "the",
+      "start": 23.760000228881836,
+      "end": 23.899999618530273
+    },
+    {
+      "word": "camshaft",
+      "start": 23.899999618530273,
+      "end": 24.420000076293945
+    },
+    {
+      "word": "bolt",
+      "start": 24.420000076293945,
+      "end": 24.780000686645508
+    },
+    {
+      "word": "recall",
+      "start": 24.780000686645508,
+      "end": 25.139999389648438
+    },
+    {
+      "word": "before",
+      "start": 25.139999389648438,
+      "end": 25.5
+    },
+    {
+      "word": "you",
+      "start": 25.5,
+      "end": 25.760000228881836
+    },
+    {
+      "word": "buy",
+      "start": 25.760000228881836,
+      "end": 25.899999618530273
+    },
+    {
+      "word": "Pop",
+      "start": 26.360000610351562,
+      "end": 26.579999923706055
+    },
+    {
+      "word": "both",
+      "start": 26.579999923706055,
+      "end": 27.0
+    },
+    {
+      "word": "hoods",
+      "start": 27.0,
+      "end": 27.280000686645508
+    },
+    {
+      "word": "and",
+      "start": 27.280000686645508,
+      "end": 27.459999084472656
+    },
+    {
+      "word": "here's",
+      "start": 27.459999084472656,
+      "end": 27.739999771118164
+    },
+    {
+      "word": "the",
+      "start": 27.739999771118164,
+      "end": 27.959999084472656
+    },
+    {
+      "word": "twist",
+      "start": 27.959999084472656,
+      "end": 28.239999771118164
+    },
+    {
+      "word": "The",
+      "start": 28.760000228881836,
+      "end": 28.760000228881836
+    },
+    {
+      "word": "VW's",
+      "start": 28.760000228881836,
+      "end": 29.479999542236328
+    },
+    {
+      "word": "turbo",
+      "start": 29.479999542236328,
+      "end": 29.81999969482422
+    },
+    {
+      "word": "diesel",
+      "start": 29.81999969482422,
+      "end": 30.18000030517578
+    },
+    {
+      "word": "V6",
+      "start": 30.18000030517578,
+      "end": 30.700000762939453
+    },
+    {
+      "word": "makes",
+      "start": 30.700000762939453,
+      "end": 31.139999389648438
+    },
+    {
+      "word": "more",
+      "start": 31.139999389648438,
+      "end": 31.520000457763672
+    },
+    {
+      "word": "torque",
+      "start": 31.520000457763672,
+      "end": 31.780000686645508
+    },
+    {
+      "word": "than",
+      "start": 31.780000686645508,
+      "end": 31.979999542236328
+    },
+    {
+      "word": "the",
+      "start": 31.979999542236328,
+      "end": 32.119998931884766
+    },
+    {
+      "word": "Porsche's",
+      "start": 32.119998931884766,
+      "end": 32.70000076293945
+    },
+    {
+      "word": "bigger",
+      "start": 32.70000076293945,
+      "end": 32.97999954223633
+    },
+    {
+      "word": "gas",
+      "start": 32.97999954223633,
+      "end": 33.29999923706055
+    },
+    {
+      "word": "V8",
+      "start": 33.29999923706055,
+      "end": 33.70000076293945
+    },
+    {
+      "word": "If",
+      "start": 34.0,
+      "end": 34.119998931884766
+    },
+    {
+      "word": "you",
+      "start": 34.119998931884766,
+      "end": 34.2599983215332
+    },
+    {
+      "word": "had",
+      "start": 34.2599983215332,
+      "end": 34.400001525878906
+    },
+    {
+      "word": "to",
+      "start": 34.400001525878906,
+      "end": 34.619998931884766
+    },
+    {
+      "word": "buy",
+      "start": 34.619998931884766,
+      "end": 34.7400016784668
+    },
+    {
+      "word": "one",
+      "start": 34.7400016784668,
+      "end": 34.97999954223633
+    },
+    {
+      "word": "and",
+      "start": 34.97999954223633,
+      "end": 35.220001220703125
+    },
+    {
+      "word": "drive",
+      "start": 35.220001220703125,
+      "end": 35.41999816894531
+    },
+    {
+      "word": "it",
+      "start": 35.41999816894531,
+      "end": 35.599998474121094
+    },
+    {
+      "word": "every",
+      "start": 35.599998474121094,
+      "end": 35.7599983215332
+    },
+    {
+      "word": "day",
+      "start": 35.7599983215332,
+      "end": 35.959999084472656
+    },
+    {
+      "word": "which",
+      "start": 36.34000015258789,
+      "end": 36.439998626708984
+    },
+    {
+      "word": "one",
+      "start": 36.439998626708984,
+      "end": 36.63999938964844
+    },
+    {
+      "word": "would",
+      "start": 36.63999938964844,
+      "end": 36.7400016784668
+    },
+    {
+      "word": "you",
+      "start": 36.7400016784668,
+      "end": 36.959999084472656
+    },
+    {
+      "word": "take",
+      "start": 36.959999084472656,
+      "end": 37.15999984741211
+    },
+    {
+      "word": "The",
+      "start": 37.41999816894531,
+      "end": 37.70000076293945
+    },
+    {
+      "word": "Touareg",
+      "start": 37.70000076293945,
+      "end": 38.08000183105469
+    },
+    {
+      "word": "or",
+      "start": 38.08000183105469,
+      "end": 38.380001068115234
+    },
+    {
+      "word": "the",
+      "start": 38.380001068115234,
+      "end": 38.900001525878906
+    },
+    {
+      "word": "Cayenne",
+      "start": 38.900001525878906,
+      "end": 38.900001525878906
+    }
+  ],
+  "word_alignment_failed": null,
+  "media": [
+    {
+      "path": "images/_compare/scene-00-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-01-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-02-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-03-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-04-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    }
+  ],
+  "photo_sections": []
+}
