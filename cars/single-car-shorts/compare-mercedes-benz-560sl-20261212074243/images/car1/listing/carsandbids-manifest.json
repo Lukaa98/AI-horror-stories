@@ -1,0 +1,290 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-12T07:47:25.044Z",
+  "query": "2017 Mercedes-Benz E400 Cabriolet",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/92Rm08xa/2017-mercedes-benz-e400-cabriolet",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/92Rm08xa/2017-mercedes-benz-e400-cabriolet",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 151,
+      "sale_price": 16000,
+      "sale_type": "bid_to",
+      "page_title": "2017 Mercedes-Benz E400 Cabriolet"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/92Rm08xa/2017-mercedes-benz-e400-cabriolet",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 16000,
+    "sale_type": "bid_to",
+    "page_title": "2017 Mercedes-Benz E400 Cabriolet",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "exterior": 143,
+    "interior": 8
+  },
+  "candidate_sections": {
+    "Comments & Bids": 7,
+    "2017 Mercedes-Benz E400 Cabriolet": 133,
+    "exterior": 11
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8ac29f4bf1beb1b0d8db8634097105e396a90d93/photos/MercedesBenzE400Cabriolet2017002.jpg?t=179337123349",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 Mercedes-Benz E400 Cabriolet",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 517981
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8ac29f4bf1beb1b0d8db8634097105e396a90d93/photos/MercedesBenzE400Cabriolet2017071.jpg?t=179337123349",
+      "labels": [
+        "interior"
+      ],
+      "section": "2017 Mercedes-Benz E400 Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 362238
+    },
+    {
+      "path": "exterior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8ac29f4bf1beb1b0d8db8634097105e396a90d93/photos/MercedesBenzE400Cabriolet2017126.jpg?t=179337123349",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 Mercedes-Benz E400 Cabriolet",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 316217
+    },
+    {
+      "path": "exterior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8ac29f4bf1beb1b0d8db8634097105e396a90d93/photos/MercedesBenzE400Cabriolet2017070.jpg?t=179337123349",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 Mercedes-Benz E400 Cabriolet",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 234579
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8ac29f4bf1beb1b0d8db8634097105e396a90d93/photos/MercedesBenzE400Cabriolet2017116.jpg?t=179337123349",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 Mercedes-Benz E400 Cabriolet",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 263141
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8ac29f4bf1beb1b0d8db8634097105e396a90d93/photos/MercedesBenzE400Cabriolet2017079.jpg?t=179337123349",
+      "labels": [
+        "interior"
+      ],
+      "section": "2017 Mercedes-Benz E400 Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 387796
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8ac29f4bf1beb1b0d8db8634097105e396a90d93/photos/MercedesBenzE400Cabriolet2017099.jpg?t=179337123349",
+      "labels": [
+        "interior"
+      ],
+      "section": "2017 Mercedes-Benz E400 Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 314802
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8ac29f4bf1beb1b0d8db8634097105e396a90d93/photos/MercedesBenzE400Cabriolet2017001.jpg?t=179337123349",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 Mercedes-Benz E400 Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 360514
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8ac29f4bf1beb1b0d8db8634097105e396a90d93/photos/MercedesBenzE400Cabriolet2017013.jpg?t=179337123349",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 Mercedes-Benz E400 Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 588367
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8ac29f4bf1beb1b0d8db8634097105e396a90d93/photos/MercedesBenzE400Cabriolet2017011.jpg?t=179337123349",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 Mercedes-Benz E400 Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 456675
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8ac29f4bf1beb1b0d8db8634097105e396a90d93/photos/MercedesBenzE400Cabriolet2017030.jpg?t=179337123349",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 Mercedes-Benz E400 Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 412690
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8ac29f4bf1beb1b0d8db8634097105e396a90d93/photos/MercedesBenzE400Cabriolet2017003.jpg?t=179337123349",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 Mercedes-Benz E400 Cabriolet",
+      "width": null,
+      "height": null,
+      "bytes": 562727
+    },
+    {
+      "path": "exterior-13.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8ac29f4bf1beb1b0d8db8634097105e396a90d93/photos/MercedesBenzE400Cabriolet2017004.jpg?t=179337123349",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 Mercedes-Benz E400 Cabriolet",
+      "width": null,
+      "height": null,
+      "bytes": 447726
+    },
+    {
+      "path": "exterior-14.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8ac29f4bf1beb1b0d8db8634097105e396a90d93/photos/MercedesBenzE400Cabriolet2017005.jpg?t=179337123349",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 Mercedes-Benz E400 Cabriolet",
+      "width": null,
+      "height": null,
+      "bytes": 466847
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/7ffb51948e6e66d1ef8617415d648c04/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/7ffb51948e6e66d1ef8617415d648c04/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2017 Mercedes-Benz E400 Cabriolet",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/7ffb51948e6e66d1ef8617415d648c04/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/92Rm08xa/2017-mercedes-benz-e400-cabriolet",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/7ffb51948e6e66d1ef8617415d648c04/manifest/video.m3u8",
+      "auction_title": "2017 Mercedes-Benz E400 Cabriolet",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/3488c4036c44c08a01b9ee66e22474e6/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/3488c4036c44c08a01b9ee66e22474e6/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2017 Mercedes-Benz E400 Cabriolet",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/3488c4036c44c08a01b9ee66e22474e6/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/92Rm08xa/2017-mercedes-benz-e400-cabriolet",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/3488c4036c44c08a01b9ee66e22474e6/manifest/video.m3u8",
+      "auction_title": "2017 Mercedes-Benz E400 Cabriolet",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/519e0dad3b5647cc1999138d7c6d1506/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/519e0dad3b5647cc1999138d7c6d1506/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2017 Mercedes-Benz E400 Cabriolet",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/519e0dad3b5647cc1999138d7c6d1506/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/92Rm08xa/2017-mercedes-benz-e400-cabriolet",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/519e0dad3b5647cc1999138d7c6d1506/manifest/video.m3u8",
+      "auction_title": "2017 Mercedes-Benz E400 Cabriolet",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/e07159409ecd5521dc661b2fe4256694/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/e07159409ecd5521dc661b2fe4256694/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2017 Mercedes-Benz E400 Cabriolet",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/e07159409ecd5521dc661b2fe4256694/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/92Rm08xa/2017-mercedes-benz-e400-cabriolet",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/e07159409ecd5521dc661b2fe4256694/manifest/video.m3u8",
+      "auction_title": "2017 Mercedes-Benz E400 Cabriolet",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/91f4a7a5cc3db8c84e7607c6eafec568/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/91f4a7a5cc3db8c84e7607c6eafec568/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2017 Mercedes-Benz E400 Cabriolet",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/91f4a7a5cc3db8c84e7607c6eafec568/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/92Rm08xa/2017-mercedes-benz-e400-cabriolet",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/91f4a7a5cc3db8c84e7607c6eafec568/manifest/video.m3u8",
+      "auction_title": "2017 Mercedes-Benz E400 Cabriolet",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/fe6a2c79f94796fdd668555bd4a759ee/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/fe6a2c79f94796fdd668555bd4a759ee/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2017 Mercedes-Benz E400 Cabriolet",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/fe6a2c79f94796fdd668555bd4a759ee/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/92Rm08xa/2017-mercedes-benz-e400-cabriolet",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/fe6a2c79f94796fdd668555bd4a759ee/manifest/video.m3u8",
+      "auction_title": "2017 Mercedes-Benz E400 Cabriolet",
+      "auction_year": null,
+      "search_score": 100
+    }
+  ]
+}

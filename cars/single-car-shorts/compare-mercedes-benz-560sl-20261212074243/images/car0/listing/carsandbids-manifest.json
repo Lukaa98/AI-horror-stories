@@ -1,0 +1,217 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-12T07:43:41.795Z",
+  "query": "1988 Mercedes-Benz 560SL",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/9nz2BeDG/1988-mercedes-benz-560sl",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/9nz2BeDG/1988-mercedes-benz-560sl",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 207,
+      "sale_price": 16000,
+      "sale_type": "sold",
+      "page_title": "1988 Mercedes-Benz 560SL"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/9nz2BeDG/1988-mercedes-benz-560sl",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 16000,
+    "sale_type": "sold",
+    "page_title": "1988 Mercedes-Benz 560SL",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "detail": 2,
+    "exterior": 100,
+    "engine": 64,
+    "interior": 45
+  },
+  "candidate_sections": {
+    "Highlights": 2,
+    "Reserve not met, bid to": 1,
+    "Comments & Bids": 17,
+    "1988 Mercedes-Benz 560SL": 174,
+    "exterior": 13
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/cd7c37f9bed7d5f4f2432f6147f4562537851219/photos/exterior/3gewYM58-E-wfphK.jpeg?t=179520454024",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1988 Mercedes-Benz 560SL",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 405074
+    },
+    {
+      "path": "engine-02.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/cd7c37f9bed7d5f4f2432f6147f4562537851219/photos/mechanical/3gewYM58-vXSe5FD.jpeg?t=179512539942",
+      "labels": [
+        "engine"
+      ],
+      "section": "1988 Mercedes-Benz 560SL",
+      "width": 2080,
+      "height": 2773,
+      "bytes": 343093
+    },
+    {
+      "path": "interior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/mechanical/3gewYM58-cg_eF2n/edit/cKnc2.jpg?t=179584677550",
+      "labels": [
+        "interior",
+        "engine"
+      ],
+      "section": "1988 Mercedes-Benz 560SL",
+      "width": 512,
+      "height": 341,
+      "bytes": 261080
+    },
+    {
+      "path": "detail-04.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/cd7c37f9bed7d5f4f2432f6147f4562537851219/photos/9WLjpkNB-XIFBAOHbp.jpeg",
+      "labels": [
+        "detail",
+        "exterior"
+      ],
+      "section": "Highlights",
+      "width": 80,
+      "height": 80,
+      "bytes": 24201
+    },
+    {
+      "path": "engine-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/mechanical/3gewYM58-kj5zZ4c/edit/PnNhj.jpg?t=179584628678",
+      "labels": [
+        "engine"
+      ],
+      "section": "1988 Mercedes-Benz 560SL",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 504613
+    },
+    {
+      "path": "exterior-06.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/cd7c37f9bed7d5f4f2432f6147f4562537851219/photos/exterior/3gewYM58-GZS44jb.jpeg?t=179520454024",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1988 Mercedes-Benz 560SL",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 317531
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/interior/3gewYM58-bdZ2Ofw/edit/5HPVI.jpg?t=179584635821",
+      "labels": [
+        "interior"
+      ],
+      "section": "1988 Mercedes-Benz 560SL",
+      "width": 512,
+      "height": 341,
+      "bytes": 188773
+    },
+    {
+      "path": "interior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/interior/3gewYM58-AOJDFCH/edit/jPyNH.jpg?t=179584672994",
+      "labels": [
+        "interior"
+      ],
+      "section": "1988 Mercedes-Benz 560SL",
+      "width": 512,
+      "height": 341,
+      "bytes": 216645
+    },
+    {
+      "path": "engine-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/mechanical/3gewYM58-_WX0bta/edit/O8Rs4.jpg?t=179584632014",
+      "labels": [
+        "engine"
+      ],
+      "section": "1988 Mercedes-Benz 560SL",
+      "width": 512,
+      "height": 341,
+      "bytes": 517401
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/exterior/3gewYM58-w2399a3/edit/59Ard.jpg?t=179584630193",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1988 Mercedes-Benz 560SL",
+      "width": 512,
+      "height": 341,
+      "bytes": 371816
+    },
+    {
+      "path": "exterior-11.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/cd7c37f9bed7d5f4f2432f6147f4562537851219/photos/exterior/3gewYM58-q29mEZj.jpeg?t=179520454024",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1988 Mercedes-Benz 560SL",
+      "width": null,
+      "height": null,
+      "bytes": 549174
+    },
+    {
+      "path": "exterior-12.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/cd7c37f9bed7d5f4f2432f6147f4562537851219/photos/exterior/3gewYM58-Rl72Pk6.jpeg?t=179520454024",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1988 Mercedes-Benz 560SL",
+      "width": null,
+      "height": null,
+      "bytes": 505628
+    },
+    {
+      "path": "exterior-13.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/cd7c37f9bed7d5f4f2432f6147f4562537851219/photos/exterior/3gewYM58-eCeYrsa.jpeg?t=179520454024",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1988 Mercedes-Benz 560SL",
+      "width": null,
+      "height": null,
+      "bytes": 455139
+    },
+    {
+      "path": "exterior-14.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/cd7c37f9bed7d5f4f2432f6147f4562537851219/photos/exterior/3gewYM58-T6rLSeP.jpeg?t=179520454024",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1988 Mercedes-Benz 560SL",
+      "width": null,
+      "height": null,
+      "bytes": 546097
+    }
+  ],
+  "videos": []
+}
