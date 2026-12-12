@@ -20,5 +20,12 @@
   "video": "compare_short.mp4",
   "thumbnail": "thumbnail.jpg",
   "privacy": "private",
-  "status": "ready"
+  "status": "uploaded",
+  "publish_at": "2026-12-13T00:30:00Z",
+  "thumbnail_set": true,
+  "comment_posted": false,
+  "comment_error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">",
+  "video_id": "ySd0wWejk5I",
+  "video_url": "https://youtu.be/ySd0wWejk5I",
+  "uploaded_at": 1797062492
 }
