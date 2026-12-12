@@ -1,0 +1,291 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-12T11:57:00.034Z",
+  "query": "2003 Lexus SC 430",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/3oeXql4w/2003-lexus-sc-430",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/3oeXql4w/2003-lexus-sc-430",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 196,
+      "sale_price": 8400,
+      "sale_type": "sold",
+      "page_title": "2003 Lexus SC 430"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/3oeXql4w/2003-lexus-sc-430",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 8400,
+    "sale_type": "sold",
+    "page_title": "2003 Lexus SC 430",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "exterior": 127,
+    "interior": 52,
+    "engine": 17
+  },
+  "candidate_sections": {
+    "Note to C&B": 16,
+    "2003 Lexus SC 430": 170,
+    "exterior": 10
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/r4BGEZNp-JF8uRsr/edit/n0Dvs.jpg?t=179608104870",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2003 Lexus SC 430",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 313221
+    },
+    {
+      "path": "engine-02.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c19a1c57c8b6b0d2c215a29d2dd58580b3a28b68/photos/mechanical/r4BGEZNp-YcvVgGH.jpeg?t=179425439564",
+      "labels": [
+        "engine"
+      ],
+      "section": "2003 Lexus SC 430",
+      "width": 2080,
+      "height": 2773,
+      "bytes": 414602
+    },
+    {
+      "path": "interior-03.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c19a1c57c8b6b0d2c215a29d2dd58580b3a28b68/photos/interior/r4BGEZNp-LZhhBQa.jpeg?t=179425439564",
+      "labels": [
+        "interior"
+      ],
+      "section": "2003 Lexus SC 430",
+      "width": 2080,
+      "height": 2773,
+      "bytes": 288690
+    },
+    {
+      "path": "engine-04.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c19a1c57c8b6b0d2c215a29d2dd58580b3a28b68/photos/mechanical/r4BGEZNp-2Njn0le.jpeg?t=179425439564",
+      "labels": [
+        "engine"
+      ],
+      "section": "2003 Lexus SC 430",
+      "width": 2080,
+      "height": 2773,
+      "bytes": 421431
+    },
+    {
+      "path": "interior-05.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c19a1c57c8b6b0d2c215a29d2dd58580b3a28b68/photos/r4BGEZNp-NBkm7nX.jpeg?t=179607392315",
+      "labels": [
+        "interior"
+      ],
+      "section": "2003 Lexus SC 430",
+      "width": 512,
+      "height": 384,
+      "bytes": 221872
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/r4BGEZNp-Izxnwwg/edit/B5BUc.jpg?t=179608145939",
+      "labels": [
+        "interior"
+      ],
+      "section": "2003 Lexus SC 430",
+      "width": 512,
+      "height": 341,
+      "bytes": 238615
+    },
+    {
+      "path": "exterior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/r4BGEZNp-4uJ-k1O/edit/YYbsS.jpg?t=179608109342",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2003 Lexus SC 430",
+      "width": 512,
+      "height": 341,
+      "bytes": 270476
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/r4BGEZNp-H41sxV4/edit/QfA0l.jpg?t=179608111825",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2003 Lexus SC 430",
+      "width": 512,
+      "height": 341,
+      "bytes": 206594
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/r4BGEZNp-Mpe0YLi/edit/dfxOC.jpg?t=179608114402",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2003 Lexus SC 430",
+      "width": 512,
+      "height": 341,
+      "bytes": 268408
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e6341e27a680ffab7d98e42bef83b0dd1b0fb94/photos/r4BGEZNp-3RWedB4/edit/pWfSI.jpg?t=179608117675",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2003 Lexus SC 430",
+      "width": 512,
+      "height": 341,
+      "bytes": 184988
+    },
+    {
+      "path": "engine-11.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c19a1c57c8b6b0d2c215a29d2dd58580b3a28b68/photos/mechanical/r4BGEZNp-iiqD7G7.jpeg?t=179425439564",
+      "labels": [
+        "engine"
+      ],
+      "section": "2003 Lexus SC 430",
+      "width": null,
+      "height": null,
+      "bytes": 434357
+    },
+    {
+      "path": "exterior-12.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c19a1c57c8b6b0d2c215a29d2dd58580b3a28b68/photos/r4BGEZNp-J-N701q.jpeg?t=179607392315",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2003 Lexus SC 430",
+      "width": null,
+      "height": null,
+      "bytes": 448015
+    },
+    {
+      "path": "exterior-13.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c19a1c57c8b6b0d2c215a29d2dd58580b3a28b68/photos/r4BGEZNp-SIwTmdx.jpeg?t=179607392315",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2003 Lexus SC 430",
+      "width": null,
+      "height": null,
+      "bytes": 329793
+    },
+    {
+      "path": "exterior-14.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/bdcfbf95b79719e774b0de2550f317b3ce47ddd5/photos/exterior/r4BGEZNp-gK9-WU_/edit/fiAha.jpg?t=179425476303",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2003 Lexus SC 430",
+      "width": null,
+      "height": null,
+      "bytes": 350985
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/152538ee75f3632f82cbeb6f2ae6c542/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/152538ee75f3632f82cbeb6f2ae6c542/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2003 Lexus SC 430",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/152538ee75f3632f82cbeb6f2ae6c542/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/3oeXql4w/2003-lexus-sc-430",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/152538ee75f3632f82cbeb6f2ae6c542/manifest/video.m3u8",
+      "auction_title": "2003 Lexus SC 430",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/a7a6bdb22d307b33d8315cad19fd8c27/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/a7a6bdb22d307b33d8315cad19fd8c27/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2003 Lexus SC 430",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/a7a6bdb22d307b33d8315cad19fd8c27/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/3oeXql4w/2003-lexus-sc-430",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/a7a6bdb22d307b33d8315cad19fd8c27/manifest/video.m3u8",
+      "auction_title": "2003 Lexus SC 430",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/a604f130bce0153cf48a3c578dbd3dc9/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/a604f130bce0153cf48a3c578dbd3dc9/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2003 Lexus SC 430",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/a604f130bce0153cf48a3c578dbd3dc9/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/3oeXql4w/2003-lexus-sc-430",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/a604f130bce0153cf48a3c578dbd3dc9/manifest/video.m3u8",
+      "auction_title": "2003 Lexus SC 430",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/0b40fadcee954d78317a88fc98f5cf32/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/0b40fadcee954d78317a88fc98f5cf32/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2003 Lexus SC 430",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/0b40fadcee954d78317a88fc98f5cf32/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/3oeXql4w/2003-lexus-sc-430",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/0b40fadcee954d78317a88fc98f5cf32/manifest/video.m3u8",
+      "auction_title": "2003 Lexus SC 430",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/34047cd5032a97073c7898aeb53c4748/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/34047cd5032a97073c7898aeb53c4748/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2003 Lexus SC 430",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/34047cd5032a97073c7898aeb53c4748/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/3oeXql4w/2003-lexus-sc-430",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/34047cd5032a97073c7898aeb53c4748/manifest/video.m3u8",
+      "auction_title": "2003 Lexus SC 430",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/2b7c84e2e2dcb8bf7454a4a191d0a3ca/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/2b7c84e2e2dcb8bf7454a4a191d0a3ca/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2003 Lexus SC 430",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/2b7c84e2e2dcb8bf7454a4a191d0a3ca/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/3oeXql4w/2003-lexus-sc-430",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/2b7c84e2e2dcb8bf7454a4a191d0a3ca/manifest/video.m3u8",
+      "auction_title": "2003 Lexus SC 430",
+      "auction_year": null,
+      "search_score": 100
+    }
+  ]
+}

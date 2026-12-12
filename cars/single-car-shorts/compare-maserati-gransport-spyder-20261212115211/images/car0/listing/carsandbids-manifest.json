@@ -1,0 +1,212 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-12T11:53:08.081Z",
+  "query": "2006 Maserati Gransport Spyder",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/r4bAm6Zp/2006-maserati-gransport-spyder",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/r4bAm6Zp/2006-maserati-gransport-spyder",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 159,
+      "sale_price": 7300,
+      "sale_type": "sold",
+      "page_title": "2006 Maserati GranSport Spyder"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/r4bAm6Zp/2006-maserati-gransport-spyder",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 7300,
+    "sale_type": "sold",
+    "page_title": "2006 Maserati GranSport Spyder",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "detail": 2,
+    "exterior": 151,
+    "interior": 8
+  },
+  "candidate_sections": {
+    "Highlights": 2,
+    "Sold to": 1,
+    "Comments & Bids": 52,
+    "2006 Maserati GranSport Spyder": 91,
+    "exterior": 13
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/cc1e9589c7f85166578c0c86b6acb432729958b6/photos/MaseratiGranSportSpyder2006015.jpg?t=179608796648",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2006 Maserati GranSport Spyder",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 290066
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/cc1e9589c7f85166578c0c86b6acb432729958b6/photos/MaseratiGranSportSpyder2006035.jpg?t=179608796648",
+      "labels": [
+        "interior"
+      ],
+      "section": "2006 Maserati GranSport Spyder",
+      "width": 512,
+      "height": 341,
+      "bytes": 329926
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/cc1e9589c7f85166578c0c86b6acb432729958b6/photos/rJDApVMz-QnkFSUo.jpeg",
+      "labels": [
+        "detail",
+        "exterior"
+      ],
+      "error": "Too small: 8605 bytes"
+    },
+    {
+      "path": "exterior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/cc1e9589c7f85166578c0c86b6acb432729958b6/photos/MaseratiGranSportSpyder2006078.jpg?t=179608796648",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2006 Maserati GranSport Spyder",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 295921
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/cc1e9589c7f85166578c0c86b6acb432729958b6/photos/MaseratiGranSportSpyder2006032.jpg?t=179608796648",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2006 Maserati GranSport Spyder",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 318315
+    },
+    {
+      "path": "exterior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/cc1e9589c7f85166578c0c86b6acb432729958b6/photos/MaseratiGranSportSpyder2006033.jpg?t=179608796648",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2006 Maserati GranSport Spyder",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 269587
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/cc1e9589c7f85166578c0c86b6acb432729958b6/photos/MaseratiGranSportSpyder2006044.jpg?t=179608796648",
+      "labels": [
+        "interior"
+      ],
+      "section": "2006 Maserati GranSport Spyder",
+      "width": 512,
+      "height": 341,
+      "bytes": 286765
+    },
+    {
+      "path": "interior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/cc1e9589c7f85166578c0c86b6acb432729958b6/photos/MaseratiGranSportSpyder2006058.jpg?t=179608796648",
+      "labels": [
+        "interior"
+      ],
+      "section": "2006 Maserati GranSport Spyder",
+      "width": 512,
+      "height": 341,
+      "bytes": 245815
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/cc1e9589c7f85166578c0c86b6acb432729958b6/photos/MaseratiGranSportSpyder2006009.jpg?t=179608796648",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2006 Maserati GranSport Spyder",
+      "width": 512,
+      "height": 341,
+      "bytes": 330120
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/cc1e9589c7f85166578c0c86b6acb432729958b6/photos/MaseratiGranSportSpyder2006011.jpg?t=179608796648",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2006 Maserati GranSport Spyder",
+      "width": 512,
+      "height": 341,
+      "bytes": 347498
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/cc1e9589c7f85166578c0c86b6acb432729958b6/photos/MaseratiGranSportSpyder2006013.jpg?t=179608796648",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2006 Maserati GranSport Spyder",
+      "width": 512,
+      "height": 341,
+      "bytes": 354979
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/cc1e9589c7f85166578c0c86b6acb432729958b6/photos/MaseratiGranSportSpyder2006012.jpg?t=179608796648",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2006 Maserati GranSport Spyder",
+      "width": 512,
+      "height": 341,
+      "bytes": 328428
+    },
+    {
+      "path": "exterior-13.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/cc1e9589c7f85166578c0c86b6acb432729958b6/photos/MaseratiGranSportSpyder2006001.jpg?t=179608796648",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2006 Maserati GranSport Spyder",
+      "width": null,
+      "height": null,
+      "bytes": 311301
+    },
+    {
+      "path": "exterior-14.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/cc1e9589c7f85166578c0c86b6acb432729958b6/photos/MaseratiGranSportSpyder2006008.jpg?t=179608796648",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2006 Maserati GranSport Spyder",
+      "width": null,
+      "height": null,
+      "bytes": 289656
+    }
+  ],
+  "videos": []
+}
