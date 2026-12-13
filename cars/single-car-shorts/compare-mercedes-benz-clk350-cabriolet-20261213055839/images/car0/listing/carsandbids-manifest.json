@@ -1,0 +1,212 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-13T05:59:39.999Z",
+  "query": "2009 Mercedes-Benz CLK350 Cabriolet",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/rb06EkgQ/2009-mercedes-benz-clk350-cabriolet",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/rb06EkgQ/2009-mercedes-benz-clk350-cabriolet",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 169,
+      "sale_price": 6800,
+      "sale_type": "sold",
+      "page_title": "2009 Mercedes-Benz CLK350 Cabriolet"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/rb06EkgQ/2009-mercedes-benz-clk350-cabriolet",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 6800,
+    "sale_type": "sold",
+    "page_title": "2009 Mercedes-Benz CLK350 Cabriolet",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "detail": 2,
+    "exterior": 161,
+    "interior": 8
+  },
+  "candidate_sections": {
+    "Highlights": 2,
+    "Sold to": 1,
+    "Comments & Bids": 9,
+    "2009 Mercedes-Benz CLK350 Cabriolet": 147,
+    "exterior": 10
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/d32c8dde23a1411d0ef2e05bea168897e96c369b/photos/application/s-OjGLocf/edit/-ThAt.jpg?t=179614604975",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2009 Mercedes-Benz CLK350 Cabriolet",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 218512
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/d32c8dde23a1411d0ef2e05bea168897e96c369b/photos/application/s-fkKfb-5/edit/wBWcR.jpg?t=179614091415",
+      "labels": [
+        "interior"
+      ],
+      "section": "2009 Mercedes-Benz CLK350 Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 190783
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/0ce0c37c7d2cc7c9b1724d03b4a401d93f6c5934/photos/3zvOLM51-7YKjAQm.jpeg",
+      "labels": [
+        "detail",
+        "exterior"
+      ],
+      "error": "Too small: 5230 bytes"
+    },
+    {
+      "path": "exterior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/0ce0c37c7d2cc7c9b1724d03b4a401d93f6c5934/photos/application/s-M0O6cHj.jpg?t=179549705872",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2009 Mercedes-Benz CLK350 Cabriolet",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 160209
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/0ce0c37c7d2cc7c9b1724d03b4a401d93f6c5934/photos/application/s-ysotHz0.jpg?t=179549728742",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2009 Mercedes-Benz CLK350 Cabriolet",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 251899
+    },
+    {
+      "path": "exterior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/0ce0c37c7d2cc7c9b1724d03b4a401d93f6c5934/photos/application/s-Xr0HfFD.jpg?t=179549728340",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2009 Mercedes-Benz CLK350 Cabriolet",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 229846
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/d32c8dde23a1411d0ef2e05bea168897e96c369b/photos/application/s-iZZurNT/edit/J-TwF.jpg?t=179614097776",
+      "labels": [
+        "interior"
+      ],
+      "section": "2009 Mercedes-Benz CLK350 Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 153323
+    },
+    {
+      "path": "interior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/d32c8dde23a1411d0ef2e05bea168897e96c369b/photos/application/s-HpGJ3zc/edit/fWhMz.jpg?t=179614094249",
+      "labels": [
+        "interior"
+      ],
+      "section": "2009 Mercedes-Benz CLK350 Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 139067
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/0ce0c37c7d2cc7c9b1724d03b4a401d93f6c5934/photos/rEYwmmM8-zxAof5K.jpg?t=179606561544",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2009 Mercedes-Benz CLK350 Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 281192
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/0ce0c37c7d2cc7c9b1724d03b4a401d93f6c5934/photos/rEYwmmM8-u8BMH-I.jpg?t=179606561544",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2009 Mercedes-Benz CLK350 Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 392654
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/d32c8dde23a1411d0ef2e05bea168897e96c369b/photos/rEYwmmM8-_vUgxrW/edit/D3CZf.jpg?t=179614618996",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2009 Mercedes-Benz CLK350 Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 298018
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/d32c8dde23a1411d0ef2e05bea168897e96c369b/photos/rEYwmmM8-sJMoaop/edit/EwIhy.jpg?t=179614621563",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2009 Mercedes-Benz CLK350 Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 216779
+    },
+    {
+      "path": "exterior-13.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/0ce0c37c7d2cc7c9b1724d03b4a401d93f6c5934/photos/rEYwmmM8-GErdua-.jpg?t=179606561544",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2009 Mercedes-Benz CLK350 Cabriolet",
+      "width": null,
+      "height": null,
+      "bytes": 289814
+    },
+    {
+      "path": "exterior-14.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/0ce0c37c7d2cc7c9b1724d03b4a401d93f6c5934/photos/rEYwmmM8-MFw1acV.jpg?t=179606561544",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2009 Mercedes-Benz CLK350 Cabriolet",
+      "width": null,
+      "height": null,
+      "bytes": 317422
+    }
+  ],
+  "videos": []
+}
