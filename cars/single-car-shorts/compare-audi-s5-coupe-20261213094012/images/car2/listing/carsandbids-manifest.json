@@ -1,0 +1,212 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-13T09:46:31.846Z",
+  "query": "2012 BMW 650i Coupe",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/9l0m6DyG/2012-bmw-650i-coupe",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/9l0m6DyG/2012-bmw-650i-coupe",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 127,
+      "sale_price": 7101,
+      "sale_type": "sold",
+      "page_title": "2012 BMW 650i Coupe"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/9l0m6DyG/2012-bmw-650i-coupe",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 7101,
+    "sale_type": "sold",
+    "page_title": "2012 BMW 650i Coupe",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "detail": 2,
+    "exterior": 119,
+    "interior": 8
+  },
+  "candidate_sections": {
+    "Highlights": 2,
+    "Sold to": 1,
+    "Comments & Bids": 10,
+    "2012 BMW 650i Coupe": 104,
+    "exterior": 10
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/85f4fd34249940db4b3d924da3dd0632cbdecffd/photos/application/s-jAXAE5j.jpeg?t=179556097533",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2012 BMW 650i Coupe",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 148550
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/application/s-KypoxOi/edit/dZJXn.jpg?t=179618347514",
+      "labels": [
+        "interior"
+      ],
+      "section": "2012 BMW 650i Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 221222
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/85f4fd34249940db4b3d924da3dd0632cbdecffd/photos/36GDv0kZ-f879yc6M28a.jpeg",
+      "labels": [
+        "detail",
+        "exterior"
+      ],
+      "error": "Too small: 13713 bytes"
+    },
+    {
+      "path": "exterior-04.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/85f4fd34249940db4b3d924da3dd0632cbdecffd/photos/application/s-ZyU6NKH.jpeg?t=179556087331",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2012 BMW 650i Coupe",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 215747
+    },
+    {
+      "path": "exterior-05.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/85f4fd34249940db4b3d924da3dd0632cbdecffd/photos/application/s-DddV0x_.jpeg?t=179556086937",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2012 BMW 650i Coupe",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 215114
+    },
+    {
+      "path": "exterior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/application/s-ndcCjc5/edit/UivsS.jpg?t=179618356987",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2012 BMW 650i Coupe",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 312858
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/application/s-b_7YuMU/edit/WuI2Q.jpg?t=179618350623",
+      "labels": [
+        "interior"
+      ],
+      "section": "2012 BMW 650i Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 184295
+    },
+    {
+      "path": "interior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/application/s-8yYBt8R/edit/Cr7jI.jpg?t=179618345063",
+      "labels": [
+        "interior"
+      ],
+      "section": "2012 BMW 650i Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 293003
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/application/s-IkO0Uqm/edit/LHbel.jpg?t=179618402997",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2012 BMW 650i Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 280737
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/application/s-nVIc_EF/edit/je7Nq.jpg?t=179618367584",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2012 BMW 650i Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 319514
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/application/s-hI_0YfC/edit/BsLH7.jpg?t=179618362299",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2012 BMW 650i Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 269976
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/application/s-HVOKCgf/edit/JtYOy.jpg?t=179618405737",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2012 BMW 650i Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 243298
+    },
+    {
+      "path": "exterior-13.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/85f4fd34249940db4b3d924da3dd0632cbdecffd/photos/application/s-NyT4sMQ.jpeg?t=179556098025",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2012 BMW 650i Coupe",
+      "width": null,
+      "height": null,
+      "bytes": 346803
+    },
+    {
+      "path": "exterior-14.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/85f4fd34249940db4b3d924da3dd0632cbdecffd/photos/application/s-YC3RzGa.jpeg?t=179556097719",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2012 BMW 650i Coupe",
+      "width": null,
+      "height": null,
+      "bytes": 372727
+    }
+  ],
+  "videos": []
+}

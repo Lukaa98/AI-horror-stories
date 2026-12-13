@@ -1,0 +1,212 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-13T09:41:10.765Z",
+  "query": "2009 Audi S5 Coupe",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/30lPmoM3/2009-audi-s5-coupe",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/30lPmoM3/2009-audi-s5-coupe",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 185,
+      "sale_price": 12000,
+      "sale_type": "sold",
+      "page_title": "2009 Audi S5 Coupe"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/30lPmoM3/2009-audi-s5-coupe",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 12000,
+    "sale_type": "sold",
+    "page_title": "2009 Audi S5 Coupe",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "detail": 2,
+    "exterior": 177,
+    "interior": 8
+  },
+  "candidate_sections": {
+    "Highlights": 2,
+    "Sold to": 1,
+    "Comments & Bids": 32,
+    "2009 Audi S5 Coupe": 140,
+    "exterior": 10
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/69fd5a27a1dabbd71a078d8ac74d951d15797363/photos/AudiS52009008.jpg?t=179555629141",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2009 Audi S5 Coupe",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 362248
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/69fd5a27a1dabbd71a078d8ac74d951d15797363/photos/AudiS52009052.jpg?t=179555629141",
+      "labels": [
+        "interior"
+      ],
+      "section": "2009 Audi S5 Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 233641
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/69fd5a27a1dabbd71a078d8ac74d951d15797363/photos/rxA2Dv26-n6sZXUa.jpeg",
+      "labels": [
+        "detail",
+        "exterior"
+      ],
+      "error": "Too small: 17667 bytes"
+    },
+    {
+      "path": "exterior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/69fd5a27a1dabbd71a078d8ac74d951d15797363/photos/AudiS52009116.jpg?t=179555629141",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2009 Audi S5 Coupe",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 309039
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/69fd5a27a1dabbd71a078d8ac74d951d15797363/photos/AudiS52009117.jpg?t=179555629141",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2009 Audi S5 Coupe",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 311014
+    },
+    {
+      "path": "exterior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/69fd5a27a1dabbd71a078d8ac74d951d15797363/photos/AudiS52009048.jpg?t=179555629141",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2009 Audi S5 Coupe",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 291741
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/69fd5a27a1dabbd71a078d8ac74d951d15797363/photos/AudiS52009068.jpg?t=179555629141",
+      "labels": [
+        "interior"
+      ],
+      "section": "2009 Audi S5 Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 232702
+    },
+    {
+      "path": "interior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/69fd5a27a1dabbd71a078d8ac74d951d15797363/photos/AudiS52009065.jpg?t=179555629141",
+      "labels": [
+        "interior"
+      ],
+      "section": "2009 Audi S5 Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 176447
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/69fd5a27a1dabbd71a078d8ac74d951d15797363/photos/AudiS52009023.jpg?t=179555629141",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2009 Audi S5 Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 317075
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/69fd5a27a1dabbd71a078d8ac74d951d15797363/photos/AudiS52009003.jpg?t=179555629141",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2009 Audi S5 Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 352527
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/69fd5a27a1dabbd71a078d8ac74d951d15797363/photos/AudiS52009006.jpg?t=179555629141",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2009 Audi S5 Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 374640
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/69fd5a27a1dabbd71a078d8ac74d951d15797363/photos/AudiS52009005.jpg?t=179555629141",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2009 Audi S5 Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 252387
+    },
+    {
+      "path": "exterior-13.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/69fd5a27a1dabbd71a078d8ac74d951d15797363/photos/AudiS52009001.jpg?t=179555629141",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2009 Audi S5 Coupe",
+      "width": null,
+      "height": null,
+      "bytes": 284176
+    },
+    {
+      "path": "exterior-14.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/69fd5a27a1dabbd71a078d8ac74d951d15797363/photos/AudiS52009024.jpg?t=179555629141",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2009 Audi S5 Coupe",
+      "width": null,
+      "height": null,
+      "bytes": 306919
+    }
+  ],
+  "videos": []
+}

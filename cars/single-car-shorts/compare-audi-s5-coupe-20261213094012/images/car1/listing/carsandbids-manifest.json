@@ -1,0 +1,212 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-13T09:44:25.289Z",
+  "query": "2002 Jaguar XK8 Coupe",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/3o2yPwdg/2002-jaguar-xk8-coupe",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/3o2yPwdg/2002-jaguar-xk8-coupe",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 131,
+      "sale_price": 14000,
+      "sale_type": "sold",
+      "page_title": "2002 Jaguar XK8 Coupe"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/3o2yPwdg/2002-jaguar-xk8-coupe",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 14000,
+    "sale_type": "sold",
+    "page_title": "2002 Jaguar XK8 Coupe",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "detail": 2,
+    "exterior": 123,
+    "interior": 8
+  },
+  "candidate_sections": {
+    "Highlights": 2,
+    "Reserve not met, bid to": 1,
+    "Comments & Bids": 21,
+    "2002 Jaguar XK8 Coupe": 94,
+    "exterior": 13
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/69fafd6a16dea07bc81ae2de409426eadde908d9/photos/3BEL6pmB-xJhL-iR.jpg?t=179607584724",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2002 Jaguar XK8 Coupe",
+      "width": 2080,
+      "height": 1561,
+      "bytes": 351871
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c51905b0000b639a185eeb080dd879bf007f5604/photos/3BEL6pmB-aIT6IQv/edit/rFk7t.jpg?t=179612908338",
+      "labels": [
+        "interior"
+      ],
+      "section": "2002 Jaguar XK8 Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 262181
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/69fafd6a16dea07bc81ae2de409426eadde908d9/photos/9ab0vpQD-PJUN5eM.jpeg",
+      "labels": [
+        "detail",
+        "exterior"
+      ],
+      "error": "Too small: 5705 bytes"
+    },
+    {
+      "path": "exterior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/69fafd6a16dea07bc81ae2de409426eadde908d9/photos/3BEL6pmB-WKjSJCX.jpg?t=179607584724",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2002 Jaguar XK8 Coupe",
+      "width": 2080,
+      "height": 1561,
+      "bytes": 449238
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/69fafd6a16dea07bc81ae2de409426eadde908d9/photos/3BEL6pmB-6ubdcYB.jpg?t=179607584724",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2002 Jaguar XK8 Coupe",
+      "width": 2080,
+      "height": 1561,
+      "bytes": 491599
+    },
+    {
+      "path": "exterior-06.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4615f7df60f9e7da8f33568c1727091ab1eb1c0d/photos/3BEL6pmB--0A42x_nrm.jpeg?t=179619860820",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2002 Jaguar XK8 Coupe",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 353923
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c51905b0000b639a185eeb080dd879bf007f5604/photos/3BEL6pmB-pSo5B0l/edit/V_LPE.jpg?t=179612954290",
+      "labels": [
+        "interior"
+      ],
+      "section": "2002 Jaguar XK8 Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 258249
+    },
+    {
+      "path": "interior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c51905b0000b639a185eeb080dd879bf007f5604/photos/3BEL6pmB-cedo16d/edit/MSwCV.jpg?t=179612951232",
+      "labels": [
+        "interior"
+      ],
+      "section": "2002 Jaguar XK8 Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 184373
+    },
+    {
+      "path": "exterior-09.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4615f7df60f9e7da8f33568c1727091ab1eb1c0d/photos/3BEL6pmB-T5b0EtABcD.jpeg?t=179619860820",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2002 Jaguar XK8 Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 283066
+    },
+    {
+      "path": "exterior-10.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4615f7df60f9e7da8f33568c1727091ab1eb1c0d/photos/3BEL6pmB-dNZTUly5RR.jpeg?t=179619860820",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2002 Jaguar XK8 Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 345049
+    },
+    {
+      "path": "exterior-11.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4615f7df60f9e7da8f33568c1727091ab1eb1c0d/photos/3BEL6pmB-75YTgkJuYZ.jpeg?t=179619860820",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2002 Jaguar XK8 Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 384678
+    },
+    {
+      "path": "exterior-12.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4615f7df60f9e7da8f33568c1727091ab1eb1c0d/photos/3BEL6pmB-o8dCz6t5GS.jpeg?t=179619860820",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2002 Jaguar XK8 Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 308507
+    },
+    {
+      "path": "exterior-13.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/69fafd6a16dea07bc81ae2de409426eadde908d9/photos/3BEL6pmB-CvhZt_F.jpg?t=179607584724",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2002 Jaguar XK8 Coupe",
+      "width": null,
+      "height": null,
+      "bytes": 280038
+    },
+    {
+      "path": "exterior-14.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/69fafd6a16dea07bc81ae2de409426eadde908d9/photos/3BEL6pmB-OV-Hoe1.jpg?t=179607584724",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2002 Jaguar XK8 Coupe",
+      "width": null,
+      "height": null,
+      "bytes": 422395
+    }
+  ],
+  "videos": []
+}
