@@ -1,0 +1,1615 @@
+{
+  "compare": {
+    "cars": [
+      {
+        "label": "2012 BMW 650i Coupe",
+        "url": "https://carsandbids.com/auctions/9l0m6DyG/2012-bmw-650i-coupe",
+        "worth": "$7,101"
+      },
+      {
+        "label": "2003 Lexus SC 430",
+        "url": "https://carsandbids.com/auctions/3oeXql4w/2003-lexus-sc-430",
+        "worth": "$8,400"
+      }
+    ],
+    "theme": "Two V8 luxury GTs under nine grand: BMW 650i or Lexus SC 430?"
+  },
+  "compare_specs": {
+    "cars": [
+      "BMW",
+      "LEXUS"
+    ],
+    "rows": [
+      {
+        "field": "horsepower",
+        "title": "Power",
+        "values": [
+          "400 hp",
+          "300 hp"
+        ]
+      },
+      {
+        "field": "zero_to_sixty",
+        "title": "0-60",
+        "values": [
+          "4.8s",
+          "5.9s"
+        ]
+      },
+      {
+        "field": "price",
+        "title": "Price",
+        "values": [
+          "$7K",
+          "$8K"
+        ]
+      }
+    ]
+  },
+  "build_inputs": {
+    "cars": "{\"theme\": \"Two V8 luxury GTs under nine grand: BMW 650i or Lexus SC 430?\", \"cars\": [{\"url\": \"https://carsandbids.com/auctions/9l0m6DyG/2012-bmw-650i-coupe\", \"label\": \"2012 BMW 650i Coupe\", \"worth\": \"$7,101\", \"notes\": \"\"}, {\"url\": \"https://carsandbids.com/auctions/3oeXql4w/2003-lexus-sc-430\", \"label\": \"2003 Lexus SC 430\", \"worth\": \"$8,400\", \"notes\": \"\"}]}",
+    "theme": "Two V8 luxury GTs under nine grand: BMW 650i or Lexus SC 430?",
+    "voice": "onyx"
+  },
+  "title": "Two V8 luxury GTs under nine grand: BMW 650i or Lexus SC 430?",
+  "youtube_title": "BMW 650i vs. Lexus SC 430: V8 Luxury Under $9K",
+  "theme": "Two V8 luxury GTs under nine grand: BMW 650i or Lexus SC 430?",
+  "cars": [
+    {
+      "label": "2012 BMW 650i Coupe",
+      "horsepower": 400,
+      "zero_to_sixty_seconds": 4.8,
+      "price_today": "$7K",
+      "the_catch": "The twin-turbo V8 is known for excessive oil consumption."
+    },
+    {
+      "label": "2003 Lexus SC 430",
+      "horsepower": 300,
+      "zero_to_sixty_seconds": 5.9,
+      "price_today": "$8K",
+      "the_catch": "The timing belt needs scheduled replacement."
+    }
+  ],
+  "scenes": [
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "Only One Roof Folds",
+      "narration": "Two V8 luxury GTs under nine grand: the BMW 650i Coupe and the Lexus SC 430. One keeps its roof. The other folds it away.",
+      "photo_label": null,
+      "stat_label": "Budget",
+      "stat_value": "Under $9K",
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": 1,
+      "headline": "BMW Packs More Power",
+      "narration": "The BMW goes for around seven grand. You get 400 horsepower for less money than the Lexus, but these BMWs are known to burn oil.",
+      "photo_label": "2012 BMW 650i Coupe",
+      "stat_label": "Power",
+      "stat_value": "400 hp",
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": 2,
+      "headline": "Lexus Goes Topless",
+      "narration": "The Lexus goes for around eight grand. It's down on power at 300 horsepower, but it's the only one that opens up. Don't skip the timing belt.",
+      "photo_label": "2003 Lexus SC 430",
+      "stat_label": "Power",
+      "stat_value": "300 hp",
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": null,
+      "headline": "BMW Hits Sixty First",
+      "narration": "Look under the hoods. The BMW uses twin turbos and gets to sixty in 4.8 seconds. The Lexus skips the turbos and takes 5.9.",
+      "photo_label": null,
+      "stat_label": "BMW 0 - 60 mph",
+      "stat_value": "4.8 sec",
+      "stat_label_2": "Lexus 0 - 60 mph",
+      "stat_value_2": "5.9 sec",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "You Get The Keys",
+      "narration": "You've got the keys to both for the weekend. Which one are you actually taking?",
+      "photo_label": null,
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    }
+  ],
+  "script": "Two V8 luxury GTs under nine grand: the BMW 650i Coupe and the Lexus SC 430. One keeps its roof. The other folds it away. The BMW goes for around seven grand. You get 400 horsepower for less money than the Lexus, but these BMWs are known to burn oil. The Lexus goes for around eight grand. It's down on power at 300 horsepower, but it's the only one that opens up. Don't skip the timing belt. Look under the hoods. The BMW uses twin turbos and gets to sixty in 4.8 seconds. The Lexus skips the turbos and takes 5.9. You've got the keys to both for the weekend. Which one are you actually taking?",
+  "voice_preset": "onyx",
+  "tts_speed": null,
+  "narration": {
+    "engine": "gpt-audio",
+    "model": "gpt-audio",
+    "voice": "echo",
+    "pitch": {
+      "measured_hz": 150.9433962264151,
+      "result_hz": 150.9433962264151
+    },
+    "tts_speed": null
+  },
+  "target_duration_seconds": 45.0,
+  "normalized_audio_duration_seconds": 39.67,
+  "audio_path": "/home/runner/work/AI-horror-stories/AI-horror-stories/cars/single-car-shorts/compare-bmw-650i-coupe-20261214100022/narration.mp3",
+  "duration_seconds": 39.69,
+  "mouth_timeline": [
+    {
+      "start": 0.0,
+      "end": 0.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.36,
+      "end": 0.45,
+      "mouth": "small"
+    },
+    {
+      "start": 0.45,
+      "end": 0.63,
+      "mouth": "wide"
+    },
+    {
+      "start": 0.63,
+      "end": 0.72,
+      "mouth": "small"
+    },
+    {
+      "start": 0.72,
+      "end": 0.81,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.81,
+      "end": 0.9,
+      "mouth": "small"
+    },
+    {
+      "start": 0.9,
+      "end": 0.99,
+      "mouth": "wide"
+    },
+    {
+      "start": 0.99,
+      "end": 1.17,
+      "mouth": "small"
+    },
+    {
+      "start": 1.17,
+      "end": 1.26,
+      "mouth": "wide"
+    },
+    {
+      "start": 1.26,
+      "end": 2.07,
+      "mouth": "small"
+    },
+    {
+      "start": 2.07,
+      "end": 2.16,
+      "mouth": "closed"
+    },
+    {
+      "start": 2.16,
+      "end": 2.34,
+      "mouth": "small"
+    },
+    {
+      "start": 2.34,
+      "end": 2.43,
+      "mouth": "wide"
+    },
+    {
+      "start": 2.43,
+      "end": 2.97,
+      "mouth": "small"
+    },
+    {
+      "start": 2.97,
+      "end": 3.33,
+      "mouth": "closed"
+    },
+    {
+      "start": 3.33,
+      "end": 5.13,
+      "mouth": "small"
+    },
+    {
+      "start": 5.13,
+      "end": 5.4,
+      "mouth": "closed"
+    },
+    {
+      "start": 5.4,
+      "end": 6.12,
+      "mouth": "small"
+    },
+    {
+      "start": 6.12,
+      "end": 6.21,
+      "mouth": "closed"
+    },
+    {
+      "start": 6.21,
+      "end": 6.57,
+      "mouth": "small"
+    },
+    {
+      "start": 6.57,
+      "end": 6.66,
+      "mouth": "closed"
+    },
+    {
+      "start": 6.66,
+      "end": 7.02,
+      "mouth": "small"
+    },
+    {
+      "start": 7.02,
+      "end": 7.47,
+      "mouth": "closed"
+    },
+    {
+      "start": 7.47,
+      "end": 7.56,
+      "mouth": "small"
+    },
+    {
+      "start": 7.56,
+      "end": 7.65,
+      "mouth": "wide"
+    },
+    {
+      "start": 7.65,
+      "end": 8.1,
+      "mouth": "small"
+    },
+    {
+      "start": 8.1,
+      "end": 8.19,
+      "mouth": "closed"
+    },
+    {
+      "start": 8.19,
+      "end": 8.37,
+      "mouth": "small"
+    },
+    {
+      "start": 8.37,
+      "end": 8.73,
+      "mouth": "closed"
+    },
+    {
+      "start": 8.73,
+      "end": 8.82,
+      "mouth": "small"
+    },
+    {
+      "start": 8.82,
+      "end": 8.91,
+      "mouth": "wide"
+    },
+    {
+      "start": 8.91,
+      "end": 9.09,
+      "mouth": "small"
+    },
+    {
+      "start": 9.09,
+      "end": 9.18,
+      "mouth": "wide"
+    },
+    {
+      "start": 9.18,
+      "end": 9.54,
+      "mouth": "small"
+    },
+    {
+      "start": 9.54,
+      "end": 9.99,
+      "mouth": "closed"
+    },
+    {
+      "start": 9.99,
+      "end": 10.17,
+      "mouth": "small"
+    },
+    {
+      "start": 10.17,
+      "end": 10.35,
+      "mouth": "wide"
+    },
+    {
+      "start": 10.35,
+      "end": 10.44,
+      "mouth": "small"
+    },
+    {
+      "start": 10.44,
+      "end": 10.62,
+      "mouth": "wide"
+    },
+    {
+      "start": 10.62,
+      "end": 10.8,
+      "mouth": "small"
+    },
+    {
+      "start": 10.8,
+      "end": 11.07,
+      "mouth": "wide"
+    },
+    {
+      "start": 11.07,
+      "end": 11.16,
+      "mouth": "small"
+    },
+    {
+      "start": 11.16,
+      "end": 11.25,
+      "mouth": "wide"
+    },
+    {
+      "start": 11.25,
+      "end": 11.34,
+      "mouth": "small"
+    },
+    {
+      "start": 11.34,
+      "end": 11.43,
+      "mouth": "wide"
+    },
+    {
+      "start": 11.43,
+      "end": 11.7,
+      "mouth": "small"
+    },
+    {
+      "start": 11.7,
+      "end": 11.88,
+      "mouth": "wide"
+    },
+    {
+      "start": 11.88,
+      "end": 12.24,
+      "mouth": "small"
+    },
+    {
+      "start": 12.24,
+      "end": 12.6,
+      "mouth": "closed"
+    },
+    {
+      "start": 12.6,
+      "end": 12.78,
+      "mouth": "small"
+    },
+    {
+      "start": 12.78,
+      "end": 12.87,
+      "mouth": "wide"
+    },
+    {
+      "start": 12.87,
+      "end": 13.05,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.05,
+      "end": 13.14,
+      "mouth": "small"
+    },
+    {
+      "start": 13.14,
+      "end": 13.41,
+      "mouth": "wide"
+    },
+    {
+      "start": 13.41,
+      "end": 13.68,
+      "mouth": "small"
+    },
+    {
+      "start": 13.68,
+      "end": 13.77,
+      "mouth": "wide"
+    },
+    {
+      "start": 13.77,
+      "end": 13.86,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.86,
+      "end": 13.95,
+      "mouth": "small"
+    },
+    {
+      "start": 13.95,
+      "end": 14.13,
+      "mouth": "wide"
+    },
+    {
+      "start": 14.13,
+      "end": 14.22,
+      "mouth": "closed"
+    },
+    {
+      "start": 14.22,
+      "end": 14.4,
+      "mouth": "small"
+    },
+    {
+      "start": 14.4,
+      "end": 14.49,
+      "mouth": "wide"
+    },
+    {
+      "start": 14.49,
+      "end": 14.67,
+      "mouth": "small"
+    },
+    {
+      "start": 14.67,
+      "end": 14.76,
+      "mouth": "wide"
+    },
+    {
+      "start": 14.76,
+      "end": 15.57,
+      "mouth": "small"
+    },
+    {
+      "start": 15.57,
+      "end": 15.84,
+      "mouth": "closed"
+    },
+    {
+      "start": 15.84,
+      "end": 15.93,
+      "mouth": "small"
+    },
+    {
+      "start": 15.93,
+      "end": 16.02,
+      "mouth": "closed"
+    },
+    {
+      "start": 16.02,
+      "end": 16.38,
+      "mouth": "small"
+    },
+    {
+      "start": 16.38,
+      "end": 16.47,
+      "mouth": "wide"
+    },
+    {
+      "start": 16.47,
+      "end": 17.37,
+      "mouth": "small"
+    },
+    {
+      "start": 17.37,
+      "end": 17.46,
+      "mouth": "wide"
+    },
+    {
+      "start": 17.46,
+      "end": 17.73,
+      "mouth": "small"
+    },
+    {
+      "start": 17.73,
+      "end": 17.82,
+      "mouth": "wide"
+    },
+    {
+      "start": 17.82,
+      "end": 18.09,
+      "mouth": "small"
+    },
+    {
+      "start": 18.09,
+      "end": 18.54,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.54,
+      "end": 18.63,
+      "mouth": "wide"
+    },
+    {
+      "start": 18.63,
+      "end": 18.72,
+      "mouth": "small"
+    },
+    {
+      "start": 18.72,
+      "end": 18.81,
+      "mouth": "wide"
+    },
+    {
+      "start": 18.81,
+      "end": 19.17,
+      "mouth": "small"
+    },
+    {
+      "start": 19.17,
+      "end": 19.35,
+      "mouth": "wide"
+    },
+    {
+      "start": 19.35,
+      "end": 19.53,
+      "mouth": "small"
+    },
+    {
+      "start": 19.53,
+      "end": 19.62,
+      "mouth": "wide"
+    },
+    {
+      "start": 19.62,
+      "end": 19.89,
+      "mouth": "small"
+    },
+    {
+      "start": 19.89,
+      "end": 19.98,
+      "mouth": "closed"
+    },
+    {
+      "start": 19.98,
+      "end": 20.16,
+      "mouth": "small"
+    },
+    {
+      "start": 20.16,
+      "end": 20.25,
+      "mouth": "closed"
+    },
+    {
+      "start": 20.25,
+      "end": 20.43,
+      "mouth": "small"
+    },
+    {
+      "start": 20.43,
+      "end": 20.88,
+      "mouth": "closed"
+    },
+    {
+      "start": 20.88,
+      "end": 21.06,
+      "mouth": "small"
+    },
+    {
+      "start": 21.06,
+      "end": 21.15,
+      "mouth": "closed"
+    },
+    {
+      "start": 21.15,
+      "end": 21.24,
+      "mouth": "small"
+    },
+    {
+      "start": 21.24,
+      "end": 21.33,
+      "mouth": "wide"
+    },
+    {
+      "start": 21.33,
+      "end": 21.78,
+      "mouth": "small"
+    },
+    {
+      "start": 21.78,
+      "end": 21.96,
+      "mouth": "wide"
+    },
+    {
+      "start": 21.96,
+      "end": 22.14,
+      "mouth": "small"
+    },
+    {
+      "start": 22.14,
+      "end": 22.32,
+      "mouth": "closed"
+    },
+    {
+      "start": 22.32,
+      "end": 23.13,
+      "mouth": "small"
+    },
+    {
+      "start": 23.13,
+      "end": 23.31,
+      "mouth": "wide"
+    },
+    {
+      "start": 23.31,
+      "end": 23.4,
+      "mouth": "small"
+    },
+    {
+      "start": 23.4,
+      "end": 23.67,
+      "mouth": "closed"
+    },
+    {
+      "start": 23.67,
+      "end": 23.85,
+      "mouth": "small"
+    },
+    {
+      "start": 23.85,
+      "end": 23.94,
+      "mouth": "closed"
+    },
+    {
+      "start": 23.94,
+      "end": 24.21,
+      "mouth": "small"
+    },
+    {
+      "start": 24.21,
+      "end": 24.3,
+      "mouth": "wide"
+    },
+    {
+      "start": 24.3,
+      "end": 24.57,
+      "mouth": "small"
+    },
+    {
+      "start": 24.57,
+      "end": 24.66,
+      "mouth": "wide"
+    },
+    {
+      "start": 24.66,
+      "end": 25.29,
+      "mouth": "small"
+    },
+    {
+      "start": 25.29,
+      "end": 25.83,
+      "mouth": "closed"
+    },
+    {
+      "start": 25.83,
+      "end": 27.0,
+      "mouth": "small"
+    },
+    {
+      "start": 27.0,
+      "end": 27.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.36,
+      "end": 27.45,
+      "mouth": "small"
+    },
+    {
+      "start": 27.45,
+      "end": 27.54,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.54,
+      "end": 27.63,
+      "mouth": "small"
+    },
+    {
+      "start": 27.63,
+      "end": 27.72,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.72,
+      "end": 27.9,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.9,
+      "end": 27.99,
+      "mouth": "small"
+    },
+    {
+      "start": 27.99,
+      "end": 28.08,
+      "mouth": "wide"
+    },
+    {
+      "start": 28.08,
+      "end": 28.26,
+      "mouth": "small"
+    },
+    {
+      "start": 28.26,
+      "end": 28.35,
+      "mouth": "closed"
+    },
+    {
+      "start": 28.35,
+      "end": 28.44,
+      "mouth": "small"
+    },
+    {
+      "start": 28.44,
+      "end": 28.89,
+      "mouth": "closed"
+    },
+    {
+      "start": 28.89,
+      "end": 28.98,
+      "mouth": "small"
+    },
+    {
+      "start": 28.98,
+      "end": 29.07,
+      "mouth": "closed"
+    },
+    {
+      "start": 29.07,
+      "end": 29.34,
+      "mouth": "small"
+    },
+    {
+      "start": 29.34,
+      "end": 29.52,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.52,
+      "end": 29.79,
+      "mouth": "small"
+    },
+    {
+      "start": 29.79,
+      "end": 29.88,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.88,
+      "end": 30.06,
+      "mouth": "small"
+    },
+    {
+      "start": 30.06,
+      "end": 30.15,
+      "mouth": "closed"
+    },
+    {
+      "start": 30.15,
+      "end": 30.24,
+      "mouth": "small"
+    },
+    {
+      "start": 30.24,
+      "end": 30.33,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.33,
+      "end": 30.51,
+      "mouth": "small"
+    },
+    {
+      "start": 30.51,
+      "end": 30.6,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.6,
+      "end": 30.69,
+      "mouth": "small"
+    },
+    {
+      "start": 30.69,
+      "end": 30.78,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.78,
+      "end": 30.87,
+      "mouth": "small"
+    },
+    {
+      "start": 30.87,
+      "end": 31.05,
+      "mouth": "closed"
+    },
+    {
+      "start": 31.05,
+      "end": 32.22,
+      "mouth": "small"
+    },
+    {
+      "start": 32.22,
+      "end": 32.4,
+      "mouth": "closed"
+    },
+    {
+      "start": 32.4,
+      "end": 32.67,
+      "mouth": "small"
+    },
+    {
+      "start": 32.67,
+      "end": 32.76,
+      "mouth": "wide"
+    },
+    {
+      "start": 32.76,
+      "end": 33.3,
+      "mouth": "small"
+    },
+    {
+      "start": 33.3,
+      "end": 33.84,
+      "mouth": "closed"
+    },
+    {
+      "start": 33.84,
+      "end": 34.02,
+      "mouth": "small"
+    },
+    {
+      "start": 34.02,
+      "end": 34.11,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.11,
+      "end": 34.56,
+      "mouth": "small"
+    },
+    {
+      "start": 34.56,
+      "end": 34.65,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.65,
+      "end": 35.01,
+      "mouth": "small"
+    },
+    {
+      "start": 35.01,
+      "end": 35.1,
+      "mouth": "wide"
+    },
+    {
+      "start": 35.1,
+      "end": 35.19,
+      "mouth": "small"
+    },
+    {
+      "start": 35.19,
+      "end": 35.28,
+      "mouth": "wide"
+    },
+    {
+      "start": 35.28,
+      "end": 35.37,
+      "mouth": "small"
+    },
+    {
+      "start": 35.37,
+      "end": 35.55,
+      "mouth": "closed"
+    },
+    {
+      "start": 35.55,
+      "end": 36.09,
+      "mouth": "small"
+    },
+    {
+      "start": 36.09,
+      "end": 36.27,
+      "mouth": "wide"
+    },
+    {
+      "start": 36.27,
+      "end": 36.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 36.36,
+      "end": 36.72,
+      "mouth": "small"
+    },
+    {
+      "start": 36.72,
+      "end": 37.26,
+      "mouth": "closed"
+    },
+    {
+      "start": 37.26,
+      "end": 37.44,
+      "mouth": "small"
+    },
+    {
+      "start": 37.44,
+      "end": 37.53,
+      "mouth": "wide"
+    },
+    {
+      "start": 37.53,
+      "end": 37.71,
+      "mouth": "small"
+    },
+    {
+      "start": 37.71,
+      "end": 37.8,
+      "mouth": "closed"
+    },
+    {
+      "start": 37.8,
+      "end": 38.25,
+      "mouth": "small"
+    },
+    {
+      "start": 38.25,
+      "end": 38.43,
+      "mouth": "wide"
+    },
+    {
+      "start": 38.43,
+      "end": 38.52,
+      "mouth": "small"
+    },
+    {
+      "start": 38.52,
+      "end": 38.7,
+      "mouth": "closed"
+    },
+    {
+      "start": 38.7,
+      "end": 39.15,
+      "mouth": "small"
+    },
+    {
+      "start": 39.15,
+      "end": 39.69,
+      "mouth": "closed"
+    }
+  ],
+  "word_timeline": [
+    {
+      "word": "Two",
+      "start": 0.0,
+      "end": 0.7200000286102295
+    },
+    {
+      "word": "V8",
+      "start": 0.7200000286102295,
+      "end": 1.159999966621399
+    },
+    {
+      "word": "luxury",
+      "start": 1.159999966621399,
+      "end": 1.6399999856948853
+    },
+    {
+      "word": "GTs",
+      "start": 1.6399999856948853,
+      "end": 2.240000009536743
+    },
+    {
+      "word": "under",
+      "start": 2.240000009536743,
+      "end": 2.440000057220459
+    },
+    {
+      "word": "9",
+      "start": 2.440000057220459,
+      "end": 2.880000114440918
+    },
+    {
+      "word": "grand",
+      "start": 2.880000114440918,
+      "end": 2.9800000190734863
+    },
+    {
+      "word": "the",
+      "start": 3.5,
+      "end": 3.680000066757202
+    },
+    {
+      "word": "BMW",
+      "start": 3.680000066757202,
+      "end": 4.0
+    },
+    {
+      "word": "650i",
+      "start": 4.0,
+      "end": 5.079999923706055
+    },
+    {
+      "word": "coupe",
+      "start": 5.079999923706055,
+      "end": 5.199999809265137
+    },
+    {
+      "word": "and",
+      "start": 5.199999809265137,
+      "end": 5.599999904632568
+    },
+    {
+      "word": "the",
+      "start": 5.599999904632568,
+      "end": 5.800000190734863
+    },
+    {
+      "word": "Lexus",
+      "start": 5.800000190734863,
+      "end": 6.079999923706055
+    },
+    {
+      "word": "SC430",
+      "start": 6.079999923706055,
+      "end": 7.119999885559082
+    },
+    {
+      "word": "One",
+      "start": 7.400000095367432,
+      "end": 7.760000228881836
+    },
+    {
+      "word": "keeps",
+      "start": 7.760000228881836,
+      "end": 8.0
+    },
+    {
+      "word": "its",
+      "start": 8.0,
+      "end": 8.319999694824219
+    },
+    {
+      "word": "roof",
+      "start": 8.319999694824219,
+      "end": 8.420000076293945
+    },
+    {
+      "word": "the",
+      "start": 8.720000267028809,
+      "end": 8.859999656677246
+    },
+    {
+      "word": "other",
+      "start": 8.859999656677246,
+      "end": 9.020000457763672
+    },
+    {
+      "word": "folds",
+      "start": 9.020000457763672,
+      "end": 9.260000228881836
+    },
+    {
+      "word": "it",
+      "start": 9.260000228881836,
+      "end": 9.5
+    },
+    {
+      "word": "away",
+      "start": 9.5,
+      "end": 9.680000305175781
+    },
+    {
+      "word": "The",
+      "start": 9.979999542236328,
+      "end": 10.180000305175781
+    },
+    {
+      "word": "BMW",
+      "start": 10.180000305175781,
+      "end": 10.65999984741211
+    },
+    {
+      "word": "goes",
+      "start": 10.65999984741211,
+      "end": 11.0600004196167
+    },
+    {
+      "word": "for",
+      "start": 11.0600004196167,
+      "end": 11.279999732971191
+    },
+    {
+      "word": "around",
+      "start": 11.279999732971191,
+      "end": 11.699999809265137
+    },
+    {
+      "word": "7",
+      "start": 11.699999809265137,
+      "end": 12.079999923706055
+    },
+    {
+      "word": "grand",
+      "start": 12.079999923706055,
+      "end": 12.279999732971191
+    },
+    {
+      "word": "You",
+      "start": 12.640000343322754,
+      "end": 12.779999732971191
+    },
+    {
+      "word": "get",
+      "start": 12.779999732971191,
+      "end": 12.9399995803833
+    },
+    {
+      "word": "400",
+      "start": 12.9399995803833,
+      "end": 13.5600004196167
+    },
+    {
+      "word": "horsepower",
+      "start": 13.5600004196167,
+      "end": 14.039999961853027
+    },
+    {
+      "word": "for",
+      "start": 14.039999961853027,
+      "end": 14.380000114440918
+    },
+    {
+      "word": "less",
+      "start": 14.380000114440918,
+      "end": 14.640000343322754
+    },
+    {
+      "word": "money",
+      "start": 14.640000343322754,
+      "end": 14.899999618530273
+    },
+    {
+      "word": "than",
+      "start": 14.899999618530273,
+      "end": 15.039999961853027
+    },
+    {
+      "word": "the",
+      "start": 15.039999961853027,
+      "end": 15.300000190734863
+    },
+    {
+      "word": "Lexus",
+      "start": 15.300000190734863,
+      "end": 15.539999961853027
+    },
+    {
+      "word": "but",
+      "start": 15.680000305175781,
+      "end": 16.0
+    },
+    {
+      "word": "these",
+      "start": 16.0,
+      "end": 16.34000015258789
+    },
+    {
+      "word": "BMWs",
+      "start": 16.34000015258789,
+      "end": 17.059999465942383
+    },
+    {
+      "word": "are",
+      "start": 17.059999465942383,
+      "end": 17.34000015258789
+    },
+    {
+      "word": "known",
+      "start": 17.34000015258789,
+      "end": 17.520000457763672
+    },
+    {
+      "word": "to",
+      "start": 17.520000457763672,
+      "end": 17.8799991607666
+    },
+    {
+      "word": "burn",
+      "start": 17.8799991607666,
+      "end": 17.8799991607666
+    },
+    {
+      "word": "oil",
+      "start": 17.8799991607666,
+      "end": 18.18000030517578
+    },
+    {
+      "word": "The",
+      "start": 18.31999969482422,
+      "end": 18.799999237060547
+    },
+    {
+      "word": "Lexus",
+      "start": 18.799999237060547,
+      "end": 19.139999389648438
+    },
+    {
+      "word": "goes",
+      "start": 19.139999389648438,
+      "end": 19.3799991607666
+    },
+    {
+      "word": "for",
+      "start": 19.3799991607666,
+      "end": 19.639999389648438
+    },
+    {
+      "word": "around",
+      "start": 19.639999389648438,
+      "end": 19.959999084472656
+    },
+    {
+      "word": "8",
+      "start": 19.959999084472656,
+      "end": 20.299999237060547
+    },
+    {
+      "word": "grand",
+      "start": 20.299999237060547,
+      "end": 20.520000457763672
+    },
+    {
+      "word": "It's",
+      "start": 20.860000610351562,
+      "end": 21.200000762939453
+    },
+    {
+      "word": "down",
+      "start": 21.200000762939453,
+      "end": 21.459999084472656
+    },
+    {
+      "word": "on",
+      "start": 21.459999084472656,
+      "end": 21.719999313354492
+    },
+    {
+      "word": "power",
+      "start": 21.719999313354492,
+      "end": 22.0
+    },
+    {
+      "word": "at",
+      "start": 22.0,
+      "end": 22.260000228881836
+    },
+    {
+      "word": "300",
+      "start": 22.260000228881836,
+      "end": 22.799999237060547
+    },
+    {
+      "word": "horsepower",
+      "start": 22.799999237060547,
+      "end": 23.299999237060547
+    },
+    {
+      "word": "but",
+      "start": 23.5,
+      "end": 23.799999237060547
+    },
+    {
+      "word": "it's",
+      "start": 23.799999237060547,
+      "end": 23.959999084472656
+    },
+    {
+      "word": "the",
+      "start": 23.959999084472656,
+      "end": 24.200000762939453
+    },
+    {
+      "word": "only",
+      "start": 24.200000762939453,
+      "end": 24.540000915527344
+    },
+    {
+      "word": "one",
+      "start": 24.540000915527344,
+      "end": 24.719999313354492
+    },
+    {
+      "word": "that",
+      "start": 24.719999313354492,
+      "end": 24.979999542236328
+    },
+    {
+      "word": "opens",
+      "start": 24.979999542236328,
+      "end": 25.15999984741211
+    },
+    {
+      "word": "up",
+      "start": 25.15999984741211,
+      "end": 25.440000534057617
+    },
+    {
+      "word": "Don't",
+      "start": 25.81999969482422,
+      "end": 26.15999984741211
+    },
+    {
+      "word": "skip",
+      "start": 26.15999984741211,
+      "end": 26.3799991607666
+    },
+    {
+      "word": "the",
+      "start": 26.3799991607666,
+      "end": 26.8799991607666
+    },
+    {
+      "word": "timing",
+      "start": 26.8799991607666,
+      "end": 26.8799991607666
+    },
+    {
+      "word": "belt",
+      "start": 26.8799991607666,
+      "end": 27.1200008392334
+    },
+    {
+      "word": "Look",
+      "start": 27.540000915527344,
+      "end": 27.68000030517578
+    },
+    {
+      "word": "under",
+      "start": 27.68000030517578,
+      "end": 27.959999084472656
+    },
+    {
+      "word": "the",
+      "start": 27.959999084472656,
+      "end": 28.31999969482422
+    },
+    {
+      "word": "hoods",
+      "start": 28.31999969482422,
+      "end": 28.479999542236328
+    },
+    {
+      "word": "The",
+      "start": 28.479999542236328,
+      "end": 29.059999465942383
+    },
+    {
+      "word": "BMW",
+      "start": 29.059999465942383,
+      "end": 29.579999923706055
+    },
+    {
+      "word": "uses",
+      "start": 29.579999923706055,
+      "end": 30.059999465942383
+    },
+    {
+      "word": "twin",
+      "start": 30.059999465942383,
+      "end": 30.420000076293945
+    },
+    {
+      "word": "turbos",
+      "start": 30.420000076293945,
+      "end": 30.84000015258789
+    },
+    {
+      "word": "and",
+      "start": 30.84000015258789,
+      "end": 31.299999237060547
+    },
+    {
+      "word": "gets",
+      "start": 31.299999237060547,
+      "end": 31.459999084472656
+    },
+    {
+      "word": "to",
+      "start": 31.459999084472656,
+      "end": 31.760000228881836
+    },
+    {
+      "word": "60",
+      "start": 31.760000228881836,
+      "end": 32.040000915527344
+    },
+    {
+      "word": "in",
+      "start": 32.040000915527344,
+      "end": 32.2599983215332
+    },
+    {
+      "word": "4",
+      "start": 32.2599983215332,
+      "end": 32.720001220703125
+    },
+    {
+      "word": "8",
+      "start": 32.720001220703125,
+      "end": 33.15999984741211
+    },
+    {
+      "word": "seconds",
+      "start": 33.15999984741211,
+      "end": 33.5
+    },
+    {
+      "word": "The",
+      "start": 33.97999954223633,
+      "end": 34.08000183105469
+    },
+    {
+      "word": "Lexus",
+      "start": 34.08000183105469,
+      "end": 34.439998626708984
+    },
+    {
+      "word": "skips",
+      "start": 34.439998626708984,
+      "end": 34.7599983215332
+    },
+    {
+      "word": "the",
+      "start": 34.7599983215332,
+      "end": 35.119998931884766
+    },
+    {
+      "word": "turbos",
+      "start": 35.119998931884766,
+      "end": 35.36000061035156
+    },
+    {
+      "word": "and",
+      "start": 35.36000061035156,
+      "end": 35.7599983215332
+    },
+    {
+      "word": "takes",
+      "start": 35.7599983215332,
+      "end": 35.939998626708984
+    },
+    {
+      "word": "5",
+      "start": 35.939998626708984,
+      "end": 36.31999969482422
+    },
+    {
+      "word": "9",
+      "start": 36.31999969482422,
+      "end": 36.880001068115234
+    },
+    {
+      "word": "You've",
+      "start": 37.220001220703125,
+      "end": 37.439998626708984
+    },
+    {
+      "word": "got",
+      "start": 37.439998626708984,
+      "end": 37.599998474121094
+    },
+    {
+      "word": "the",
+      "start": 37.599998474121094,
+      "end": 37.779998779296875
+    },
+    {
+      "word": "keys",
+      "start": 37.779998779296875,
+      "end": 38.02000045776367
+    },
+    {
+      "word": "to",
+      "start": 38.02000045776367,
+      "end": 38.31999969482422
+    },
+    {
+      "word": "both",
+      "start": 38.31999969482422,
+      "end": 38.560001373291016
+    },
+    {
+      "word": "for",
+      "start": 38.560001373291016,
+      "end": 38.779998779296875
+    },
+    {
+      "word": "the",
+      "start": 38.779998779296875,
+      "end": 39.02000045776367
+    },
+    {
+      "word": "weekend",
+      "start": 39.02000045776367,
+      "end": 39.220001220703125
+    }
+  ],
+  "word_alignment_failed": null,
+  "media": [
+    {
+      "path": "images/_compare/scene-00-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-01-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-02-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-03-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-04-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    }
+  ],
+  "photo_sections": []
+}
