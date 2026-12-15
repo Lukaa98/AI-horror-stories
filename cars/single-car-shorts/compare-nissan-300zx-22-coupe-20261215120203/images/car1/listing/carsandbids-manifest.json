@@ -1,0 +1,212 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-15T12:06:20.573Z",
+  "query": "2004 Nissan 350Z Coupe",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/9XbvBjXO/2004-nissan-350z-coupe",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/9XbvBjXO/2004-nissan-350z-coupe",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 97,
+      "sale_price": 6400,
+      "sale_type": "sold",
+      "page_title": "2004 Nissan 350Z Coupe"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/9XbvBjXO/2004-nissan-350z-coupe",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 6400,
+    "sale_type": "sold",
+    "page_title": "2004 Nissan 350Z Coupe",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "exterior": 73,
+    "interior": 17,
+    "engine": 7
+  },
+  "candidate_sections": {
+    "Comments & Bids": 20,
+    "2004 Nissan 350Z Coupe": 66,
+    "exterior": 11
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/3265b21260e9c3c9129071905faeeeff34c32bcc/photos/3R2wOB7x-GndwnU1.jpg?t=179607729249",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2004 Nissan 350Z Coupe",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 390048
+    },
+    {
+      "path": "engine-02.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/3265b21260e9c3c9129071905faeeeff34c32bcc/photos/mechanical/3R2wOB7x-zAvYkGu.jpeg?t=179494579140",
+      "labels": [
+        "engine"
+      ],
+      "section": "2004 Nissan 350Z Coupe",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 297299
+    },
+    {
+      "path": "interior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/3R2wOB7x-XRtEBy8/edit/yL4wh.jpg?t=179614897679",
+      "labels": [
+        "interior"
+      ],
+      "section": "2004 Nissan 350Z Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 360210
+    },
+    {
+      "path": "engine-04.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/3265b21260e9c3c9129071905faeeeff34c32bcc/photos/mechanical/3R2wOB7x-1TxQ3gi.jpeg?t=179494579140",
+      "labels": [
+        "engine"
+      ],
+      "section": "2004 Nissan 350Z Coupe",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 284530
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4615f7df60f9e7da8f33568c1727091ab1eb1c0d/photos/exterior/3R2wOB7x-8C_Am5J/edit/LZRFR.jpg?t=179631631758",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2004 Nissan 350Z Coupe",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 196182
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/3R2wOB7x-ByeHY0H/edit/Nq38_.jpg?t=179614900335",
+      "labels": [
+        "interior"
+      ],
+      "section": "2004 Nissan 350Z Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 407430
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/interior/3R2wOB7x-v7AKZFV/edit/iz5O9.jpg?t=179614932680",
+      "labels": [
+        "interior"
+      ],
+      "section": "2004 Nissan 350Z Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 104880
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4615f7df60f9e7da8f33568c1727091ab1eb1c0d/photos/exterior/3R2wOB7x-FOMWacc/edit/tUFeg.jpg?t=179631631758",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2004 Nissan 350Z Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 196027
+    },
+    {
+      "path": "exterior-09.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/3265b21260e9c3c9129071905faeeeff34c32bcc/photos/exterior/3R2wOB7x-wSJ0nlI.jpeg?t=179494579140",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2004 Nissan 350Z Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 249342
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/exterior/3R2wOB7x-zmJl1SU/edit/6mZh4.jpg?t=179614874396",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2004 Nissan 350Z Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 261930
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/exterior/3R2wOB7x-dXhKDoP/edit/N_13I.jpg?t=179614878265",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2004 Nissan 350Z Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 188645
+    },
+    {
+      "path": "engine-12.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/3265b21260e9c3c9129071905faeeeff34c32bcc/photos/mechanical/3R2wOB7x-cLQTXVp.jpeg?t=179494579140",
+      "labels": [
+        "engine"
+      ],
+      "section": "2004 Nissan 350Z Coupe",
+      "width": null,
+      "height": null,
+      "bytes": 150041
+    },
+    {
+      "path": "exterior-13.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/3R2wOB7x-wR7ta4v/edit/pObph.jpg?t=179614854479",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2004 Nissan 350Z Coupe",
+      "width": null,
+      "height": null,
+      "bytes": 338925
+    },
+    {
+      "path": "exterior-14.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/3R2wOB7x-lZ-r4IC/edit/4AatZ.jpg?t=179614858185",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2004 Nissan 350Z Coupe",
+      "width": null,
+      "height": null,
+      "bytes": 302827
+    }
+  ],
+  "videos": []
+}

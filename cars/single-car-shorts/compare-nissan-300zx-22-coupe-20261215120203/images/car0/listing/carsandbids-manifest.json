@@ -1,0 +1,213 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-15T12:03:04.185Z",
+  "query": "1991 Nissan 300ZX 22 Coupe",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/9lDXEm0z/1991-nissan-300zx-22-coupe",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/9lDXEm0z/1991-nissan-300zx-22-coupe",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 108,
+      "sale_price": 4700,
+      "sale_type": "sold",
+      "page_title": "1991 Nissan 300ZX 2+2 Coupe"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/9lDXEm0z/1991-nissan-300zx-22-coupe",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 4700,
+    "sale_type": "sold",
+    "page_title": "1991 Nissan 300ZX 2+2 Coupe",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "exterior": 57,
+    "interior": 38,
+    "engine": 17
+  },
+  "candidate_sections": {
+    "Comments & Bids": 18,
+    "1991 Nissan 300ZX 2+2 Coupe": 77,
+    "exterior": 13
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/exterior/KPNkEmZ9-d1hdJMD/edit/NTZtr.jpg?t=179614037349",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1991 Nissan 300ZX 2+2 Coupe",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 293302
+    },
+    {
+      "path": "engine-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/42295709629db843d3ddb66021cd61624c66c96c/photos/mechanical/KPNkEmZ9-qu0lMJM.jpg?t=179581039642",
+      "labels": [
+        "engine"
+      ],
+      "section": "1991 Nissan 300ZX 2+2 Coupe",
+      "width": 2080,
+      "height": 1387,
+      "bytes": 349535
+    },
+    {
+      "path": "interior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/42295709629db843d3ddb66021cd61624c66c96c/photos/interior/KPNkEmZ9-cTW-Q5Y.jpg?t=179581039642",
+      "labels": [
+        "interior"
+      ],
+      "section": "1991 Nissan 300ZX 2+2 Coupe",
+      "width": 2080,
+      "height": 1387,
+      "bytes": 99207
+    },
+    {
+      "path": "interior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/42295709629db843d3ddb66021cd61624c66c96c/photos/interior/KPNkEmZ9-m3bMUMI.jpg?t=179581039642",
+      "labels": [
+        "interior"
+      ],
+      "section": "1991 Nissan 300ZX 2+2 Coupe",
+      "width": 2080,
+      "height": 1387,
+      "bytes": 233845
+    },
+    {
+      "path": "interior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/mechanical/KPNkEmZ9-b7s7PMi/edit/cQVgs.jpg?t=179614055553",
+      "labels": [
+        "interior",
+        "engine"
+      ],
+      "section": "1991 Nissan 300ZX 2+2 Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 174048
+    },
+    {
+      "path": "exterior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4615f7df60f9e7da8f33568c1727091ab1eb1c0d/photos/exterior/KPNkEmZ9-EecaUFT/edit/FY2tm.jpg?t=179622814748",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1991 Nissan 300ZX 2+2 Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 271798
+    },
+    {
+      "path": "exterior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/exterior/KPNkEmZ9-uVqaprJ/edit/E-L_D.jpg?t=179614042552",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1991 Nissan 300ZX 2+2 Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 250383
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/exterior/KPNkEmZ9-lJDwRu0/edit/0ACaz.jpg?t=179614045719",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1991 Nissan 300ZX 2+2 Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 307370
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/exterior/KPNkEmZ9-Fq2ygDz/edit/UAg6d.jpg?t=179614047834",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1991 Nissan 300ZX 2+2 Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 261040
+    },
+    {
+      "path": "engine-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/42295709629db843d3ddb66021cd61624c66c96c/photos/mechanical/KPNkEmZ9-AVyk4Bw.jpg?t=179581039642",
+      "labels": [
+        "engine"
+      ],
+      "section": "1991 Nissan 300ZX 2+2 Coupe",
+      "width": null,
+      "height": null,
+      "bytes": 158015
+    },
+    {
+      "path": "engine-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/42295709629db843d3ddb66021cd61624c66c96c/photos/mechanical/KPNkEmZ9--2uQC88.jpg?t=179581039642",
+      "labels": [
+        "engine"
+      ],
+      "section": "1991 Nissan 300ZX 2+2 Coupe",
+      "width": null,
+      "height": null,
+      "bytes": 219562
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/42295709629db843d3ddb66021cd61624c66c96c/photos/exterior/KPNkEmZ9-IHtv9JY.jpg?t=179581039642",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1991 Nissan 300ZX 2+2 Coupe",
+      "width": null,
+      "height": null,
+      "bytes": 339645
+    },
+    {
+      "path": "exterior-13.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/42295709629db843d3ddb66021cd61624c66c96c/photos/exterior/KPNkEmZ9-5nLQsIS.jpg?t=179581039642",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1991 Nissan 300ZX 2+2 Coupe",
+      "width": null,
+      "height": null,
+      "bytes": 279647
+    },
+    {
+      "path": "exterior-14.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/42295709629db843d3ddb66021cd61624c66c96c/photos/exterior/KPNkEmZ9--sWE1sK.jpg?t=179581039642",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1991 Nissan 300ZX 2+2 Coupe",
+      "width": null,
+      "height": null,
+      "bytes": 283934
+    }
+  ],
+  "videos": []
+}
