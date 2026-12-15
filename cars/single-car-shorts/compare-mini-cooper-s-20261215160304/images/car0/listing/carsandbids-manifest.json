@@ -1,0 +1,277 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-15T16:04:08.492Z",
+  "query": "2005 Mini Cooper S",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/rE77qWxk/2005-mini-cooper-s",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/rE77qWxk/2005-mini-cooper-s",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 173,
+      "sale_price": 7999,
+      "sale_type": "sold",
+      "page_title": "2005 Mini Cooper S"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/rE77qWxk/2005-mini-cooper-s",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 7999,
+    "sale_type": "sold",
+    "page_title": "2005 Mini Cooper S",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "exterior": 165,
+    "interior": 8
+  },
+  "candidate_sections": {
+    "Comments & Bids": 46,
+    "2005 Mini Cooper S": 114,
+    "exterior": 13
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4615f7df60f9e7da8f33568c1727091ab1eb1c0d/photos/MiniCooperS2005008/edit/ZmUpN.jpg?t=179628428128",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2005 Mini Cooper S",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 216254
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/dd56f51fa5feaac8d59beeda9096ebd50a8956da/photos/MiniCooperS2005051.jpg?t=179484224113",
+      "labels": [
+        "interior"
+      ],
+      "section": "2005 Mini Cooper S",
+      "width": 512,
+      "height": 341,
+      "bytes": 314530
+    },
+    {
+      "path": "exterior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/dd56f51fa5feaac8d59beeda9096ebd50a8956da/photos/MiniCooperS2005085.jpg?t=179484224113",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2005 Mini Cooper S",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 271580
+    },
+    {
+      "path": "exterior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/dd56f51fa5feaac8d59beeda9096ebd50a8956da/photos/MiniCooperS2005050.jpg?t=179484224113",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2005 Mini Cooper S",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 337574
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/dd56f51fa5feaac8d59beeda9096ebd50a8956da/photos/MiniCooperS2005089.jpg?t=179484224113",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2005 Mini Cooper S",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 250936
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/dd56f51fa5feaac8d59beeda9096ebd50a8956da/photos/MiniCooperS2005058.jpg?t=179484224113",
+      "labels": [
+        "interior"
+      ],
+      "section": "2005 Mini Cooper S",
+      "width": 512,
+      "height": 341,
+      "bytes": 207281
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/dd56f51fa5feaac8d59beeda9096ebd50a8956da/photos/MiniCooperS2005054.jpg?t=179484224113",
+      "labels": [
+        "interior"
+      ],
+      "section": "2005 Mini Cooper S",
+      "width": 512,
+      "height": 341,
+      "bytes": 162352
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/dd56f51fa5feaac8d59beeda9096ebd50a8956da/photos/MiniCooperS2005001.jpg?t=179484224113",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2005 Mini Cooper S",
+      "width": 512,
+      "height": 341,
+      "bytes": 216630
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/dd56f51fa5feaac8d59beeda9096ebd50a8956da/photos/MiniCooperS2005007.jpg?t=179484224113",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2005 Mini Cooper S",
+      "width": 512,
+      "height": 341,
+      "bytes": 211914
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/dd56f51fa5feaac8d59beeda9096ebd50a8956da/photos/MiniCooperS2005004.jpg?t=179484224113",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2005 Mini Cooper S",
+      "width": 512,
+      "height": 341,
+      "bytes": 198292
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4615f7df60f9e7da8f33568c1727091ab1eb1c0d/photos/MiniCooperS2005005/edit/2jNVJ.jpg?t=179628428128",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2005 Mini Cooper S",
+      "width": 512,
+      "height": 341,
+      "bytes": 201428
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/dd56f51fa5feaac8d59beeda9096ebd50a8956da/photos/MiniCooperS2005006.jpg?t=179484224113",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2005 Mini Cooper S",
+      "width": null,
+      "height": null,
+      "bytes": 233319
+    },
+    {
+      "path": "exterior-13.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/dd56f51fa5feaac8d59beeda9096ebd50a8956da/photos/MiniCooperS2005003.jpg?t=179484224113",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2005 Mini Cooper S",
+      "width": null,
+      "height": null,
+      "bytes": 194482
+    },
+    {
+      "path": "exterior-14.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/dd56f51fa5feaac8d59beeda9096ebd50a8956da/photos/MiniCooperS2005002.jpg?t=179484224113",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2005 Mini Cooper S",
+      "width": null,
+      "height": null,
+      "bytes": 221146
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/171b67bc713f3f98082cd56abd8e9fbd/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/171b67bc713f3f98082cd56abd8e9fbd/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2005 Mini Cooper S",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/171b67bc713f3f98082cd56abd8e9fbd/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/rE77qWxk/2005-mini-cooper-s",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/171b67bc713f3f98082cd56abd8e9fbd/manifest/video.m3u8",
+      "auction_title": "2005 Mini Cooper S",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/58e44d2bf8d5847f5f76e0853f669866/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/58e44d2bf8d5847f5f76e0853f669866/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2005 Mini Cooper S",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/58e44d2bf8d5847f5f76e0853f669866/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/rE77qWxk/2005-mini-cooper-s",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/58e44d2bf8d5847f5f76e0853f669866/manifest/video.m3u8",
+      "auction_title": "2005 Mini Cooper S",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/f81a6f20e95869dcdd8c252782454d48/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/f81a6f20e95869dcdd8c252782454d48/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2005 Mini Cooper S",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/f81a6f20e95869dcdd8c252782454d48/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/rE77qWxk/2005-mini-cooper-s",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/f81a6f20e95869dcdd8c252782454d48/manifest/video.m3u8",
+      "auction_title": "2005 Mini Cooper S",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/7279036283169274b341288bd3dab08c/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/7279036283169274b341288bd3dab08c/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2005 Mini Cooper S",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/7279036283169274b341288bd3dab08c/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/rE77qWxk/2005-mini-cooper-s",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/7279036283169274b341288bd3dab08c/manifest/video.m3u8",
+      "auction_title": "2005 Mini Cooper S",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/c257c2c0706f54a5a6ee1778efd56011/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/c257c2c0706f54a5a6ee1778efd56011/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2005 Mini Cooper S",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/c257c2c0706f54a5a6ee1778efd56011/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/rE77qWxk/2005-mini-cooper-s",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/c257c2c0706f54a5a6ee1778efd56011/manifest/video.m3u8",
+      "auction_title": "2005 Mini Cooper S",
+      "auction_year": null,
+      "search_score": 100
+    }
+  ]
+}

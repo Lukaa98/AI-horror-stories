@@ -1,0 +1,212 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-15T16:07:45.365Z",
+  "query": "2016 Volkswagen GTI S",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/KmXjnAxl/2016-volkswagen-gti-s",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/KmXjnAxl/2016-volkswagen-gti-s",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 120,
+      "sale_price": 6650,
+      "sale_type": "sold",
+      "page_title": "2016 Volkswagen GTI S"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/KmXjnAxl/2016-volkswagen-gti-s",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 6650,
+    "sale_type": "sold",
+    "page_title": "2016 Volkswagen GTI S",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "detail": 2,
+    "exterior": 112,
+    "interior": 8
+  },
+  "candidate_sections": {
+    "Highlights": 2,
+    "Sold to": 1,
+    "Comments & Bids": 14,
+    "2016 Volkswagen GTI S": 90,
+    "exterior": 13
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/88cd82ae09be559d002602a6df0028160ab2ea68/photos/exterior/r4zyNVkA-ND84xCq.jpeg?t=179622687005",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Volkswagen GTI S",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 246081
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/exterior/r4zyNVkA-UP4uz9h/edit/OufmH.jpg?t=179639193640",
+      "labels": [
+        "interior"
+      ],
+      "section": "2016 Volkswagen GTI S",
+      "width": 512,
+      "height": 384,
+      "bytes": 364803
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/88cd82ae09be559d002602a6df0028160ab2ea68/photos/K1GOBk70-Ne2Sjf1.jpg",
+      "labels": [
+        "detail",
+        "exterior"
+      ],
+      "error": "Too small: 9878 bytes"
+    },
+    {
+      "path": "exterior-04.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/88cd82ae09be559d002602a6df0028160ab2ea68/photos/exterior/r4zyNVkA-epFxlS5.jpeg?t=179622687005",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Volkswagen GTI S",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 363413
+    },
+    {
+      "path": "exterior-05.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/88cd82ae09be559d002602a6df0028160ab2ea68/photos/exterior/r4zyNVkA-tD_iLhg.jpeg?t=179622687005",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Volkswagen GTI S",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 204073
+    },
+    {
+      "path": "exterior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/exterior/r4zyNVkA-phWcyS-/edit/3X5qs.jpg?t=179639536732",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Volkswagen GTI S",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 169437
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/exterior/r4zyNVkA-E2_BTZp/edit/3WJsG.jpg?t=179639209245",
+      "labels": [
+        "interior"
+      ],
+      "section": "2016 Volkswagen GTI S",
+      "width": 512,
+      "height": 341,
+      "bytes": 226879
+    },
+    {
+      "path": "interior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/exterior/r4zyNVkA-7LlvJyu/edit/4b-TZ.jpg?t=179639205096",
+      "labels": [
+        "interior"
+      ],
+      "section": "2016 Volkswagen GTI S",
+      "width": 512,
+      "height": 341,
+      "bytes": 212574
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/r4zyNVkA-DkqNUEm/edit/RCoaa.jpg?t=179639523470",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Volkswagen GTI S",
+      "width": 512,
+      "height": 341,
+      "bytes": 289886
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/application/s-YabmcGH/edit/I4gCd.jpg?t=179639219087",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Volkswagen GTI S",
+      "width": 512,
+      "height": 341,
+      "bytes": 197062
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/exterior/r4zyNVkA-yiZAaxh/edit/kbY42.jpg?t=179639221090",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Volkswagen GTI S",
+      "width": 512,
+      "height": 341,
+      "bytes": 186941
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/exterior/r4zyNVkA-3aGhqFb/edit/6nm29.jpg?t=179639223530",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Volkswagen GTI S",
+      "width": 512,
+      "height": 341,
+      "bytes": 160228
+    },
+    {
+      "path": "exterior-13.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/88cd82ae09be559d002602a6df0028160ab2ea68/photos/exterior/r4zyNVkA-JSmGEz_.jpeg?t=179622687005",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Volkswagen GTI S",
+      "width": null,
+      "height": null,
+      "bytes": 214193
+    },
+    {
+      "path": "exterior-14.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/88cd82ae09be559d002602a6df0028160ab2ea68/photos/application/s-QGMJEPD.jpeg?t=179617673815",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Volkswagen GTI S",
+      "width": null,
+      "height": null,
+      "bytes": 212644
+    }
+  ],
+  "videos": []
+}
