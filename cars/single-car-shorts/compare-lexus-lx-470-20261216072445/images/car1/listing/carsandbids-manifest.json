@@ -1,0 +1,211 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-16T07:29:10.842Z",
+  "query": "2017 Lexus GX 460",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/KdVY5LP5/2017-lexus-gx-460",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/KdVY5LP5/2017-lexus-gx-460",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 107,
+      "sale_price": 17500,
+      "sale_type": "sold",
+      "page_title": "2017 Lexus GX 460"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/KdVY5LP5/2017-lexus-gx-460",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 17500,
+    "sale_type": "sold",
+    "page_title": "2017 Lexus GX 460",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "exterior": 99,
+    "interior": 8
+  },
+  "candidate_sections": {
+    "Comments & Bids": 3,
+    "2017 Lexus GX 460": 93,
+    "exterior": 11
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4e3931a372f2cfca963b726228dcf5c3e7d367a5/photos/LexusGX4602017008.jpg?t=179624084143",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 Lexus GX 460",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 279984
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4e3931a372f2cfca963b726228dcf5c3e7d367a5/photos/LexusGX4602017051.jpg?t=179624084143",
+      "labels": [
+        "interior"
+      ],
+      "section": "2017 Lexus GX 460",
+      "width": 512,
+      "height": 341,
+      "bytes": 217009
+    },
+    {
+      "path": "exterior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4e3931a372f2cfca963b726228dcf5c3e7d367a5/photos/LexusGX4602017087.jpg?t=179624084143",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 Lexus GX 460",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 232548
+    },
+    {
+      "path": "exterior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4e3931a372f2cfca963b726228dcf5c3e7d367a5/photos/LexusGX4602017050.jpg?t=179624084143",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 Lexus GX 460",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 230744
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4e3931a372f2cfca963b726228dcf5c3e7d367a5/photos/LexusGX4602017049.jpg?t=179624084143",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 Lexus GX 460",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 255578
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4e3931a372f2cfca963b726228dcf5c3e7d367a5/photos/LexusGX4602017061.jpg?t=179624084143",
+      "labels": [
+        "interior"
+      ],
+      "section": "2017 Lexus GX 460",
+      "width": 512,
+      "height": 341,
+      "bytes": 221221
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4e3931a372f2cfca963b726228dcf5c3e7d367a5/photos/LexusGX4602017063.jpg?t=179624084143",
+      "labels": [
+        "interior"
+      ],
+      "section": "2017 Lexus GX 460",
+      "width": 512,
+      "height": 341,
+      "bytes": 186839
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4e3931a372f2cfca963b726228dcf5c3e7d367a5/photos/LexusGX4602017001.jpg?t=179624084143",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 Lexus GX 460",
+      "width": 512,
+      "height": 341,
+      "bytes": 318780
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4e3931a372f2cfca963b726228dcf5c3e7d367a5/photos/LexusGX4602017003.jpg?t=179624084143",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 Lexus GX 460",
+      "width": 512,
+      "height": 341,
+      "bytes": 333885
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4e3931a372f2cfca963b726228dcf5c3e7d367a5/photos/LexusGX4602017006.jpg?t=179624084143",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 Lexus GX 460",
+      "width": 512,
+      "height": 341,
+      "bytes": 261211
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4e3931a372f2cfca963b726228dcf5c3e7d367a5/photos/LexusGX4602017005.jpg?t=179624084143",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 Lexus GX 460",
+      "width": 512,
+      "height": 341,
+      "bytes": 291129
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4e3931a372f2cfca963b726228dcf5c3e7d367a5/photos/LexusGX4602017007.jpg?t=179624084143",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 Lexus GX 460",
+      "width": null,
+      "height": null,
+      "bytes": 298419
+    },
+    {
+      "path": "exterior-13.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4e3931a372f2cfca963b726228dcf5c3e7d367a5/photos/LexusGX4602017004.jpg?t=179624084143",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 Lexus GX 460",
+      "width": null,
+      "height": null,
+      "bytes": 329912
+    },
+    {
+      "path": "exterior-14.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4e3931a372f2cfca963b726228dcf5c3e7d367a5/photos/LexusGX4602017002.jpg?t=179624084143",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2017 Lexus GX 460",
+      "width": null,
+      "height": null,
+      "bytes": 333141
+    }
+  ],
+  "videos": []
+}

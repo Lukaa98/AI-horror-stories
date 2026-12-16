@@ -1,0 +1,213 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-16T07:25:44.050Z",
+  "query": "1999 Lexus LX 470",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/KmlzbaWd/1999-lexus-lx-470",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/KmlzbaWd/1999-lexus-lx-470",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 182,
+      "sale_price": 17500,
+      "sale_type": "sold",
+      "page_title": "1999 Lexus LX 470"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/KmlzbaWd/1999-lexus-lx-470",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 17500,
+    "sale_type": "sold",
+    "page_title": "1999 Lexus LX 470",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "detail": 2,
+    "exterior": 174,
+    "interior": 8
+  },
+  "candidate_sections": {
+    "Highlights": 2,
+    "Sold to": 1,
+    "Pinned Comments": 1,
+    "Comments & Bids": 18,
+    "1999 Lexus LX 470": 140,
+    "exterior": 20
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/605bb46cf6f6b9123791c3dda35f88df80ac7c76/photos/K1A7Ya47-e84_mJ7.jpg?t=179614176177",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1999 Lexus LX 470",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 333956
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/605bb46cf6f6b9123791c3dda35f88df80ac7c76/photos/application/s-scSj1Y7.jpg?t=179614176177",
+      "labels": [
+        "interior"
+      ],
+      "section": "1999 Lexus LX 470",
+      "width": 512,
+      "height": 341,
+      "bytes": 140670
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/605bb46cf6f6b9123791c3dda35f88df80ac7c76/photos/3pnYmpXB-UozNKuF.jpeg",
+      "labels": [
+        "detail",
+        "exterior"
+      ],
+      "error": "Too small: 8408 bytes"
+    },
+    {
+      "path": "exterior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/605bb46cf6f6b9123791c3dda35f88df80ac7c76/photos/K1A7Ya47-3miKnRd.jpg?t=179614176177",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1999 Lexus LX 470",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 345751
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/application/s-XM5ihSk/edit/EXTpe.jpg?t=179614176177",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1999 Lexus LX 470",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 280521
+    },
+    {
+      "path": "exterior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/605bb46cf6f6b9123791c3dda35f88df80ac7c76/photos/application/s-BqwMssU.jpg?t=179614176177",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1999 Lexus LX 470",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 100218
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/605bb46cf6f6b9123791c3dda35f88df80ac7c76/photos/application/s-RHLYlO0.jpg?t=179614176177",
+      "labels": [
+        "interior"
+      ],
+      "section": "1999 Lexus LX 470",
+      "width": 512,
+      "height": 341,
+      "bytes": 138914
+    },
+    {
+      "path": "interior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/605bb46cf6f6b9123791c3dda35f88df80ac7c76/photos/application/s-1iVtuHe.jpg?t=179614176177",
+      "labels": [
+        "interior"
+      ],
+      "section": "1999 Lexus LX 470",
+      "width": 512,
+      "height": 341,
+      "bytes": 152754
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/application/s-P4sHbd2/edit/hFV7A.jpg?t=179614176177",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1999 Lexus LX 470",
+      "width": 512,
+      "height": 341,
+      "bytes": 197547
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/application/s-jSig3rz/edit/Xz-e8.jpg?t=179614176177",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1999 Lexus LX 470",
+      "width": 512,
+      "height": 341,
+      "bytes": 256424
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/application/s-VEC8yHt/edit/G83Xm.jpg?t=179614176177",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1999 Lexus LX 470",
+      "width": 512,
+      "height": 341,
+      "bytes": 231699
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/application/s-i0WF4Kb/edit/3gpnT.jpg?t=179614176177",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1999 Lexus LX 470",
+      "width": 512,
+      "height": 341,
+      "bytes": 199014
+    },
+    {
+      "path": "exterior-13.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/605bb46cf6f6b9123791c3dda35f88df80ac7c76/photos/application/s-DgcRmUW.jpg?t=179614176177",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1999 Lexus LX 470",
+      "width": null,
+      "height": null,
+      "bytes": 236544
+    },
+    {
+      "path": "exterior-14.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/605bb46cf6f6b9123791c3dda35f88df80ac7c76/photos/application/s-rrLf1Ya.jpg?t=179614176177",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1999 Lexus LX 470",
+      "width": null,
+      "height": null,
+      "bytes": 268492
+    }
+  ],
+  "videos": []
+}
