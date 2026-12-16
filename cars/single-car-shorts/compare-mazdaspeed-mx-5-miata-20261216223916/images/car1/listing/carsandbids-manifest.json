@@ -1,0 +1,214 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-16T22:44:09.419Z",
+  "query": "2011 BMW 135i Convertible",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/3OjNbMo6/2011-bmw-135i-convertible",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/3OjNbMo6/2011-bmw-135i-convertible",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 122,
+      "sale_price": 6500,
+      "sale_type": "sold",
+      "page_title": "2011 BMW 135i Convertible"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/3OjNbMo6/2011-bmw-135i-convertible",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 6500,
+    "sale_type": "sold",
+    "page_title": "2011 BMW 135i Convertible",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "detail": 2,
+    "exterior": 62,
+    "interior": 47,
+    "engine": 15
+  },
+  "candidate_sections": {
+    "Highlights": 2,
+    "Sold to": 1,
+    "Comments & Bids": 15,
+    "2011 BMW 135i Convertible": 94,
+    "exterior": 10
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/exterior/3OAWN11z-7bJ7blW/edit/VEQoA.jpg?t=179610029687",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2011 BMW 135i Convertible",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 360420
+    },
+    {
+      "path": "engine-02.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/379c889982dd996b38d06263837001367ddee3b9/photos/mechanical/3OAWN11z-YcvcRLE.jpeg?t=179605997181",
+      "labels": [
+        "engine"
+      ],
+      "section": "2011 BMW 135i Convertible",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 409200
+    },
+    {
+      "path": "interior-03.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/379c889982dd996b38d06263837001367ddee3b9/photos/interior/3OAWN11z-OJ2D0gO.jpeg?t=179605997181",
+      "labels": [
+        "interior"
+      ],
+      "section": "2011 BMW 135i Convertible",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 374822
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/379c889982dd996b38d06263837001367ddee3b9/photos/30xzaaG2-0Lumxim.jpeg",
+      "labels": [
+        "detail",
+        "exterior"
+      ],
+      "error": "Too small: 8721 bytes"
+    },
+    {
+      "path": "interior-05.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/379c889982dd996b38d06263837001367ddee3b9/photos/interior/3OAWN11z-_YrTP_L.jpeg?t=179605997181",
+      "labels": [
+        "interior"
+      ],
+      "section": "2011 BMW 135i Convertible",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 402746
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/mechanical/3OAWN11z-eTjCbR-/edit/f8Ird.jpg?t=179610049213",
+      "labels": [
+        "interior",
+        "engine"
+      ],
+      "section": "2011 BMW 135i Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 260611
+    },
+    {
+      "path": "exterior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/exterior/3OAWN11z-yIL4Ggj/edit/PEtbg.jpg?t=179610038899",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2011 BMW 135i Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 315080
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/exterior/3OAWN11z-9fzJdRF/edit/YdEh9.jpg?t=179610040847",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2011 BMW 135i Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 373348
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/exterior/3OAWN11z-BJn7lcp/edit/VJ6vi.jpg?t=179610043074",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2011 BMW 135i Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 336411
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/exterior/3OAWN11z-3nCZUNi/edit/_y8nl.jpg?t=179610045794",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2011 BMW 135i Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 258037
+    },
+    {
+      "path": "engine-11.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/379c889982dd996b38d06263837001367ddee3b9/photos/mechanical/3OAWN11z-kKozMeE.jpeg?t=179605997181",
+      "labels": [
+        "engine"
+      ],
+      "section": "2011 BMW 135i Convertible",
+      "width": null,
+      "height": null,
+      "bytes": 230468
+    },
+    {
+      "path": "engine-12.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/379c889982dd996b38d06263837001367ddee3b9/photos/mechanical/3OAWN11z-ZBSCKVM.jpeg?t=179605997181",
+      "labels": [
+        "engine"
+      ],
+      "section": "2011 BMW 135i Convertible",
+      "width": null,
+      "height": null,
+      "bytes": 283088
+    },
+    {
+      "path": "exterior-13.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/379c889982dd996b38d06263837001367ddee3b9/photos/exterior/3OAWN11z-fhSbELM.jpeg?t=179605997181",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2011 BMW 135i Convertible",
+      "width": null,
+      "height": null,
+      "bytes": 484731
+    },
+    {
+      "path": "exterior-14.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/379c889982dd996b38d06263837001367ddee3b9/photos/exterior/3OAWN11z-JquFyov.jpeg?t=179605997181",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2011 BMW 135i Convertible",
+      "width": null,
+      "height": null,
+      "bytes": 336977
+    }
+  ],
+  "videos": []
+}
