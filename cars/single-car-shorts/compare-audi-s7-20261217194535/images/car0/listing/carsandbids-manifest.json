@@ -1,0 +1,212 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-17T19:46:31.640Z",
+  "query": "2016 Audi S7",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/3owXzl17/2016-audi-s7",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/3owXzl17/2016-audi-s7",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 235,
+      "sale_price": 15250,
+      "sale_type": "sold",
+      "page_title": "2016 Audi S7"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/3owXzl17/2016-audi-s7",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 15250,
+    "sale_type": "sold",
+    "page_title": "2016 Audi S7",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "detail": 2,
+    "exterior": 227,
+    "interior": 8
+  },
+  "candidate_sections": {
+    "Highlights": 2,
+    "Sold to": 1,
+    "Comments & Bids": 54,
+    "2016 Audi S7": 169,
+    "exterior": 9
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/application/s-vF-2Psu/edit/cLsyU.jpg?t=179640280593",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Audi S7",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 315146
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e09198a654ea5a8d936e6db6bc02aa307f76ad6/photos/application/s-99HdYoU.jpg?t=179538025048",
+      "labels": [
+        "interior"
+      ],
+      "section": "2016 Audi S7",
+      "width": 512,
+      "height": 341,
+      "bytes": 301381
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/8e09198a654ea5a8d936e6db6bc02aa307f76ad6/photos/3ONVzQpv-p3JlZ8K.jpeg",
+      "labels": [
+        "detail",
+        "exterior"
+      ],
+      "error": "Too small: 6510 bytes"
+    },
+    {
+      "path": "exterior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e09198a654ea5a8d936e6db6bc02aa307f76ad6/photos/application/s-AzuH8LX.jpg?t=179538047856",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Audi S7",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 105939
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e09198a654ea5a8d936e6db6bc02aa307f76ad6/photos/application/s-pR7_tMT.jpg?t=179538055049",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Audi S7",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 231319
+    },
+    {
+      "path": "exterior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e09198a654ea5a8d936e6db6bc02aa307f76ad6/photos/application/s-fR39m5X.jpg?t=179538054665",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Audi S7",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 251008
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e09198a654ea5a8d936e6db6bc02aa307f76ad6/photos/application/s-VHcEH0T.jpg?t=179537162098",
+      "labels": [
+        "interior"
+      ],
+      "section": "2016 Audi S7",
+      "width": 512,
+      "height": 341,
+      "bytes": 268116
+    },
+    {
+      "path": "interior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e09198a654ea5a8d936e6db6bc02aa307f76ad6/photos/application/s-hUPq10J.jpg?t=179538022805",
+      "labels": [
+        "interior"
+      ],
+      "section": "2016 Audi S7",
+      "width": 512,
+      "height": 341,
+      "bytes": 234040
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/application/s-X6xLpEH/edit/ROMiW.jpg?t=179635010924",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Audi S7",
+      "width": 512,
+      "height": 341,
+      "bytes": 236123
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/application/s-SltZ8nW/edit/UZm6h.jpg?t=179635012325",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Audi S7",
+      "width": 512,
+      "height": 341,
+      "bytes": 351605
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/application/s-vs4xUWE/edit/hMwqX.jpg?t=179635013645",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Audi S7",
+      "width": 512,
+      "height": 341,
+      "bytes": 295979
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c7387fa5557775cb743f87fc02d6cb831afb20b2/photos/application/s-IqJV8bA/edit/GD0WH.jpg?t=179635015098",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Audi S7",
+      "width": 512,
+      "height": 341,
+      "bytes": 209411
+    },
+    {
+      "path": "exterior-13.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e09198a654ea5a8d936e6db6bc02aa307f76ad6/photos/application/s-cXm1ipY.jpg?t=179538011314",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Audi S7",
+      "width": null,
+      "height": null,
+      "bytes": 328906
+    },
+    {
+      "path": "exterior-14.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8e09198a654ea5a8d936e6db6bc02aa307f76ad6/photos/application/s-X7bWWct.jpg?t=179538011266",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Audi S7",
+      "width": null,
+      "height": null,
+      "bytes": 277574
+    }
+  ],
+  "videos": []
+}
