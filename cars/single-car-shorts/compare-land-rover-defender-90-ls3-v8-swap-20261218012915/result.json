@@ -1,0 +1,2387 @@
+{
+  "compare": {
+    "cars": [
+      {
+        "label": "1996 Land Rover Defender 90 LS3 V8 Swap",
+        "url": "https://carsandbids.com/auctions/rklP7O4N/1996-land-rover-defender-90-ls3-v8-swap",
+        "worth": "$72,500"
+      },
+      {
+        "label": "2019 Mercedes-Benz G550",
+        "url": "https://carsandbids.com/auctions/KmjeApxr/2019-mercedes-benz-g550",
+        "worth": "$73,500"
+      },
+      {
+        "label": "2024 Ineos Grenadier Trialmaster Edition",
+        "url": "https://carsandbids.com/auctions/3RqWkx7D/2024-ineos-grenadier-trialmaster-edition",
+        "worth": "$63,500"
+      }
+    ],
+    "theme": "Three boxy 4x4s on a roughly $65K to $75K budget: LS3-swapped Defender, G-Wagen, or Grenadier?"
+  },
+  "compare_specs": {
+    "cars": [
+      "LAND",
+      "MERCEDES",
+      "INEOS"
+    ],
+    "rows": [
+      {
+        "field": "horsepower",
+        "title": "Power",
+        "values": [
+          "430 hp",
+          "416 hp",
+          "282 hp"
+        ]
+      },
+      {
+        "field": "zero_to_sixty",
+        "title": "0-60",
+        "values": [
+          "",
+          "5.6s",
+          "8.9s"
+        ]
+      },
+      {
+        "field": "price",
+        "title": "Price",
+        "values": [
+          "$72K",
+          "$74K",
+          "$64K"
+        ]
+      }
+    ]
+  },
+  "build_inputs": {
+    "cars": "{\"theme\": \"Three boxy 4x4s for $65K to $75K: a V8-swapped Defender, a G-Wagen, or a Grenadier?\", \"cars\": [{\"url\": \"https://carsandbids.com/auctions/rklP7O4N/1996-land-rover-defender-90-ls3-v8-swap\", \"label\": \"1996 Land Rover Defender 90 LS3 V8 Swap\", \"worth\": \"$72,500\", \"notes\": \"\"}, {\"url\": \"https://carsandbids.com/auctions/KmjeApxr/2019-mercedes-benz-g550\", \"label\": \"2019 Mercedes-Benz G550\", \"worth\": \"$73,500\", \"notes\": \"\"}, {\"url\": \"https://carsandbids.com/auctions/3RqWkx7D/2024-ineos-grenadier-trialmaster-edition\", \"label\": \"2024 Ineos Grenadier Trialmaster Edition\", \"worth\": \"$63,500\", \"notes\": \"\"}]}",
+    "theme": "Three boxy 4x4s for $65K to $75K: a V8-swapped Defender, a G-Wagen, or a Grenadier?",
+    "voice": "onyx"
+  },
+  "title": "Three boxy 4x4s on a roughly $65K to $75K budget: LS3-swapped Defender, G-Wagen, or Grenadier?",
+  "youtube_title": "LS3 Defender vs. G-Wagen vs. Grenadier: Which Boxy 4x4 Would You Buy?",
+  "theme": "Three boxy 4x4s on a roughly $65K to $75K budget: LS3-swapped Defender, G-Wagen, or Grenadier?",
+  "cars": [
+    {
+      "label": "1996 Land Rover Defender 90 LS3 V8 Swap",
+      "horsepower": 430,
+      "zero_to_sixty_seconds": null,
+      "price_today": "Around $72K",
+      "the_catch": "The LS3 is rated at 430 hp, but swap workmanship varies and there's no standard 0\u201360 time."
+    },
+    {
+      "label": "2019 Mercedes-Benz G550",
+      "horsepower": 416,
+      "zero_to_sixty_seconds": 5.6,
+      "price_today": "Around $74K",
+      "the_catch": "Quick, but rated at just 14 mpg combined on premium."
+    },
+    {
+      "label": "2024 Ineos Grenadier Trialmaster Edition",
+      "horsepower": 282,
+      "zero_to_sixty_seconds": 8.9,
+      "price_today": "Around $64K",
+      "the_catch": "The steering doesn't naturally return to center after a turn."
+    }
+  ],
+  "scenes": [
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "Boxy Takes Three Forms",
+      "narration": "Same square shoulders, three ways to spend your money: an LS-swapped Defender, a Mercedes G-Wagen, or an Ineos Grenadier. What matters more, muscle or manners?",
+      "photo_label": null,
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": 1,
+      "headline": "Chevy Brings More Muscle",
+      "narration": "Around seventy-two grand buys the Defender. Chevy rates the LS3 at 430 horsepower, more than either factory engine here. The catch is getting a swap done right.",
+      "photo_label": "LS3 Defender 90",
+      "stat_label": "LS3 engine rating",
+      "stat_value": "430 hp",
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": null,
+      "headline": "Only Two Use Turbos",
+      "narration": "Under the hoods, the Defender has the only V8 without turbos. The G-Wagen doubles up on turbos, while the Grenadier runs a turbo straight-six.",
+      "photo_label": null,
+      "stat_label": "Cylinders, top to bottom",
+      "stat_value": "8 / 8 / 6",
+      "stat_label_2": "Turbos, top to bottom",
+      "stat_value_2": "0 / 2 / 1",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": 2,
+      "headline": "The G550 Drinks Premium",
+      "narration": "The G550 is the priciest at around seventy-four grand. Its 416 horsepower gets it to sixty quicker than the Grenadier, but it drinks. Fourteen miles per gallon combined.",
+      "photo_label": "Mercedes-Benz G550",
+      "stat_label": "Horsepower",
+      "stat_value": "416 hp",
+      "stat_label_2": "EPA combined",
+      "stat_value_2": "14 mpg",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "interior",
+      "focus": 3,
+      "headline": "The Grenadier Costs Least",
+      "narration": "At around sixty-four grand, the Trialmaster is the cheapest. Its 282 horsepower is the least here, and you'll be unwinding the steering yourself after turns.",
+      "photo_label": "Grenadier Trialmaster",
+      "stat_label": "Horsepower",
+      "stat_value": "282 hp",
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "interior",
+      "focus": null,
+      "headline": "The Grenadier Switches Overhead",
+      "narration": "Look inside. The Defender starts with an old-school dash, the Mercedes wraps its dash in leather, and the Grenadier puts switches overhead.",
+      "photo_label": null,
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "One Gets The Garage",
+      "narration": "You've got one garage spot. Which one are you taking?",
+      "photo_label": null,
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    }
+  ],
+  "script": "Same square shoulders, three ways to spend your money: an LS-swapped Defender, a Mercedes G-Wagen, or an Ineos Grenadier. What matters more, muscle or manners? Around seventy-two grand buys the Defender. Chevy rates the LS3 at 430 horsepower, more than either factory engine here. The catch is getting a swap done right. Under the hoods, the Defender has the only V8 without turbos. The G-Wagen doubles up on turbos, while the Grenadier runs a turbo straight-six. The G550 is the priciest at around seventy-four grand. Its 416 horsepower gets it to sixty quicker than the Grenadier, but it drinks. Fourteen miles per gallon combined. At around sixty-four grand, the Trialmaster is the cheapest. Its 282 horsepower is the least here, and you'll be unwinding the steering yourself after turns. Look inside. The Defender starts with an old-school dash, the Mercedes wraps its dash in leather, and the Grenadier puts switches overhead. You've got one garage spot. Which one are you taking?",
+  "voice_preset": "onyx",
+  "tts_speed": null,
+  "narration": {
+    "engine": "gpt-audio",
+    "model": "gpt-audio",
+    "voice": "echo",
+    "pitch": {
+      "measured_hz": 134.45378151260505,
+      "result_hz": 134.45378151260505
+    },
+    "tts_speed": null
+  },
+  "target_duration_seconds": 58.0,
+  "normalized_audio_duration_seconds": 57.69,
+  "audio_path": "/home/runner/work/AI-horror-stories/AI-horror-stories/cars/single-car-shorts/compare-land-rover-defender-90-ls3-v8-swap-20261218012915/narration.mp3",
+  "duration_seconds": 57.69,
+  "mouth_timeline": [
+    {
+      "start": 0.0,
+      "end": 0.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.36,
+      "end": 0.81,
+      "mouth": "small"
+    },
+    {
+      "start": 0.81,
+      "end": 0.99,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.99,
+      "end": 1.08,
+      "mouth": "small"
+    },
+    {
+      "start": 1.08,
+      "end": 1.17,
+      "mouth": "closed"
+    },
+    {
+      "start": 1.17,
+      "end": 1.26,
+      "mouth": "wide"
+    },
+    {
+      "start": 1.26,
+      "end": 1.62,
+      "mouth": "small"
+    },
+    {
+      "start": 1.62,
+      "end": 1.71,
+      "mouth": "closed"
+    },
+    {
+      "start": 1.71,
+      "end": 1.8,
+      "mouth": "small"
+    },
+    {
+      "start": 1.8,
+      "end": 2.07,
+      "mouth": "closed"
+    },
+    {
+      "start": 2.07,
+      "end": 2.16,
+      "mouth": "small"
+    },
+    {
+      "start": 2.16,
+      "end": 2.25,
+      "mouth": "wide"
+    },
+    {
+      "start": 2.25,
+      "end": 2.34,
+      "mouth": "small"
+    },
+    {
+      "start": 2.34,
+      "end": 2.43,
+      "mouth": "wide"
+    },
+    {
+      "start": 2.43,
+      "end": 3.15,
+      "mouth": "small"
+    },
+    {
+      "start": 3.15,
+      "end": 3.42,
+      "mouth": "closed"
+    },
+    {
+      "start": 3.42,
+      "end": 3.6,
+      "mouth": "small"
+    },
+    {
+      "start": 3.6,
+      "end": 3.78,
+      "mouth": "wide"
+    },
+    {
+      "start": 3.78,
+      "end": 3.96,
+      "mouth": "small"
+    },
+    {
+      "start": 3.96,
+      "end": 4.05,
+      "mouth": "wide"
+    },
+    {
+      "start": 4.05,
+      "end": 4.14,
+      "mouth": "closed"
+    },
+    {
+      "start": 4.14,
+      "end": 4.5,
+      "mouth": "small"
+    },
+    {
+      "start": 4.5,
+      "end": 4.68,
+      "mouth": "closed"
+    },
+    {
+      "start": 4.68,
+      "end": 4.95,
+      "mouth": "small"
+    },
+    {
+      "start": 4.95,
+      "end": 5.04,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.04,
+      "end": 5.31,
+      "mouth": "small"
+    },
+    {
+      "start": 5.31,
+      "end": 5.4,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.4,
+      "end": 5.58,
+      "mouth": "small"
+    },
+    {
+      "start": 5.58,
+      "end": 5.94,
+      "mouth": "closed"
+    },
+    {
+      "start": 5.94,
+      "end": 6.21,
+      "mouth": "small"
+    },
+    {
+      "start": 6.21,
+      "end": 6.48,
+      "mouth": "wide"
+    },
+    {
+      "start": 6.48,
+      "end": 6.57,
+      "mouth": "small"
+    },
+    {
+      "start": 6.57,
+      "end": 6.66,
+      "mouth": "wide"
+    },
+    {
+      "start": 6.66,
+      "end": 7.02,
+      "mouth": "small"
+    },
+    {
+      "start": 7.02,
+      "end": 7.29,
+      "mouth": "closed"
+    },
+    {
+      "start": 7.29,
+      "end": 7.47,
+      "mouth": "wide"
+    },
+    {
+      "start": 7.47,
+      "end": 8.01,
+      "mouth": "small"
+    },
+    {
+      "start": 8.01,
+      "end": 8.28,
+      "mouth": "closed"
+    },
+    {
+      "start": 8.28,
+      "end": 8.37,
+      "mouth": "small"
+    },
+    {
+      "start": 8.37,
+      "end": 8.46,
+      "mouth": "wide"
+    },
+    {
+      "start": 8.46,
+      "end": 8.73,
+      "mouth": "small"
+    },
+    {
+      "start": 8.73,
+      "end": 8.91,
+      "mouth": "closed"
+    },
+    {
+      "start": 8.91,
+      "end": 9.27,
+      "mouth": "small"
+    },
+    {
+      "start": 9.27,
+      "end": 9.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 9.36,
+      "end": 9.45,
+      "mouth": "small"
+    },
+    {
+      "start": 9.45,
+      "end": 9.72,
+      "mouth": "closed"
+    },
+    {
+      "start": 9.72,
+      "end": 10.53,
+      "mouth": "small"
+    },
+    {
+      "start": 10.53,
+      "end": 10.62,
+      "mouth": "closed"
+    },
+    {
+      "start": 10.62,
+      "end": 11.07,
+      "mouth": "small"
+    },
+    {
+      "start": 11.07,
+      "end": 11.25,
+      "mouth": "closed"
+    },
+    {
+      "start": 11.25,
+      "end": 11.88,
+      "mouth": "small"
+    },
+    {
+      "start": 11.88,
+      "end": 12.24,
+      "mouth": "closed"
+    },
+    {
+      "start": 12.24,
+      "end": 12.33,
+      "mouth": "small"
+    },
+    {
+      "start": 12.33,
+      "end": 12.42,
+      "mouth": "wide"
+    },
+    {
+      "start": 12.42,
+      "end": 12.6,
+      "mouth": "small"
+    },
+    {
+      "start": 12.6,
+      "end": 12.69,
+      "mouth": "wide"
+    },
+    {
+      "start": 12.69,
+      "end": 13.05,
+      "mouth": "small"
+    },
+    {
+      "start": 13.05,
+      "end": 13.14,
+      "mouth": "wide"
+    },
+    {
+      "start": 13.14,
+      "end": 13.5,
+      "mouth": "small"
+    },
+    {
+      "start": 13.5,
+      "end": 13.59,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.59,
+      "end": 13.68,
+      "mouth": "small"
+    },
+    {
+      "start": 13.68,
+      "end": 13.86,
+      "mouth": "wide"
+    },
+    {
+      "start": 13.86,
+      "end": 14.76,
+      "mouth": "small"
+    },
+    {
+      "start": 14.76,
+      "end": 15.03,
+      "mouth": "closed"
+    },
+    {
+      "start": 15.03,
+      "end": 15.12,
+      "mouth": "small"
+    },
+    {
+      "start": 15.12,
+      "end": 15.21,
+      "mouth": "wide"
+    },
+    {
+      "start": 15.21,
+      "end": 15.39,
+      "mouth": "small"
+    },
+    {
+      "start": 15.39,
+      "end": 15.48,
+      "mouth": "closed"
+    },
+    {
+      "start": 15.48,
+      "end": 15.57,
+      "mouth": "small"
+    },
+    {
+      "start": 15.57,
+      "end": 15.75,
+      "mouth": "wide"
+    },
+    {
+      "start": 15.75,
+      "end": 15.84,
+      "mouth": "small"
+    },
+    {
+      "start": 15.84,
+      "end": 15.93,
+      "mouth": "wide"
+    },
+    {
+      "start": 15.93,
+      "end": 16.02,
+      "mouth": "closed"
+    },
+    {
+      "start": 16.02,
+      "end": 16.65,
+      "mouth": "small"
+    },
+    {
+      "start": 16.65,
+      "end": 17.01,
+      "mouth": "closed"
+    },
+    {
+      "start": 17.01,
+      "end": 17.1,
+      "mouth": "small"
+    },
+    {
+      "start": 17.1,
+      "end": 17.19,
+      "mouth": "closed"
+    },
+    {
+      "start": 17.19,
+      "end": 17.28,
+      "mouth": "small"
+    },
+    {
+      "start": 17.28,
+      "end": 17.37,
+      "mouth": "wide"
+    },
+    {
+      "start": 17.37,
+      "end": 17.55,
+      "mouth": "small"
+    },
+    {
+      "start": 17.55,
+      "end": 17.73,
+      "mouth": "closed"
+    },
+    {
+      "start": 17.73,
+      "end": 18.0,
+      "mouth": "small"
+    },
+    {
+      "start": 18.0,
+      "end": 18.09,
+      "mouth": "wide"
+    },
+    {
+      "start": 18.09,
+      "end": 18.36,
+      "mouth": "small"
+    },
+    {
+      "start": 18.36,
+      "end": 18.54,
+      "mouth": "wide"
+    },
+    {
+      "start": 18.54,
+      "end": 18.63,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.63,
+      "end": 18.99,
+      "mouth": "small"
+    },
+    {
+      "start": 18.99,
+      "end": 19.35,
+      "mouth": "closed"
+    },
+    {
+      "start": 19.35,
+      "end": 19.71,
+      "mouth": "wide"
+    },
+    {
+      "start": 19.71,
+      "end": 19.89,
+      "mouth": "small"
+    },
+    {
+      "start": 19.89,
+      "end": 19.98,
+      "mouth": "closed"
+    },
+    {
+      "start": 19.98,
+      "end": 20.07,
+      "mouth": "small"
+    },
+    {
+      "start": 20.07,
+      "end": 20.25,
+      "mouth": "closed"
+    },
+    {
+      "start": 20.25,
+      "end": 20.34,
+      "mouth": "small"
+    },
+    {
+      "start": 20.34,
+      "end": 20.43,
+      "mouth": "wide"
+    },
+    {
+      "start": 20.43,
+      "end": 20.52,
+      "mouth": "small"
+    },
+    {
+      "start": 20.52,
+      "end": 20.61,
+      "mouth": "wide"
+    },
+    {
+      "start": 20.61,
+      "end": 20.7,
+      "mouth": "small"
+    },
+    {
+      "start": 20.7,
+      "end": 20.88,
+      "mouth": "wide"
+    },
+    {
+      "start": 20.88,
+      "end": 21.06,
+      "mouth": "small"
+    },
+    {
+      "start": 21.06,
+      "end": 21.15,
+      "mouth": "closed"
+    },
+    {
+      "start": 21.15,
+      "end": 21.33,
+      "mouth": "wide"
+    },
+    {
+      "start": 21.33,
+      "end": 21.69,
+      "mouth": "small"
+    },
+    {
+      "start": 21.69,
+      "end": 21.78,
+      "mouth": "wide"
+    },
+    {
+      "start": 21.78,
+      "end": 22.14,
+      "mouth": "small"
+    },
+    {
+      "start": 22.14,
+      "end": 22.23,
+      "mouth": "closed"
+    },
+    {
+      "start": 22.23,
+      "end": 22.5,
+      "mouth": "small"
+    },
+    {
+      "start": 22.5,
+      "end": 22.86,
+      "mouth": "closed"
+    },
+    {
+      "start": 22.86,
+      "end": 23.58,
+      "mouth": "small"
+    },
+    {
+      "start": 23.58,
+      "end": 23.94,
+      "mouth": "closed"
+    },
+    {
+      "start": 23.94,
+      "end": 24.21,
+      "mouth": "small"
+    },
+    {
+      "start": 24.21,
+      "end": 24.3,
+      "mouth": "wide"
+    },
+    {
+      "start": 24.3,
+      "end": 24.84,
+      "mouth": "small"
+    },
+    {
+      "start": 24.84,
+      "end": 25.11,
+      "mouth": "closed"
+    },
+    {
+      "start": 25.11,
+      "end": 25.38,
+      "mouth": "small"
+    },
+    {
+      "start": 25.38,
+      "end": 25.47,
+      "mouth": "closed"
+    },
+    {
+      "start": 25.47,
+      "end": 25.56,
+      "mouth": "small"
+    },
+    {
+      "start": 25.56,
+      "end": 25.65,
+      "mouth": "wide"
+    },
+    {
+      "start": 25.65,
+      "end": 26.01,
+      "mouth": "small"
+    },
+    {
+      "start": 26.01,
+      "end": 26.19,
+      "mouth": "closed"
+    },
+    {
+      "start": 26.19,
+      "end": 26.28,
+      "mouth": "small"
+    },
+    {
+      "start": 26.28,
+      "end": 26.37,
+      "mouth": "wide"
+    },
+    {
+      "start": 26.37,
+      "end": 26.64,
+      "mouth": "small"
+    },
+    {
+      "start": 26.64,
+      "end": 26.73,
+      "mouth": "wide"
+    },
+    {
+      "start": 26.73,
+      "end": 26.82,
+      "mouth": "small"
+    },
+    {
+      "start": 26.82,
+      "end": 26.91,
+      "mouth": "wide"
+    },
+    {
+      "start": 26.91,
+      "end": 27.18,
+      "mouth": "small"
+    },
+    {
+      "start": 27.18,
+      "end": 27.27,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.27,
+      "end": 27.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.36,
+      "end": 27.54,
+      "mouth": "small"
+    },
+    {
+      "start": 27.54,
+      "end": 27.63,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.63,
+      "end": 27.72,
+      "mouth": "small"
+    },
+    {
+      "start": 27.72,
+      "end": 27.99,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.99,
+      "end": 28.44,
+      "mouth": "small"
+    },
+    {
+      "start": 28.44,
+      "end": 28.53,
+      "mouth": "wide"
+    },
+    {
+      "start": 28.53,
+      "end": 29.16,
+      "mouth": "small"
+    },
+    {
+      "start": 29.16,
+      "end": 29.25,
+      "mouth": "closed"
+    },
+    {
+      "start": 29.25,
+      "end": 29.34,
+      "mouth": "small"
+    },
+    {
+      "start": 29.34,
+      "end": 29.43,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.43,
+      "end": 29.61,
+      "mouth": "small"
+    },
+    {
+      "start": 29.61,
+      "end": 29.7,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.7,
+      "end": 30.69,
+      "mouth": "small"
+    },
+    {
+      "start": 30.69,
+      "end": 30.78,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.78,
+      "end": 30.87,
+      "mouth": "closed"
+    },
+    {
+      "start": 30.87,
+      "end": 31.05,
+      "mouth": "small"
+    },
+    {
+      "start": 31.05,
+      "end": 31.41,
+      "mouth": "closed"
+    },
+    {
+      "start": 31.41,
+      "end": 31.59,
+      "mouth": "small"
+    },
+    {
+      "start": 31.59,
+      "end": 31.68,
+      "mouth": "closed"
+    },
+    {
+      "start": 31.68,
+      "end": 31.86,
+      "mouth": "wide"
+    },
+    {
+      "start": 31.86,
+      "end": 33.21,
+      "mouth": "small"
+    },
+    {
+      "start": 33.21,
+      "end": 33.39,
+      "mouth": "closed"
+    },
+    {
+      "start": 33.39,
+      "end": 33.48,
+      "mouth": "wide"
+    },
+    {
+      "start": 33.48,
+      "end": 33.93,
+      "mouth": "small"
+    },
+    {
+      "start": 33.93,
+      "end": 34.02,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.02,
+      "end": 34.29,
+      "mouth": "small"
+    },
+    {
+      "start": 34.29,
+      "end": 34.38,
+      "mouth": "closed"
+    },
+    {
+      "start": 34.38,
+      "end": 34.47,
+      "mouth": "small"
+    },
+    {
+      "start": 34.47,
+      "end": 34.56,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.56,
+      "end": 34.65,
+      "mouth": "small"
+    },
+    {
+      "start": 34.65,
+      "end": 34.74,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.74,
+      "end": 35.46,
+      "mouth": "small"
+    },
+    {
+      "start": 35.46,
+      "end": 35.73,
+      "mouth": "closed"
+    },
+    {
+      "start": 35.73,
+      "end": 36.0,
+      "mouth": "small"
+    },
+    {
+      "start": 36.0,
+      "end": 36.09,
+      "mouth": "closed"
+    },
+    {
+      "start": 36.09,
+      "end": 36.36,
+      "mouth": "small"
+    },
+    {
+      "start": 36.36,
+      "end": 36.45,
+      "mouth": "closed"
+    },
+    {
+      "start": 36.45,
+      "end": 36.54,
+      "mouth": "small"
+    },
+    {
+      "start": 36.54,
+      "end": 36.9,
+      "mouth": "closed"
+    },
+    {
+      "start": 36.9,
+      "end": 36.99,
+      "mouth": "wide"
+    },
+    {
+      "start": 36.99,
+      "end": 37.17,
+      "mouth": "small"
+    },
+    {
+      "start": 37.17,
+      "end": 37.26,
+      "mouth": "wide"
+    },
+    {
+      "start": 37.26,
+      "end": 37.44,
+      "mouth": "small"
+    },
+    {
+      "start": 37.44,
+      "end": 37.53,
+      "mouth": "wide"
+    },
+    {
+      "start": 37.53,
+      "end": 38.34,
+      "mouth": "small"
+    },
+    {
+      "start": 38.34,
+      "end": 38.7,
+      "mouth": "closed"
+    },
+    {
+      "start": 38.7,
+      "end": 38.79,
+      "mouth": "small"
+    },
+    {
+      "start": 38.79,
+      "end": 38.97,
+      "mouth": "wide"
+    },
+    {
+      "start": 38.97,
+      "end": 39.6,
+      "mouth": "small"
+    },
+    {
+      "start": 39.6,
+      "end": 39.69,
+      "mouth": "wide"
+    },
+    {
+      "start": 39.69,
+      "end": 39.78,
+      "mouth": "closed"
+    },
+    {
+      "start": 39.78,
+      "end": 39.87,
+      "mouth": "wide"
+    },
+    {
+      "start": 39.87,
+      "end": 40.05,
+      "mouth": "small"
+    },
+    {
+      "start": 40.05,
+      "end": 40.23,
+      "mouth": "closed"
+    },
+    {
+      "start": 40.23,
+      "end": 40.5,
+      "mouth": "small"
+    },
+    {
+      "start": 40.5,
+      "end": 40.68,
+      "mouth": "wide"
+    },
+    {
+      "start": 40.68,
+      "end": 40.77,
+      "mouth": "small"
+    },
+    {
+      "start": 40.77,
+      "end": 40.86,
+      "mouth": "wide"
+    },
+    {
+      "start": 40.86,
+      "end": 41.85,
+      "mouth": "small"
+    },
+    {
+      "start": 41.85,
+      "end": 42.12,
+      "mouth": "closed"
+    },
+    {
+      "start": 42.12,
+      "end": 42.39,
+      "mouth": "small"
+    },
+    {
+      "start": 42.39,
+      "end": 42.75,
+      "mouth": "wide"
+    },
+    {
+      "start": 42.75,
+      "end": 42.93,
+      "mouth": "small"
+    },
+    {
+      "start": 42.93,
+      "end": 43.02,
+      "mouth": "wide"
+    },
+    {
+      "start": 43.02,
+      "end": 43.2,
+      "mouth": "small"
+    },
+    {
+      "start": 43.2,
+      "end": 43.38,
+      "mouth": "wide"
+    },
+    {
+      "start": 43.38,
+      "end": 43.74,
+      "mouth": "small"
+    },
+    {
+      "start": 43.74,
+      "end": 43.83,
+      "mouth": "wide"
+    },
+    {
+      "start": 43.83,
+      "end": 43.92,
+      "mouth": "small"
+    },
+    {
+      "start": 43.92,
+      "end": 44.1,
+      "mouth": "closed"
+    },
+    {
+      "start": 44.1,
+      "end": 44.28,
+      "mouth": "small"
+    },
+    {
+      "start": 44.28,
+      "end": 44.37,
+      "mouth": "wide"
+    },
+    {
+      "start": 44.37,
+      "end": 44.46,
+      "mouth": "small"
+    },
+    {
+      "start": 44.46,
+      "end": 44.55,
+      "mouth": "wide"
+    },
+    {
+      "start": 44.55,
+      "end": 44.91,
+      "mouth": "small"
+    },
+    {
+      "start": 44.91,
+      "end": 45.18,
+      "mouth": "closed"
+    },
+    {
+      "start": 45.18,
+      "end": 45.27,
+      "mouth": "small"
+    },
+    {
+      "start": 45.27,
+      "end": 45.54,
+      "mouth": "wide"
+    },
+    {
+      "start": 45.54,
+      "end": 45.72,
+      "mouth": "small"
+    },
+    {
+      "start": 45.72,
+      "end": 46.17,
+      "mouth": "wide"
+    },
+    {
+      "start": 46.17,
+      "end": 46.8,
+      "mouth": "small"
+    },
+    {
+      "start": 46.8,
+      "end": 46.98,
+      "mouth": "wide"
+    },
+    {
+      "start": 46.98,
+      "end": 47.07,
+      "mouth": "closed"
+    },
+    {
+      "start": 47.07,
+      "end": 47.79,
+      "mouth": "small"
+    },
+    {
+      "start": 47.79,
+      "end": 48.15,
+      "mouth": "closed"
+    },
+    {
+      "start": 48.15,
+      "end": 48.24,
+      "mouth": "wide"
+    },
+    {
+      "start": 48.24,
+      "end": 48.33,
+      "mouth": "small"
+    },
+    {
+      "start": 48.33,
+      "end": 48.42,
+      "mouth": "wide"
+    },
+    {
+      "start": 48.42,
+      "end": 48.51,
+      "mouth": "small"
+    },
+    {
+      "start": 48.51,
+      "end": 48.6,
+      "mouth": "wide"
+    },
+    {
+      "start": 48.6,
+      "end": 48.69,
+      "mouth": "small"
+    },
+    {
+      "start": 48.69,
+      "end": 49.05,
+      "mouth": "closed"
+    },
+    {
+      "start": 49.05,
+      "end": 49.23,
+      "mouth": "small"
+    },
+    {
+      "start": 49.23,
+      "end": 49.32,
+      "mouth": "closed"
+    },
+    {
+      "start": 49.32,
+      "end": 49.68,
+      "mouth": "small"
+    },
+    {
+      "start": 49.68,
+      "end": 49.86,
+      "mouth": "closed"
+    },
+    {
+      "start": 49.86,
+      "end": 49.95,
+      "mouth": "small"
+    },
+    {
+      "start": 49.95,
+      "end": 50.04,
+      "mouth": "wide"
+    },
+    {
+      "start": 50.04,
+      "end": 50.49,
+      "mouth": "small"
+    },
+    {
+      "start": 50.49,
+      "end": 50.58,
+      "mouth": "wide"
+    },
+    {
+      "start": 50.58,
+      "end": 51.3,
+      "mouth": "small"
+    },
+    {
+      "start": 51.3,
+      "end": 51.48,
+      "mouth": "closed"
+    },
+    {
+      "start": 51.48,
+      "end": 51.84,
+      "mouth": "small"
+    },
+    {
+      "start": 51.84,
+      "end": 51.93,
+      "mouth": "wide"
+    },
+    {
+      "start": 51.93,
+      "end": 52.2,
+      "mouth": "small"
+    },
+    {
+      "start": 52.2,
+      "end": 52.29,
+      "mouth": "wide"
+    },
+    {
+      "start": 52.29,
+      "end": 52.65,
+      "mouth": "small"
+    },
+    {
+      "start": 52.65,
+      "end": 52.74,
+      "mouth": "wide"
+    },
+    {
+      "start": 52.74,
+      "end": 53.1,
+      "mouth": "small"
+    },
+    {
+      "start": 53.1,
+      "end": 53.19,
+      "mouth": "wide"
+    },
+    {
+      "start": 53.19,
+      "end": 53.37,
+      "mouth": "small"
+    },
+    {
+      "start": 53.37,
+      "end": 53.55,
+      "mouth": "closed"
+    },
+    {
+      "start": 53.55,
+      "end": 53.91,
+      "mouth": "small"
+    },
+    {
+      "start": 53.91,
+      "end": 54.0,
+      "mouth": "wide"
+    },
+    {
+      "start": 54.0,
+      "end": 54.18,
+      "mouth": "small"
+    },
+    {
+      "start": 54.18,
+      "end": 54.27,
+      "mouth": "wide"
+    },
+    {
+      "start": 54.27,
+      "end": 54.36,
+      "mouth": "small"
+    },
+    {
+      "start": 54.36,
+      "end": 54.54,
+      "mouth": "closed"
+    },
+    {
+      "start": 54.54,
+      "end": 54.9,
+      "mouth": "small"
+    },
+    {
+      "start": 54.9,
+      "end": 54.99,
+      "mouth": "wide"
+    },
+    {
+      "start": 54.99,
+      "end": 55.26,
+      "mouth": "small"
+    },
+    {
+      "start": 55.26,
+      "end": 55.35,
+      "mouth": "wide"
+    },
+    {
+      "start": 55.35,
+      "end": 55.62,
+      "mouth": "small"
+    },
+    {
+      "start": 55.62,
+      "end": 55.89,
+      "mouth": "closed"
+    },
+    {
+      "start": 55.89,
+      "end": 56.07,
+      "mouth": "small"
+    },
+    {
+      "start": 56.07,
+      "end": 56.16,
+      "mouth": "wide"
+    },
+    {
+      "start": 56.16,
+      "end": 56.25,
+      "mouth": "small"
+    },
+    {
+      "start": 56.25,
+      "end": 56.34,
+      "mouth": "closed"
+    },
+    {
+      "start": 56.34,
+      "end": 56.43,
+      "mouth": "small"
+    },
+    {
+      "start": 56.43,
+      "end": 56.88,
+      "mouth": "wide"
+    },
+    {
+      "start": 56.88,
+      "end": 57.24,
+      "mouth": "small"
+    },
+    {
+      "start": 57.24,
+      "end": 57.69,
+      "mouth": "closed"
+    }
+  ],
+  "word_timeline": [
+    {
+      "word": "Same",
+      "start": 0.0,
+      "end": 0.800000011920929
+    },
+    {
+      "word": "square",
+      "start": 0.800000011920929,
+      "end": 1.4199999570846558
+    },
+    {
+      "word": "shoulders",
+      "start": 1.4199999570846558,
+      "end": 1.7799999713897705
+    },
+    {
+      "word": "Three",
+      "start": 2.2799999713897705,
+      "end": 2.2799999713897705
+    },
+    {
+      "word": "ways",
+      "start": 2.2799999713897705,
+      "end": 2.5199999809265137
+    },
+    {
+      "word": "to",
+      "start": 2.5199999809265137,
+      "end": 2.9000000953674316
+    },
+    {
+      "word": "spend",
+      "start": 2.9000000953674316,
+      "end": 2.9000000953674316
+    },
+    {
+      "word": "your",
+      "start": 2.9000000953674316,
+      "end": 3.2200000286102295
+    },
+    {
+      "word": "money",
+      "start": 3.2200000286102295,
+      "end": 3.2200000286102295
+    },
+    {
+      "word": "An",
+      "start": 3.5799999237060547,
+      "end": 3.5799999237060547
+    },
+    {
+      "word": "LS",
+      "start": 3.5799999237060547,
+      "end": 3.859999895095825
+    },
+    {
+      "word": "swap",
+      "start": 3.859999895095825,
+      "end": 4.119999885559082
+    },
+    {
+      "word": "Defender",
+      "start": 4.119999885559082,
+      "end": 4.5
+    },
+    {
+      "word": "a",
+      "start": 4.699999809265137,
+      "end": 4.880000114440918
+    },
+    {
+      "word": "Mercedes",
+      "start": 4.880000114440918,
+      "end": 5.199999809265137
+    },
+    {
+      "word": "G",
+      "start": 5.199999809265137,
+      "end": 5.539999961853027
+    },
+    {
+      "word": "Wagon",
+      "start": 5.539999961853027,
+      "end": 5.699999809265137
+    },
+    {
+      "word": "or",
+      "start": 5.900000095367432,
+      "end": 6.239999771118164
+    },
+    {
+      "word": "an",
+      "start": 6.239999771118164,
+      "end": 6.360000133514404
+    },
+    {
+      "word": "Ineos",
+      "start": 6.360000133514404,
+      "end": 6.519999980926514
+    },
+    {
+      "word": "Grenadier",
+      "start": 6.519999980926514,
+      "end": 6.900000095367432
+    },
+    {
+      "word": "What",
+      "start": 7.320000171661377,
+      "end": 7.539999961853027
+    },
+    {
+      "word": "matters",
+      "start": 7.539999961853027,
+      "end": 7.800000190734863
+    },
+    {
+      "word": "more",
+      "start": 7.800000190734863,
+      "end": 8.15999984741211
+    },
+    {
+      "word": "muscle",
+      "start": 8.5,
+      "end": 8.680000305175781
+    },
+    {
+      "word": "or",
+      "start": 8.680000305175781,
+      "end": 9.119999885559082
+    },
+    {
+      "word": "manners",
+      "start": 9.119999885559082,
+      "end": 9.420000076293945
+    },
+    {
+      "word": "Around",
+      "start": 9.779999732971191,
+      "end": 10.100000381469727
+    },
+    {
+      "word": "72",
+      "start": 10.100000381469727,
+      "end": 10.680000305175781
+    },
+    {
+      "word": "000",
+      "start": 10.680000305175781,
+      "end": 11.020000457763672
+    },
+    {
+      "word": "buys",
+      "start": 11.020000457763672,
+      "end": 11.479999542236328
+    },
+    {
+      "word": "the",
+      "start": 11.479999542236328,
+      "end": 11.920000076293945
+    },
+    {
+      "word": "Defender",
+      "start": 11.920000076293945,
+      "end": 11.960000038146973
+    },
+    {
+      "word": "Chevy",
+      "start": 12.34000015258789,
+      "end": 12.539999961853027
+    },
+    {
+      "word": "rates",
+      "start": 12.539999961853027,
+      "end": 12.800000190734863
+    },
+    {
+      "word": "the",
+      "start": 12.800000190734863,
+      "end": 13.039999961853027
+    },
+    {
+      "word": "LS3",
+      "start": 13.039999961853027,
+      "end": 13.460000038146973
+    },
+    {
+      "word": "at",
+      "start": 13.460000038146973,
+      "end": 13.65999984741211
+    },
+    {
+      "word": "430",
+      "start": 13.65999984741211,
+      "end": 14.359999656677246
+    },
+    {
+      "word": "horsepower",
+      "start": 14.359999656677246,
+      "end": 14.779999732971191
+    },
+    {
+      "word": "more",
+      "start": 15.100000381469727,
+      "end": 15.239999771118164
+    },
+    {
+      "word": "than",
+      "start": 15.239999771118164,
+      "end": 15.359999656677246
+    },
+    {
+      "word": "either",
+      "start": 15.359999656677246,
+      "end": 15.800000190734863
+    },
+    {
+      "word": "factory",
+      "start": 15.800000190734863,
+      "end": 16.139999389648438
+    },
+    {
+      "word": "engine",
+      "start": 16.139999389648438,
+      "end": 16.420000076293945
+    },
+    {
+      "word": "here",
+      "start": 16.420000076293945,
+      "end": 16.719999313354492
+    },
+    {
+      "word": "The",
+      "start": 16.979999542236328,
+      "end": 17.200000762939453
+    },
+    {
+      "word": "catch",
+      "start": 17.200000762939453,
+      "end": 17.579999923706055
+    },
+    {
+      "word": "is",
+      "start": 17.579999923706055,
+      "end": 17.920000076293945
+    },
+    {
+      "word": "getting",
+      "start": 17.920000076293945,
+      "end": 18.15999984741211
+    },
+    {
+      "word": "a",
+      "start": 18.15999984741211,
+      "end": 18.579999923706055
+    },
+    {
+      "word": "swap",
+      "start": 18.579999923706055,
+      "end": 18.579999923706055
+    },
+    {
+      "word": "done",
+      "start": 18.579999923706055,
+      "end": 18.799999237060547
+    },
+    {
+      "word": "right",
+      "start": 18.799999237060547,
+      "end": 19.100000381469727
+    },
+    {
+      "word": "Under",
+      "start": 19.440000534057617,
+      "end": 19.579999923706055
+    },
+    {
+      "word": "the",
+      "start": 19.579999923706055,
+      "end": 19.940000534057617
+    },
+    {
+      "word": "hoods",
+      "start": 19.940000534057617,
+      "end": 20.280000686645508
+    },
+    {
+      "word": "the",
+      "start": 20.280000686645508,
+      "end": 20.440000534057617
+    },
+    {
+      "word": "Defender",
+      "start": 20.440000534057617,
+      "end": 20.700000762939453
+    },
+    {
+      "word": "has",
+      "start": 20.700000762939453,
+      "end": 20.940000534057617
+    },
+    {
+      "word": "the",
+      "start": 20.940000534057617,
+      "end": 21.1200008392334
+    },
+    {
+      "word": "only",
+      "start": 21.1200008392334,
+      "end": 21.520000457763672
+    },
+    {
+      "word": "V8",
+      "start": 21.520000457763672,
+      "end": 21.84000015258789
+    },
+    {
+      "word": "without",
+      "start": 21.84000015258789,
+      "end": 22.200000762939453
+    },
+    {
+      "word": "turbos",
+      "start": 22.200000762939453,
+      "end": 22.600000381469727
+    },
+    {
+      "word": "The",
+      "start": 22.719999313354492,
+      "end": 23.100000381469727
+    },
+    {
+      "word": "G",
+      "start": 23.100000381469727,
+      "end": 23.3799991607666
+    },
+    {
+      "word": "Wagon",
+      "start": 23.3799991607666,
+      "end": 23.6200008392334
+    },
+    {
+      "word": "doubles",
+      "start": 23.6200008392334,
+      "end": 24.18000030517578
+    },
+    {
+      "word": "up",
+      "start": 24.18000030517578,
+      "end": 24.420000076293945
+    },
+    {
+      "word": "on",
+      "start": 24.420000076293945,
+      "end": 24.700000762939453
+    },
+    {
+      "word": "turbos",
+      "start": 24.700000762939453,
+      "end": 24.899999618530273
+    },
+    {
+      "word": "while",
+      "start": 25.020000457763672,
+      "end": 25.31999969482422
+    },
+    {
+      "word": "the",
+      "start": 25.31999969482422,
+      "end": 25.600000381469727
+    },
+    {
+      "word": "Grenadier",
+      "start": 25.600000381469727,
+      "end": 25.959999084472656
+    },
+    {
+      "word": "runs",
+      "start": 25.959999084472656,
+      "end": 26.440000534057617
+    },
+    {
+      "word": "a",
+      "start": 26.440000534057617,
+      "end": 26.65999984741211
+    },
+    {
+      "word": "turbo",
+      "start": 26.65999984741211,
+      "end": 26.979999542236328
+    },
+    {
+      "word": "straight",
+      "start": 26.979999542236328,
+      "end": 27.360000610351562
+    },
+    {
+      "word": "six",
+      "start": 27.360000610351562,
+      "end": 27.68000030517578
+    },
+    {
+      "word": "The",
+      "start": 27.68000030517578,
+      "end": 28.1200008392334
+    },
+    {
+      "word": "G550",
+      "start": 28.1200008392334,
+      "end": 28.899999618530273
+    },
+    {
+      "word": "is",
+      "start": 28.899999618530273,
+      "end": 29.100000381469727
+    },
+    {
+      "word": "the",
+      "start": 29.100000381469727,
+      "end": 29.540000915527344
+    },
+    {
+      "word": "priciest",
+      "start": 29.540000915527344,
+      "end": 29.68000030517578
+    },
+    {
+      "word": "at",
+      "start": 29.68000030517578,
+      "end": 29.920000076293945
+    },
+    {
+      "word": "around",
+      "start": 29.920000076293945,
+      "end": 30.260000228881836
+    },
+    {
+      "word": "74",
+      "start": 30.260000228881836,
+      "end": 30.84000015258789
+    },
+    {
+      "word": "000",
+      "start": 30.84000015258789,
+      "end": 30.920000076293945
+    },
+    {
+      "word": "Its",
+      "start": 31.459999084472656,
+      "end": 31.639999389648438
+    },
+    {
+      "word": "416",
+      "start": 31.639999389648438,
+      "end": 32.619998931884766
+    },
+    {
+      "word": "horsepower",
+      "start": 32.619998931884766,
+      "end": 33.13999938964844
+    },
+    {
+      "word": "gets",
+      "start": 33.13999938964844,
+      "end": 33.560001373291016
+    },
+    {
+      "word": "it",
+      "start": 33.560001373291016,
+      "end": 33.70000076293945
+    },
+    {
+      "word": "to",
+      "start": 33.70000076293945,
+      "end": 33.959999084472656
+    },
+    {
+      "word": "60",
+      "start": 33.959999084472656,
+      "end": 34.2599983215332
+    },
+    {
+      "word": "quicker",
+      "start": 34.2599983215332,
+      "end": 34.70000076293945
+    },
+    {
+      "word": "than",
+      "start": 34.70000076293945,
+      "end": 34.91999816894531
+    },
+    {
+      "word": "the",
+      "start": 34.91999816894531,
+      "end": 35.380001068115234
+    },
+    {
+      "word": "Grenadier",
+      "start": 35.380001068115234,
+      "end": 35.380001068115234
+    },
+    {
+      "word": "when",
+      "start": 35.779998779296875,
+      "end": 35.91999816894531
+    },
+    {
+      "word": "it",
+      "start": 35.91999816894531,
+      "end": 36.47999954223633
+    },
+    {
+      "word": "drinks",
+      "start": 36.47999954223633,
+      "end": 36.47999954223633
+    },
+    {
+      "word": "14",
+      "start": 36.84000015258789,
+      "end": 37.29999923706055
+    },
+    {
+      "word": "miles",
+      "start": 37.29999923706055,
+      "end": 37.560001373291016
+    },
+    {
+      "word": "per",
+      "start": 37.560001373291016,
+      "end": 38.02000045776367
+    },
+    {
+      "word": "gallon",
+      "start": 38.02000045776367,
+      "end": 38.02000045776367
+    },
+    {
+      "word": "combined",
+      "start": 38.02000045776367,
+      "end": 38.439998626708984
+    },
+    {
+      "word": "At",
+      "start": 38.779998779296875,
+      "end": 38.880001068115234
+    },
+    {
+      "word": "around",
+      "start": 38.880001068115234,
+      "end": 39.13999938964844
+    },
+    {
+      "word": "64",
+      "start": 39.13999938964844,
+      "end": 39.7599983215332
+    },
+    {
+      "word": "000",
+      "start": 39.7599983215332,
+      "end": 39.97999954223633
+    },
+    {
+      "word": "the",
+      "start": 40.13999938964844,
+      "end": 40.540000915527344
+    },
+    {
+      "word": "Trialmaster",
+      "start": 40.540000915527344,
+      "end": 41.02000045776367
+    },
+    {
+      "word": "is",
+      "start": 41.02000045776367,
+      "end": 41.2599983215332
+    },
+    {
+      "word": "the",
+      "start": 41.2599983215332,
+      "end": 41.81999969482422
+    },
+    {
+      "word": "cheapest",
+      "start": 41.81999969482422,
+      "end": 41.81999969482422
+    },
+    {
+      "word": "Its",
+      "start": 42.18000030517578,
+      "end": 42.779998779296875
+    },
+    {
+      "word": "282",
+      "start": 42.779998779296875,
+      "end": 43.380001068115234
+    },
+    {
+      "word": "horsepower",
+      "start": 43.380001068115234,
+      "end": 43.81999969482422
+    },
+    {
+      "word": "is",
+      "start": 43.81999969482422,
+      "end": 44.2400016784668
+    },
+    {
+      "word": "the",
+      "start": 44.2400016784668,
+      "end": 44.5
+    },
+    {
+      "word": "least",
+      "start": 44.5,
+      "end": 44.70000076293945
+    },
+    {
+      "word": "here",
+      "start": 44.70000076293945,
+      "end": 44.97999954223633
+    },
+    {
+      "word": "and",
+      "start": 45.0,
+      "end": 45.36000061035156
+    },
+    {
+      "word": "you'll",
+      "start": 45.36000061035156,
+      "end": 45.459999084472656
+    },
+    {
+      "word": "be",
+      "start": 45.459999084472656,
+      "end": 45.84000015258789
+    },
+    {
+      "word": "unwinding",
+      "start": 45.84000015258789,
+      "end": 46.099998474121094
+    },
+    {
+      "word": "the",
+      "start": 46.099998474121094,
+      "end": 46.380001068115234
+    },
+    {
+      "word": "steaming",
+      "start": 46.380001068115234,
+      "end": 46.58000183105469
+    },
+    {
+      "word": "yourself",
+      "start": 46.58000183105469,
+      "end": 47.099998474121094
+    },
+    {
+      "word": "after",
+      "start": 47.099998474121094,
+      "end": 47.439998626708984
+    },
+    {
+      "word": "turns",
+      "start": 47.439998626708984,
+      "end": 47.7599983215332
+    },
+    {
+      "word": "Look",
+      "start": 48.18000030517578,
+      "end": 48.36000061035156
+    },
+    {
+      "word": "inside",
+      "start": 48.36000061035156,
+      "end": 48.7599983215332
+    },
+    {
+      "word": "The",
+      "start": 48.900001525878906,
+      "end": 49.20000076293945
+    },
+    {
+      "word": "Defender",
+      "start": 49.20000076293945,
+      "end": 49.65999984741211
+    },
+    {
+      "word": "starts",
+      "start": 49.65999984741211,
+      "end": 50.119998931884766
+    },
+    {
+      "word": "with",
+      "start": 50.119998931884766,
+      "end": 50.279998779296875
+    },
+    {
+      "word": "an",
+      "start": 50.279998779296875,
+      "end": 50.560001373291016
+    },
+    {
+      "word": "old",
+      "start": 50.560001373291016,
+      "end": 50.7599983215332
+    },
+    {
+      "word": "school",
+      "start": 50.7599983215332,
+      "end": 50.939998626708984
+    },
+    {
+      "word": "dash",
+      "start": 50.939998626708984,
+      "end": 51.2400016784668
+    },
+    {
+      "word": "The",
+      "start": 51.459999084472656,
+      "end": 51.70000076293945
+    },
+    {
+      "word": "Mercedes",
+      "start": 51.70000076293945,
+      "end": 52.08000183105469
+    },
+    {
+      "word": "wraps",
+      "start": 52.08000183105469,
+      "end": 52.380001068115234
+    },
+    {
+      "word": "its",
+      "start": 52.380001068115234,
+      "end": 52.65999984741211
+    },
+    {
+      "word": "dash",
+      "start": 52.65999984741211,
+      "end": 52.86000061035156
+    },
+    {
+      "word": "in",
+      "start": 52.86000061035156,
+      "end": 53.31999969482422
+    },
+    {
+      "word": "leather",
+      "start": 53.31999969482422,
+      "end": 53.31999969482422
+    },
+    {
+      "word": "and",
+      "start": 53.540000915527344,
+      "end": 53.720001220703125
+    },
+    {
+      "word": "the",
+      "start": 53.720001220703125,
+      "end": 53.959999084472656
+    },
+    {
+      "word": "Grenadier",
+      "start": 53.959999084472656,
+      "end": 54.29999923706055
+    },
+    {
+      "word": "puts",
+      "start": 54.29999923706055,
+      "end": 54.7599983215332
+    },
+    {
+      "word": "switches",
+      "start": 54.7599983215332,
+      "end": 55.18000030517578
+    },
+    {
+      "word": "overhead",
+      "start": 55.18000030517578,
+      "end": 55.63999938964844
+    },
+    {
+      "word": "You've",
+      "start": 55.63999938964844,
+      "end": 56.08000183105469
+    },
+    {
+      "word": "got",
+      "start": 56.08000183105469,
+      "end": 56.380001068115234
+    },
+    {
+      "word": "one",
+      "start": 56.380001068115234,
+      "end": 56.63999938964844
+    },
+    {
+      "word": "garage",
+      "start": 56.63999938964844,
+      "end": 56.91999816894531
+    },
+    {
+      "word": "spot",
+      "start": 56.91999816894531,
+      "end": 57.2400016784668
+    }
+  ],
+  "word_alignment_failed": null,
+  "media": [
+    {
+      "path": "images/_compare/scene-00-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-01-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-02-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-03-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-04-interior.png",
+      "type": "interior",
+      "category": "interior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-05-interior.png",
+      "type": "interior",
+      "category": "interior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-06-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    }
+  ],
+  "photo_sections": []
+}

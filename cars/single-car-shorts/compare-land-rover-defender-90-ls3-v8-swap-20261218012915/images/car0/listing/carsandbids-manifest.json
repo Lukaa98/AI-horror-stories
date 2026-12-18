@@ -1,0 +1,238 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-18T01:30:14.524Z",
+  "query": "1996 Land Rover Defender 90 LS3 V8 Swap",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/rklP7O4N/1996-land-rover-defender-90-ls3-v8-swap",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/rklP7O4N/1996-land-rover-defender-90-ls3-v8-swap",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 130,
+      "sale_price": 72500,
+      "sale_type": "sold",
+      "page_title": "1996 Land Rover Defender 90 LS3 V8 Swap"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/rklP7O4N/1996-land-rover-defender-90-ls3-v8-swap",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 72500,
+    "sale_type": "sold",
+    "page_title": "1996 Land Rover Defender 90 LS3 V8 Swap",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "exterior": 122,
+    "interior": 8
+  },
+  "candidate_sections": {
+    "Comments & Bids": 8,
+    "1996 Land Rover Defender 90 LS3 V8 Swap": 109,
+    "exterior": 13
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/LandRoverDefender901996002/edit/IjFKm.jpg?t=179664422665",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1996 Land Rover Defender 90 LS3 V8 Swap",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 221778
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/LandRoverDefender901996055/edit/p1hmy.jpg?t=179663720388",
+      "labels": [
+        "interior"
+      ],
+      "section": "1996 Land Rover Defender 90 LS3 V8 Swap",
+      "width": 512,
+      "height": 341,
+      "bytes": 321015
+    },
+    {
+      "path": "exterior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/e31d8994cdbb1ebd505cc4d3e70007183bdd46fe/photos/LandRoverDefender901996091.jpg?t=179639037700",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1996 Land Rover Defender 90 LS3 V8 Swap",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 225273
+    },
+    {
+      "path": "exterior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/e31d8994cdbb1ebd505cc4d3e70007183bdd46fe/photos/LandRoverDefender901996053.jpg?t=179639037700",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1996 Land Rover Defender 90 LS3 V8 Swap",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 269908
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/e31d8994cdbb1ebd505cc4d3e70007183bdd46fe/photos/LandRoverDefender901996054.jpg?t=179639037700",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1996 Land Rover Defender 90 LS3 V8 Swap",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 260377
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/LandRoverDefender901996068/edit/uHQE6.jpg?t=179663725793",
+      "labels": [
+        "interior"
+      ],
+      "section": "1996 Land Rover Defender 90 LS3 V8 Swap",
+      "width": 512,
+      "height": 341,
+      "bytes": 236327
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/LandRoverDefender901996070/edit/BFLJ9.jpg?t=179664239616",
+      "labels": [
+        "interior"
+      ],
+      "section": "1996 Land Rover Defender 90 LS3 V8 Swap",
+      "width": 512,
+      "height": 341,
+      "bytes": 264353
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/LandRoverDefender901996001/edit/vSriC.jpg?t=179664426548",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1996 Land Rover Defender 90 LS3 V8 Swap",
+      "width": 512,
+      "height": 341,
+      "bytes": 209441
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/LandRoverDefender901996007/edit/GliAb.jpg?t=179664429772",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1996 Land Rover Defender 90 LS3 V8 Swap",
+      "width": 512,
+      "height": 341,
+      "bytes": 216783
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/LandRoverDefender901996006/edit/poNsd.jpg?t=179664431659",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1996 Land Rover Defender 90 LS3 V8 Swap",
+      "width": 512,
+      "height": 341,
+      "bytes": 246813
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/LandRoverDefender901996005/edit/HlE80.jpg?t=179664434042",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1996 Land Rover Defender 90 LS3 V8 Swap",
+      "width": 512,
+      "height": 341,
+      "bytes": 210741
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/e31d8994cdbb1ebd505cc4d3e70007183bdd46fe/photos/LandRoverDefender901996031.jpg?t=179639037700",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1996 Land Rover Defender 90 LS3 V8 Swap",
+      "width": null,
+      "height": null,
+      "bytes": 215077
+    },
+    {
+      "path": "exterior-13.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/e31d8994cdbb1ebd505cc4d3e70007183bdd46fe/photos/LandRoverDefender901996008.jpg?t=179639037700",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1996 Land Rover Defender 90 LS3 V8 Swap",
+      "width": null,
+      "height": null,
+      "bytes": 245489
+    },
+    {
+      "path": "exterior-14.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/e31d8994cdbb1ebd505cc4d3e70007183bdd46fe/photos/LandRoverDefender901996004.jpg?t=179639037700",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1996 Land Rover Defender 90 LS3 V8 Swap",
+      "width": null,
+      "height": null,
+      "bytes": 241410
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/9045a5bcae4fa766ecb839f7f4f5ce92/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/9045a5bcae4fa766ecb839f7f4f5ce92/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "1996 Land Rover Defender 90 LS3 V8 Swap",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/9045a5bcae4fa766ecb839f7f4f5ce92/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/rklP7O4N/1996-land-rover-defender-90-ls3-v8-swap",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/9045a5bcae4fa766ecb839f7f4f5ce92/manifest/video.m3u8",
+      "auction_title": "1996 Land Rover Defender 90 LS3 V8 Swap",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/51ebe17e1f662a34d90655263980b908/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/51ebe17e1f662a34d90655263980b908/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "1996 Land Rover Defender 90 LS3 V8 Swap",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/51ebe17e1f662a34d90655263980b908/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/rklP7O4N/1996-land-rover-defender-90-ls3-v8-swap",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/51ebe17e1f662a34d90655263980b908/manifest/video.m3u8",
+      "auction_title": "1996 Land Rover Defender 90 LS3 V8 Swap",
+      "auction_year": null,
+      "search_score": 100
+    }
+  ]
+}
