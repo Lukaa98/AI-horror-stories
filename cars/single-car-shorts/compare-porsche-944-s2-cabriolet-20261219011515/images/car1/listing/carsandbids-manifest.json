@@ -1,0 +1,211 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-19T01:20:04.548Z",
+  "query": "2001 BMW Z3 Coupe 30I",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/3vAla65M/2001-bmw-z3-coupe-30i",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/3vAla65M/2001-bmw-z3-coupe-30i",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 118,
+      "sale_price": 13000,
+      "sale_type": "bid_to",
+      "page_title": "2001 BMW Z3 Coupe 3.0i"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/3vAla65M/2001-bmw-z3-coupe-30i",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 13000,
+    "sale_type": "bid_to",
+    "page_title": "2001 BMW Z3 Coupe 3.0i",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "exterior": 110,
+    "interior": 8
+  },
+  "candidate_sections": {
+    "Comments & Bids": 14,
+    "2001 BMW Z3 Coupe 3.0i": 93,
+    "exterior": 11
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/5dd5011213a7907b810b2c1a0ef36d918c9047e7/photos/application/s-9adqs9V.jpg?t=179513274169",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 BMW Z3 Coupe 3.0i",
+      "width": 2048,
+      "height": 1365,
+      "bytes": 278059
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/application/s-81y2Np2/edit/R9FeQ.jpg?t=179685051941",
+      "labels": [
+        "interior"
+      ],
+      "section": "2001 BMW Z3 Coupe 3.0i",
+      "width": 512,
+      "height": 341,
+      "bytes": 244256
+    },
+    {
+      "path": "exterior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/5dd5011213a7907b810b2c1a0ef36d918c9047e7/photos/application/s-y2Hjsvg.jpg?t=179513275451",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 BMW Z3 Coupe 3.0i",
+      "width": 2048,
+      "height": 1365,
+      "bytes": 229894
+    },
+    {
+      "path": "exterior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/5dd5011213a7907b810b2c1a0ef36d918c9047e7/photos/application/s-OYdkXX0.jpg?t=179513275425",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 BMW Z3 Coupe 3.0i",
+      "width": 2048,
+      "height": 1365,
+      "bytes": 235775
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4615f7df60f9e7da8f33568c1727091ab1eb1c0d/photos/application/s-KZDoxw8/edit/kcIce.jpg?t=179693290975",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 BMW Z3 Coupe 3.0i",
+      "width": 1973,
+      "height": 1315,
+      "bytes": 235530
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/application/s-a1QMxaj/edit/uFmoV.jpg?t=179685054152",
+      "labels": [
+        "interior"
+      ],
+      "section": "2001 BMW Z3 Coupe 3.0i",
+      "width": 512,
+      "height": 341,
+      "bytes": 185692
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4615f7df60f9e7da8f33568c1727091ab1eb1c0d/photos/application/s-TcsgLr-/edit/JU-td.jpg?t=179693290975",
+      "labels": [
+        "interior"
+      ],
+      "section": "2001 BMW Z3 Coupe 3.0i",
+      "width": 512,
+      "height": 341,
+      "bytes": 237617
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/application/s-n-_-rgm/edit/AlA4t.jpg?t=179684992997",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 BMW Z3 Coupe 3.0i",
+      "width": 512,
+      "height": 341,
+      "bytes": 258984
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/application/s-X5kdJdp/edit/xBbQ3.jpg?t=179685001821",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 BMW Z3 Coupe 3.0i",
+      "width": 512,
+      "height": 341,
+      "bytes": 328328
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/application/s--aqOTrh/edit/jH5V2.jpg?t=179685004710",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 BMW Z3 Coupe 3.0i",
+      "width": 512,
+      "height": 341,
+      "bytes": 254903
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/application/s-t-dYBcS/edit/NFGZ-.jpg?t=179685008710",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 BMW Z3 Coupe 3.0i",
+      "width": 512,
+      "height": 341,
+      "bytes": 233931
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/5dd5011213a7907b810b2c1a0ef36d918c9047e7/photos/application/s-6pBUmhr.jpg?t=179513272088",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 BMW Z3 Coupe 3.0i",
+      "width": null,
+      "height": null,
+      "bytes": 295804
+    },
+    {
+      "path": "exterior-13.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/5dd5011213a7907b810b2c1a0ef36d918c9047e7/photos/application/s-_sfuV4w.jpg?t=179513271078",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 BMW Z3 Coupe 3.0i",
+      "width": null,
+      "height": null,
+      "bytes": 268438
+    },
+    {
+      "path": "exterior-14.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/5dd5011213a7907b810b2c1a0ef36d918c9047e7/photos/application/s-Gsjt4PW.jpg?t=179513270969",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2001 BMW Z3 Coupe 3.0i",
+      "width": null,
+      "height": null,
+      "bytes": 240334
+    }
+  ],
+  "videos": []
+}

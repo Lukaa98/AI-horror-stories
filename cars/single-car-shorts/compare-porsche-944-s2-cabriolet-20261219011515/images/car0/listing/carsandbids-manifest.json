@@ -1,0 +1,211 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-19T01:16:12.795Z",
+  "query": "1990 Porsche 944 S2 Cabriolet",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/36Rop5bZ/1990-porsche-944-s2-cabriolet",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/36Rop5bZ/1990-porsche-944-s2-cabriolet",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 164,
+      "sale_price": 11600,
+      "sale_type": "sold",
+      "page_title": "1990 Porsche 944 S2 Cabriolet"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/36Rop5bZ/1990-porsche-944-s2-cabriolet",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 11600,
+    "sale_type": "sold",
+    "page_title": "1990 Porsche 944 S2 Cabriolet",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "exterior": 156,
+    "interior": 8
+  },
+  "candidate_sections": {
+    "Comments & Bids": 11,
+    "1990 Porsche 944 S2 Cabriolet": 139,
+    "exterior": 14
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/Porsche944S2Cabriolet1990002/edit/7TMJQ.jpg?t=179680463847",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1990 Porsche 944 S2 Cabriolet",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 399829
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/Porsche944S2Cabriolet1990054/edit/iqOUR.jpg?t=179679930811",
+      "labels": [
+        "interior"
+      ],
+      "section": "1990 Porsche 944 S2 Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 232863
+    },
+    {
+      "path": "exterior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/1a5581d545e5cb206a5d3977dfb6c51bf0cf462f/photos/Porsche944S2Cabriolet1990114.jpg?t=179666314078",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1990 Porsche 944 S2 Cabriolet",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 249454
+    },
+    {
+      "path": "exterior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/1a5581d545e5cb206a5d3977dfb6c51bf0cf462f/photos/Porsche944S2Cabriolet1990052.jpg?t=179666314078",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1990 Porsche 944 S2 Cabriolet",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 315137
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/1a5581d545e5cb206a5d3977dfb6c51bf0cf462f/photos/Porsche944S2Cabriolet1990107.jpg?t=179666314078",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1990 Porsche 944 S2 Cabriolet",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 316197
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/Porsche944S2Cabriolet1990072/edit/Cy_T4.jpg?t=179679934971",
+      "labels": [
+        "interior"
+      ],
+      "section": "1990 Porsche 944 S2 Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 181869
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/Porsche944S2Cabriolet1990060/edit/jpi9D.jpg?t=179679942679",
+      "labels": [
+        "interior"
+      ],
+      "section": "1990 Porsche 944 S2 Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 146632
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/Porsche944S2Cabriolet1990001/edit/FSZEe.jpg?t=179680466363",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1990 Porsche 944 S2 Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 291060
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/Porsche944S2Cabriolet1990006/edit/Kxk4w.jpg?t=179680471642",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1990 Porsche 944 S2 Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 379513
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/Porsche944S2Cabriolet1990012/edit/RlSdn.jpg?t=179680496924",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1990 Porsche 944 S2 Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 421545
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/Porsche944S2Cabriolet1990028/edit/SAjqf.jpg?t=179680499467",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1990 Porsche 944 S2 Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 280397
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/1a5581d545e5cb206a5d3977dfb6c51bf0cf462f/photos/Porsche944S2Cabriolet1990007.jpg?t=179666314078",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1990 Porsche 944 S2 Cabriolet",
+      "width": null,
+      "height": null,
+      "bytes": 431032
+    },
+    {
+      "path": "exterior-13.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/1a5581d545e5cb206a5d3977dfb6c51bf0cf462f/photos/Porsche944S2Cabriolet1990005.jpg?t=179666314078",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1990 Porsche 944 S2 Cabriolet",
+      "width": null,
+      "height": null,
+      "bytes": 432649
+    },
+    {
+      "path": "exterior-14.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/1a5581d545e5cb206a5d3977dfb6c51bf0cf462f/photos/Porsche944S2Cabriolet1990004.jpg?t=179666314078",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1990 Porsche 944 S2 Cabriolet",
+      "width": null,
+      "height": null,
+      "bytes": 413712
+    }
+  ],
+  "videos": []
+}
