@@ -1,0 +1,2320 @@
+{
+  "car": {
+    "make": "Toyota",
+    "model": "MR2 3S GTE Turbo 4 Cylinder Swap",
+    "trim": null
+  },
+  "build_inputs": {
+    "make": "Toyota",
+    "model": "MR2 3S GTE Turbo 4 Cylinder Swap",
+    "script_style": "classic",
+    "query": "",
+    "start_year": 1994,
+    "end_year": 1994,
+    "voice": "onyx",
+    "auction_url": "https://carsandbids.com/auctions/304G0qEV/1994-toyota-mr2-3s-gte-turbo-4-cylinder-swap",
+    "photo_front": "",
+    "photo_side": "",
+    "photo_rear": "",
+    "photo_engine": "",
+    "photo_interior": "",
+    "photo_rival": "",
+    "rival_car": "",
+    "photo_race": "",
+    "photo_race_flip": "",
+    "photo_rival_flip": "",
+    "disable_comparison": "false",
+    "angles": "",
+    "notes_count": 0,
+    "current_price": "",
+    "extra_photos": "",
+    "engine_clip": null
+  },
+  "title": "Toyota MR2 3S-GTE Turbo Swap",
+  "youtube_title": "$26K Buys a Mid-Engine Manual \ud83d\udd25",
+  "youtube_title_options": [
+    "$26K Buys a Mid-Engine Manual \ud83d\udd25",
+    "Nearly Twice the Factory Power \ud83d\udd25",
+    "Would You Pay $26K for Boost? \ud83d\udd25",
+    "$24K New, $26K With Boost \ud83d\udd25"
+  ],
+  "key_specs": {
+    "horsepower": "265 hp",
+    "torque": "253 lb-ft",
+    "zero_to_sixty": "\u2014",
+    "redline": "6,300 rpm",
+    "engine": "2.0L turbo I4 (3S-GTE)",
+    "price": "~$24K new, ~$26K swapped"
+  },
+  "history": {
+    "year": 1989,
+    "fact": "Toyota launched the second generation in Japan in 1989 with a wider body and traded the old supercharger for a turbo."
+  },
+  "start_year": 1991,
+  "end_year": 1995,
+  "scenes": [
+    {
+      "media_type": "exterior",
+      "headline": "The $26K Swap",
+      "photo_label": "Front three-quarter",
+      "narration": "About $26,000 gets you a mid-engine manual with nearly twice the horsepower it left the factory with. That's the second-generation Toyota MR2 with a turbo swap.",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null,
+      "stat_label": "Today",
+      "stat_value": "~$26K",
+      "stat_label_2": null,
+      "stat_value_2": null
+    },
+    {
+      "media_type": "exterior",
+      "headline": "Second Generation",
+      "photo_label": "Side profile",
+      "narration": "Toyota launched the second generation in Japan in 1989 with a wider body and traded the old supercharger for a turbo.",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null,
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null
+    },
+    {
+      "media_type": "engine",
+      "headline": "Caldina 3S-GTE",
+      "photo_label": "Engine bay",
+      "narration": "The fifth-generation 3S-GTE from Japan's Caldina wagon makes 265 horsepower and 253 pound-feet of torque on the dyno.",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null,
+      "stat_label": "Horsepower",
+      "stat_value": "265 hp",
+      "stat_label_2": "Torque",
+      "stat_value_2": "253 lb-ft"
+    },
+    {
+      "media_type": "interior",
+      "headline": "Turbo Gearbox",
+      "photo_label": "Manual shifter",
+      "narration": "The Turbo's five-speed manual sends that through a limited-slip differential to the rear wheels.",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null,
+      "stat_label": "Gearbox",
+      "stat_value": "5-speed manual",
+      "stat_label_2": null,
+      "stat_value_2": null
+    },
+    {
+      "media_type": "exterior",
+      "headline": "Boost vs. Revs",
+      "photo_label": "Exterior comparison",
+      "narration": "The MR2 puts down 265 horsepower on boost, while the Honda S2000 makes a factory-rated 240. It spins to 9,000.",
+      "rival_make": "Honda",
+      "rival_model": "S2000",
+      "main_horsepower": 265,
+      "rival_horsepower": 240,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null,
+      "stat_label": "Horsepower",
+      "stat_value": "265 dyno hp vs 240 rated hp",
+      "stat_label_2": null,
+      "stat_value_2": null
+    },
+    {
+      "media_type": "wheel",
+      "headline": "Longer Toe Links",
+      "photo_label": "Rear wheel",
+      "narration": "Toyota lengthened the rear toe links after early cars earned a reputation for snapping sideways near the limit.",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null,
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null
+    },
+    {
+      "media_type": "detail",
+      "headline": "$24K \u2192 $26K",
+      "photo_label": "T-top roof",
+      "narration": "The original T-top model cost about $24,000 new and they go for about $26,000 today with the swap.",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null,
+      "stat_label": "Value",
+      "stat_value": "$24K stock new \u2192 $26K swapped (+0.3%/yr nominal)",
+      "stat_label_2": null,
+      "stat_value_2": null
+    },
+    {
+      "media_type": "exterior",
+      "headline": "",
+      "photo_label": "Rear three-quarter",
+      "narration": "Would you buy the turbo swap for that money or insist on a factory original?",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null,
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null
+    }
+  ],
+  "sources": [
+    "https://carsandbids.com/auctions/304G0qEV/1994-toyota-mr2-3s-gte-turbo-4-cylinder-swap",
+    "https://media.carsandbids.com/cdn-cgi/image/width=512,quality=70/f2acd32538fd950f45033f2020f43e44e93f4359/photos/interior/35W6Z51j-bJsGbsE/edit/jL2Na.jpg?t=179675613214",
+    "https://upload.wikimedia.org/wikipedia/commons/d/da/Michigan_Secretary_of_State%27s_List_of_Vehicle_Base_Prices_for_Combined_Cars_in_1994.pdf#page=9",
+    "https://www.scribd.com/doc/219326323/Toyota-Counter-Refernce-Guide",
+    "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60000661/index.html",
+    "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60000728/",
+    "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60003079/",
+    "https://consumerguide.com/used/1991-95-toyota-mr2/",
+    "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/MR2-Gen-2-UK-revisions-pack-1992.pdf#page=5",
+    "https://www.caranddriver.com/reviews/a15141875/toyota-mr2-turbo-archived-test-review/",
+    "https://hondanews.com/en-US/honda-automobiles/releases/release-5cf69ff7f30a01d81cc648004c34c870-honda-s2000-powertrain",
+    "https://www.caranddriver.com/reviews/a15142081/2000-honda-s2000-archived-test-review/",
+    "https://www.veedio.co/trending/youtube-shorts/usa/autos-and-vehicles",
+    "https://trari.com/en/ca/chart/cars/"
+  ],
+  "script": "About $26,000 gets you a mid-engine manual with nearly twice the horsepower it left the factory with. That's the second-generation Toyota MR2 with a turbo swap. Toyota launched the second generation in Japan in 1989 with a wider body and traded the old supercharger for a turbo. The fifth-generation 3S-GTE from Japan's Caldina wagon makes 265 horsepower and 253 pound-feet of torque on the dyno. The Turbo's five-speed manual sends that through a limited-slip differential to the rear wheels. The MR2 puts down 265 horsepower on boost, while the Honda S2000 makes a factory-rated 240. It spins to 9,000. Toyota lengthened the rear toe links after early cars earned a reputation for snapping sideways near the limit. The original T-top model cost about $24,000 new and they go for about $26,000 today with the swap. Would you buy the turbo swap for that money or insist on a factory original?",
+  "word_count": 154,
+  "_engine_clip": false,
+  "repair_log": [
+    {
+      "what": "every sentence is about the same length (9-23 words) and it reads flat. Break at least two of them into something short ",
+      "outcome": "applied",
+      "scene": 5,
+      "returned": "The MR2 puts down 265 horsepower on boost, while the Honda S2000 makes a factory-rated 240. It spins to 9,000. And that's without boost."
+    },
+    {
+      "what": "you state the same number more than once -- \"265\" 2 times. Say each figure once and spend the words you get back on some",
+      "outcome": "traded for another",
+      "returned": "The MR2\u2019s turbo four redlines at 6,300 rpm, while the Honda S2000 makes a factory-rated 240 horsepower and spins to 9,000. And that\u2019s without boost.",
+      "still": [
+        "every sentence is about the same length (4-21 words) and it reads flat. Break at least two of them into something short ",
+        "you mention a 6,300 rpm redline, which is not worth the words -- ordinary road cars sit there. Only call out a redline a"
+      ]
+    }
+  ],
+  "rule_violations": [
+    "every sentence is about the same length (4-21 words) and it reads flat. Break at least two of them into something short -- four or five words, landing after a long one. This is rhythm, not word count: the total is unchanged.",
+    "you state the same number more than once -- \"265\" 2 times. Say each figure once and spend the words you get back on something you have not said yet."
+  ],
+  "voice_preset": "onyx",
+  "tts_speed": null,
+  "narration": {
+    "engine": "gpt-audio",
+    "model": "gpt-audio",
+    "voice": "echo",
+    "pitch": {
+      "measured_hz": 132.23140495867767,
+      "result_hz": 132.23140495867767
+    },
+    "tts_speed": null
+  },
+  "target_duration_seconds": 55.0,
+  "normalized_audio_duration_seconds": 55.17,
+  "audio_path": "/home/runner/work/AI-horror-stories/AI-horror-stories/cars/single-car-shorts/single-toyota-mr2-3s-gte-turbo-4-cylinder-swap-20261220192010/narration.mp3",
+  "duration_seconds": 55.26,
+  "mouth_timeline": [
+    {
+      "start": 0.0,
+      "end": 0.27,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.27,
+      "end": 0.54,
+      "mouth": "small"
+    },
+    {
+      "start": 0.54,
+      "end": 0.72,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.72,
+      "end": 1.08,
+      "mouth": "small"
+    },
+    {
+      "start": 1.08,
+      "end": 1.17,
+      "mouth": "closed"
+    },
+    {
+      "start": 1.17,
+      "end": 1.71,
+      "mouth": "small"
+    },
+    {
+      "start": 1.71,
+      "end": 1.8,
+      "mouth": "closed"
+    },
+    {
+      "start": 1.8,
+      "end": 2.97,
+      "mouth": "small"
+    },
+    {
+      "start": 2.97,
+      "end": 3.33,
+      "mouth": "closed"
+    },
+    {
+      "start": 3.33,
+      "end": 3.69,
+      "mouth": "small"
+    },
+    {
+      "start": 3.69,
+      "end": 3.87,
+      "mouth": "closed"
+    },
+    {
+      "start": 3.87,
+      "end": 3.96,
+      "mouth": "wide"
+    },
+    {
+      "start": 3.96,
+      "end": 5.22,
+      "mouth": "small"
+    },
+    {
+      "start": 5.22,
+      "end": 6.3,
+      "mouth": "closed"
+    },
+    {
+      "start": 6.3,
+      "end": 6.39,
+      "mouth": "wide"
+    },
+    {
+      "start": 6.39,
+      "end": 6.48,
+      "mouth": "small"
+    },
+    {
+      "start": 6.48,
+      "end": 6.84,
+      "mouth": "closed"
+    },
+    {
+      "start": 6.84,
+      "end": 8.01,
+      "mouth": "small"
+    },
+    {
+      "start": 8.01,
+      "end": 8.19,
+      "mouth": "wide"
+    },
+    {
+      "start": 8.19,
+      "end": 8.37,
+      "mouth": "small"
+    },
+    {
+      "start": 8.37,
+      "end": 8.46,
+      "mouth": "wide"
+    },
+    {
+      "start": 8.46,
+      "end": 8.82,
+      "mouth": "small"
+    },
+    {
+      "start": 8.82,
+      "end": 8.91,
+      "mouth": "closed"
+    },
+    {
+      "start": 8.91,
+      "end": 9.45,
+      "mouth": "small"
+    },
+    {
+      "start": 9.45,
+      "end": 9.54,
+      "mouth": "closed"
+    },
+    {
+      "start": 9.54,
+      "end": 9.72,
+      "mouth": "small"
+    },
+    {
+      "start": 9.72,
+      "end": 10.26,
+      "mouth": "closed"
+    },
+    {
+      "start": 10.26,
+      "end": 10.71,
+      "mouth": "wide"
+    },
+    {
+      "start": 10.71,
+      "end": 11.34,
+      "mouth": "small"
+    },
+    {
+      "start": 11.34,
+      "end": 11.43,
+      "mouth": "wide"
+    },
+    {
+      "start": 11.43,
+      "end": 11.52,
+      "mouth": "small"
+    },
+    {
+      "start": 11.52,
+      "end": 11.61,
+      "mouth": "wide"
+    },
+    {
+      "start": 11.61,
+      "end": 13.23,
+      "mouth": "small"
+    },
+    {
+      "start": 13.23,
+      "end": 13.5,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.5,
+      "end": 13.86,
+      "mouth": "small"
+    },
+    {
+      "start": 13.86,
+      "end": 14.04,
+      "mouth": "wide"
+    },
+    {
+      "start": 14.04,
+      "end": 14.13,
+      "mouth": "small"
+    },
+    {
+      "start": 14.13,
+      "end": 14.22,
+      "mouth": "wide"
+    },
+    {
+      "start": 14.22,
+      "end": 14.31,
+      "mouth": "small"
+    },
+    {
+      "start": 14.31,
+      "end": 14.67,
+      "mouth": "closed"
+    },
+    {
+      "start": 14.67,
+      "end": 15.3,
+      "mouth": "small"
+    },
+    {
+      "start": 15.3,
+      "end": 15.39,
+      "mouth": "wide"
+    },
+    {
+      "start": 15.39,
+      "end": 16.11,
+      "mouth": "small"
+    },
+    {
+      "start": 16.11,
+      "end": 16.2,
+      "mouth": "closed"
+    },
+    {
+      "start": 16.2,
+      "end": 16.38,
+      "mouth": "small"
+    },
+    {
+      "start": 16.38,
+      "end": 16.47,
+      "mouth": "closed"
+    },
+    {
+      "start": 16.47,
+      "end": 16.74,
+      "mouth": "small"
+    },
+    {
+      "start": 16.74,
+      "end": 17.19,
+      "mouth": "closed"
+    },
+    {
+      "start": 17.19,
+      "end": 17.28,
+      "mouth": "small"
+    },
+    {
+      "start": 17.28,
+      "end": 17.37,
+      "mouth": "closed"
+    },
+    {
+      "start": 17.37,
+      "end": 17.46,
+      "mouth": "small"
+    },
+    {
+      "start": 17.46,
+      "end": 17.55,
+      "mouth": "wide"
+    },
+    {
+      "start": 17.55,
+      "end": 17.64,
+      "mouth": "closed"
+    },
+    {
+      "start": 17.64,
+      "end": 18.18,
+      "mouth": "small"
+    },
+    {
+      "start": 18.18,
+      "end": 18.27,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.27,
+      "end": 18.36,
+      "mouth": "small"
+    },
+    {
+      "start": 18.36,
+      "end": 18.45,
+      "mouth": "wide"
+    },
+    {
+      "start": 18.45,
+      "end": 18.54,
+      "mouth": "small"
+    },
+    {
+      "start": 18.54,
+      "end": 18.63,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.63,
+      "end": 19.08,
+      "mouth": "small"
+    },
+    {
+      "start": 19.08,
+      "end": 19.17,
+      "mouth": "closed"
+    },
+    {
+      "start": 19.17,
+      "end": 19.35,
+      "mouth": "small"
+    },
+    {
+      "start": 19.35,
+      "end": 19.44,
+      "mouth": "closed"
+    },
+    {
+      "start": 19.44,
+      "end": 19.71,
+      "mouth": "small"
+    },
+    {
+      "start": 19.71,
+      "end": 19.8,
+      "mouth": "closed"
+    },
+    {
+      "start": 19.8,
+      "end": 20.16,
+      "mouth": "small"
+    },
+    {
+      "start": 20.16,
+      "end": 20.25,
+      "mouth": "wide"
+    },
+    {
+      "start": 20.25,
+      "end": 20.43,
+      "mouth": "small"
+    },
+    {
+      "start": 20.43,
+      "end": 20.7,
+      "mouth": "closed"
+    },
+    {
+      "start": 20.7,
+      "end": 21.06,
+      "mouth": "small"
+    },
+    {
+      "start": 21.06,
+      "end": 21.15,
+      "mouth": "wide"
+    },
+    {
+      "start": 21.15,
+      "end": 21.87,
+      "mouth": "small"
+    },
+    {
+      "start": 21.87,
+      "end": 21.96,
+      "mouth": "wide"
+    },
+    {
+      "start": 21.96,
+      "end": 22.5,
+      "mouth": "small"
+    },
+    {
+      "start": 22.5,
+      "end": 22.77,
+      "mouth": "closed"
+    },
+    {
+      "start": 22.77,
+      "end": 24.3,
+      "mouth": "small"
+    },
+    {
+      "start": 24.3,
+      "end": 24.39,
+      "mouth": "closed"
+    },
+    {
+      "start": 24.39,
+      "end": 25.11,
+      "mouth": "small"
+    },
+    {
+      "start": 25.11,
+      "end": 25.74,
+      "mouth": "closed"
+    },
+    {
+      "start": 25.74,
+      "end": 25.92,
+      "mouth": "small"
+    },
+    {
+      "start": 25.92,
+      "end": 26.01,
+      "mouth": "wide"
+    },
+    {
+      "start": 26.01,
+      "end": 26.1,
+      "mouth": "small"
+    },
+    {
+      "start": 26.1,
+      "end": 26.19,
+      "mouth": "wide"
+    },
+    {
+      "start": 26.19,
+      "end": 26.28,
+      "mouth": "closed"
+    },
+    {
+      "start": 26.28,
+      "end": 26.37,
+      "mouth": "small"
+    },
+    {
+      "start": 26.37,
+      "end": 26.46,
+      "mouth": "wide"
+    },
+    {
+      "start": 26.46,
+      "end": 27.18,
+      "mouth": "small"
+    },
+    {
+      "start": 27.18,
+      "end": 27.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.36,
+      "end": 27.45,
+      "mouth": "small"
+    },
+    {
+      "start": 27.45,
+      "end": 27.54,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.54,
+      "end": 27.63,
+      "mouth": "small"
+    },
+    {
+      "start": 27.63,
+      "end": 27.72,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.72,
+      "end": 27.81,
+      "mouth": "small"
+    },
+    {
+      "start": 27.81,
+      "end": 27.9,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.9,
+      "end": 28.53,
+      "mouth": "small"
+    },
+    {
+      "start": 28.53,
+      "end": 28.62,
+      "mouth": "closed"
+    },
+    {
+      "start": 28.62,
+      "end": 29.07,
+      "mouth": "small"
+    },
+    {
+      "start": 29.07,
+      "end": 29.25,
+      "mouth": "closed"
+    },
+    {
+      "start": 29.25,
+      "end": 29.88,
+      "mouth": "small"
+    },
+    {
+      "start": 29.88,
+      "end": 29.97,
+      "mouth": "closed"
+    },
+    {
+      "start": 29.97,
+      "end": 30.06,
+      "mouth": "small"
+    },
+    {
+      "start": 30.06,
+      "end": 30.33,
+      "mouth": "closed"
+    },
+    {
+      "start": 30.33,
+      "end": 30.6,
+      "mouth": "small"
+    },
+    {
+      "start": 30.6,
+      "end": 30.69,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.69,
+      "end": 32.31,
+      "mouth": "small"
+    },
+    {
+      "start": 32.31,
+      "end": 32.4,
+      "mouth": "wide"
+    },
+    {
+      "start": 32.4,
+      "end": 32.49,
+      "mouth": "closed"
+    },
+    {
+      "start": 32.49,
+      "end": 33.21,
+      "mouth": "small"
+    },
+    {
+      "start": 33.21,
+      "end": 33.57,
+      "mouth": "closed"
+    },
+    {
+      "start": 33.57,
+      "end": 33.93,
+      "mouth": "small"
+    },
+    {
+      "start": 33.93,
+      "end": 34.11,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.11,
+      "end": 34.56,
+      "mouth": "small"
+    },
+    {
+      "start": 34.56,
+      "end": 34.65,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.65,
+      "end": 34.83,
+      "mouth": "small"
+    },
+    {
+      "start": 34.83,
+      "end": 35.01,
+      "mouth": "closed"
+    },
+    {
+      "start": 35.01,
+      "end": 35.28,
+      "mouth": "small"
+    },
+    {
+      "start": 35.28,
+      "end": 35.37,
+      "mouth": "closed"
+    },
+    {
+      "start": 35.37,
+      "end": 35.46,
+      "mouth": "wide"
+    },
+    {
+      "start": 35.46,
+      "end": 36.09,
+      "mouth": "small"
+    },
+    {
+      "start": 36.09,
+      "end": 36.18,
+      "mouth": "wide"
+    },
+    {
+      "start": 36.18,
+      "end": 36.45,
+      "mouth": "small"
+    },
+    {
+      "start": 36.45,
+      "end": 36.54,
+      "mouth": "closed"
+    },
+    {
+      "start": 36.54,
+      "end": 36.72,
+      "mouth": "small"
+    },
+    {
+      "start": 36.72,
+      "end": 37.08,
+      "mouth": "closed"
+    },
+    {
+      "start": 37.08,
+      "end": 37.44,
+      "mouth": "small"
+    },
+    {
+      "start": 37.44,
+      "end": 37.53,
+      "mouth": "wide"
+    },
+    {
+      "start": 37.53,
+      "end": 38.34,
+      "mouth": "small"
+    },
+    {
+      "start": 38.34,
+      "end": 38.97,
+      "mouth": "closed"
+    },
+    {
+      "start": 38.97,
+      "end": 39.06,
+      "mouth": "small"
+    },
+    {
+      "start": 39.06,
+      "end": 39.24,
+      "mouth": "wide"
+    },
+    {
+      "start": 39.24,
+      "end": 40.14,
+      "mouth": "small"
+    },
+    {
+      "start": 40.14,
+      "end": 40.23,
+      "mouth": "wide"
+    },
+    {
+      "start": 40.23,
+      "end": 40.41,
+      "mouth": "small"
+    },
+    {
+      "start": 40.41,
+      "end": 40.5,
+      "mouth": "closed"
+    },
+    {
+      "start": 40.5,
+      "end": 40.59,
+      "mouth": "small"
+    },
+    {
+      "start": 40.59,
+      "end": 40.77,
+      "mouth": "closed"
+    },
+    {
+      "start": 40.77,
+      "end": 41.13,
+      "mouth": "small"
+    },
+    {
+      "start": 41.13,
+      "end": 41.22,
+      "mouth": "wide"
+    },
+    {
+      "start": 41.22,
+      "end": 41.4,
+      "mouth": "small"
+    },
+    {
+      "start": 41.4,
+      "end": 41.49,
+      "mouth": "wide"
+    },
+    {
+      "start": 41.49,
+      "end": 41.85,
+      "mouth": "small"
+    },
+    {
+      "start": 41.85,
+      "end": 41.94,
+      "mouth": "wide"
+    },
+    {
+      "start": 41.94,
+      "end": 42.66,
+      "mouth": "small"
+    },
+    {
+      "start": 42.66,
+      "end": 42.75,
+      "mouth": "wide"
+    },
+    {
+      "start": 42.75,
+      "end": 43.02,
+      "mouth": "small"
+    },
+    {
+      "start": 43.02,
+      "end": 43.11,
+      "mouth": "wide"
+    },
+    {
+      "start": 43.11,
+      "end": 43.47,
+      "mouth": "small"
+    },
+    {
+      "start": 43.47,
+      "end": 43.65,
+      "mouth": "closed"
+    },
+    {
+      "start": 43.65,
+      "end": 44.01,
+      "mouth": "small"
+    },
+    {
+      "start": 44.01,
+      "end": 44.55,
+      "mouth": "closed"
+    },
+    {
+      "start": 44.55,
+      "end": 44.73,
+      "mouth": "small"
+    },
+    {
+      "start": 44.73,
+      "end": 44.82,
+      "mouth": "wide"
+    },
+    {
+      "start": 44.82,
+      "end": 45.81,
+      "mouth": "small"
+    },
+    {
+      "start": 45.81,
+      "end": 45.99,
+      "mouth": "closed"
+    },
+    {
+      "start": 45.99,
+      "end": 46.44,
+      "mouth": "small"
+    },
+    {
+      "start": 46.44,
+      "end": 46.62,
+      "mouth": "closed"
+    },
+    {
+      "start": 46.62,
+      "end": 46.89,
+      "mouth": "small"
+    },
+    {
+      "start": 46.89,
+      "end": 46.98,
+      "mouth": "wide"
+    },
+    {
+      "start": 46.98,
+      "end": 47.07,
+      "mouth": "closed"
+    },
+    {
+      "start": 47.07,
+      "end": 47.16,
+      "mouth": "wide"
+    },
+    {
+      "start": 47.16,
+      "end": 47.34,
+      "mouth": "small"
+    },
+    {
+      "start": 47.34,
+      "end": 47.43,
+      "mouth": "wide"
+    },
+    {
+      "start": 47.43,
+      "end": 47.79,
+      "mouth": "small"
+    },
+    {
+      "start": 47.79,
+      "end": 48.15,
+      "mouth": "closed"
+    },
+    {
+      "start": 48.15,
+      "end": 48.33,
+      "mouth": "small"
+    },
+    {
+      "start": 48.33,
+      "end": 48.51,
+      "mouth": "wide"
+    },
+    {
+      "start": 48.51,
+      "end": 48.6,
+      "mouth": "closed"
+    },
+    {
+      "start": 48.6,
+      "end": 49.05,
+      "mouth": "small"
+    },
+    {
+      "start": 49.05,
+      "end": 49.14,
+      "mouth": "wide"
+    },
+    {
+      "start": 49.14,
+      "end": 49.41,
+      "mouth": "small"
+    },
+    {
+      "start": 49.41,
+      "end": 49.59,
+      "mouth": "wide"
+    },
+    {
+      "start": 49.59,
+      "end": 49.68,
+      "mouth": "small"
+    },
+    {
+      "start": 49.68,
+      "end": 49.86,
+      "mouth": "wide"
+    },
+    {
+      "start": 49.86,
+      "end": 50.04,
+      "mouth": "small"
+    },
+    {
+      "start": 50.04,
+      "end": 50.22,
+      "mouth": "wide"
+    },
+    {
+      "start": 50.22,
+      "end": 50.31,
+      "mouth": "small"
+    },
+    {
+      "start": 50.31,
+      "end": 50.49,
+      "mouth": "closed"
+    },
+    {
+      "start": 50.49,
+      "end": 50.94,
+      "mouth": "small"
+    },
+    {
+      "start": 50.94,
+      "end": 51.39,
+      "mouth": "closed"
+    },
+    {
+      "start": 51.39,
+      "end": 51.57,
+      "mouth": "small"
+    },
+    {
+      "start": 51.57,
+      "end": 51.93,
+      "mouth": "wide"
+    },
+    {
+      "start": 51.93,
+      "end": 52.11,
+      "mouth": "small"
+    },
+    {
+      "start": 52.11,
+      "end": 52.29,
+      "mouth": "wide"
+    },
+    {
+      "start": 52.29,
+      "end": 52.38,
+      "mouth": "small"
+    },
+    {
+      "start": 52.38,
+      "end": 52.47,
+      "mouth": "wide"
+    },
+    {
+      "start": 52.47,
+      "end": 52.56,
+      "mouth": "closed"
+    },
+    {
+      "start": 52.56,
+      "end": 52.65,
+      "mouth": "small"
+    },
+    {
+      "start": 52.65,
+      "end": 52.74,
+      "mouth": "wide"
+    },
+    {
+      "start": 52.74,
+      "end": 52.83,
+      "mouth": "small"
+    },
+    {
+      "start": 52.83,
+      "end": 52.92,
+      "mouth": "wide"
+    },
+    {
+      "start": 52.92,
+      "end": 53.1,
+      "mouth": "small"
+    },
+    {
+      "start": 53.1,
+      "end": 53.28,
+      "mouth": "closed"
+    },
+    {
+      "start": 53.28,
+      "end": 53.37,
+      "mouth": "wide"
+    },
+    {
+      "start": 53.37,
+      "end": 53.64,
+      "mouth": "small"
+    },
+    {
+      "start": 53.64,
+      "end": 53.73,
+      "mouth": "wide"
+    },
+    {
+      "start": 53.73,
+      "end": 54.0,
+      "mouth": "small"
+    },
+    {
+      "start": 54.0,
+      "end": 54.09,
+      "mouth": "wide"
+    },
+    {
+      "start": 54.09,
+      "end": 54.72,
+      "mouth": "small"
+    },
+    {
+      "start": 54.72,
+      "end": 55.26,
+      "mouth": "closed"
+    }
+  ],
+  "word_timeline": [
+    {
+      "word": "About",
+      "start": 0.0,
+      "end": 0.6000000238418579
+    },
+    {
+      "word": "26",
+      "start": 0.6000000238418579,
+      "end": 1.340000033378601
+    },
+    {
+      "word": "000",
+      "start": 1.340000033378601,
+      "end": 1.4600000381469727
+    },
+    {
+      "word": "gets",
+      "start": 1.4600000381469727,
+      "end": 2.0
+    },
+    {
+      "word": "you",
+      "start": 2.0,
+      "end": 2.1600000858306885
+    },
+    {
+      "word": "a",
+      "start": 2.1600000858306885,
+      "end": 2.319999933242798
+    },
+    {
+      "word": "mid",
+      "start": 2.319999933242798,
+      "end": 2.5199999809265137
+    },
+    {
+      "word": "engine",
+      "start": 2.5199999809265137,
+      "end": 2.6600000858306885
+    },
+    {
+      "word": "manual",
+      "start": 2.6600000858306885,
+      "end": 3.059999942779541
+    },
+    {
+      "word": "with",
+      "start": 3.059999942779541,
+      "end": 3.5
+    },
+    {
+      "word": "nearly",
+      "start": 3.5,
+      "end": 3.740000009536743
+    },
+    {
+      "word": "twice",
+      "start": 3.740000009536743,
+      "end": 4.019999980926514
+    },
+    {
+      "word": "the",
+      "start": 4.019999980926514,
+      "end": 4.400000095367432
+    },
+    {
+      "word": "horsepower",
+      "start": 4.400000095367432,
+      "end": 4.579999923706055
+    },
+    {
+      "word": "it",
+      "start": 4.579999923706055,
+      "end": 4.860000133514404
+    },
+    {
+      "word": "left",
+      "start": 4.860000133514404,
+      "end": 4.940000057220459
+    },
+    {
+      "word": "the",
+      "start": 4.940000057220459,
+      "end": 5.420000076293945
+    },
+    {
+      "word": "factory",
+      "start": 5.420000076293945,
+      "end": 5.420000076293945
+    },
+    {
+      "word": "with",
+      "start": 5.420000076293945,
+      "end": 6.079999923706055
+    },
+    {
+      "word": "That's",
+      "start": 6.539999961853027,
+      "end": 6.699999809265137
+    },
+    {
+      "word": "the",
+      "start": 6.699999809265137,
+      "end": 7.019999980926514
+    },
+    {
+      "word": "2nd",
+      "start": 7.019999980926514,
+      "end": 7.360000133514404
+    },
+    {
+      "word": "generation",
+      "start": 7.360000133514404,
+      "end": 7.760000228881836
+    },
+    {
+      "word": "Toyota",
+      "start": 7.760000228881836,
+      "end": 8.180000305175781
+    },
+    {
+      "word": "MR2",
+      "start": 8.180000305175781,
+      "end": 8.779999732971191
+    },
+    {
+      "word": "with",
+      "start": 8.779999732971191,
+      "end": 9.079999923706055
+    },
+    {
+      "word": "a",
+      "start": 9.079999923706055,
+      "end": 9.359999656677246
+    },
+    {
+      "word": "turbo",
+      "start": 9.359999656677246,
+      "end": 9.5
+    },
+    {
+      "word": "swap",
+      "start": 9.5,
+      "end": 9.859999656677246
+    },
+    {
+      "word": "Toyota",
+      "start": 10.520000457763672,
+      "end": 10.5600004196167
+    },
+    {
+      "word": "launched",
+      "start": 10.5600004196167,
+      "end": 10.859999656677246
+    },
+    {
+      "word": "the",
+      "start": 10.859999656677246,
+      "end": 11.079999923706055
+    },
+    {
+      "word": "2nd",
+      "start": 11.079999923706055,
+      "end": 11.399999618530273
+    },
+    {
+      "word": "generation",
+      "start": 11.399999618530273,
+      "end": 11.699999809265137
+    },
+    {
+      "word": "in",
+      "start": 11.699999809265137,
+      "end": 11.899999618530273
+    },
+    {
+      "word": "Japan",
+      "start": 11.899999618530273,
+      "end": 12.180000305175781
+    },
+    {
+      "word": "in",
+      "start": 12.180000305175781,
+      "end": 12.4399995803833
+    },
+    {
+      "word": "1989",
+      "start": 12.4399995803833,
+      "end": 13.100000381469727
+    },
+    {
+      "word": "with",
+      "start": 13.100000381469727,
+      "end": 13.65999984741211
+    },
+    {
+      "word": "a",
+      "start": 13.65999984741211,
+      "end": 14.039999961853027
+    },
+    {
+      "word": "wider",
+      "start": 14.039999961853027,
+      "end": 14.100000381469727
+    },
+    {
+      "word": "body",
+      "start": 14.100000381469727,
+      "end": 14.420000076293945
+    },
+    {
+      "word": "and",
+      "start": 14.420000076293945,
+      "end": 14.859999656677246
+    },
+    {
+      "word": "traded",
+      "start": 14.859999656677246,
+      "end": 15.079999923706055
+    },
+    {
+      "word": "the",
+      "start": 15.079999923706055,
+      "end": 15.260000228881836
+    },
+    {
+      "word": "old",
+      "start": 15.260000228881836,
+      "end": 15.5600004196167
+    },
+    {
+      "word": "supercharger",
+      "start": 15.5600004196167,
+      "end": 15.979999542236328
+    },
+    {
+      "word": "for",
+      "start": 15.979999542236328,
+      "end": 16.34000015258789
+    },
+    {
+      "word": "a",
+      "start": 16.34000015258789,
+      "end": 16.639999389648438
+    },
+    {
+      "word": "turbo",
+      "start": 16.639999389648438,
+      "end": 16.760000228881836
+    },
+    {
+      "word": "The",
+      "start": 17.040000915527344,
+      "end": 17.399999618530273
+    },
+    {
+      "word": "5th",
+      "start": 17.399999618530273,
+      "end": 17.719999313354492
+    },
+    {
+      "word": "generation",
+      "start": 17.719999313354492,
+      "end": 18.100000381469727
+    },
+    {
+      "word": "3S",
+      "start": 18.100000381469727,
+      "end": 18.6200008392334
+    },
+    {
+      "word": "GTE",
+      "start": 18.6200008392334,
+      "end": 19.020000457763672
+    },
+    {
+      "word": "from",
+      "start": 19.020000457763672,
+      "end": 19.299999237060547
+    },
+    {
+      "word": "Japan's",
+      "start": 19.299999237060547,
+      "end": 19.799999237060547
+    },
+    {
+      "word": "Caldina",
+      "start": 19.799999237060547,
+      "end": 20.1200008392334
+    },
+    {
+      "word": "wagon",
+      "start": 20.1200008392334,
+      "end": 20.459999084472656
+    },
+    {
+      "word": "makes",
+      "start": 20.459999084472656,
+      "end": 20.8799991607666
+    },
+    {
+      "word": "265",
+      "start": 20.8799991607666,
+      "end": 22.059999465942383
+    },
+    {
+      "word": "horsepower",
+      "start": 22.059999465942383,
+      "end": 22.5
+    },
+    {
+      "word": "and",
+      "start": 22.5,
+      "end": 22.940000534057617
+    },
+    {
+      "word": "253",
+      "start": 22.940000534057617,
+      "end": 23.8799991607666
+    },
+    {
+      "word": "pound",
+      "start": 23.8799991607666,
+      "end": 24.219999313354492
+    },
+    {
+      "word": "feet",
+      "start": 24.219999313354492,
+      "end": 24.239999771118164
+    },
+    {
+      "word": "of",
+      "start": 24.239999771118164,
+      "end": 24.6200008392334
+    },
+    {
+      "word": "torque",
+      "start": 24.6200008392334,
+      "end": 24.6200008392334
+    },
+    {
+      "word": "on",
+      "start": 24.6200008392334,
+      "end": 24.8799991607666
+    },
+    {
+      "word": "the",
+      "start": 24.8799991607666,
+      "end": 25.100000381469727
+    },
+    {
+      "word": "dyno",
+      "start": 25.100000381469727,
+      "end": 25.459999084472656
+    },
+    {
+      "word": "The",
+      "start": 25.459999084472656,
+      "end": 25.8799991607666
+    },
+    {
+      "word": "turbo's",
+      "start": 25.8799991607666,
+      "end": 26.299999237060547
+    },
+    {
+      "word": "5",
+      "start": 26.299999237060547,
+      "end": 26.600000381469727
+    },
+    {
+      "word": "speed",
+      "start": 26.600000381469727,
+      "end": 26.760000228881836
+    },
+    {
+      "word": "manual",
+      "start": 26.760000228881836,
+      "end": 27.15999984741211
+    },
+    {
+      "word": "sends",
+      "start": 27.15999984741211,
+      "end": 27.6200008392334
+    },
+    {
+      "word": "that",
+      "start": 27.6200008392334,
+      "end": 27.84000015258789
+    },
+    {
+      "word": "through",
+      "start": 27.84000015258789,
+      "end": 27.959999084472656
+    },
+    {
+      "word": "a",
+      "start": 27.959999084472656,
+      "end": 28.15999984741211
+    },
+    {
+      "word": "limited",
+      "start": 28.15999984741211,
+      "end": 28.360000610351562
+    },
+    {
+      "word": "slip",
+      "start": 28.360000610351562,
+      "end": 28.579999923706055
+    },
+    {
+      "word": "differential",
+      "start": 28.579999923706055,
+      "end": 29.0
+    },
+    {
+      "word": "to",
+      "start": 29.0,
+      "end": 29.360000610351562
+    },
+    {
+      "word": "the",
+      "start": 29.360000610351562,
+      "end": 29.559999465942383
+    },
+    {
+      "word": "rear",
+      "start": 29.559999465942383,
+      "end": 29.700000762939453
+    },
+    {
+      "word": "wheels",
+      "start": 29.700000762939453,
+      "end": 29.979999542236328
+    },
+    {
+      "word": "The",
+      "start": 30.360000610351562,
+      "end": 30.479999542236328
+    },
+    {
+      "word": "MR2",
+      "start": 30.479999542236328,
+      "end": 30.959999084472656
+    },
+    {
+      "word": "puts",
+      "start": 30.959999084472656,
+      "end": 31.15999984741211
+    },
+    {
+      "word": "down",
+      "start": 31.15999984741211,
+      "end": 31.479999542236328
+    },
+    {
+      "word": "265",
+      "start": 31.479999542236328,
+      "end": 32.459999084472656
+    },
+    {
+      "word": "horsepower",
+      "start": 32.459999084472656,
+      "end": 32.81999969482422
+    },
+    {
+      "word": "on",
+      "start": 32.81999969482422,
+      "end": 33.36000061035156
+    },
+    {
+      "word": "boost",
+      "start": 33.36000061035156,
+      "end": 33.36000061035156
+    },
+    {
+      "word": "while",
+      "start": 33.36000061035156,
+      "end": 33.720001220703125
+    },
+    {
+      "word": "the",
+      "start": 33.720001220703125,
+      "end": 34.060001373291016
+    },
+    {
+      "word": "Honda",
+      "start": 34.060001373291016,
+      "end": 34.099998474121094
+    },
+    {
+      "word": "S2000",
+      "start": 34.099998474121094,
+      "end": 34.79999923706055
+    },
+    {
+      "word": "makes",
+      "start": 34.79999923706055,
+      "end": 35.220001220703125
+    },
+    {
+      "word": "a",
+      "start": 35.220001220703125,
+      "end": 35.459999084472656
+    },
+    {
+      "word": "factory",
+      "start": 35.459999084472656,
+      "end": 35.720001220703125
+    },
+    {
+      "word": "rated",
+      "start": 35.720001220703125,
+      "end": 35.97999954223633
+    },
+    {
+      "word": "240",
+      "start": 35.97999954223633,
+      "end": 36.70000076293945
+    },
+    {
+      "word": "It",
+      "start": 36.91999816894531,
+      "end": 37.380001068115234
+    },
+    {
+      "word": "spins",
+      "start": 37.380001068115234,
+      "end": 37.58000183105469
+    },
+    {
+      "word": "to",
+      "start": 37.58000183105469,
+      "end": 37.86000061035156
+    },
+    {
+      "word": "9",
+      "start": 37.86000061035156,
+      "end": 38.34000015258789
+    },
+    {
+      "word": "000",
+      "start": 38.34000015258789,
+      "end": 38.5
+    },
+    {
+      "word": "Toyota",
+      "start": 38.880001068115234,
+      "end": 39.31999969482422
+    },
+    {
+      "word": "lengthened",
+      "start": 39.31999969482422,
+      "end": 39.7599983215332
+    },
+    {
+      "word": "the",
+      "start": 39.7599983215332,
+      "end": 39.959999084472656
+    },
+    {
+      "word": "rear",
+      "start": 39.959999084472656,
+      "end": 40.119998931884766
+    },
+    {
+      "word": "tow",
+      "start": 40.119998931884766,
+      "end": 40.459999084472656
+    },
+    {
+      "word": "links",
+      "start": 40.459999084472656,
+      "end": 40.540000915527344
+    },
+    {
+      "word": "after",
+      "start": 40.540000915527344,
+      "end": 40.97999954223633
+    },
+    {
+      "word": "early",
+      "start": 40.97999954223633,
+      "end": 41.34000015258789
+    },
+    {
+      "word": "cars",
+      "start": 41.34000015258789,
+      "end": 41.599998474121094
+    },
+    {
+      "word": "earned",
+      "start": 41.599998474121094,
+      "end": 41.779998779296875
+    },
+    {
+      "word": "a",
+      "start": 41.779998779296875,
+      "end": 42.279998779296875
+    },
+    {
+      "word": "reputation",
+      "start": 42.279998779296875,
+      "end": 42.279998779296875
+    },
+    {
+      "word": "for",
+      "start": 42.279998779296875,
+      "end": 42.63999938964844
+    },
+    {
+      "word": "snapping",
+      "start": 42.63999938964844,
+      "end": 42.880001068115234
+    },
+    {
+      "word": "sideways",
+      "start": 42.880001068115234,
+      "end": 43.400001525878906
+    },
+    {
+      "word": "near",
+      "start": 43.400001525878906,
+      "end": 43.79999923706055
+    },
+    {
+      "word": "the",
+      "start": 43.79999923706055,
+      "end": 44.08000183105469
+    },
+    {
+      "word": "limit",
+      "start": 44.08000183105469,
+      "end": 44.15999984741211
+    },
+    {
+      "word": "The",
+      "start": 44.41999816894531,
+      "end": 44.720001220703125
+    },
+    {
+      "word": "original",
+      "start": 44.720001220703125,
+      "end": 45.099998474121094
+    },
+    {
+      "word": "T",
+      "start": 45.099998474121094,
+      "end": 45.31999969482422
+    },
+    {
+      "word": "top",
+      "start": 45.31999969482422,
+      "end": 45.47999954223633
+    },
+    {
+      "word": "model",
+      "start": 45.47999954223633,
+      "end": 45.7599983215332
+    },
+    {
+      "word": "cost",
+      "start": 45.7599983215332,
+      "end": 46.2400016784668
+    },
+    {
+      "word": "about",
+      "start": 46.2400016784668,
+      "end": 46.5
+    },
+    {
+      "word": "24",
+      "start": 46.5,
+      "end": 47.060001373291016
+    },
+    {
+      "word": "000",
+      "start": 47.060001373291016,
+      "end": 47.2400016784668
+    },
+    {
+      "word": "new",
+      "start": 47.2400016784668,
+      "end": 47.880001068115234
+    },
+    {
+      "word": "and",
+      "start": 47.880001068115234,
+      "end": 48.220001220703125
+    },
+    {
+      "word": "they",
+      "start": 48.220001220703125,
+      "end": 48.400001525878906
+    },
+    {
+      "word": "go",
+      "start": 48.400001525878906,
+      "end": 48.560001373291016
+    },
+    {
+      "word": "for",
+      "start": 48.560001373291016,
+      "end": 48.68000030517578
+    },
+    {
+      "word": "about",
+      "start": 48.68000030517578,
+      "end": 48.939998626708984
+    },
+    {
+      "word": "26",
+      "start": 48.939998626708984,
+      "end": 49.41999816894531
+    },
+    {
+      "word": "000",
+      "start": 49.41999816894531,
+      "end": 49.63999938964844
+    },
+    {
+      "word": "today",
+      "start": 49.63999938964844,
+      "end": 50.279998779296875
+    },
+    {
+      "word": "with",
+      "start": 50.279998779296875,
+      "end": 50.619998931884766
+    },
+    {
+      "word": "the",
+      "start": 50.619998931884766,
+      "end": 50.81999969482422
+    },
+    {
+      "word": "swap",
+      "start": 50.81999969482422,
+      "end": 51.02000045776367
+    },
+    {
+      "word": "Would",
+      "start": 51.31999969482422,
+      "end": 51.58000183105469
+    },
+    {
+      "word": "you",
+      "start": 51.58000183105469,
+      "end": 51.7599983215332
+    },
+    {
+      "word": "buy",
+      "start": 51.7599983215332,
+      "end": 51.84000015258789
+    },
+    {
+      "word": "the",
+      "start": 51.84000015258789,
+      "end": 52.08000183105469
+    },
+    {
+      "word": "turbo",
+      "start": 52.08000183105469,
+      "end": 52.29999923706055
+    },
+    {
+      "word": "swap",
+      "start": 52.29999923706055,
+      "end": 52.5
+    },
+    {
+      "word": "for",
+      "start": 52.5,
+      "end": 52.65999984741211
+    },
+    {
+      "word": "that",
+      "start": 52.65999984741211,
+      "end": 52.86000061035156
+    },
+    {
+      "word": "money",
+      "start": 52.86000061035156,
+      "end": 53.0
+    },
+    {
+      "word": "or",
+      "start": 53.0,
+      "end": 53.41999816894531
+    },
+    {
+      "word": "insist",
+      "start": 53.41999816894531,
+      "end": 53.7599983215332
+    },
+    {
+      "word": "on",
+      "start": 53.7599983215332,
+      "end": 53.91999816894531
+    },
+    {
+      "word": "a",
+      "start": 53.91999816894531,
+      "end": 54.34000015258789
+    },
+    {
+      "word": "factory",
+      "start": 54.34000015258789,
+      "end": 54.34000015258789
+    },
+    {
+      "word": "original",
+      "start": 54.34000015258789,
+      "end": 54.720001220703125
+    }
+  ],
+  "word_alignment_failed": null,
+  "media": [
+    {
+      "path": "images/toyota-mr2-3s-gte-turbo-4-cylinder-swap/exterior_side-01-nobg.png",
+      "type": "exterior",
+      "category": "exterior_side",
+      "facing_direction": "left"
+    },
+    {
+      "path": "images/toyota-mr2-3s-gte-turbo-4-cylinder-swap/exterior_front-01-nobg.png",
+      "type": "exterior",
+      "category": "exterior_front",
+      "facing_direction": "left"
+    },
+    {
+      "path": "images/toyota-mr2-3s-gte-turbo-4-cylinder-swap/engine_bay-01.jpeg",
+      "type": "engine",
+      "category": "engine_bay",
+      "facing_direction": "left"
+    },
+    {
+      "path": "images/toyota-mr2-3s-gte-turbo-4-cylinder-swap/interior-01.jpg",
+      "type": "interior",
+      "category": "interior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/toyota-mr2-3s-gte-turbo-4-cylinder-swap/exterior_front-02-nobg.png",
+      "type": "exterior",
+      "category": "exterior_front",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/toyota-mr2-3s-gte-turbo-4-cylinder-swap/exterior_rear-01-nobg.png",
+      "type": "exterior",
+      "category": "exterior_rear",
+      "facing_direction": "right"
+    },
+    {
+      "path": "images/toyota-mr2-3s-gte-turbo-4-cylinder-swap/other_detail-01.jpeg",
+      "type": "detail",
+      "category": "other_detail",
+      "facing_direction": "left"
+    },
+    {
+      "path": "images/toyota-mr2-3s-gte-turbo-4-cylinder-swap/exterior_rear-02-nobg.png",
+      "type": "exterior",
+      "category": "exterior_rear",
+      "facing_direction": "left"
+    }
+  ],
+  "photo_sections": [],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/304G0qEV/1994-toyota-mr2-3s-gte-turbo-4-cylinder-swap",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 25500,
+    "sale_type": "sold",
+    "page_title": "1994 Toyota MR2 3S-GTE Turbo 4-Cylinder Swap",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "listing_facts": {
+    "auction_url": "https://carsandbids.com/auctions/304G0qEV/1994-toyota-mr2-3s-gte-turbo-4-cylinder-swap",
+    "title": "1994 Toyota MR2 3S-GTE Turbo 4-Cylinder Swap",
+    "price_text": "Sold for $25,500",
+    "auction_state": "sold",
+    "facts": {
+      "Make": "Toyota",
+      "Engine": "2.0L Turbocharged I4",
+      "Model": "MR2",
+      "Drivetrain": "Rear-wheel drive",
+      "Transmission": "Manual (5-Speed)",
+      "Body Style": "Coupe"
+    },
+    "sections": {
+      "Highlights": "THIS... is a 1994 Toyota MR2 3S-GTE Turbo I4 Swap, finished in Super Red with a black interior. This MR2 features a 5-speed manual transmission. This Toyota is offered with a clean Carfax vehicle history report. A list of notable modifications reported by the seller is detailed below. Highlights include a fifth-generation 3S-GTE turbo 4-cylinder swap, an MR2 Turbo 5-speed manual transmission swap, an aftermarket exhaust system, and JDM MR2 Rev 5-style upholstery. A partial list of notable equipment reported by the seller includes 15-inch wheels, T-tops, power windows, locks, and mirrors, and air conditioning. Debuting in the U.S. for the 1991 model year, the second-generation MR2 built upon the strengths of the original while adding more of everything \u2013 especially power and comfort. Although bigger, heavier, and less raw than the AW11, the SW20 offered mini-exotic looks and\u2014in Turbo form\u2014legitimate Ferrari 348-baiting performance for a fraction of the price. Power comes from a 3S-GTE 2.0-liter turbocharged 4-cylinder. According to the dyno sheet pictured in the gallery, this MR2 produces 265 horsepower and 253 lb-ft of torque. Output is sent to the rear wheels via a 5-speed manual transmission.",
+      "Equipment": "A partial list of notable equipment reported by the seller includes: 15-inch wheels T-tops Power windows, locks, and mirrors Air conditioning",
+      "Seller Notes": "Due to the modifications performed to this Toyota, it may not pass emissions testing in some states. As always, it's the buyer's responsibility to perform all due diligence regarding registering this MR2 in their respective state prior to placing a bid. The seller reports that this MR2 was repainted in its factory color sometime around 2000."
+    }
+  },
+  "market_value": {
+    "count": 1,
+    "median": 25500,
+    "low": 25500,
+    "high": 25500,
+    "examples": [],
+    "source": "sale"
+  },
+  "voice_auditions": {},
+  "side_profile_media_path": "/home/runner/work/AI-horror-stories/AI-horror-stories/cars/single-car-shorts/single-toyota-mr2-3s-gte-turbo-4-cylinder-swap-20261220192010/images/toyota-mr2-3s-gte-turbo-4-cylinder-swap/exterior_side-01-nobg.png",
+  "side_profile_facing_direction": "left",
+  "narrator_render": {
+    "version": "v21",
+    "fps": 24,
+    "shots": [
+      {
+        "start": 0.0,
+        "layout": "bottom-right",
+        "framing": "full"
+      },
+      {
+        "start": 9.800000190734863,
+        "layout": "bottom-center",
+        "framing": "half"
+      },
+      {
+        "start": 16.90000057220459,
+        "layout": "bottom-right",
+        "framing": "half"
+      },
+      {
+        "start": 29.18000030517578,
+        "layout": "close-right",
+        "framing": "bust"
+      },
+      {
+        "start": 37.790000915527344,
+        "layout": "bottom-right",
+        "framing": "half"
+      },
+      {
+        "start": 50.79999923706055,
+        "layout": "bottom-center",
+        "framing": "half"
+      }
+    ],
+    "gestures": [
+      {
+        "start": 0.65,
+        "pose": "leftTalk"
+      },
+      {
+        "start": 2.1,
+        "pose": "rest"
+      },
+      {
+        "start": 4.05,
+        "pose": "rightTalk"
+      },
+      {
+        "start": 5.5,
+        "pose": "rest"
+      },
+      {
+        "start": 7.45,
+        "pose": "open"
+      },
+      {
+        "start": 8.9,
+        "pose": "rest"
+      },
+      {
+        "start": 10.95,
+        "pose": "chest"
+      },
+      {
+        "start": 12.4,
+        "pose": "rest"
+      },
+      {
+        "start": 14.35,
+        "pose": "leftTalk"
+      },
+      {
+        "start": 15.8,
+        "pose": "rest"
+      },
+      {
+        "start": 18.050001,
+        "pose": "rightTalk"
+      },
+      {
+        "start": 19.500001,
+        "pose": "rest"
+      },
+      {
+        "start": 21.450001,
+        "pose": "open"
+      },
+      {
+        "start": 22.900001,
+        "pose": "rest"
+      },
+      {
+        "start": 24.850001,
+        "pose": "chest"
+      },
+      {
+        "start": 26.300001,
+        "pose": "rest"
+      },
+      {
+        "start": 28.250001,
+        "pose": "leftTalk"
+      },
+      {
+        "start": 29.700001,
+        "pose": "rest"
+      },
+      {
+        "start": 31.650001,
+        "pose": "rightTalk"
+      },
+      {
+        "start": 33.100001,
+        "pose": "rest"
+      },
+      {
+        "start": 35.050001,
+        "pose": "open"
+      },
+      {
+        "start": 36.500001,
+        "pose": "rest"
+      },
+      {
+        "start": 38.940001,
+        "pose": "chest"
+      },
+      {
+        "start": 40.390001,
+        "pose": "rest"
+      },
+      {
+        "start": 42.340001,
+        "pose": "leftTalk"
+      },
+      {
+        "start": 43.790001,
+        "pose": "rest"
+      },
+      {
+        "start": 45.740001,
+        "pose": "rightTalk"
+      },
+      {
+        "start": 47.190001,
+        "pose": "rest"
+      },
+      {
+        "start": 49.140001,
+        "pose": "open"
+      },
+      {
+        "start": 50.590001,
+        "pose": "rest"
+      },
+      {
+        "start": 52.540001,
+        "pose": "chest"
+      },
+      {
+        "start": 53.990001,
+        "pose": "rest"
+      }
+    ],
+    "safe_top": 0.66,
+    "continuous_motion": true
+  },
+  "video": "single_car_short.mp4"
+}
