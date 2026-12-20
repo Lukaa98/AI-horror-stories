@@ -1,0 +1,348 @@
+{
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "review_count": 14,
+  "reviews": [
+    {
+      "is_target_vehicle": false,
+      "detected_make": null,
+      "detected_model": null,
+      "detected_generation_or_year": null,
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [],
+      "generation_match_confidence": 1,
+      "variant_match_confidence": 1,
+      "shot_type": "other",
+      "scene_fit_tags": [],
+      "quality_score": 2,
+      "composition_score": 2,
+      "target_match_confidence": 1,
+      "reject": true,
+      "reason": "Image does not show the target vehicle.",
+      "path": "detail-04.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "lincoln",
+      "detected_model": "mark",
+      "detected_generation_or_year": "1973",
+      "detected_variant_or_engine": "Custom Pickup Conversion",
+      "visible_match_evidence": [
+        "Lincoln emblem",
+        "Mark IV grille",
+        "1970s styling"
+      ],
+      "generation_match_confidence": 9,
+      "variant_match_confidence": 7,
+      "shot_type": "engine",
+      "scene_fit_tags": [
+        "exterior",
+        "engine"
+      ],
+      "quality_score": 8,
+      "composition_score": 7,
+      "target_match_confidence": 8,
+      "reject": false,
+      "reason": "",
+      "path": "engine-01.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "Lincoln",
+      "detected_model": "Mark",
+      "detected_generation_or_year": "1973",
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [
+        "bodywork style",
+        "front design",
+        "proportions"
+      ],
+      "generation_match_confidence": 8,
+      "variant_match_confidence": 5,
+      "shot_type": "front_3q",
+      "scene_fit_tags": [
+        "hero",
+        "exterior"
+      ],
+      "quality_score": 9,
+      "composition_score": 8,
+      "target_match_confidence": 8,
+      "reject": false,
+      "reason": "",
+      "path": "engine-05.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "Lincoln",
+      "detected_model": "Mark",
+      "detected_generation_or_year": "1973",
+      "detected_variant_or_engine": "Custom Pickup Conversion",
+      "visible_match_evidence": [
+        "distinctive front grille",
+        "body proportions",
+        "front-end styling"
+      ],
+      "generation_match_confidence": 9,
+      "variant_match_confidence": 7,
+      "shot_type": "front",
+      "scene_fit_tags": [
+        "hero",
+        "exterior",
+        "front"
+      ],
+      "quality_score": 8,
+      "composition_score": 8,
+      "target_match_confidence": 9,
+      "reject": false,
+      "reason": "",
+      "path": "engine-08.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "Lincoln",
+      "detected_model": "Mark IV",
+      "detected_generation_or_year": "1973",
+      "detected_variant_or_engine": "Custom Pickup Conversion",
+      "visible_match_evidence": [
+        "bodywork",
+        "proportions",
+        "interior design"
+      ],
+      "generation_match_confidence": 9,
+      "variant_match_confidence": 7,
+      "shot_type": "side",
+      "scene_fit_tags": [
+        "exterior",
+        "hero"
+      ],
+      "quality_score": 8,
+      "composition_score": 7,
+      "target_match_confidence": 8,
+      "reject": false,
+      "reason": "",
+      "path": "engine-10.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "Lincoln",
+      "detected_model": "Mark IV",
+      "detected_generation_or_year": "1973",
+      "detected_variant_or_engine": "Custom Pickup Conversion",
+      "visible_match_evidence": [
+        "Rear design consistent with Lincoln Mark IV",
+        "Distinctive rear lights",
+        "Body proportions align with 1973 Lincoln Mark IV"
+      ],
+      "generation_match_confidence": 9,
+      "variant_match_confidence": 7,
+      "shot_type": "rear_3q",
+      "scene_fit_tags": [
+        "exterior",
+        "rear",
+        "hero"
+      ],
+      "quality_score": 8,
+      "composition_score": 7,
+      "target_match_confidence": 8,
+      "reject": false,
+      "reason": "",
+      "path": "engine-11.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": false,
+      "detected_make": "lincoln",
+      "detected_model": "continental",
+      "detected_generation_or_year": null,
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [
+        "Lincoln badge",
+        "Continental script"
+      ],
+      "generation_match_confidence": 5,
+      "variant_match_confidence": 5,
+      "shot_type": "rear",
+      "scene_fit_tags": [
+        "exterior",
+        "rear"
+      ],
+      "quality_score": 6,
+      "composition_score": 5,
+      "target_match_confidence": 4,
+      "reject": true,
+      "reason": "Visibly wrong generation or variant; vehicle is a Lincoln Continental, not a Mark IV.",
+      "path": "engine-12.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "lincoln",
+      "detected_model": "mark",
+      "detected_generation_or_year": "1973",
+      "detected_variant_or_engine": "Custom Pickup Conversion",
+      "visible_match_evidence": [
+        "distinctive bodywork",
+        "interior design",
+        "year-specific features"
+      ],
+      "generation_match_confidence": 9,
+      "variant_match_confidence": 7,
+      "shot_type": "side",
+      "scene_fit_tags": [
+        "hero",
+        "exterior",
+        "detail"
+      ],
+      "quality_score": 8,
+      "composition_score": 7,
+      "target_match_confidence": 8,
+      "reject": false,
+      "reason": "",
+      "path": "highlight-03.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "Lincoln",
+      "detected_model": "Mark IV",
+      "detected_generation_or_year": "1973",
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [
+        "interior design and layout",
+        "Mark IV inscription"
+      ],
+      "generation_match_confidence": 9,
+      "variant_match_confidence": 5,
+      "shot_type": "interior",
+      "scene_fit_tags": [
+        "interior",
+        "hero"
+      ],
+      "quality_score": 7,
+      "composition_score": 6,
+      "target_match_confidence": 9,
+      "reject": false,
+      "reason": "",
+      "path": "interior-02.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": false,
+      "detected_make": "lincoln",
+      "detected_model": "mark",
+      "detected_generation_or_year": "1973",
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [
+        "interior design",
+        "dashboard layout"
+      ],
+      "generation_match_confidence": 7,
+      "variant_match_confidence": 0,
+      "shot_type": "interior",
+      "scene_fit_tags": [
+        "interior",
+        "detail"
+      ],
+      "quality_score": 6,
+      "composition_score": 5,
+      "target_match_confidence": 5,
+      "reject": true,
+      "reason": "Interior view does not confirm the Custom Pickup Conversion variant and lacks definitive exterior identifiers.",
+      "path": "interior-06.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": false,
+      "detected_make": null,
+      "detected_model": null,
+      "detected_generation_or_year": null,
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [],
+      "generation_match_confidence": 0,
+      "variant_match_confidence": 0,
+      "shot_type": "interior",
+      "scene_fit_tags": [
+        "interior"
+      ],
+      "quality_score": 5,
+      "composition_score": 5,
+      "target_match_confidence": 0,
+      "reject": true,
+      "reason": "Image does not show the target vehicle or its identifiers.",
+      "path": "interior-07.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": false,
+      "detected_make": null,
+      "detected_model": null,
+      "detected_generation_or_year": null,
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [],
+      "generation_match_confidence": 1,
+      "variant_match_confidence": 1,
+      "shot_type": "interior",
+      "scene_fit_tags": [
+        "interior"
+      ],
+      "quality_score": 5,
+      "composition_score": 4,
+      "target_match_confidence": 1,
+      "reject": true,
+      "reason": "Image does not show the target vehicle, only part of the interior.",
+      "path": "interior-09.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": false,
+      "detected_make": null,
+      "detected_model": null,
+      "detected_generation_or_year": null,
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [],
+      "generation_match_confidence": 1,
+      "variant_match_confidence": 1,
+      "shot_type": "interior",
+      "scene_fit_tags": [
+        "interior"
+      ],
+      "quality_score": 5,
+      "composition_score": 5,
+      "target_match_confidence": 1,
+      "reject": true,
+      "reason": "Not the main subject and does not match target vehicle.",
+      "path": "interior-13.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "lincoln",
+      "detected_model": "mark",
+      "detected_generation_or_year": "1973",
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [
+        "interior design fits Lincoln Mark IV characteristics",
+        "color scheme matches typical 1970s Lincoln interiors"
+      ],
+      "generation_match_confidence": 8,
+      "variant_match_confidence": 5,
+      "shot_type": "interior",
+      "scene_fit_tags": [
+        "interior",
+        "detail"
+      ],
+      "quality_score": 7,
+      "composition_score": 6,
+      "target_match_confidence": 8,
+      "reject": false,
+      "reason": "",
+      "path": "interior-14.jpg",
+      "provider": "openai"
+    }
+  ]
+}
