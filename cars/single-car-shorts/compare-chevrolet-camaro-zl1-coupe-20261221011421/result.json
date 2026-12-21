@@ -1,0 +1,1785 @@
+{
+  "compare": {
+    "cars": [
+      {
+        "label": "2018 Chevrolet Camaro ZL1 Coupe",
+        "url": "https://carsandbids.com/auctions/9lbXamqG/2018-chevrolet-camaro-zl1-coupe",
+        "worth": "$53,500"
+      },
+      {
+        "label": "2000 Toyota Supra RZ S",
+        "url": "https://carsandbids.com/auctions/35PR6jJl/2000-toyota-supra-rz-s",
+        "worth": "$58,300"
+      }
+    ],
+    "theme": "You\u2019ve got about $55,000: Camaro ZL1 or Toyota Supra?"
+  },
+  "compare_specs": {
+    "cars": [
+      "CHEVROLET",
+      "TOYOTA"
+    ],
+    "rows": [
+      {
+        "field": "horsepower",
+        "title": "Power",
+        "values": [
+          "650 hp",
+          "276 hp"
+        ]
+      },
+      {
+        "field": "zero_to_sixty",
+        "title": "0-60",
+        "values": [
+          "3.5s",
+          ""
+        ]
+      },
+      {
+        "field": "price",
+        "title": "Price",
+        "values": [
+          "$54K",
+          "$58K"
+        ]
+      }
+    ]
+  },
+  "build_inputs": {
+    "cars": "{\"theme\": \"You\\u2019ve got about $55,000: Camaro ZL1 or Toyota Supra?\", \"cars\": [{\"url\": \"https://carsandbids.com/auctions/9lbXamqG/2018-chevrolet-camaro-zl1-coupe\", \"label\": \"2018 Chevrolet Camaro ZL1 Coupe\", \"worth\": \"$53,500\", \"notes\": \"\"}, {\"url\": \"https://carsandbids.com/auctions/35PR6jJl/2000-toyota-supra-rz-s\", \"label\": \"2000 Toyota Supra RZ S\", \"worth\": \"$58,300\", \"notes\": \"\"}]}",
+    "theme": "You\u2019ve got about $55,000: Camaro ZL1 or Toyota Supra?",
+    "voice": "onyx"
+  },
+  "title": "You\u2019ve got about $55,000: Camaro ZL1 or Toyota Supra?",
+  "youtube_title": "$55K Showdown: Camaro ZL1 vs. Toyota Supra RZ-S",
+  "theme": "You\u2019ve got about $55,000: Camaro ZL1 or Toyota Supra?",
+  "cars": [
+    {
+      "label": "2018 Chevrolet Camaro ZL1 Coupe",
+      "horsepower": 650,
+      "zero_to_sixty_seconds": 3.5,
+      "price_today": "$54K",
+      "the_catch": "It\u2019s longer and wider than the Supra, so it takes up more room when you park. Chevrolet\u2019s 3.5-second time is for the automatic coupe."
+    },
+    {
+      "label": "2000 Toyota Supra RZ-S",
+      "horsepower": 276,
+      "zero_to_sixty_seconds": null,
+      "price_today": "$58K",
+      "the_catch": "The Japanese-market RZ-S is right-hand drive. Its factory rating of 280 PS converts to 276 hp."
+    }
+  ],
+  "scenes": [
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "Both Want Your $55K",
+      "narration": "You\u2019ve got about fifty-five grand. Sharp-edged Chevrolet Camaro ZL1 or curvy Toyota Supra RZ-S? Both are rear-drive coupes, but your money buys very different things.",
+      "photo_label": null,
+      "stat_label": "Budget",
+      "stat_value": "About $55K",
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": 1,
+      "headline": "The Camaro Costs Less",
+      "narration": "The Camaro makes 650 horsepower and goes for around fifty-four grand. That\u2019s more power for less money than the Supra. The trade-off? It\u2019s the bigger car to park.",
+      "photo_label": null,
+      "stat_label": "Horsepower",
+      "stat_value": "650 hp",
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "interior",
+      "focus": 2,
+      "headline": "The Supra Costs More",
+      "narration": "The Supra makes 276 horsepower and goes for around fifty-eight grand. You\u2019re paying more for less power, and unlike the Camaro, you\u2019ll be driving from the right seat.",
+      "photo_label": null,
+      "stat_label": "Horsepower",
+      "stat_value": "276 hp",
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": null,
+      "headline": "Both Engines Run Boost",
+      "narration": "Pop the hoods. The Camaro puts a supercharger on a V8. The Supra gets its boost from twin turbos on a straight-six.",
+      "photo_label": null,
+      "stat_label": "Camaro",
+      "stat_value": "Supercharged V8",
+      "stat_label_2": "Supra",
+      "stat_value_2": "Twin-turbo inline-six",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "Only One Stays",
+      "narration": "If both were sitting in your driveway and you could only keep one, which would you take?",
+      "photo_label": null,
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    }
+  ],
+  "script": "You\u2019ve got about fifty-five grand. Sharp-edged Chevrolet Camaro ZL1 or curvy Toyota Supra RZ-S? Both are rear-drive coupes, but your money buys very different things. The Camaro makes 650 horsepower and goes for around fifty-four grand. That\u2019s more power for less money than the Supra. The trade-off? It\u2019s the bigger car to park. The Supra makes 276 horsepower and goes for around fifty-eight grand. You\u2019re paying more for less power, and unlike the Camaro, you\u2019ll be driving from the right seat. Pop the hoods. The Camaro puts a supercharger on a V8. The Supra gets its boost from twin turbos on a straight-six. If both were sitting in your driveway and you could only keep one, which would you take?",
+  "voice_preset": "onyx",
+  "tts_speed": null,
+  "narration": {
+    "engine": "gpt-audio",
+    "model": "gpt-audio",
+    "voice": "echo",
+    "pitch": {
+      "measured_hz": 126.98412698412699,
+      "result_hz": 126.98412698412699
+    },
+    "tts_speed": null
+  },
+  "target_duration_seconds": 45.0,
+  "normalized_audio_duration_seconds": 39.97,
+  "audio_path": "/home/runner/work/AI-horror-stories/AI-horror-stories/cars/single-car-shorts/compare-chevrolet-camaro-zl1-coupe-20261221011421/narration.mp3",
+  "duration_seconds": 40.05,
+  "mouth_timeline": [
+    {
+      "start": 0.0,
+      "end": 0.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.36,
+      "end": 0.45,
+      "mouth": "small"
+    },
+    {
+      "start": 0.45,
+      "end": 0.54,
+      "mouth": "wide"
+    },
+    {
+      "start": 0.54,
+      "end": 0.63,
+      "mouth": "small"
+    },
+    {
+      "start": 0.63,
+      "end": 0.72,
+      "mouth": "wide"
+    },
+    {
+      "start": 0.72,
+      "end": 0.9,
+      "mouth": "small"
+    },
+    {
+      "start": 0.9,
+      "end": 0.99,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.99,
+      "end": 1.08,
+      "mouth": "small"
+    },
+    {
+      "start": 1.08,
+      "end": 1.17,
+      "mouth": "wide"
+    },
+    {
+      "start": 1.17,
+      "end": 1.35,
+      "mouth": "small"
+    },
+    {
+      "start": 1.35,
+      "end": 1.53,
+      "mouth": "wide"
+    },
+    {
+      "start": 1.53,
+      "end": 1.62,
+      "mouth": "closed"
+    },
+    {
+      "start": 1.62,
+      "end": 1.8,
+      "mouth": "small"
+    },
+    {
+      "start": 1.8,
+      "end": 2.07,
+      "mouth": "closed"
+    },
+    {
+      "start": 2.07,
+      "end": 2.25,
+      "mouth": "small"
+    },
+    {
+      "start": 2.25,
+      "end": 2.34,
+      "mouth": "wide"
+    },
+    {
+      "start": 2.34,
+      "end": 2.43,
+      "mouth": "small"
+    },
+    {
+      "start": 2.43,
+      "end": 2.52,
+      "mouth": "wide"
+    },
+    {
+      "start": 2.52,
+      "end": 2.79,
+      "mouth": "small"
+    },
+    {
+      "start": 2.79,
+      "end": 2.88,
+      "mouth": "wide"
+    },
+    {
+      "start": 2.88,
+      "end": 2.97,
+      "mouth": "small"
+    },
+    {
+      "start": 2.97,
+      "end": 3.06,
+      "mouth": "wide"
+    },
+    {
+      "start": 3.06,
+      "end": 4.23,
+      "mouth": "small"
+    },
+    {
+      "start": 4.23,
+      "end": 4.32,
+      "mouth": "closed"
+    },
+    {
+      "start": 4.32,
+      "end": 4.5,
+      "mouth": "small"
+    },
+    {
+      "start": 4.5,
+      "end": 4.59,
+      "mouth": "closed"
+    },
+    {
+      "start": 4.59,
+      "end": 4.77,
+      "mouth": "small"
+    },
+    {
+      "start": 4.77,
+      "end": 4.86,
+      "mouth": "wide"
+    },
+    {
+      "start": 4.86,
+      "end": 4.95,
+      "mouth": "small"
+    },
+    {
+      "start": 4.95,
+      "end": 5.04,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.04,
+      "end": 5.22,
+      "mouth": "small"
+    },
+    {
+      "start": 5.22,
+      "end": 5.4,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.4,
+      "end": 5.58,
+      "mouth": "small"
+    },
+    {
+      "start": 5.58,
+      "end": 5.67,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.67,
+      "end": 5.76,
+      "mouth": "small"
+    },
+    {
+      "start": 5.76,
+      "end": 5.85,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.85,
+      "end": 5.94,
+      "mouth": "small"
+    },
+    {
+      "start": 5.94,
+      "end": 6.12,
+      "mouth": "wide"
+    },
+    {
+      "start": 6.12,
+      "end": 6.39,
+      "mouth": "small"
+    },
+    {
+      "start": 6.39,
+      "end": 6.48,
+      "mouth": "closed"
+    },
+    {
+      "start": 6.48,
+      "end": 6.57,
+      "mouth": "small"
+    },
+    {
+      "start": 6.57,
+      "end": 6.84,
+      "mouth": "closed"
+    },
+    {
+      "start": 6.84,
+      "end": 7.02,
+      "mouth": "wide"
+    },
+    {
+      "start": 7.02,
+      "end": 7.38,
+      "mouth": "small"
+    },
+    {
+      "start": 7.38,
+      "end": 7.47,
+      "mouth": "wide"
+    },
+    {
+      "start": 7.47,
+      "end": 7.65,
+      "mouth": "small"
+    },
+    {
+      "start": 7.65,
+      "end": 7.74,
+      "mouth": "wide"
+    },
+    {
+      "start": 7.74,
+      "end": 7.83,
+      "mouth": "small"
+    },
+    {
+      "start": 7.83,
+      "end": 7.92,
+      "mouth": "closed"
+    },
+    {
+      "start": 7.92,
+      "end": 8.19,
+      "mouth": "small"
+    },
+    {
+      "start": 8.19,
+      "end": 8.37,
+      "mouth": "closed"
+    },
+    {
+      "start": 8.37,
+      "end": 8.55,
+      "mouth": "small"
+    },
+    {
+      "start": 8.55,
+      "end": 8.82,
+      "mouth": "wide"
+    },
+    {
+      "start": 8.82,
+      "end": 9.27,
+      "mouth": "small"
+    },
+    {
+      "start": 9.27,
+      "end": 9.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 9.36,
+      "end": 9.54,
+      "mouth": "wide"
+    },
+    {
+      "start": 9.54,
+      "end": 9.9,
+      "mouth": "small"
+    },
+    {
+      "start": 9.9,
+      "end": 9.99,
+      "mouth": "closed"
+    },
+    {
+      "start": 9.99,
+      "end": 10.08,
+      "mouth": "small"
+    },
+    {
+      "start": 10.08,
+      "end": 10.26,
+      "mouth": "closed"
+    },
+    {
+      "start": 10.26,
+      "end": 10.35,
+      "mouth": "small"
+    },
+    {
+      "start": 10.35,
+      "end": 10.53,
+      "mouth": "closed"
+    },
+    {
+      "start": 10.53,
+      "end": 10.71,
+      "mouth": "small"
+    },
+    {
+      "start": 10.71,
+      "end": 10.98,
+      "mouth": "wide"
+    },
+    {
+      "start": 10.98,
+      "end": 11.34,
+      "mouth": "small"
+    },
+    {
+      "start": 11.34,
+      "end": 11.43,
+      "mouth": "wide"
+    },
+    {
+      "start": 11.43,
+      "end": 11.97,
+      "mouth": "small"
+    },
+    {
+      "start": 11.97,
+      "end": 12.06,
+      "mouth": "closed"
+    },
+    {
+      "start": 12.06,
+      "end": 12.24,
+      "mouth": "small"
+    },
+    {
+      "start": 12.24,
+      "end": 12.33,
+      "mouth": "wide"
+    },
+    {
+      "start": 12.33,
+      "end": 12.69,
+      "mouth": "small"
+    },
+    {
+      "start": 12.69,
+      "end": 12.96,
+      "mouth": "closed"
+    },
+    {
+      "start": 12.96,
+      "end": 13.05,
+      "mouth": "small"
+    },
+    {
+      "start": 13.05,
+      "end": 13.23,
+      "mouth": "wide"
+    },
+    {
+      "start": 13.23,
+      "end": 13.86,
+      "mouth": "small"
+    },
+    {
+      "start": 13.86,
+      "end": 13.95,
+      "mouth": "wide"
+    },
+    {
+      "start": 13.95,
+      "end": 14.04,
+      "mouth": "closed"
+    },
+    {
+      "start": 14.04,
+      "end": 14.22,
+      "mouth": "small"
+    },
+    {
+      "start": 14.22,
+      "end": 14.31,
+      "mouth": "wide"
+    },
+    {
+      "start": 14.31,
+      "end": 14.4,
+      "mouth": "closed"
+    },
+    {
+      "start": 14.4,
+      "end": 14.58,
+      "mouth": "small"
+    },
+    {
+      "start": 14.58,
+      "end": 14.94,
+      "mouth": "closed"
+    },
+    {
+      "start": 14.94,
+      "end": 15.03,
+      "mouth": "small"
+    },
+    {
+      "start": 15.03,
+      "end": 15.12,
+      "mouth": "closed"
+    },
+    {
+      "start": 15.12,
+      "end": 15.21,
+      "mouth": "small"
+    },
+    {
+      "start": 15.21,
+      "end": 15.39,
+      "mouth": "wide"
+    },
+    {
+      "start": 15.39,
+      "end": 15.48,
+      "mouth": "small"
+    },
+    {
+      "start": 15.48,
+      "end": 15.75,
+      "mouth": "wide"
+    },
+    {
+      "start": 15.75,
+      "end": 16.02,
+      "mouth": "small"
+    },
+    {
+      "start": 16.02,
+      "end": 16.11,
+      "mouth": "wide"
+    },
+    {
+      "start": 16.11,
+      "end": 16.2,
+      "mouth": "small"
+    },
+    {
+      "start": 16.2,
+      "end": 16.38,
+      "mouth": "wide"
+    },
+    {
+      "start": 16.38,
+      "end": 16.92,
+      "mouth": "small"
+    },
+    {
+      "start": 16.92,
+      "end": 17.01,
+      "mouth": "closed"
+    },
+    {
+      "start": 17.01,
+      "end": 17.1,
+      "mouth": "small"
+    },
+    {
+      "start": 17.1,
+      "end": 17.37,
+      "mouth": "closed"
+    },
+    {
+      "start": 17.37,
+      "end": 17.64,
+      "mouth": "small"
+    },
+    {
+      "start": 17.64,
+      "end": 17.91,
+      "mouth": "wide"
+    },
+    {
+      "start": 17.91,
+      "end": 18.0,
+      "mouth": "small"
+    },
+    {
+      "start": 18.0,
+      "end": 18.18,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.18,
+      "end": 18.63,
+      "mouth": "small"
+    },
+    {
+      "start": 18.63,
+      "end": 18.81,
+      "mouth": "wide"
+    },
+    {
+      "start": 18.81,
+      "end": 18.99,
+      "mouth": "small"
+    },
+    {
+      "start": 18.99,
+      "end": 19.08,
+      "mouth": "wide"
+    },
+    {
+      "start": 19.08,
+      "end": 19.44,
+      "mouth": "small"
+    },
+    {
+      "start": 19.44,
+      "end": 19.8,
+      "mouth": "closed"
+    },
+    {
+      "start": 19.8,
+      "end": 20.43,
+      "mouth": "small"
+    },
+    {
+      "start": 20.43,
+      "end": 20.52,
+      "mouth": "closed"
+    },
+    {
+      "start": 20.52,
+      "end": 21.6,
+      "mouth": "small"
+    },
+    {
+      "start": 21.6,
+      "end": 21.69,
+      "mouth": "closed"
+    },
+    {
+      "start": 21.69,
+      "end": 21.87,
+      "mouth": "small"
+    },
+    {
+      "start": 21.87,
+      "end": 21.96,
+      "mouth": "closed"
+    },
+    {
+      "start": 21.96,
+      "end": 22.23,
+      "mouth": "small"
+    },
+    {
+      "start": 22.23,
+      "end": 22.41,
+      "mouth": "closed"
+    },
+    {
+      "start": 22.41,
+      "end": 22.59,
+      "mouth": "small"
+    },
+    {
+      "start": 22.59,
+      "end": 22.77,
+      "mouth": "wide"
+    },
+    {
+      "start": 22.77,
+      "end": 23.22,
+      "mouth": "small"
+    },
+    {
+      "start": 23.22,
+      "end": 23.4,
+      "mouth": "closed"
+    },
+    {
+      "start": 23.4,
+      "end": 23.49,
+      "mouth": "wide"
+    },
+    {
+      "start": 23.49,
+      "end": 23.58,
+      "mouth": "closed"
+    },
+    {
+      "start": 23.58,
+      "end": 23.76,
+      "mouth": "small"
+    },
+    {
+      "start": 23.76,
+      "end": 23.85,
+      "mouth": "closed"
+    },
+    {
+      "start": 23.85,
+      "end": 24.03,
+      "mouth": "small"
+    },
+    {
+      "start": 24.03,
+      "end": 24.48,
+      "mouth": "closed"
+    },
+    {
+      "start": 24.48,
+      "end": 25.02,
+      "mouth": "small"
+    },
+    {
+      "start": 25.02,
+      "end": 25.29,
+      "mouth": "wide"
+    },
+    {
+      "start": 25.29,
+      "end": 25.38,
+      "mouth": "closed"
+    },
+    {
+      "start": 25.38,
+      "end": 26.01,
+      "mouth": "small"
+    },
+    {
+      "start": 26.01,
+      "end": 26.37,
+      "mouth": "closed"
+    },
+    {
+      "start": 26.37,
+      "end": 26.46,
+      "mouth": "small"
+    },
+    {
+      "start": 26.46,
+      "end": 26.55,
+      "mouth": "closed"
+    },
+    {
+      "start": 26.55,
+      "end": 27.0,
+      "mouth": "small"
+    },
+    {
+      "start": 27.0,
+      "end": 27.09,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.09,
+      "end": 27.45,
+      "mouth": "small"
+    },
+    {
+      "start": 27.45,
+      "end": 27.72,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.72,
+      "end": 27.81,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.81,
+      "end": 28.08,
+      "mouth": "small"
+    },
+    {
+      "start": 28.08,
+      "end": 28.17,
+      "mouth": "wide"
+    },
+    {
+      "start": 28.17,
+      "end": 29.07,
+      "mouth": "small"
+    },
+    {
+      "start": 29.07,
+      "end": 29.43,
+      "mouth": "closed"
+    },
+    {
+      "start": 29.43,
+      "end": 29.52,
+      "mouth": "small"
+    },
+    {
+      "start": 29.52,
+      "end": 29.61,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.61,
+      "end": 29.7,
+      "mouth": "closed"
+    },
+    {
+      "start": 29.7,
+      "end": 29.79,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.79,
+      "end": 30.15,
+      "mouth": "small"
+    },
+    {
+      "start": 30.15,
+      "end": 30.42,
+      "mouth": "closed"
+    },
+    {
+      "start": 30.42,
+      "end": 30.6,
+      "mouth": "small"
+    },
+    {
+      "start": 30.6,
+      "end": 30.96,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.96,
+      "end": 31.41,
+      "mouth": "small"
+    },
+    {
+      "start": 31.41,
+      "end": 31.5,
+      "mouth": "wide"
+    },
+    {
+      "start": 31.5,
+      "end": 31.59,
+      "mouth": "small"
+    },
+    {
+      "start": 31.59,
+      "end": 31.68,
+      "mouth": "wide"
+    },
+    {
+      "start": 31.68,
+      "end": 31.77,
+      "mouth": "small"
+    },
+    {
+      "start": 31.77,
+      "end": 32.13,
+      "mouth": "wide"
+    },
+    {
+      "start": 32.13,
+      "end": 32.31,
+      "mouth": "small"
+    },
+    {
+      "start": 32.31,
+      "end": 32.58,
+      "mouth": "wide"
+    },
+    {
+      "start": 32.58,
+      "end": 32.94,
+      "mouth": "closed"
+    },
+    {
+      "start": 32.94,
+      "end": 33.12,
+      "mouth": "small"
+    },
+    {
+      "start": 33.12,
+      "end": 33.39,
+      "mouth": "wide"
+    },
+    {
+      "start": 33.39,
+      "end": 33.84,
+      "mouth": "small"
+    },
+    {
+      "start": 33.84,
+      "end": 33.93,
+      "mouth": "closed"
+    },
+    {
+      "start": 33.93,
+      "end": 34.11,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.11,
+      "end": 34.47,
+      "mouth": "small"
+    },
+    {
+      "start": 34.47,
+      "end": 34.56,
+      "mouth": "closed"
+    },
+    {
+      "start": 34.56,
+      "end": 34.65,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.65,
+      "end": 34.83,
+      "mouth": "small"
+    },
+    {
+      "start": 34.83,
+      "end": 34.92,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.92,
+      "end": 35.01,
+      "mouth": "small"
+    },
+    {
+      "start": 35.01,
+      "end": 35.1,
+      "mouth": "wide"
+    },
+    {
+      "start": 35.1,
+      "end": 35.46,
+      "mouth": "small"
+    },
+    {
+      "start": 35.46,
+      "end": 35.55,
+      "mouth": "wide"
+    },
+    {
+      "start": 35.55,
+      "end": 35.82,
+      "mouth": "small"
+    },
+    {
+      "start": 35.82,
+      "end": 35.91,
+      "mouth": "closed"
+    },
+    {
+      "start": 35.91,
+      "end": 36.09,
+      "mouth": "small"
+    },
+    {
+      "start": 36.09,
+      "end": 36.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 36.36,
+      "end": 36.45,
+      "mouth": "small"
+    },
+    {
+      "start": 36.45,
+      "end": 36.63,
+      "mouth": "closed"
+    },
+    {
+      "start": 36.63,
+      "end": 36.81,
+      "mouth": "wide"
+    },
+    {
+      "start": 36.81,
+      "end": 36.9,
+      "mouth": "closed"
+    },
+    {
+      "start": 36.9,
+      "end": 37.08,
+      "mouth": "small"
+    },
+    {
+      "start": 37.08,
+      "end": 37.17,
+      "mouth": "wide"
+    },
+    {
+      "start": 37.17,
+      "end": 37.62,
+      "mouth": "small"
+    },
+    {
+      "start": 37.62,
+      "end": 37.71,
+      "mouth": "wide"
+    },
+    {
+      "start": 37.71,
+      "end": 38.07,
+      "mouth": "small"
+    },
+    {
+      "start": 38.07,
+      "end": 38.25,
+      "mouth": "closed"
+    },
+    {
+      "start": 38.25,
+      "end": 38.34,
+      "mouth": "small"
+    },
+    {
+      "start": 38.34,
+      "end": 38.43,
+      "mouth": "wide"
+    },
+    {
+      "start": 38.43,
+      "end": 38.7,
+      "mouth": "small"
+    },
+    {
+      "start": 38.7,
+      "end": 38.97,
+      "mouth": "wide"
+    },
+    {
+      "start": 38.97,
+      "end": 39.06,
+      "mouth": "closed"
+    },
+    {
+      "start": 39.06,
+      "end": 39.15,
+      "mouth": "small"
+    },
+    {
+      "start": 39.15,
+      "end": 39.24,
+      "mouth": "closed"
+    },
+    {
+      "start": 39.24,
+      "end": 39.42,
+      "mouth": "small"
+    },
+    {
+      "start": 39.42,
+      "end": 40.05,
+      "mouth": "closed"
+    }
+  ],
+  "word_timeline": [
+    {
+      "word": "You've",
+      "start": 0.0,
+      "end": 0.6399999856948853
+    },
+    {
+      "word": "got",
+      "start": 0.6399999856948853,
+      "end": 0.7599999904632568
+    },
+    {
+      "word": "about",
+      "start": 0.7599999904632568,
+      "end": 1.100000023841858
+    },
+    {
+      "word": "55",
+      "start": 1.100000023841858,
+      "end": 1.6799999475479126
+    },
+    {
+      "word": "000",
+      "start": 1.6799999475479126,
+      "end": 1.6799999475479126
+    },
+    {
+      "word": "sharp",
+      "start": 2.180000066757202,
+      "end": 2.5199999809265137
+    },
+    {
+      "word": "edged",
+      "start": 2.5199999809265137,
+      "end": 2.7799999713897705
+    },
+    {
+      "word": "Chevrolet",
+      "start": 2.7799999713897705,
+      "end": 3.1600000858306885
+    },
+    {
+      "word": "Camaro",
+      "start": 3.1600000858306885,
+      "end": 3.4800000190734863
+    },
+    {
+      "word": "ZL1",
+      "start": 3.4800000190734863,
+      "end": 4.199999809265137
+    },
+    {
+      "word": "or",
+      "start": 4.199999809265137,
+      "end": 4.579999923706055
+    },
+    {
+      "word": "curvy",
+      "start": 4.579999923706055,
+      "end": 5.059999942779541
+    },
+    {
+      "word": "Toyota",
+      "start": 5.059999942779541,
+      "end": 5.559999942779541
+    },
+    {
+      "word": "Supra",
+      "start": 5.559999942779541,
+      "end": 5.840000152587891
+    },
+    {
+      "word": "RZS",
+      "start": 5.840000152587891,
+      "end": 6.559999942779541
+    },
+    {
+      "word": "Both",
+      "start": 7.039999961853027,
+      "end": 7.119999885559082
+    },
+    {
+      "word": "are",
+      "start": 7.119999885559082,
+      "end": 7.400000095367432
+    },
+    {
+      "word": "rear",
+      "start": 7.400000095367432,
+      "end": 7.599999904632568
+    },
+    {
+      "word": "drive",
+      "start": 7.599999904632568,
+      "end": 7.900000095367432
+    },
+    {
+      "word": "coupes",
+      "start": 7.900000095367432,
+      "end": 8.199999809265137
+    },
+    {
+      "word": "but",
+      "start": 8.260000228881836,
+      "end": 8.520000457763672
+    },
+    {
+      "word": "your",
+      "start": 8.520000457763672,
+      "end": 8.760000228881836
+    },
+    {
+      "word": "money",
+      "start": 8.760000228881836,
+      "end": 8.979999542236328
+    },
+    {
+      "word": "buys",
+      "start": 8.979999542236328,
+      "end": 9.199999809265137
+    },
+    {
+      "word": "very",
+      "start": 9.199999809265137,
+      "end": 9.680000305175781
+    },
+    {
+      "word": "different",
+      "start": 9.680000305175781,
+      "end": 9.9399995803833
+    },
+    {
+      "word": "things",
+      "start": 9.9399995803833,
+      "end": 10.279999732971191
+    },
+    {
+      "word": "The",
+      "start": 10.579999923706055,
+      "end": 10.84000015258789
+    },
+    {
+      "word": "Camaro",
+      "start": 10.84000015258789,
+      "end": 10.979999542236328
+    },
+    {
+      "word": "makes",
+      "start": 10.979999542236328,
+      "end": 11.239999771118164
+    },
+    {
+      "word": "650",
+      "start": 11.239999771118164,
+      "end": 12.079999923706055
+    },
+    {
+      "word": "horsepower",
+      "start": 12.079999923706055,
+      "end": 12.640000343322754
+    },
+    {
+      "word": "and",
+      "start": 12.640000343322754,
+      "end": 13.079999923706055
+    },
+    {
+      "word": "goes",
+      "start": 13.079999923706055,
+      "end": 13.260000228881836
+    },
+    {
+      "word": "for",
+      "start": 13.260000228881836,
+      "end": 13.4399995803833
+    },
+    {
+      "word": "around",
+      "start": 13.4399995803833,
+      "end": 13.739999771118164
+    },
+    {
+      "word": "54",
+      "start": 13.739999771118164,
+      "end": 14.399999618530273
+    },
+    {
+      "word": "000",
+      "start": 14.399999618530273,
+      "end": 14.4399995803833
+    },
+    {
+      "word": "That's",
+      "start": 14.819999694824219,
+      "end": 15.199999809265137
+    },
+    {
+      "word": "more",
+      "start": 15.199999809265137,
+      "end": 15.4399995803833
+    },
+    {
+      "word": "power",
+      "start": 15.4399995803833,
+      "end": 15.739999771118164
+    },
+    {
+      "word": "for",
+      "start": 15.739999771118164,
+      "end": 16.0
+    },
+    {
+      "word": "less",
+      "start": 16.0,
+      "end": 16.219999313354492
+    },
+    {
+      "word": "money",
+      "start": 16.219999313354492,
+      "end": 16.459999084472656
+    },
+    {
+      "word": "than",
+      "start": 16.459999084472656,
+      "end": 16.639999389648438
+    },
+    {
+      "word": "the",
+      "start": 16.639999389648438,
+      "end": 16.979999542236328
+    },
+    {
+      "word": "Supra",
+      "start": 16.979999542236328,
+      "end": 17.079999923706055
+    },
+    {
+      "word": "The",
+      "start": 17.200000762939453,
+      "end": 17.600000381469727
+    },
+    {
+      "word": "trade",
+      "start": 17.600000381469727,
+      "end": 17.84000015258789
+    },
+    {
+      "word": "off",
+      "start": 17.84000015258789,
+      "end": 18.0
+    },
+    {
+      "word": "It's",
+      "start": 18.18000030517578,
+      "end": 18.399999618530273
+    },
+    {
+      "word": "the",
+      "start": 18.399999618530273,
+      "end": 18.639999389648438
+    },
+    {
+      "word": "bigger",
+      "start": 18.639999389648438,
+      "end": 18.860000610351562
+    },
+    {
+      "word": "car",
+      "start": 18.860000610351562,
+      "end": 19.040000915527344
+    },
+    {
+      "word": "to",
+      "start": 19.040000915527344,
+      "end": 19.520000457763672
+    },
+    {
+      "word": "park",
+      "start": 19.520000457763672,
+      "end": 19.520000457763672
+    },
+    {
+      "word": "The",
+      "start": 19.639999389648438,
+      "end": 20.100000381469727
+    },
+    {
+      "word": "Supra",
+      "start": 20.100000381469727,
+      "end": 20.260000228881836
+    },
+    {
+      "word": "makes",
+      "start": 20.260000228881836,
+      "end": 20.540000915527344
+    },
+    {
+      "word": "276",
+      "start": 20.540000915527344,
+      "end": 21.719999313354492
+    },
+    {
+      "word": "horsepower",
+      "start": 21.719999313354492,
+      "end": 22.1200008392334
+    },
+    {
+      "word": "and",
+      "start": 22.1200008392334,
+      "end": 22.6200008392334
+    },
+    {
+      "word": "goes",
+      "start": 22.6200008392334,
+      "end": 22.81999969482422
+    },
+    {
+      "word": "for",
+      "start": 22.81999969482422,
+      "end": 23.040000915527344
+    },
+    {
+      "word": "around",
+      "start": 23.040000915527344,
+      "end": 23.299999237060547
+    },
+    {
+      "word": "58",
+      "start": 23.299999237060547,
+      "end": 23.899999618530273
+    },
+    {
+      "word": "000",
+      "start": 23.899999618530273,
+      "end": 23.899999618530273
+    },
+    {
+      "word": "You're",
+      "start": 24.34000015258789,
+      "end": 24.899999618530273
+    },
+    {
+      "word": "paying",
+      "start": 24.899999618530273,
+      "end": 24.899999618530273
+    },
+    {
+      "word": "more",
+      "start": 24.899999618530273,
+      "end": 25.299999237060547
+    },
+    {
+      "word": "for",
+      "start": 25.299999237060547,
+      "end": 25.520000457763672
+    },
+    {
+      "word": "less",
+      "start": 25.520000457763672,
+      "end": 25.780000686645508
+    },
+    {
+      "word": "power",
+      "start": 25.780000686645508,
+      "end": 26.100000381469727
+    },
+    {
+      "word": "And",
+      "start": 26.100000381469727,
+      "end": 26.5
+    },
+    {
+      "word": "unlike",
+      "start": 26.5,
+      "end": 26.899999618530273
+    },
+    {
+      "word": "the",
+      "start": 26.899999618530273,
+      "end": 27.139999389648438
+    },
+    {
+      "word": "Camaro",
+      "start": 27.139999389648438,
+      "end": 27.440000534057617
+    },
+    {
+      "word": "you'll",
+      "start": 27.780000686645508,
+      "end": 27.860000610351562
+    },
+    {
+      "word": "be",
+      "start": 27.860000610351562,
+      "end": 28.059999465942383
+    },
+    {
+      "word": "driving",
+      "start": 28.059999465942383,
+      "end": 28.299999237060547
+    },
+    {
+      "word": "from",
+      "start": 28.299999237060547,
+      "end": 28.540000915527344
+    },
+    {
+      "word": "the",
+      "start": 28.540000915527344,
+      "end": 28.700000762939453
+    },
+    {
+      "word": "right",
+      "start": 28.700000762939453,
+      "end": 28.959999084472656
+    },
+    {
+      "word": "seat",
+      "start": 28.959999084472656,
+      "end": 29.18000030517578
+    },
+    {
+      "word": "Pop",
+      "start": 29.68000030517578,
+      "end": 29.68000030517578
+    },
+    {
+      "word": "the",
+      "start": 29.68000030517578,
+      "end": 29.899999618530273
+    },
+    {
+      "word": "hoods",
+      "start": 29.899999618530273,
+      "end": 30.399999618530273
+    },
+    {
+      "word": "The",
+      "start": 30.479999542236328,
+      "end": 30.540000915527344
+    },
+    {
+      "word": "Camaro",
+      "start": 30.540000915527344,
+      "end": 30.959999084472656
+    },
+    {
+      "word": "puts",
+      "start": 30.959999084472656,
+      "end": 31.200000762939453
+    },
+    {
+      "word": "a",
+      "start": 31.200000762939453,
+      "end": 31.420000076293945
+    },
+    {
+      "word": "supercharger",
+      "start": 31.420000076293945,
+      "end": 32.0
+    },
+    {
+      "word": "on",
+      "start": 32.0,
+      "end": 32.18000030517578
+    },
+    {
+      "word": "a",
+      "start": 32.18000030517578,
+      "end": 32.34000015258789
+    },
+    {
+      "word": "V8",
+      "start": 32.34000015258789,
+      "end": 32.70000076293945
+    },
+    {
+      "word": "The",
+      "start": 32.959999084472656,
+      "end": 33.13999938964844
+    },
+    {
+      "word": "Supra",
+      "start": 33.13999938964844,
+      "end": 33.439998626708984
+    },
+    {
+      "word": "gets",
+      "start": 33.439998626708984,
+      "end": 33.70000076293945
+    },
+    {
+      "word": "its",
+      "start": 33.70000076293945,
+      "end": 33.959999084472656
+    },
+    {
+      "word": "boost",
+      "start": 33.959999084472656,
+      "end": 34.18000030517578
+    },
+    {
+      "word": "from",
+      "start": 34.18000030517578,
+      "end": 34.439998626708984
+    },
+    {
+      "word": "twin",
+      "start": 34.439998626708984,
+      "end": 34.7599983215332
+    },
+    {
+      "word": "turbos",
+      "start": 34.7599983215332,
+      "end": 35.15999984741211
+    },
+    {
+      "word": "on",
+      "start": 35.15999984741211,
+      "end": 35.2599983215332
+    },
+    {
+      "word": "a",
+      "start": 35.2599983215332,
+      "end": 35.41999816894531
+    },
+    {
+      "word": "straight",
+      "start": 35.41999816894531,
+      "end": 35.68000030517578
+    },
+    {
+      "word": "six",
+      "start": 35.68000030517578,
+      "end": 36.0
+    },
+    {
+      "word": "If",
+      "start": 36.400001525878906,
+      "end": 36.560001373291016
+    },
+    {
+      "word": "both",
+      "start": 36.560001373291016,
+      "end": 36.86000061035156
+    },
+    {
+      "word": "were",
+      "start": 36.86000061035156,
+      "end": 37.099998474121094
+    },
+    {
+      "word": "sitting",
+      "start": 37.099998474121094,
+      "end": 37.31999969482422
+    },
+    {
+      "word": "in",
+      "start": 37.31999969482422,
+      "end": 37.439998626708984
+    },
+    {
+      "word": "your",
+      "start": 37.439998626708984,
+      "end": 37.58000183105469
+    },
+    {
+      "word": "driveway",
+      "start": 37.58000183105469,
+      "end": 37.959999084472656
+    },
+    {
+      "word": "and",
+      "start": 38.18000030517578,
+      "end": 38.439998626708984
+    },
+    {
+      "word": "you",
+      "start": 38.439998626708984,
+      "end": 38.52000045776367
+    },
+    {
+      "word": "could",
+      "start": 38.52000045776367,
+      "end": 38.65999984741211
+    },
+    {
+      "word": "only",
+      "start": 38.65999984741211,
+      "end": 39.0
+    },
+    {
+      "word": "keep",
+      "start": 39.0,
+      "end": 39.220001220703125
+    },
+    {
+      "word": "one",
+      "start": 39.220001220703125,
+      "end": 39.52000045776367
+    }
+  ],
+  "word_alignment_failed": null,
+  "media": [
+    {
+      "path": "images/_compare/scene-00-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-01-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-02-interior.png",
+      "type": "interior",
+      "category": "interior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-03-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-04-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    }
+  ],
+  "photo_sections": []
+}

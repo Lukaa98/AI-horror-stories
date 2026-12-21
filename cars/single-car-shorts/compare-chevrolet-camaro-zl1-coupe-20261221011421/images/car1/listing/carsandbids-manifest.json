@@ -1,0 +1,216 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-21T01:19:21.740Z",
+  "query": "2000 Toyota Supra RZ S",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/35PR6jJl/2000-toyota-supra-rz-s",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/35PR6jJl/2000-toyota-supra-rz-s",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 247,
+      "sale_price": 58300,
+      "sale_type": "sold",
+      "page_title": "2000 Toyota Supra RZ-S"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/35PR6jJl/2000-toyota-supra-rz-s",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 58300,
+    "sale_type": "sold",
+    "page_title": "2000 Toyota Supra RZ-S",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "detail": 2,
+    "exterior": 79,
+    "interior": 98,
+    "engine": 74,
+    "wheel": 1
+  },
+  "candidate_sections": {
+    "Highlights": 2,
+    "Reserve not met, bid to": 1,
+    "Comments & Bids": 20,
+    "2000 Toyota Supra RZ-S": 211,
+    "exterior": 13
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/application/s-AYqTdQ9/edit/KBxG_.jpg?t=179692794650",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2000 Toyota Supra RZ-S",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 300046
+    },
+    {
+      "path": "engine-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/dd6151df90a0d9ff0e627bdbd8552aac1f49c2c8/photos/mechanical/9eMeMnq9-offP2pK.jpg?t=179675288984",
+      "labels": [
+        "engine"
+      ],
+      "section": "2000 Toyota Supra RZ-S",
+      "width": 2080,
+      "height": 1389,
+      "bytes": 298431
+    },
+    {
+      "path": "interior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/dd6151df90a0d9ff0e627bdbd8552aac1f49c2c8/photos/interior/9eMeMnq9-o_TCycT.jpg?t=179675288984",
+      "labels": [
+        "interior"
+      ],
+      "section": "2000 Toyota Supra RZ-S",
+      "width": 2080,
+      "height": 1389,
+      "bytes": 249449
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/dd6151df90a0d9ff0e627bdbd8552aac1f49c2c8/photos/92pAlDvb-eigIkZn.jpg",
+      "labels": [
+        "detail",
+        "exterior"
+      ],
+      "error": "Too small: 2356 bytes"
+    },
+    {
+      "path": "engine-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/dd6151df90a0d9ff0e627bdbd8552aac1f49c2c8/photos/mechanical/9eMeMnq9-tu2c4OK.jpg?t=179675288984",
+      "labels": [
+        "engine"
+      ],
+      "section": "2000 Toyota Supra RZ-S",
+      "width": 2080,
+      "height": 1389,
+      "bytes": 370619
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/dd6151df90a0d9ff0e627bdbd8552aac1f49c2c8/photos/mechanical/9eMeMnq9-U7Ih9Xv.jpg?t=179675288984",
+      "labels": [
+        "interior",
+        "engine"
+      ],
+      "section": "2000 Toyota Supra RZ-S",
+      "width": 512,
+      "height": 342,
+      "bytes": 208137
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/dd6151df90a0d9ff0e627bdbd8552aac1f49c2c8/photos/mechanical/9eMeMnq9-UfH7QAh.jpg?t=179675288984",
+      "labels": [
+        "interior",
+        "engine"
+      ],
+      "section": "2000 Toyota Supra RZ-S",
+      "width": 512,
+      "height": 342,
+      "bytes": 219874
+    },
+    {
+      "path": "engine-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/mechanical/9eMeMnq9-KGlE8EX/edit/GoZOc.jpg?t=179683631250",
+      "labels": [
+        "engine"
+      ],
+      "section": "2000 Toyota Supra RZ-S",
+      "width": 512,
+      "height": 341,
+      "bytes": 243882
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/exterior/9eMeMnq9-cPk6m-Q/edit/Y8wEn.jpg?t=179683639279",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2000 Toyota Supra RZ-S",
+      "width": 512,
+      "height": 341,
+      "bytes": 184582
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/dd6151df90a0d9ff0e627bdbd8552aac1f49c2c8/photos/exterior/9eMeMnq9-OW2wK7L.jpg?t=179675288984",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2000 Toyota Supra RZ-S",
+      "width": null,
+      "height": null,
+      "bytes": 228960
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/dd6151df90a0d9ff0e627bdbd8552aac1f49c2c8/photos/exterior/9eMeMnq9-F1_Ov44.jpg?t=179675288984",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2000 Toyota Supra RZ-S",
+      "width": null,
+      "height": null,
+      "bytes": 292704
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/dd6151df90a0d9ff0e627bdbd8552aac1f49c2c8/photos/exterior/9eMeMnq9-2Xb978c.jpg?t=179675288984",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2000 Toyota Supra RZ-S",
+      "width": null,
+      "height": null,
+      "bytes": 223568
+    },
+    {
+      "path": "exterior-13.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/dd6151df90a0d9ff0e627bdbd8552aac1f49c2c8/photos/exterior/9eMeMnq9-nthLeNE.jpg?t=179675288984",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2000 Toyota Supra RZ-S",
+      "width": null,
+      "height": null,
+      "bytes": 240812
+    },
+    {
+      "path": "exterior-14.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/dd6151df90a0d9ff0e627bdbd8552aac1f49c2c8/photos/exterior/9eMeMnq9-KwUcREx.jpg?t=179675288984",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2000 Toyota Supra RZ-S",
+      "width": null,
+      "height": null,
+      "bytes": 242265
+    }
+  ],
+  "videos": []
+}
