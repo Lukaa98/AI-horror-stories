@@ -1,0 +1,1640 @@
+{
+  "compare": {
+    "cars": [
+      {
+        "label": "2020 Fiat 124 Spider Abarth",
+        "url": "https://carsandbids.com/auctions/3R0DGOXx/2020-fiat-124-spider-abarth",
+        "worth": "$21,257"
+      },
+      {
+        "label": "2022 Toyota GR86",
+        "url": "https://carsandbids.com/auctions/KmOz8ejl/2022-toyota-gr86",
+        "worth": "$23,277"
+      }
+    ],
+    "theme": "Two rear-wheel-drive sports cars for under $24,000: Abarth roadster or GR86 coupe? ([kbb.com](https://www.kbb.com/cars-for-sale/all/fiat/124-spider/abarth/chicago-il?searchRadius=0&utm_source=openai))"
+  },
+  "compare_specs": {
+    "cars": [
+      "FIAT",
+      "TOYOTA"
+    ],
+    "rows": [
+      {
+        "field": "horsepower",
+        "title": "Power",
+        "values": [
+          "164 hp",
+          "228 hp"
+        ]
+      },
+      {
+        "field": "zero_to_sixty",
+        "title": "0-60",
+        "values": [
+          "6.3s",
+          "5.8s"
+        ]
+      },
+      {
+        "field": "price",
+        "title": "Price",
+        "values": [
+          "$21K",
+          "$23K"
+        ]
+      }
+    ]
+  },
+  "build_inputs": {
+    "cars": "{\"theme\": \"Two rear-wheel-drive sports cars for under $24,000: Abarth roadster or GR86 coupe?\", \"cars\": [{\"url\": \"https://carsandbids.com/auctions/3R0DGOXx/2020-fiat-124-spider-abarth\", \"label\": \"2020 Fiat 124 Spider Abarth\", \"worth\": \"$21,257\", \"notes\": \"\"}, {\"url\": \"https://carsandbids.com/auctions/KmOz8ejl/2022-toyota-gr86\", \"label\": \"2022 Toyota GR86\", \"worth\": \"$23,277\", \"notes\": \"\"}]}",
+    "theme": "Two rear-wheel-drive sports cars for under $24,000: Abarth roadster or GR86 coupe?",
+    "voice": "onyx"
+  },
+  "title": "Two rear-wheel-drive sports cars for under $24,000: Abarth roadster or GR86 coupe? ([kbb.com](https://www.kbb.com/cars-for-sale/all/fiat/124-spider/abarth/chicago-il?searchRadius=0&utm_source=openai))",
+  "youtube_title": "Abarth vs. GR86: Rear-Wheel-Drive Fun Under $24K",
+  "theme": "Two rear-wheel-drive sports cars for under $24,000: Abarth roadster or GR86 coupe? ([kbb.com](https://www.kbb.com/cars-for-sale/all/fiat/124-spider/abarth/chicago-il?searchRadius=0&utm_source=openai))",
+  "cars": [
+    {
+      "label": "2020 Fiat 124 Spider Abarth",
+      "horsepower": 164,
+      "zero_to_sixty_seconds": 6.3,
+      "price_today": "$21K",
+      "the_catch": "It's slower to 60 than the GR86 in manual form."
+    },
+    {
+      "label": "2022 Toyota GR86",
+      "horsepower": 228,
+      "zero_to_sixty_seconds": 5.8,
+      "price_today": "$23K",
+      "the_catch": "It's quicker, but the fixed roof means no top-down drives."
+    }
+  ],
+  "scenes": [
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "One Roof Comes Down",
+      "narration": "Two rear-wheel-drive sports cars, one $24K budget. The Fiat 124 Spider Abarth drops its top. The Toyota GR86 keeps its roof. Same layout, very different weekends.",
+      "photo_label": null,
+      "stat_label": "Budget",
+      "stat_value": "Under $24K",
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": 1,
+      "headline": "The Abarth Costs Less",
+      "narration": "The Abarth is the cheaper way in at around $21K. You get 164 horsepower and open sky, but the Toyota pulls away when you floor it.",
+      "photo_label": null,
+      "stat_label": "Power",
+      "stat_value": "164 hp",
+      "stat_label_2": "0 - 60 mph (manual)",
+      "stat_value_2": "6.3 sec",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": 2,
+      "headline": "The GR86 Gets Ahead",
+      "narration": "The GR86 goes for around $23K. It brings 228 horsepower and gets to sixty quicker, but there's no dropping that roof when the sun comes out.",
+      "photo_label": null,
+      "stat_label": "Power",
+      "stat_value": "228 hp",
+      "stat_label_2": "0 - 60 mph (manual)",
+      "stat_value_2": "5.8 sec",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": null,
+      "headline": "Only Fiat Uses Boost",
+      "narration": "Under the hoods, the Fiat uses a little turbo four. The Toyota runs a bigger flat-four without a turbo, so there's no waiting for boost.",
+      "photo_label": null,
+      "stat_label": "Abarth turbo four",
+      "stat_value": "1.4 L",
+      "stat_label_2": "GR86 flat-four",
+      "stat_value_2": "2.4 L",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "The Keys Are Yours",
+      "narration": "You've got the keys and a free Sunday. Which one are you taking?",
+      "photo_label": null,
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    }
+  ],
+  "script": "Two rear-wheel-drive sports cars, one $24K budget. The Fiat 124 Spider Abarth drops its top. The Toyota GR86 keeps its roof. Same layout, very different weekends. The Abarth is the cheaper way in at around $21K. You get 164 horsepower and open sky, but the Toyota pulls away when you floor it. The GR86 goes for around $23K. It brings 228 horsepower and gets to sixty quicker, but there's no dropping that roof when the sun comes out. Under the hoods, the Fiat uses a little turbo four. The Toyota runs a bigger flat-four without a turbo, so there's no waiting for boost. You've got the keys and a free Sunday. Which one are you taking?",
+  "voice_preset": "onyx",
+  "tts_speed": null,
+  "narration": {
+    "engine": "gpt-audio",
+    "model": "gpt-audio",
+    "voice": "echo",
+    "pitch": {
+      "measured_hz": 158.41584158415841,
+      "result_hz": 158.41584158415841
+    },
+    "tts_speed": null
+  },
+  "target_duration_seconds": 45.0,
+  "normalized_audio_duration_seconds": 39.35,
+  "audio_path": "/home/runner/work/AI-horror-stories/AI-horror-stories/cars/single-car-shorts/compare-fiat-124-spider-abarth-20261221223744/narration.mp3",
+  "duration_seconds": 39.42,
+  "mouth_timeline": [
+    {
+      "start": 0.0,
+      "end": 0.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.36,
+      "end": 0.45,
+      "mouth": "small"
+    },
+    {
+      "start": 0.45,
+      "end": 0.54,
+      "mouth": "wide"
+    },
+    {
+      "start": 0.54,
+      "end": 0.63,
+      "mouth": "small"
+    },
+    {
+      "start": 0.63,
+      "end": 0.72,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.72,
+      "end": 0.81,
+      "mouth": "small"
+    },
+    {
+      "start": 0.81,
+      "end": 0.9,
+      "mouth": "wide"
+    },
+    {
+      "start": 0.9,
+      "end": 0.99,
+      "mouth": "small"
+    },
+    {
+      "start": 0.99,
+      "end": 1.08,
+      "mouth": "wide"
+    },
+    {
+      "start": 1.08,
+      "end": 1.26,
+      "mouth": "small"
+    },
+    {
+      "start": 1.26,
+      "end": 1.35,
+      "mouth": "wide"
+    },
+    {
+      "start": 1.35,
+      "end": 1.71,
+      "mouth": "small"
+    },
+    {
+      "start": 1.71,
+      "end": 1.8,
+      "mouth": "closed"
+    },
+    {
+      "start": 1.8,
+      "end": 1.98,
+      "mouth": "small"
+    },
+    {
+      "start": 1.98,
+      "end": 2.34,
+      "mouth": "closed"
+    },
+    {
+      "start": 2.34,
+      "end": 2.43,
+      "mouth": "small"
+    },
+    {
+      "start": 2.43,
+      "end": 2.52,
+      "mouth": "wide"
+    },
+    {
+      "start": 2.52,
+      "end": 3.42,
+      "mouth": "small"
+    },
+    {
+      "start": 3.42,
+      "end": 4.05,
+      "mouth": "closed"
+    },
+    {
+      "start": 4.05,
+      "end": 4.14,
+      "mouth": "small"
+    },
+    {
+      "start": 4.14,
+      "end": 4.23,
+      "mouth": "wide"
+    },
+    {
+      "start": 4.23,
+      "end": 4.5,
+      "mouth": "small"
+    },
+    {
+      "start": 4.5,
+      "end": 4.59,
+      "mouth": "closed"
+    },
+    {
+      "start": 4.59,
+      "end": 5.04,
+      "mouth": "small"
+    },
+    {
+      "start": 5.04,
+      "end": 5.13,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.13,
+      "end": 5.4,
+      "mouth": "small"
+    },
+    {
+      "start": 5.4,
+      "end": 5.49,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.49,
+      "end": 5.58,
+      "mouth": "small"
+    },
+    {
+      "start": 5.58,
+      "end": 5.76,
+      "mouth": "closed"
+    },
+    {
+      "start": 5.76,
+      "end": 6.12,
+      "mouth": "small"
+    },
+    {
+      "start": 6.12,
+      "end": 6.21,
+      "mouth": "closed"
+    },
+    {
+      "start": 6.21,
+      "end": 6.48,
+      "mouth": "small"
+    },
+    {
+      "start": 6.48,
+      "end": 6.66,
+      "mouth": "closed"
+    },
+    {
+      "start": 6.66,
+      "end": 6.93,
+      "mouth": "small"
+    },
+    {
+      "start": 6.93,
+      "end": 7.11,
+      "mouth": "wide"
+    },
+    {
+      "start": 7.11,
+      "end": 7.38,
+      "mouth": "small"
+    },
+    {
+      "start": 7.38,
+      "end": 7.47,
+      "mouth": "wide"
+    },
+    {
+      "start": 7.47,
+      "end": 8.01,
+      "mouth": "small"
+    },
+    {
+      "start": 8.01,
+      "end": 8.19,
+      "mouth": "closed"
+    },
+    {
+      "start": 8.19,
+      "end": 8.73,
+      "mouth": "small"
+    },
+    {
+      "start": 8.73,
+      "end": 9.09,
+      "mouth": "closed"
+    },
+    {
+      "start": 9.09,
+      "end": 9.72,
+      "mouth": "small"
+    },
+    {
+      "start": 9.72,
+      "end": 10.08,
+      "mouth": "closed"
+    },
+    {
+      "start": 10.08,
+      "end": 10.17,
+      "mouth": "wide"
+    },
+    {
+      "start": 10.17,
+      "end": 10.89,
+      "mouth": "small"
+    },
+    {
+      "start": 10.89,
+      "end": 11.34,
+      "mouth": "closed"
+    },
+    {
+      "start": 11.34,
+      "end": 11.52,
+      "mouth": "small"
+    },
+    {
+      "start": 11.52,
+      "end": 11.7,
+      "mouth": "wide"
+    },
+    {
+      "start": 11.7,
+      "end": 11.79,
+      "mouth": "closed"
+    },
+    {
+      "start": 11.79,
+      "end": 11.97,
+      "mouth": "small"
+    },
+    {
+      "start": 11.97,
+      "end": 12.06,
+      "mouth": "closed"
+    },
+    {
+      "start": 12.06,
+      "end": 12.51,
+      "mouth": "small"
+    },
+    {
+      "start": 12.51,
+      "end": 12.6,
+      "mouth": "wide"
+    },
+    {
+      "start": 12.6,
+      "end": 13.23,
+      "mouth": "small"
+    },
+    {
+      "start": 13.23,
+      "end": 13.41,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.41,
+      "end": 13.77,
+      "mouth": "small"
+    },
+    {
+      "start": 13.77,
+      "end": 13.86,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.86,
+      "end": 14.04,
+      "mouth": "small"
+    },
+    {
+      "start": 14.04,
+      "end": 14.31,
+      "mouth": "closed"
+    },
+    {
+      "start": 14.31,
+      "end": 14.58,
+      "mouth": "small"
+    },
+    {
+      "start": 14.58,
+      "end": 14.67,
+      "mouth": "closed"
+    },
+    {
+      "start": 14.67,
+      "end": 14.76,
+      "mouth": "small"
+    },
+    {
+      "start": 14.76,
+      "end": 14.85,
+      "mouth": "wide"
+    },
+    {
+      "start": 14.85,
+      "end": 15.66,
+      "mouth": "small"
+    },
+    {
+      "start": 15.66,
+      "end": 15.75,
+      "mouth": "wide"
+    },
+    {
+      "start": 15.75,
+      "end": 16.02,
+      "mouth": "small"
+    },
+    {
+      "start": 16.02,
+      "end": 16.2,
+      "mouth": "wide"
+    },
+    {
+      "start": 16.2,
+      "end": 16.29,
+      "mouth": "small"
+    },
+    {
+      "start": 16.29,
+      "end": 16.56,
+      "mouth": "closed"
+    },
+    {
+      "start": 16.56,
+      "end": 16.65,
+      "mouth": "small"
+    },
+    {
+      "start": 16.65,
+      "end": 16.74,
+      "mouth": "closed"
+    },
+    {
+      "start": 16.74,
+      "end": 16.92,
+      "mouth": "small"
+    },
+    {
+      "start": 16.92,
+      "end": 17.01,
+      "mouth": "closed"
+    },
+    {
+      "start": 17.01,
+      "end": 17.46,
+      "mouth": "small"
+    },
+    {
+      "start": 17.46,
+      "end": 17.82,
+      "mouth": "closed"
+    },
+    {
+      "start": 17.82,
+      "end": 18.18,
+      "mouth": "small"
+    },
+    {
+      "start": 18.18,
+      "end": 18.36,
+      "mouth": "wide"
+    },
+    {
+      "start": 18.36,
+      "end": 18.45,
+      "mouth": "small"
+    },
+    {
+      "start": 18.45,
+      "end": 18.54,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.54,
+      "end": 18.63,
+      "mouth": "small"
+    },
+    {
+      "start": 18.63,
+      "end": 18.72,
+      "mouth": "wide"
+    },
+    {
+      "start": 18.72,
+      "end": 18.9,
+      "mouth": "small"
+    },
+    {
+      "start": 18.9,
+      "end": 19.08,
+      "mouth": "wide"
+    },
+    {
+      "start": 19.08,
+      "end": 19.26,
+      "mouth": "small"
+    },
+    {
+      "start": 19.26,
+      "end": 19.35,
+      "mouth": "closed"
+    },
+    {
+      "start": 19.35,
+      "end": 19.53,
+      "mouth": "small"
+    },
+    {
+      "start": 19.53,
+      "end": 19.98,
+      "mouth": "closed"
+    },
+    {
+      "start": 19.98,
+      "end": 20.16,
+      "mouth": "small"
+    },
+    {
+      "start": 20.16,
+      "end": 20.43,
+      "mouth": "wide"
+    },
+    {
+      "start": 20.43,
+      "end": 20.88,
+      "mouth": "small"
+    },
+    {
+      "start": 20.88,
+      "end": 21.06,
+      "mouth": "closed"
+    },
+    {
+      "start": 21.06,
+      "end": 21.15,
+      "mouth": "small"
+    },
+    {
+      "start": 21.15,
+      "end": 21.24,
+      "mouth": "wide"
+    },
+    {
+      "start": 21.24,
+      "end": 22.23,
+      "mouth": "small"
+    },
+    {
+      "start": 22.23,
+      "end": 22.32,
+      "mouth": "closed"
+    },
+    {
+      "start": 22.32,
+      "end": 22.41,
+      "mouth": "small"
+    },
+    {
+      "start": 22.41,
+      "end": 22.77,
+      "mouth": "closed"
+    },
+    {
+      "start": 22.77,
+      "end": 22.86,
+      "mouth": "small"
+    },
+    {
+      "start": 22.86,
+      "end": 22.95,
+      "mouth": "closed"
+    },
+    {
+      "start": 22.95,
+      "end": 24.3,
+      "mouth": "small"
+    },
+    {
+      "start": 24.3,
+      "end": 24.39,
+      "mouth": "closed"
+    },
+    {
+      "start": 24.39,
+      "end": 24.57,
+      "mouth": "wide"
+    },
+    {
+      "start": 24.57,
+      "end": 24.66,
+      "mouth": "small"
+    },
+    {
+      "start": 24.66,
+      "end": 24.84,
+      "mouth": "closed"
+    },
+    {
+      "start": 24.84,
+      "end": 25.74,
+      "mouth": "small"
+    },
+    {
+      "start": 25.74,
+      "end": 25.83,
+      "mouth": "closed"
+    },
+    {
+      "start": 25.83,
+      "end": 25.92,
+      "mouth": "small"
+    },
+    {
+      "start": 25.92,
+      "end": 26.28,
+      "mouth": "closed"
+    },
+    {
+      "start": 26.28,
+      "end": 26.82,
+      "mouth": "small"
+    },
+    {
+      "start": 26.82,
+      "end": 27.0,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.0,
+      "end": 27.09,
+      "mouth": "small"
+    },
+    {
+      "start": 27.09,
+      "end": 27.18,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.18,
+      "end": 27.63,
+      "mouth": "small"
+    },
+    {
+      "start": 27.63,
+      "end": 27.72,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.72,
+      "end": 28.71,
+      "mouth": "small"
+    },
+    {
+      "start": 28.71,
+      "end": 29.07,
+      "mouth": "closed"
+    },
+    {
+      "start": 29.07,
+      "end": 29.16,
+      "mouth": "small"
+    },
+    {
+      "start": 29.16,
+      "end": 29.34,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.34,
+      "end": 29.52,
+      "mouth": "small"
+    },
+    {
+      "start": 29.52,
+      "end": 29.7,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.7,
+      "end": 29.97,
+      "mouth": "closed"
+    },
+    {
+      "start": 29.97,
+      "end": 30.06,
+      "mouth": "small"
+    },
+    {
+      "start": 30.06,
+      "end": 30.15,
+      "mouth": "closed"
+    },
+    {
+      "start": 30.15,
+      "end": 30.33,
+      "mouth": "small"
+    },
+    {
+      "start": 30.33,
+      "end": 30.42,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.42,
+      "end": 30.6,
+      "mouth": "small"
+    },
+    {
+      "start": 30.6,
+      "end": 30.69,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.69,
+      "end": 31.05,
+      "mouth": "small"
+    },
+    {
+      "start": 31.05,
+      "end": 31.23,
+      "mouth": "wide"
+    },
+    {
+      "start": 31.23,
+      "end": 31.32,
+      "mouth": "closed"
+    },
+    {
+      "start": 31.32,
+      "end": 31.41,
+      "mouth": "wide"
+    },
+    {
+      "start": 31.41,
+      "end": 31.5,
+      "mouth": "small"
+    },
+    {
+      "start": 31.5,
+      "end": 31.59,
+      "mouth": "wide"
+    },
+    {
+      "start": 31.59,
+      "end": 31.68,
+      "mouth": "closed"
+    },
+    {
+      "start": 31.68,
+      "end": 31.86,
+      "mouth": "small"
+    },
+    {
+      "start": 31.86,
+      "end": 32.22,
+      "mouth": "closed"
+    },
+    {
+      "start": 32.22,
+      "end": 32.4,
+      "mouth": "small"
+    },
+    {
+      "start": 32.4,
+      "end": 32.67,
+      "mouth": "wide"
+    },
+    {
+      "start": 32.67,
+      "end": 32.76,
+      "mouth": "small"
+    },
+    {
+      "start": 32.76,
+      "end": 32.94,
+      "mouth": "closed"
+    },
+    {
+      "start": 32.94,
+      "end": 33.3,
+      "mouth": "small"
+    },
+    {
+      "start": 33.3,
+      "end": 33.39,
+      "mouth": "closed"
+    },
+    {
+      "start": 33.39,
+      "end": 33.48,
+      "mouth": "wide"
+    },
+    {
+      "start": 33.48,
+      "end": 33.57,
+      "mouth": "small"
+    },
+    {
+      "start": 33.57,
+      "end": 33.66,
+      "mouth": "wide"
+    },
+    {
+      "start": 33.66,
+      "end": 33.75,
+      "mouth": "closed"
+    },
+    {
+      "start": 33.75,
+      "end": 33.84,
+      "mouth": "small"
+    },
+    {
+      "start": 33.84,
+      "end": 33.93,
+      "mouth": "wide"
+    },
+    {
+      "start": 33.93,
+      "end": 34.02,
+      "mouth": "closed"
+    },
+    {
+      "start": 34.02,
+      "end": 34.11,
+      "mouth": "small"
+    },
+    {
+      "start": 34.11,
+      "end": 34.29,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.29,
+      "end": 34.47,
+      "mouth": "small"
+    },
+    {
+      "start": 34.47,
+      "end": 34.56,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.56,
+      "end": 34.83,
+      "mouth": "small"
+    },
+    {
+      "start": 34.83,
+      "end": 34.92,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.92,
+      "end": 35.1,
+      "mouth": "small"
+    },
+    {
+      "start": 35.1,
+      "end": 35.37,
+      "mouth": "closed"
+    },
+    {
+      "start": 35.37,
+      "end": 35.82,
+      "mouth": "small"
+    },
+    {
+      "start": 35.82,
+      "end": 36.09,
+      "mouth": "wide"
+    },
+    {
+      "start": 36.09,
+      "end": 36.63,
+      "mouth": "small"
+    },
+    {
+      "start": 36.63,
+      "end": 37.08,
+      "mouth": "closed"
+    },
+    {
+      "start": 37.08,
+      "end": 37.35,
+      "mouth": "wide"
+    },
+    {
+      "start": 37.35,
+      "end": 37.53,
+      "mouth": "small"
+    },
+    {
+      "start": 37.53,
+      "end": 37.62,
+      "mouth": "closed"
+    },
+    {
+      "start": 37.62,
+      "end": 37.8,
+      "mouth": "wide"
+    },
+    {
+      "start": 37.8,
+      "end": 37.89,
+      "mouth": "small"
+    },
+    {
+      "start": 37.89,
+      "end": 38.07,
+      "mouth": "closed"
+    },
+    {
+      "start": 38.07,
+      "end": 38.25,
+      "mouth": "small"
+    },
+    {
+      "start": 38.25,
+      "end": 38.43,
+      "mouth": "closed"
+    },
+    {
+      "start": 38.43,
+      "end": 38.52,
+      "mouth": "wide"
+    },
+    {
+      "start": 38.52,
+      "end": 38.88,
+      "mouth": "small"
+    },
+    {
+      "start": 38.88,
+      "end": 39.42,
+      "mouth": "closed"
+    }
+  ],
+  "word_timeline": [
+    {
+      "word": "Two",
+      "start": 0.0,
+      "end": 0.6000000238418579
+    },
+    {
+      "word": "rear",
+      "start": 0.6000000238418579,
+      "end": 0.9800000190734863
+    },
+    {
+      "word": "wheel",
+      "start": 0.9800000190734863,
+      "end": 1.2000000476837158
+    },
+    {
+      "word": "drive",
+      "start": 1.2000000476837158,
+      "end": 1.4800000190734863
+    },
+    {
+      "word": "sports",
+      "start": 1.4800000190734863,
+      "end": 1.8799999952316284
+    },
+    {
+      "word": "cars",
+      "start": 1.8799999952316284,
+      "end": 2.0999999046325684
+    },
+    {
+      "word": "124k",
+      "start": 2.5799999237060547,
+      "end": 3.200000047683716
+    },
+    {
+      "word": "budget",
+      "start": 3.200000047683716,
+      "end": 3.559999942779541
+    },
+    {
+      "word": "The",
+      "start": 3.940000057220459,
+      "end": 4.159999847412109
+    },
+    {
+      "word": "Fiat",
+      "start": 4.159999847412109,
+      "end": 4.300000190734863
+    },
+    {
+      "word": "124",
+      "start": 4.300000190734863,
+      "end": 5.0
+    },
+    {
+      "word": "Spyder",
+      "start": 5.0,
+      "end": 5.300000190734863
+    },
+    {
+      "word": "Abarth",
+      "start": 5.300000190734863,
+      "end": 5.559999942779541
+    },
+    {
+      "word": "drops",
+      "start": 5.559999942779541,
+      "end": 6.039999961853027
+    },
+    {
+      "word": "its",
+      "start": 6.039999961853027,
+      "end": 6.300000190734863
+    },
+    {
+      "word": "top",
+      "start": 6.300000190734863,
+      "end": 6.539999961853027
+    },
+    {
+      "word": "The",
+      "start": 6.800000190734863,
+      "end": 6.900000095367432
+    },
+    {
+      "word": "Toyota",
+      "start": 6.900000095367432,
+      "end": 7.179999828338623
+    },
+    {
+      "word": "GR86",
+      "start": 7.179999828338623,
+      "end": 7.940000057220459
+    },
+    {
+      "word": "keeps",
+      "start": 7.940000057220459,
+      "end": 8.399999618530273
+    },
+    {
+      "word": "its",
+      "start": 8.399999618530273,
+      "end": 8.699999809265137
+    },
+    {
+      "word": "roof",
+      "start": 8.699999809265137,
+      "end": 8.819999694824219
+    },
+    {
+      "word": "Same",
+      "start": 9.220000267028809,
+      "end": 9.420000076293945
+    },
+    {
+      "word": "layout",
+      "start": 9.420000076293945,
+      "end": 9.760000228881836
+    },
+    {
+      "word": "very",
+      "start": 9.920000076293945,
+      "end": 10.380000114440918
+    },
+    {
+      "word": "different",
+      "start": 10.380000114440918,
+      "end": 10.619999885559082
+    },
+    {
+      "word": "weekends",
+      "start": 10.619999885559082,
+      "end": 11.020000457763672
+    },
+    {
+      "word": "The",
+      "start": 11.359999656677246,
+      "end": 11.539999961853027
+    },
+    {
+      "word": "Abarth",
+      "start": 11.539999961853027,
+      "end": 11.720000267028809
+    },
+    {
+      "word": "is",
+      "start": 11.720000267028809,
+      "end": 11.920000076293945
+    },
+    {
+      "word": "the",
+      "start": 11.920000076293945,
+      "end": 12.399999618530273
+    },
+    {
+      "word": "cheaper",
+      "start": 12.399999618530273,
+      "end": 12.399999618530273
+    },
+    {
+      "word": "way",
+      "start": 12.399999618530273,
+      "end": 12.779999732971191
+    },
+    {
+      "word": "in",
+      "start": 12.779999732971191,
+      "end": 12.9399995803833
+    },
+    {
+      "word": "at",
+      "start": 12.9399995803833,
+      "end": 13.0600004196167
+    },
+    {
+      "word": "around",
+      "start": 13.0600004196167,
+      "end": 13.34000015258789
+    },
+    {
+      "word": "21k",
+      "start": 13.34000015258789,
+      "end": 14.020000457763672
+    },
+    {
+      "word": "You",
+      "start": 14.220000267028809,
+      "end": 14.479999542236328
+    },
+    {
+      "word": "get",
+      "start": 14.479999542236328,
+      "end": 14.699999809265137
+    },
+    {
+      "word": "164",
+      "start": 14.699999809265137,
+      "end": 15.779999732971191
+    },
+    {
+      "word": "horsepower",
+      "start": 15.779999732971191,
+      "end": 16.200000762939453
+    },
+    {
+      "word": "and",
+      "start": 16.200000762939453,
+      "end": 16.739999771118164
+    },
+    {
+      "word": "open",
+      "start": 16.739999771118164,
+      "end": 17.18000030517578
+    },
+    {
+      "word": "sky",
+      "start": 17.18000030517578,
+      "end": 17.520000457763672
+    },
+    {
+      "word": "but",
+      "start": 17.68000030517578,
+      "end": 17.940000534057617
+    },
+    {
+      "word": "the",
+      "start": 17.940000534057617,
+      "end": 18.200000762939453
+    },
+    {
+      "word": "Toyota",
+      "start": 18.200000762939453,
+      "end": 18.420000076293945
+    },
+    {
+      "word": "pulls",
+      "start": 18.420000076293945,
+      "end": 18.799999237060547
+    },
+    {
+      "word": "away",
+      "start": 18.799999237060547,
+      "end": 19.059999465942383
+    },
+    {
+      "word": "when",
+      "start": 19.059999465942383,
+      "end": 19.200000762939453
+    },
+    {
+      "word": "you",
+      "start": 19.200000762939453,
+      "end": 19.360000610351562
+    },
+    {
+      "word": "floor",
+      "start": 19.360000610351562,
+      "end": 19.559999465942383
+    },
+    {
+      "word": "it",
+      "start": 19.559999465942383,
+      "end": 19.719999313354492
+    },
+    {
+      "word": "The",
+      "start": 19.979999542236328,
+      "end": 20.15999984741211
+    },
+    {
+      "word": "GR86",
+      "start": 20.15999984741211,
+      "end": 20.84000015258789
+    },
+    {
+      "word": "goes",
+      "start": 20.84000015258789,
+      "end": 21.280000686645508
+    },
+    {
+      "word": "for",
+      "start": 21.280000686645508,
+      "end": 21.5
+    },
+    {
+      "word": "around",
+      "start": 21.5,
+      "end": 21.81999969482422
+    },
+    {
+      "word": "23k",
+      "start": 21.81999969482422,
+      "end": 22.479999542236328
+    },
+    {
+      "word": "It",
+      "start": 22.639999389648438,
+      "end": 22.959999084472656
+    },
+    {
+      "word": "brings",
+      "start": 22.959999084472656,
+      "end": 23.15999984741211
+    },
+    {
+      "word": "228",
+      "start": 23.15999984741211,
+      "end": 24.15999984741211
+    },
+    {
+      "word": "horsepower",
+      "start": 24.15999984741211,
+      "end": 24.559999465942383
+    },
+    {
+      "word": "and",
+      "start": 24.559999465942383,
+      "end": 25.0
+    },
+    {
+      "word": "gets",
+      "start": 25.0,
+      "end": 25.15999984741211
+    },
+    {
+      "word": "to",
+      "start": 25.15999984741211,
+      "end": 25.440000534057617
+    },
+    {
+      "word": "60",
+      "start": 25.440000534057617,
+      "end": 25.719999313354492
+    },
+    {
+      "word": "quicker",
+      "start": 25.719999313354492,
+      "end": 26.059999465942383
+    },
+    {
+      "word": "but",
+      "start": 26.18000030517578,
+      "end": 26.479999542236328
+    },
+    {
+      "word": "there's",
+      "start": 26.479999542236328,
+      "end": 26.68000030517578
+    },
+    {
+      "word": "no",
+      "start": 26.68000030517578,
+      "end": 27.100000381469727
+    },
+    {
+      "word": "dropping",
+      "start": 27.100000381469727,
+      "end": 27.299999237060547
+    },
+    {
+      "word": "that",
+      "start": 27.299999237060547,
+      "end": 27.780000686645508
+    },
+    {
+      "word": "roof",
+      "start": 27.780000686645508,
+      "end": 27.780000686645508
+    },
+    {
+      "word": "when",
+      "start": 27.780000686645508,
+      "end": 27.959999084472656
+    },
+    {
+      "word": "the",
+      "start": 27.959999084472656,
+      "end": 28.200000762939453
+    },
+    {
+      "word": "sun",
+      "start": 28.200000762939453,
+      "end": 28.299999237060547
+    },
+    {
+      "word": "comes",
+      "start": 28.299999237060547,
+      "end": 28.579999923706055
+    },
+    {
+      "word": "out",
+      "start": 28.579999923706055,
+      "end": 28.81999969482422
+    },
+    {
+      "word": "Under",
+      "start": 29.139999389648438,
+      "end": 29.360000610351562
+    },
+    {
+      "word": "the",
+      "start": 29.360000610351562,
+      "end": 29.68000030517578
+    },
+    {
+      "word": "hoods",
+      "start": 29.68000030517578,
+      "end": 29.940000534057617
+    },
+    {
+      "word": "the",
+      "start": 29.940000534057617,
+      "end": 30.200000762939453
+    },
+    {
+      "word": "Fiat",
+      "start": 30.200000762939453,
+      "end": 30.5
+    },
+    {
+      "word": "uses",
+      "start": 30.5,
+      "end": 30.84000015258789
+    },
+    {
+      "word": "a",
+      "start": 30.84000015258789,
+      "end": 31.079999923706055
+    },
+    {
+      "word": "little",
+      "start": 31.079999923706055,
+      "end": 31.280000686645508
+    },
+    {
+      "word": "turbo",
+      "start": 31.280000686645508,
+      "end": 31.559999465942383
+    },
+    {
+      "word": "4",
+      "start": 31.559999465942383,
+      "end": 31.940000534057617
+    },
+    {
+      "word": "The",
+      "start": 32.29999923706055,
+      "end": 32.36000061035156
+    },
+    {
+      "word": "Toyota",
+      "start": 32.36000061035156,
+      "end": 32.720001220703125
+    },
+    {
+      "word": "runs",
+      "start": 32.720001220703125,
+      "end": 33.20000076293945
+    },
+    {
+      "word": "a",
+      "start": 33.20000076293945,
+      "end": 33.41999816894531
+    },
+    {
+      "word": "bigger",
+      "start": 33.41999816894531,
+      "end": 33.7400016784668
+    },
+    {
+      "word": "flat",
+      "start": 33.7400016784668,
+      "end": 33.97999954223633
+    },
+    {
+      "word": "4",
+      "start": 33.97999954223633,
+      "end": 34.29999923706055
+    },
+    {
+      "word": "without",
+      "start": 34.29999923706055,
+      "end": 34.599998474121094
+    },
+    {
+      "word": "a",
+      "start": 34.599998474121094,
+      "end": 34.84000015258789
+    },
+    {
+      "word": "turbo",
+      "start": 34.84000015258789,
+      "end": 35.02000045776367
+    },
+    {
+      "word": "so",
+      "start": 35.34000015258789,
+      "end": 35.459999084472656
+    },
+    {
+      "word": "there's",
+      "start": 35.459999084472656,
+      "end": 35.65999984741211
+    },
+    {
+      "word": "no",
+      "start": 35.65999984741211,
+      "end": 36.0
+    },
+    {
+      "word": "waiting",
+      "start": 36.0,
+      "end": 36.220001220703125
+    },
+    {
+      "word": "for",
+      "start": 36.220001220703125,
+      "end": 36.5
+    },
+    {
+      "word": "boost",
+      "start": 36.5,
+      "end": 36.720001220703125
+    },
+    {
+      "word": "You've",
+      "start": 37.13999938964844,
+      "end": 37.29999923706055
+    },
+    {
+      "word": "got",
+      "start": 37.29999923706055,
+      "end": 37.439998626708984
+    },
+    {
+      "word": "the",
+      "start": 37.439998626708984,
+      "end": 37.619998931884766
+    },
+    {
+      "word": "keys",
+      "start": 37.619998931884766,
+      "end": 37.84000015258789
+    },
+    {
+      "word": "and",
+      "start": 37.84000015258789,
+      "end": 38.20000076293945
+    },
+    {
+      "word": "a",
+      "start": 38.20000076293945,
+      "end": 38.459999084472656
+    },
+    {
+      "word": "free",
+      "start": 38.459999084472656,
+      "end": 38.619998931884766
+    },
+    {
+      "word": "Sunday",
+      "start": 38.619998931884766,
+      "end": 38.900001525878906
+    }
+  ],
+  "word_alignment_failed": null,
+  "media": [
+    {
+      "path": "images/_compare/scene-00-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-01-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-02-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-03-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-04-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    }
+  ],
+  "photo_sections": []
+}
