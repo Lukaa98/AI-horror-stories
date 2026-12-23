@@ -412,8 +412,21 @@ def main():
         "status": "uploaded",
         "privacy": privacy,
     })
-    gh.write_json(repository, token, args.branch, listing_path, listing,
-                  f"youtube: uploaded {args.build_id} as {video_id}")
+    # The video is on the channel by this point. If the note of that
+    # cannot be written back, say so as loudly as possible and still
+    # exit zero: the upload happened, and reporting it as a failure both
+    # hides the video and invites somebody to run the upload again,
+    # which would put a second copy on the channel.
+    try:
+        gh.write_json(repository, token, args.branch, listing_path, listing,
+                      f"youtube: uploaded {args.build_id} as {video_id}")
+    except Exception as error:  # noqa: BLE001 - the upload already succeeded
+        print(f"[upload] UPLOADED but could not record it: {error}", flush=True)
+        print(f"[upload] {args.build_id} is https://youtu.be/{video_id} on the channel. "
+              "Nothing on the output branch knows that, so this build still looks "
+              "unpublished and scheduling it by build id will not work until the "
+              "write-back is fixed.", flush=True)
+        return 0
     print(f"[upload] Done: https://youtu.be/{video_id} (private)", flush=True)
     print(f"[upload] Review it, then publish from YouTube Studio.", flush=True)
     return 0

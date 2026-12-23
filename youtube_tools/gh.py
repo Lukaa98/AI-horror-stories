@@ -33,7 +33,22 @@ def api(repository, token, path, method="GET", body=None, timeout=60):
     except urllib.error.HTTPError as error:
         if error.code == 404:
             return None
-        raise
+        # GitHub explains itself in the body, and urllib throws the body
+        # away: a token that had expired surfaced as a bare "HTTP Error
+        # 403: Forbidden" at the bottom of a traceback, which says
+        # nothing about which token or what to do about it.
+        detail = ""
+        try:
+            detail = (json.loads(error.read().decode("utf-8")) or {}).get("message", "")
+        except Exception:  # noqa: BLE001 - the status is still worth having
+            detail = ""
+        hint = ""
+        if error.code in (401, 403):
+            hint = (" The GH_PAT secret is the token used here; a 401 or 403 on a write "
+                    "usually means it has expired or lost access to this repository.")
+        raise RuntimeError(
+            f"GitHub said {error.code} on {method} {path}"
+            + (f": {detail}" if detail else "") + hint) from error
 
 
 def read_json(repository, token, branch, path):
