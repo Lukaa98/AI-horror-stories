@@ -61,3 +61,67 @@ def test_a_failed_write_back_does_not_report_the_upload_as_failed():
     assert "try:" in around
     assert "UPLOADED but could not record it" in around
     assert "return 0" in around
+
+
+def test_an_unrecorded_upload_can_be_recorded_without_sending_it_again(monkeypatch):
+    """A failed write-back leaves a build that is on the channel and
+    does not know it: unschedulable by build id, and liable to be
+    uploaded a second time."""
+    from youtube_tools import upload_build
+
+    written = {}
+    monkeypatch.setattr(upload_build.gh, "write_json",
+                        lambda repo, token, branch, path, payload, message:
+                        written.update(payload=payload, message=message))
+
+    class Args:
+        record_video_id = " abc123 "
+        build_id = "compare-x-20261221223744"
+        branch = "cars-output"
+        force = False
+
+    upload_build.record_existing("o/r", "t", Args(), {"title": "T"}, "p/upload.json")
+    assert written["payload"]["video_id"] == "abc123"
+    assert written["payload"]["video_url"] == "https://youtu.be/abc123"
+    assert written["payload"]["status"] == "uploaded"
+    assert written["payload"]["title"] == "T", "it must not blank the listing"
+    assert "abc123" in written["message"]
+
+
+def test_recording_over_a_different_video_needs_force(monkeypatch):
+    """Two ids for one build means one of them is a video nobody is
+    tracking any more."""
+    from youtube_tools import upload_build
+
+    monkeypatch.setattr(upload_build.gh, "write_json", lambda *a, **k: None)
+
+    class Args:
+        record_video_id = "new1"
+        build_id = "b"
+        branch = "cars-output"
+        force = False
+
+    try:
+        upload_build.record_existing("o/r", "t", Args(), {"video_id": "old1"}, "p")
+    except SystemExit as error:
+        assert "already recorded as old1" in str(error)
+    else:
+        raise AssertionError("it overwrote a recorded video silently")
+
+    forced = Args()
+    forced.force = True
+    upload_build.record_existing("o/r", "t", forced, {"video_id": "old1"}, "p")
+
+
+def test_the_workflow_offers_the_repair():
+    import yaml
+
+    workflow = yaml.safe_load(
+        (ROOT / ".github" / "workflows" / "youtube-upload.yml").read_text())
+    inputs = workflow[True]["workflow_dispatch"]["inputs"]
+    assert "record_video_id" in inputs
+    step = [s for s in workflow["jobs"][list(workflow["jobs"])[0]]["steps"]
+            if "--record-video-id" in str(s.get("run") or "")][0]
+    # Through an env var, never interpolated into the command line.
+    assert "RECORD_VIDEO_ID" in step["env"]
+    assert "${{ inputs.record_video_id }}" not in step["run"]

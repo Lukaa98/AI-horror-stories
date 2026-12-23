@@ -16,6 +16,10 @@ on:
         description: "Build folder under cars/single-car-shorts"
         required: true
         type: string
+      record_video_id:
+        description: "Note this video id against the build without uploading (for an upload whose write-back failed)"
+        required: false
+        type: string
       force:
         description: "Upload again even if this build already has a video id"
         required: false
@@ -91,6 +95,7 @@ jobs:
           # is how a JSON input lost its quotes in cars-research.yml.
           BUILD_ID: ${{ inputs.build_id }}
           FORCE: ${{ inputs.force }}
+          RECORD_VIDEO_ID: ${{ inputs.record_video_id }}
           PUBLISH_AT: ${{ inputs.publish_at }}
           THUMBNAIL_ONLY: ${{ inputs.thumbnail_only }}
           UPDATE_METADATA: ${{ inputs.update_metadata }}
@@ -102,6 +107,9 @@ jobs:
           set -euo pipefail
           extra=""
           if [ "${FORCE}" = "true" ]; then extra="--force"; fi
+          # Through an env var: a video id is user input, and it goes
+          # into a command line.
+          if [ -n "${RECORD_VIDEO_ID}" ]; then extra="${extra} --record-video-id ${RECORD_VIDEO_ID}"; fi
           if [ "${THUMBNAIL_ONLY}" = "true" ]; then extra="${extra} --thumbnail-only"; fi
           if [ "${UPDATE_METADATA}" = "true" ]; then extra="${extra} --update-metadata"; fi
           if [ "${PUBLISH_NOW}" = "true" ]; then extra="${extra} --publish-now"; fi

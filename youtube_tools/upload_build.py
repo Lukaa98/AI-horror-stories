@@ -139,6 +139,34 @@ def unschedule_existing(listing):
     print(f"[upload] Private, unscheduled: https://youtu.be/{video_id}", flush=True)
 
 
+def record_existing(repository, token, args, listing, listing_path):
+    """Note a video id against a build that was uploaded but never recorded.
+
+    The upload and the note of it are two separate things, and the
+    second can fail on its own -- GitHub answered 403 once on a write
+    that followed a perfectly good upload. A failed write no longer
+    fails the run, which is right, but it does leave a build that is on
+    the channel and does not know it: unschedulable by build id, and
+    liable to be uploaded a second time. This repairs that without
+    sending the video again.
+    """
+    video_id = args.record_video_id.strip()
+    existing = listing.get("video_id")
+    if existing and existing != video_id and not args.force:
+        raise SystemExit(
+            f"This build is already recorded as {existing}. Pass --force to overwrite it "
+            "with " + video_id + ".")
+    listing.update({
+        "video_id": video_id,
+        "video_url": f"https://youtu.be/{video_id}",
+        "uploaded_at": int(time.time()),
+        "status": "uploaded",
+    })
+    gh.write_json(repository, token, args.branch, listing_path, listing,
+                  f"youtube: recorded {args.build_id} as {video_id}")
+    print(f"[upload] Recorded {args.build_id} as https://youtu.be/{video_id}", flush=True)
+
+
 def delete_existing(repository, token, args, listing, listing_path):
     """Take the video off the channel and forget it was ever uploaded.
 
@@ -242,6 +270,10 @@ def main():
     parser.add_argument("--build-id", required=True, help="Folder name under cars/single-car-shorts")
     parser.add_argument("--branch", default=OUTPUT_BRANCH)
     parser.add_argument("--build-root", default=BUILD_ROOT)
+    parser.add_argument(
+        "--record-video-id", default="",
+        help="Write this video id into upload.json without uploading anything. For a "
+             "build whose upload succeeded but whose write-back did not.")
     parser.add_argument("--force", action="store_true",
                         help="Upload even if this build already has a video id.")
     parser.add_argument(
@@ -295,6 +327,9 @@ def main():
             f"No upload.json at {listing_path} on {args.branch}. Builds made before "
             "this existed do not have one; re-render to get it."
         )
+    if args.record_video_id:
+        record_existing(repository, token, args, listing, listing_path)
+        return
     if args.delete_video:
         delete_existing(repository, token, args, listing, listing_path)
         return
