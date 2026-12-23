@@ -1,0 +1,213 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-23T20:41:14.026Z",
+  "query": "2016 Bentley Continental GT V8 S",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/36YlWwpn/2016-bentley-continental-gt-v8-s",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/36YlWwpn/2016-bentley-continental-gt-v8-s",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 117,
+      "sale_price": 46000,
+      "sale_type": "sold",
+      "page_title": "2016 Bentley Continental GT V8 S"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/36YlWwpn/2016-bentley-continental-gt-v8-s",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 46000,
+    "sale_type": "sold",
+    "page_title": "2016 Bentley Continental GT V8 S",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "exterior": 71,
+    "interior": 29,
+    "engine": 19
+  },
+  "candidate_sections": {
+    "Comments & Bids": 12,
+    "2016 Bentley Continental GT V8 S": 92,
+    "exterior": 13
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/82e7d8b6a8653792c9318f3432f20d278690cca2/photos/other/3zZgOybB--Ho61OL.jpeg?t=179723825465",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Bentley Continental GT V8 S",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 363256
+    },
+    {
+      "path": "engine-02.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/82e7d8b6a8653792c9318f3432f20d278690cca2/photos/mechanical/3zZgOybB-c6KdvBc.jpeg?t=179666101928",
+      "labels": [
+        "engine"
+      ],
+      "section": "2016 Bentley Continental GT V8 S",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 463252
+    },
+    {
+      "path": "interior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/1477bbe21e8d6b5e719c7c3ccab577fd47dd8cc3/photos/mechanical/3zZgOybB-124Wi6T/edit/0Cw1w.jpg?t=179724374616",
+      "labels": [
+        "interior",
+        "engine"
+      ],
+      "section": "2016 Bentley Continental GT V8 S",
+      "width": 512,
+      "height": 341,
+      "bytes": 423524
+    },
+    {
+      "path": "engine-04.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/82e7d8b6a8653792c9318f3432f20d278690cca2/photos/mechanical/3zZgOybB-fy5h9PM.jpeg?t=179666101928",
+      "labels": [
+        "engine"
+      ],
+      "section": "2016 Bentley Continental GT V8 S",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 505090
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/1477bbe21e8d6b5e719c7c3ccab577fd47dd8cc3/photos/exterior/3zZgOybB-jbWuYDL/edit/C_9MA.jpg?t=179724313505",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Bentley Continental GT V8 S",
+      "width": 1977,
+      "height": 1318,
+      "bytes": 507958
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/1477bbe21e8d6b5e719c7c3ccab577fd47dd8cc3/photos/3zZgOybB-ycfEfm2nQD/edit/mFnuo.jpg?t=179724363920",
+      "labels": [
+        "interior"
+      ],
+      "section": "2016 Bentley Continental GT V8 S",
+      "width": 512,
+      "height": 341,
+      "bytes": 414467
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/1477bbe21e8d6b5e719c7c3ccab577fd47dd8cc3/photos/interior/3zZgOybB-2Q1N36o/edit/we5UJ.jpg?t=179724365298",
+      "labels": [
+        "interior"
+      ],
+      "section": "2016 Bentley Continental GT V8 S",
+      "width": 512,
+      "height": 341,
+      "bytes": 375659
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/1477bbe21e8d6b5e719c7c3ccab577fd47dd8cc3/photos/exterior/3zZgOybB-FpkUEMY/edit/SrvHv.jpg?t=179724321473",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Bentley Continental GT V8 S",
+      "width": 512,
+      "height": 341,
+      "bytes": 474993
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/1477bbe21e8d6b5e719c7c3ccab577fd47dd8cc3/photos/exterior/3zZgOybB--RvZ47A/edit/G5Ckg.jpg?t=179724332186",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Bentley Continental GT V8 S",
+      "width": 512,
+      "height": 341,
+      "bytes": 566368
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/1477bbe21e8d6b5e719c7c3ccab577fd47dd8cc3/photos/exterior/3zZgOybB-3o_ZswK/edit/ZMoH7.jpg?t=179724338530",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Bentley Continental GT V8 S",
+      "width": 512,
+      "height": 341,
+      "bytes": 525488
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/1477bbe21e8d6b5e719c7c3ccab577fd47dd8cc3/photos/exterior/3zZgOybB-k6kGQK4/edit/_fxea.jpg?t=179724357260",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Bentley Continental GT V8 S",
+      "width": 512,
+      "height": 341,
+      "bytes": 462215
+    },
+    {
+      "path": "engine-12.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/82e7d8b6a8653792c9318f3432f20d278690cca2/photos/mechanical/3zZgOybB--25LFM2.jpeg?t=179666101928",
+      "labels": [
+        "engine"
+      ],
+      "section": "2016 Bentley Continental GT V8 S",
+      "width": null,
+      "height": null,
+      "bytes": 465096
+    },
+    {
+      "path": "exterior-13.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/82e7d8b6a8653792c9318f3432f20d278690cca2/photos/exterior/3zZgOybB--9F6Wbe.jpeg?t=179666101928",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Bentley Continental GT V8 S",
+      "width": null,
+      "height": null,
+      "bytes": 650321
+    },
+    {
+      "path": "exterior-14.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/82e7d8b6a8653792c9318f3432f20d278690cca2/photos/exterior/3zZgOybB-PA5oXj1.jpeg?t=179666101928",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2016 Bentley Continental GT V8 S",
+      "width": null,
+      "height": null,
+      "bytes": 653652
+    }
+  ],
+  "videos": []
+}
