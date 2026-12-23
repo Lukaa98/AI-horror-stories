@@ -1,0 +1,213 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-23T15:19:39.776Z",
+  "query": "2002 Audi S6 Avant",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/rkE2NqJb/2002-audi-s6-avant",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/rkE2NqJb/2002-audi-s6-avant",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 280,
+      "sale_price": 5400,
+      "sale_type": "sold",
+      "page_title": "2002 Audi S6 Avant"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/rkE2NqJb/2002-audi-s6-avant",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 5400,
+    "sale_type": "sold",
+    "page_title": "2002 Audi S6 Avant",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "detail": 8,
+    "exterior": 171,
+    "interior": 68,
+    "engine": 41
+  },
+  "candidate_sections": {
+    "Highlights": 2,
+    "Sold to": 1,
+    "Comments & Bids": 51,
+    "2002 Audi S6 Avant": 216,
+    "exterior": 10
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/exterior/9aLW5AxA-0cK0Nvw/edit/PTpzF.jpg?t=179685544913",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2002 Audi S6 Avant",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 378967
+    },
+    {
+      "path": "engine-02.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/71e5b301c4f287d5faa49bec1e0fd04f371e9c9e/photos/mechanical/9aLW5AxA-D-JOID0.jpeg?t=179683101704",
+      "labels": [
+        "engine"
+      ],
+      "section": "2002 Audi S6 Avant",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 298937
+    },
+    {
+      "path": "interior-03.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/71e5b301c4f287d5faa49bec1e0fd04f371e9c9e/photos/interior/9aLW5AxA-cfVrKRY.jpeg?t=179683101704",
+      "labels": [
+        "interior"
+      ],
+      "section": "2002 Audi S6 Avant",
+      "width": 2080,
+      "height": 3120,
+      "bytes": 164580
+    },
+    {
+      "path": null,
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/71e5b301c4f287d5faa49bec1e0fd04f371e9c9e/photos/364gapzz-zKRQArp.jpeg",
+      "labels": [
+        "detail",
+        "exterior"
+      ],
+      "error": "Too small: 17829 bytes"
+    },
+    {
+      "path": "engine-05.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/71e5b301c4f287d5faa49bec1e0fd04f371e9c9e/photos/mechanical/9aLW5AxA-5phDfpb.jpeg?t=179683101704",
+      "labels": [
+        "engine"
+      ],
+      "section": "2002 Audi S6 Avant",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 261151
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/interior/9aLW5AxA-oKStrpk/edit/BNfKH.jpg?t=179685605245",
+      "labels": [
+        "interior"
+      ],
+      "section": "2002 Audi S6 Avant",
+      "width": 512,
+      "height": 341,
+      "bytes": 201152
+    },
+    {
+      "path": "interior-07.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/71e5b301c4f287d5faa49bec1e0fd04f371e9c9e/photos/interior/9aLW5AxA-VCPQxuQ.jpeg?t=179683101704",
+      "labels": [
+        "interior"
+      ],
+      "section": "2002 Audi S6 Avant",
+      "width": 512,
+      "height": 341,
+      "bytes": 169412
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/exterior/9aLW5AxA-6nx0Zzu/edit/-tCLr.jpg?t=179685596617",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2002 Audi S6 Avant",
+      "width": 512,
+      "height": 341,
+      "bytes": 297367
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/exterior/9aLW5AxA-XcniihY/edit/4TVe2.jpg?t=179685588605",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2002 Audi S6 Avant",
+      "width": 512,
+      "height": 341,
+      "bytes": 391815
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/exterior/9aLW5AxA-wEXmctr/edit/SUEMK.jpg?t=179685585619",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2002 Audi S6 Avant",
+      "width": 512,
+      "height": 341,
+      "bytes": 310196
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/9004500a220bf3a3d455d15ee052cf8c332606f8/photos/exterior/9aLW5AxA-Dz4gBqb/edit/9wFGf.jpg?t=179685592043",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2002 Audi S6 Avant",
+      "width": 512,
+      "height": 341,
+      "bytes": 237105
+    },
+    {
+      "path": "engine-12.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/71e5b301c4f287d5faa49bec1e0fd04f371e9c9e/photos/mechanical/9aLW5AxA-FoJin72.jpeg?t=179683101704",
+      "labels": [
+        "engine"
+      ],
+      "section": "2002 Audi S6 Avant",
+      "width": null,
+      "height": null,
+      "bytes": 268818
+    },
+    {
+      "path": "exterior-13.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/71e5b301c4f287d5faa49bec1e0fd04f371e9c9e/photos/exterior/9aLW5AxA-P31-MpH.jpeg?t=179683101704",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2002 Audi S6 Avant",
+      "width": null,
+      "height": null,
+      "bytes": 379196
+    },
+    {
+      "path": "exterior-14.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/71e5b301c4f287d5faa49bec1e0fd04f371e9c9e/photos/exterior/9aLW5AxA-pWTWbej.jpeg?t=179683101704",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2002 Audi S6 Avant",
+      "width": null,
+      "height": null,
+      "bytes": 421026
+    }
+  ],
+  "videos": []
+}

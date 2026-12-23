@@ -1,0 +1,240 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-23T15:23:00.143Z",
+  "query": "2004 Audi S4 Avant",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/9nm2znjD/2004-audi-s4-avant",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/9nm2znjD/2004-audi-s4-avant",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 144,
+      "sale_price": 7000,
+      "sale_type": "sold",
+      "page_title": "2004 Audi S4 Avant"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/9nm2znjD/2004-audi-s4-avant",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 7000,
+    "sale_type": "sold",
+    "page_title": "2004 Audi S4 Avant",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "exterior": 112,
+    "interior": 26,
+    "engine": 8
+  },
+  "candidate_sections": {
+    "Comments & Bids": 10,
+    "2004 Audi S4 Avant": 123,
+    "exterior": 11
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/39ba75f9b610a05237adc3ca976891cd48f5832c/photos/exterior/3oqkkg0V-y3mABS2/edit/s2SPv.jpg?t=179683864586",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2004 Audi S4 Avant",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 422569
+    },
+    {
+      "path": "engine-02.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8c5ca7907463db51f561f525165b38b5df5df36f/photos/mechanical/3oqkkg0V-6hr6yCd.jpeg?t=179380921515",
+      "labels": [
+        "engine"
+      ],
+      "section": "2004 Audi S4 Avant",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 319863
+    },
+    {
+      "path": "interior-03.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8c5ca7907463db51f561f525165b38b5df5df36f/photos/interior/3oqkkg0V-T5WMmEt.jpeg?t=179380921515",
+      "labels": [
+        "interior"
+      ],
+      "section": "2004 Audi S4 Avant",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 198946
+    },
+    {
+      "path": "exterior-04.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8c5ca7907463db51f561f525165b38b5df5df36f/photos/3oqkkg0V-SbaNQhc.jpeg?t=179665956808",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2004 Audi S4 Avant",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 248218
+    },
+    {
+      "path": "interior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/39ba75f9b610a05237adc3ca976891cd48f5832c/photos/mechanical/3oqkkg0V-KwEu8Zp/edit/jI9eN.jpg?t=179683898209",
+      "labels": [
+        "interior",
+        "engine"
+      ],
+      "section": "2004 Audi S4 Avant",
+      "width": 512,
+      "height": 341,
+      "bytes": 170643
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/39ba75f9b610a05237adc3ca976891cd48f5832c/photos/exterior/3oqkkg0V-tweUKpF/edit/dxTT9.jpg?t=179683902265",
+      "labels": [
+        "interior"
+      ],
+      "section": "2004 Audi S4 Avant",
+      "width": 512,
+      "height": 341,
+      "bytes": 180317
+    },
+    {
+      "path": "exterior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/39ba75f9b610a05237adc3ca976891cd48f5832c/photos/exterior/3oqkkg0V-K_8OBUD/edit/b0d4h.jpg?t=179683868690",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2004 Audi S4 Avant",
+      "width": 512,
+      "height": 341,
+      "bytes": 305727
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/39ba75f9b610a05237adc3ca976891cd48f5832c/photos/3oqkkg0V-U06WqQw/edit/Jjjgd.jpg?t=179683873282",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2004 Audi S4 Avant",
+      "width": 512,
+      "height": 341,
+      "bytes": 349349
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/39ba75f9b610a05237adc3ca976891cd48f5832c/photos/3oqkkg0V-Ypfy8My/edit/b4-ml.jpg?t=179683871119",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2004 Audi S4 Avant",
+      "width": 512,
+      "height": 341,
+      "bytes": 308452
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/39ba75f9b610a05237adc3ca976891cd48f5832c/photos/3oqkkg0V-NYDGKN6/edit/zi7MB.jpg?t=179683876045",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2004 Audi S4 Avant",
+      "width": 512,
+      "height": 341,
+      "bytes": 256304
+    },
+    {
+      "path": "engine-11.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8c5ca7907463db51f561f525165b38b5df5df36f/photos/mechanical/3oqkkg0V-KJKE6wr.jpeg?t=179380921515",
+      "labels": [
+        "engine"
+      ],
+      "section": "2004 Audi S4 Avant",
+      "width": null,
+      "height": null,
+      "bytes": 147993
+    },
+    {
+      "path": "engine-12.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8c5ca7907463db51f561f525165b38b5df5df36f/photos/mechanical/3oqkkg0V-34cCgq2.jpeg?t=179380921515",
+      "labels": [
+        "engine"
+      ],
+      "section": "2004 Audi S4 Avant",
+      "width": null,
+      "height": null,
+      "bytes": 146776
+    },
+    {
+      "path": "exterior-13.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8c5ca7907463db51f561f525165b38b5df5df36f/photos/3oqkkg0V-RpDRjoS.jpeg?t=179665956808",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2004 Audi S4 Avant",
+      "width": null,
+      "height": null,
+      "bytes": 440746
+    },
+    {
+      "path": "exterior-14.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/8c5ca7907463db51f561f525165b38b5df5df36f/photos/3oqkkg0V-AfaUcQB.jpeg?t=179665956808",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2004 Audi S4 Avant",
+      "width": null,
+      "height": null,
+      "bytes": 423093
+    }
+  ],
+  "videos": [
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/ca9387d5ebe427b21047c2cc7ef42cba/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/ca9387d5ebe427b21047c2cc7ef42cba/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2004 Audi S4 Avant",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/ca9387d5ebe427b21047c2cc7ef42cba/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/9nm2znjD/2004-audi-s4-avant",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/ca9387d5ebe427b21047c2cc7ef42cba/manifest/video.m3u8",
+      "auction_title": "2004 Audi S4 Avant",
+      "auction_year": null,
+      "search_score": 100
+    },
+    {
+      "url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/b9dee9eb3b056c8fddbd34572c4cfa6d/thumbnails/thumbnail.jpg",
+      "context": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/b9dee9eb3b056c8fddbd34572c4cfa6d/thumbnails/thumbnail.jpg",
+      "section": "",
+      "title": "2004 Audi S4 Avant",
+      "thumbnail_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/b9dee9eb3b056c8fddbd34572c4cfa6d/thumbnails/thumbnail.jpg",
+      "type": "video",
+      "auction_url": "https://carsandbids.com/auctions/9nm2znjD/2004-audi-s4-avant",
+      "playback_url": "https://customer-cuf69xprmkaqooxd.cloudflarestream.com/b9dee9eb3b056c8fddbd34572c4cfa6d/manifest/video.m3u8",
+      "auction_title": "2004 Audi S4 Avant",
+      "auction_year": null,
+      "search_score": 100
+    }
+  ]
+}
