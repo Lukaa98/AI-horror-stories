@@ -1,0 +1,1862 @@
+{
+  "compare": {
+    "cars": [
+      {
+        "label": "2016 Ford Transit 150 Explorer Limited SE",
+        "url": "https://carsandbids.com/auctions/rwWpB66y/2016-ford-transit-150-explorer-limited-se",
+        "worth": "$24,000"
+      },
+      {
+        "label": "2019 Mercedes-Benz Metris Maybach Style Conversion",
+        "url": "https://carsandbids.com/auctions/KYRAwjWL/2019-mercedes-benz-metris-maybach-style-conversion",
+        "worth": "$20,000"
+      }
+    ],
+    "theme": "Two luxury vans under $25,000: road-trip lounge or VIP shuttle?"
+  },
+  "compare_specs": {
+    "cars": [
+      "FORD",
+      "MERCEDES"
+    ],
+    "rows": [
+      {
+        "field": "horsepower",
+        "title": "Power",
+        "values": [
+          "310 hp",
+          "208 hp"
+        ]
+      },
+      {
+        "field": "price",
+        "title": "Price",
+        "values": [
+          "$24K",
+          "$20K"
+        ]
+      }
+    ]
+  },
+  "build_inputs": {
+    "cars": "{\"theme\": \"Two luxury vans under $25,000: road-trip lounge or VIP shuttle?\", \"cars\": [{\"url\": \"https://carsandbids.com/auctions/rwWpB66y/2016-ford-transit-150-explorer-limited-se\", \"label\": \"2016 Ford Transit 150 Explorer Limited SE\", \"worth\": \"$24,000\", \"notes\": \"\"}, {\"url\": \"https://carsandbids.com/auctions/KYRAwjWL/2019-mercedes-benz-metris-maybach-style-conversion\", \"label\": \"2019 Mercedes-Benz Metris Maybach Style Conversion\", \"worth\": \"$20,000\", \"notes\": \"\"}]}",
+    "theme": "Two luxury vans under $25,000: road-trip lounge or VIP shuttle?",
+    "voice": "onyx"
+  },
+  "title": "Two luxury vans under $25,000: road-trip lounge or VIP shuttle?",
+  "youtube_title": "Two Luxury Vans Under $25K: Ford Transit vs. Maybach-Style Metris",
+  "theme": "Two luxury vans under $25,000: road-trip lounge or VIP shuttle?",
+  "cars": [
+    {
+      "label": "2016 Ford Transit 150 Explorer Limited SE",
+      "horsepower": 310,
+      "zero_to_sixty_seconds": null,
+      "price_today": "Around $24K",
+      "the_catch": "The bigger Ford needs more room to turn than the Metris."
+    },
+    {
+      "label": "2019 Mercedes-Benz Metris Maybach Style Conversion",
+      "horsepower": 208,
+      "zero_to_sixty_seconds": null,
+      "price_today": "Around $20K",
+      "the_catch": "It makes less power than the Ford and requires premium gas, while the Ford can run on regular."
+    }
+  ],
+  "scenes": [
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "LUXURY FITS THE BUDGET",
+      "narration": "Two luxury vans under twenty-five grand. The Ford Transit Explorer Limited SE looks ready for a road trip. The Mercedes-Benz Metris Maybach-style conversion looks like it\u2019s picking up a VIP.",
+      "photo_label": null,
+      "stat_label": "Budget",
+      "stat_value": "Under $25K",
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": 1,
+      "headline": "THE FORD NEEDS ROOM",
+      "narration": "The Transit\u2019s EcoBoost makes 310 horsepower, more than the Metris. It goes for around twenty-four grand, and that bigger body takes more room to swing into a parking spot.",
+      "photo_label": null,
+      "stat_label": "Power",
+      "stat_value": "310 hp",
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": 2,
+      "headline": "THE METRIS NEEDS PREMIUM",
+      "narration": "The Metris goes for around twenty grand. You get less power at 208 horsepower, and it needs premium gas while the Ford can run on regular.",
+      "photo_label": null,
+      "stat_label": "Power",
+      "stat_value": "208 hp",
+      "stat_label_2": "Fuel",
+      "stat_value_2": "91 octane required",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "interior",
+      "focus": null,
+      "headline": "SOFA MEETS LIMO SEATING",
+      "narration": "Look behind the front seats. The Explorer goes for movie-night comfort with a rear sofa, while Maybach-style Metris cabins lean into dressed-up limo seating.",
+      "photo_label": null,
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "ONE GOES HOME",
+      "narration": "If you had the keys to both, which one would you take home?",
+      "photo_label": null,
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    }
+  ],
+  "script": "Two luxury vans under twenty-five grand. The Ford Transit Explorer Limited SE looks ready for a road trip. The Mercedes-Benz Metris Maybach-style conversion looks like it\u2019s picking up a VIP. The Transit\u2019s EcoBoost makes 310 horsepower, more than the Metris. It goes for around twenty-four grand, and that bigger body takes more room to swing into a parking spot. The Metris goes for around twenty grand. You get less power at 208 horsepower, and it needs premium gas while the Ford can run on regular. Look behind the front seats. The Explorer goes for movie-night comfort with a rear sofa, while Maybach-style Metris cabins lean into dressed-up limo seating. If you had the keys to both, which one would you take home?",
+  "voice_preset": "onyx",
+  "tts_speed": null,
+  "narration": {
+    "engine": "gpt-audio",
+    "model": "gpt-audio",
+    "voice": "echo",
+    "pitch": {
+      "measured_hz": 148.14814814814815,
+      "result_hz": 148.14814814814815
+    },
+    "tts_speed": null
+  },
+  "target_duration_seconds": 45.0,
+  "normalized_audio_duration_seconds": 41.09,
+  "audio_path": "/home/runner/work/AI-horror-stories/AI-horror-stories/cars/single-car-shorts/compare-ford-transit-150-explorer-limited-se-20261225023028/narration.mp3",
+  "duration_seconds": 41.13,
+  "mouth_timeline": [
+    {
+      "start": 0.0,
+      "end": 0.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.36,
+      "end": 0.45,
+      "mouth": "small"
+    },
+    {
+      "start": 0.45,
+      "end": 0.54,
+      "mouth": "wide"
+    },
+    {
+      "start": 0.54,
+      "end": 0.63,
+      "mouth": "small"
+    },
+    {
+      "start": 0.63,
+      "end": 0.72,
+      "mouth": "wide"
+    },
+    {
+      "start": 0.72,
+      "end": 1.53,
+      "mouth": "small"
+    },
+    {
+      "start": 1.53,
+      "end": 1.62,
+      "mouth": "closed"
+    },
+    {
+      "start": 1.62,
+      "end": 1.89,
+      "mouth": "small"
+    },
+    {
+      "start": 1.89,
+      "end": 1.98,
+      "mouth": "wide"
+    },
+    {
+      "start": 1.98,
+      "end": 2.07,
+      "mouth": "small"
+    },
+    {
+      "start": 2.07,
+      "end": 2.16,
+      "mouth": "closed"
+    },
+    {
+      "start": 2.16,
+      "end": 2.34,
+      "mouth": "small"
+    },
+    {
+      "start": 2.34,
+      "end": 2.7,
+      "mouth": "closed"
+    },
+    {
+      "start": 2.7,
+      "end": 2.79,
+      "mouth": "small"
+    },
+    {
+      "start": 2.79,
+      "end": 2.88,
+      "mouth": "closed"
+    },
+    {
+      "start": 2.88,
+      "end": 3.06,
+      "mouth": "small"
+    },
+    {
+      "start": 3.06,
+      "end": 3.15,
+      "mouth": "closed"
+    },
+    {
+      "start": 3.15,
+      "end": 3.6,
+      "mouth": "small"
+    },
+    {
+      "start": 3.6,
+      "end": 3.69,
+      "mouth": "closed"
+    },
+    {
+      "start": 3.69,
+      "end": 5.04,
+      "mouth": "small"
+    },
+    {
+      "start": 5.04,
+      "end": 5.13,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.13,
+      "end": 5.49,
+      "mouth": "small"
+    },
+    {
+      "start": 5.49,
+      "end": 5.58,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.58,
+      "end": 5.67,
+      "mouth": "small"
+    },
+    {
+      "start": 5.67,
+      "end": 5.76,
+      "mouth": "closed"
+    },
+    {
+      "start": 5.76,
+      "end": 5.85,
+      "mouth": "small"
+    },
+    {
+      "start": 5.85,
+      "end": 6.21,
+      "mouth": "closed"
+    },
+    {
+      "start": 6.21,
+      "end": 6.84,
+      "mouth": "small"
+    },
+    {
+      "start": 6.84,
+      "end": 6.93,
+      "mouth": "wide"
+    },
+    {
+      "start": 6.93,
+      "end": 7.11,
+      "mouth": "small"
+    },
+    {
+      "start": 7.11,
+      "end": 7.2,
+      "mouth": "wide"
+    },
+    {
+      "start": 7.2,
+      "end": 7.56,
+      "mouth": "small"
+    },
+    {
+      "start": 7.56,
+      "end": 7.65,
+      "mouth": "wide"
+    },
+    {
+      "start": 7.65,
+      "end": 7.74,
+      "mouth": "small"
+    },
+    {
+      "start": 7.74,
+      "end": 7.83,
+      "mouth": "wide"
+    },
+    {
+      "start": 7.83,
+      "end": 8.01,
+      "mouth": "small"
+    },
+    {
+      "start": 8.01,
+      "end": 8.1,
+      "mouth": "wide"
+    },
+    {
+      "start": 8.1,
+      "end": 8.37,
+      "mouth": "small"
+    },
+    {
+      "start": 8.37,
+      "end": 8.46,
+      "mouth": "wide"
+    },
+    {
+      "start": 8.46,
+      "end": 9.09,
+      "mouth": "small"
+    },
+    {
+      "start": 9.09,
+      "end": 9.18,
+      "mouth": "closed"
+    },
+    {
+      "start": 9.18,
+      "end": 9.63,
+      "mouth": "small"
+    },
+    {
+      "start": 9.63,
+      "end": 9.72,
+      "mouth": "closed"
+    },
+    {
+      "start": 9.72,
+      "end": 9.81,
+      "mouth": "small"
+    },
+    {
+      "start": 9.81,
+      "end": 9.9,
+      "mouth": "wide"
+    },
+    {
+      "start": 9.9,
+      "end": 9.99,
+      "mouth": "small"
+    },
+    {
+      "start": 9.99,
+      "end": 10.08,
+      "mouth": "closed"
+    },
+    {
+      "start": 10.08,
+      "end": 10.26,
+      "mouth": "small"
+    },
+    {
+      "start": 10.26,
+      "end": 10.53,
+      "mouth": "closed"
+    },
+    {
+      "start": 10.53,
+      "end": 10.62,
+      "mouth": "small"
+    },
+    {
+      "start": 10.62,
+      "end": 10.71,
+      "mouth": "closed"
+    },
+    {
+      "start": 10.71,
+      "end": 11.07,
+      "mouth": "small"
+    },
+    {
+      "start": 11.07,
+      "end": 11.16,
+      "mouth": "closed"
+    },
+    {
+      "start": 11.16,
+      "end": 11.25,
+      "mouth": "small"
+    },
+    {
+      "start": 11.25,
+      "end": 11.34,
+      "mouth": "closed"
+    },
+    {
+      "start": 11.34,
+      "end": 11.61,
+      "mouth": "small"
+    },
+    {
+      "start": 11.61,
+      "end": 11.7,
+      "mouth": "closed"
+    },
+    {
+      "start": 11.7,
+      "end": 11.88,
+      "mouth": "small"
+    },
+    {
+      "start": 11.88,
+      "end": 12.06,
+      "mouth": "closed"
+    },
+    {
+      "start": 12.06,
+      "end": 13.05,
+      "mouth": "small"
+    },
+    {
+      "start": 13.05,
+      "end": 13.14,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.14,
+      "end": 13.32,
+      "mouth": "small"
+    },
+    {
+      "start": 13.32,
+      "end": 13.68,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.68,
+      "end": 13.95,
+      "mouth": "small"
+    },
+    {
+      "start": 13.95,
+      "end": 14.04,
+      "mouth": "wide"
+    },
+    {
+      "start": 14.04,
+      "end": 14.13,
+      "mouth": "small"
+    },
+    {
+      "start": 14.13,
+      "end": 14.31,
+      "mouth": "closed"
+    },
+    {
+      "start": 14.31,
+      "end": 14.76,
+      "mouth": "small"
+    },
+    {
+      "start": 14.76,
+      "end": 14.94,
+      "mouth": "closed"
+    },
+    {
+      "start": 14.94,
+      "end": 15.03,
+      "mouth": "small"
+    },
+    {
+      "start": 15.03,
+      "end": 15.3,
+      "mouth": "closed"
+    },
+    {
+      "start": 15.3,
+      "end": 15.48,
+      "mouth": "small"
+    },
+    {
+      "start": 15.48,
+      "end": 15.66,
+      "mouth": "wide"
+    },
+    {
+      "start": 15.66,
+      "end": 15.75,
+      "mouth": "closed"
+    },
+    {
+      "start": 15.75,
+      "end": 15.84,
+      "mouth": "wide"
+    },
+    {
+      "start": 15.84,
+      "end": 16.29,
+      "mouth": "small"
+    },
+    {
+      "start": 16.29,
+      "end": 16.38,
+      "mouth": "wide"
+    },
+    {
+      "start": 16.38,
+      "end": 16.56,
+      "mouth": "small"
+    },
+    {
+      "start": 16.56,
+      "end": 16.65,
+      "mouth": "wide"
+    },
+    {
+      "start": 16.65,
+      "end": 16.92,
+      "mouth": "small"
+    },
+    {
+      "start": 16.92,
+      "end": 17.37,
+      "mouth": "closed"
+    },
+    {
+      "start": 17.37,
+      "end": 17.46,
+      "mouth": "small"
+    },
+    {
+      "start": 17.46,
+      "end": 17.55,
+      "mouth": "wide"
+    },
+    {
+      "start": 17.55,
+      "end": 17.73,
+      "mouth": "small"
+    },
+    {
+      "start": 17.73,
+      "end": 17.91,
+      "mouth": "wide"
+    },
+    {
+      "start": 17.91,
+      "end": 18.0,
+      "mouth": "small"
+    },
+    {
+      "start": 18.0,
+      "end": 18.18,
+      "mouth": "wide"
+    },
+    {
+      "start": 18.18,
+      "end": 18.54,
+      "mouth": "small"
+    },
+    {
+      "start": 18.54,
+      "end": 18.63,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.63,
+      "end": 18.72,
+      "mouth": "small"
+    },
+    {
+      "start": 18.72,
+      "end": 18.81,
+      "mouth": "wide"
+    },
+    {
+      "start": 18.81,
+      "end": 18.9,
+      "mouth": "small"
+    },
+    {
+      "start": 18.9,
+      "end": 18.99,
+      "mouth": "wide"
+    },
+    {
+      "start": 18.99,
+      "end": 19.35,
+      "mouth": "small"
+    },
+    {
+      "start": 19.35,
+      "end": 19.44,
+      "mouth": "wide"
+    },
+    {
+      "start": 19.44,
+      "end": 19.62,
+      "mouth": "small"
+    },
+    {
+      "start": 19.62,
+      "end": 19.71,
+      "mouth": "wide"
+    },
+    {
+      "start": 19.71,
+      "end": 20.34,
+      "mouth": "small"
+    },
+    {
+      "start": 20.34,
+      "end": 20.7,
+      "mouth": "closed"
+    },
+    {
+      "start": 20.7,
+      "end": 20.97,
+      "mouth": "wide"
+    },
+    {
+      "start": 20.97,
+      "end": 21.06,
+      "mouth": "small"
+    },
+    {
+      "start": 21.06,
+      "end": 21.15,
+      "mouth": "wide"
+    },
+    {
+      "start": 21.15,
+      "end": 21.24,
+      "mouth": "small"
+    },
+    {
+      "start": 21.24,
+      "end": 21.42,
+      "mouth": "wide"
+    },
+    {
+      "start": 21.42,
+      "end": 21.51,
+      "mouth": "closed"
+    },
+    {
+      "start": 21.51,
+      "end": 21.6,
+      "mouth": "wide"
+    },
+    {
+      "start": 21.6,
+      "end": 21.87,
+      "mouth": "small"
+    },
+    {
+      "start": 21.87,
+      "end": 22.05,
+      "mouth": "closed"
+    },
+    {
+      "start": 22.05,
+      "end": 22.14,
+      "mouth": "wide"
+    },
+    {
+      "start": 22.14,
+      "end": 22.59,
+      "mouth": "small"
+    },
+    {
+      "start": 22.59,
+      "end": 22.95,
+      "mouth": "closed"
+    },
+    {
+      "start": 22.95,
+      "end": 23.04,
+      "mouth": "small"
+    },
+    {
+      "start": 23.04,
+      "end": 23.13,
+      "mouth": "wide"
+    },
+    {
+      "start": 23.13,
+      "end": 23.31,
+      "mouth": "small"
+    },
+    {
+      "start": 23.31,
+      "end": 23.4,
+      "mouth": "wide"
+    },
+    {
+      "start": 23.4,
+      "end": 23.67,
+      "mouth": "small"
+    },
+    {
+      "start": 23.67,
+      "end": 23.76,
+      "mouth": "wide"
+    },
+    {
+      "start": 23.76,
+      "end": 23.94,
+      "mouth": "small"
+    },
+    {
+      "start": 23.94,
+      "end": 24.03,
+      "mouth": "closed"
+    },
+    {
+      "start": 24.03,
+      "end": 24.66,
+      "mouth": "small"
+    },
+    {
+      "start": 24.66,
+      "end": 24.75,
+      "mouth": "closed"
+    },
+    {
+      "start": 24.75,
+      "end": 24.93,
+      "mouth": "small"
+    },
+    {
+      "start": 24.93,
+      "end": 25.02,
+      "mouth": "closed"
+    },
+    {
+      "start": 25.02,
+      "end": 25.29,
+      "mouth": "small"
+    },
+    {
+      "start": 25.29,
+      "end": 25.56,
+      "mouth": "closed"
+    },
+    {
+      "start": 25.56,
+      "end": 25.92,
+      "mouth": "small"
+    },
+    {
+      "start": 25.92,
+      "end": 26.1,
+      "mouth": "closed"
+    },
+    {
+      "start": 26.1,
+      "end": 26.37,
+      "mouth": "wide"
+    },
+    {
+      "start": 26.37,
+      "end": 26.46,
+      "mouth": "small"
+    },
+    {
+      "start": 26.46,
+      "end": 26.55,
+      "mouth": "wide"
+    },
+    {
+      "start": 26.55,
+      "end": 27.0,
+      "mouth": "small"
+    },
+    {
+      "start": 27.0,
+      "end": 27.09,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.09,
+      "end": 27.18,
+      "mouth": "small"
+    },
+    {
+      "start": 27.18,
+      "end": 27.27,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.27,
+      "end": 27.36,
+      "mouth": "small"
+    },
+    {
+      "start": 27.36,
+      "end": 27.45,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.45,
+      "end": 28.17,
+      "mouth": "small"
+    },
+    {
+      "start": 28.17,
+      "end": 28.62,
+      "mouth": "closed"
+    },
+    {
+      "start": 28.62,
+      "end": 28.71,
+      "mouth": "small"
+    },
+    {
+      "start": 28.71,
+      "end": 28.8,
+      "mouth": "wide"
+    },
+    {
+      "start": 28.8,
+      "end": 28.89,
+      "mouth": "closed"
+    },
+    {
+      "start": 28.89,
+      "end": 28.98,
+      "mouth": "wide"
+    },
+    {
+      "start": 28.98,
+      "end": 29.07,
+      "mouth": "small"
+    },
+    {
+      "start": 29.07,
+      "end": 29.16,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.16,
+      "end": 29.7,
+      "mouth": "small"
+    },
+    {
+      "start": 29.7,
+      "end": 29.88,
+      "mouth": "closed"
+    },
+    {
+      "start": 29.88,
+      "end": 29.97,
+      "mouth": "small"
+    },
+    {
+      "start": 29.97,
+      "end": 30.24,
+      "mouth": "closed"
+    },
+    {
+      "start": 30.24,
+      "end": 30.6,
+      "mouth": "small"
+    },
+    {
+      "start": 30.6,
+      "end": 30.78,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.78,
+      "end": 30.96,
+      "mouth": "small"
+    },
+    {
+      "start": 30.96,
+      "end": 31.05,
+      "mouth": "wide"
+    },
+    {
+      "start": 31.05,
+      "end": 31.14,
+      "mouth": "closed"
+    },
+    {
+      "start": 31.14,
+      "end": 31.41,
+      "mouth": "small"
+    },
+    {
+      "start": 31.41,
+      "end": 31.5,
+      "mouth": "wide"
+    },
+    {
+      "start": 31.5,
+      "end": 31.77,
+      "mouth": "small"
+    },
+    {
+      "start": 31.77,
+      "end": 31.86,
+      "mouth": "closed"
+    },
+    {
+      "start": 31.86,
+      "end": 32.58,
+      "mouth": "small"
+    },
+    {
+      "start": 32.58,
+      "end": 32.67,
+      "mouth": "wide"
+    },
+    {
+      "start": 32.67,
+      "end": 32.85,
+      "mouth": "small"
+    },
+    {
+      "start": 32.85,
+      "end": 32.94,
+      "mouth": "wide"
+    },
+    {
+      "start": 32.94,
+      "end": 33.12,
+      "mouth": "small"
+    },
+    {
+      "start": 33.12,
+      "end": 33.48,
+      "mouth": "closed"
+    },
+    {
+      "start": 33.48,
+      "end": 33.57,
+      "mouth": "wide"
+    },
+    {
+      "start": 33.57,
+      "end": 33.66,
+      "mouth": "small"
+    },
+    {
+      "start": 33.66,
+      "end": 33.84,
+      "mouth": "wide"
+    },
+    {
+      "start": 33.84,
+      "end": 33.93,
+      "mouth": "small"
+    },
+    {
+      "start": 33.93,
+      "end": 34.02,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.02,
+      "end": 34.2,
+      "mouth": "small"
+    },
+    {
+      "start": 34.2,
+      "end": 34.29,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.29,
+      "end": 34.74,
+      "mouth": "small"
+    },
+    {
+      "start": 34.74,
+      "end": 34.83,
+      "mouth": "closed"
+    },
+    {
+      "start": 34.83,
+      "end": 35.19,
+      "mouth": "small"
+    },
+    {
+      "start": 35.19,
+      "end": 35.46,
+      "mouth": "closed"
+    },
+    {
+      "start": 35.46,
+      "end": 36.0,
+      "mouth": "small"
+    },
+    {
+      "start": 36.0,
+      "end": 36.09,
+      "mouth": "closed"
+    },
+    {
+      "start": 36.09,
+      "end": 36.18,
+      "mouth": "small"
+    },
+    {
+      "start": 36.18,
+      "end": 36.27,
+      "mouth": "wide"
+    },
+    {
+      "start": 36.27,
+      "end": 36.36,
+      "mouth": "small"
+    },
+    {
+      "start": 36.36,
+      "end": 36.45,
+      "mouth": "closed"
+    },
+    {
+      "start": 36.45,
+      "end": 36.54,
+      "mouth": "wide"
+    },
+    {
+      "start": 36.54,
+      "end": 36.9,
+      "mouth": "small"
+    },
+    {
+      "start": 36.9,
+      "end": 36.99,
+      "mouth": "wide"
+    },
+    {
+      "start": 36.99,
+      "end": 37.35,
+      "mouth": "small"
+    },
+    {
+      "start": 37.35,
+      "end": 37.71,
+      "mouth": "closed"
+    },
+    {
+      "start": 37.71,
+      "end": 37.98,
+      "mouth": "small"
+    },
+    {
+      "start": 37.98,
+      "end": 38.25,
+      "mouth": "wide"
+    },
+    {
+      "start": 38.25,
+      "end": 38.61,
+      "mouth": "small"
+    },
+    {
+      "start": 38.61,
+      "end": 38.7,
+      "mouth": "closed"
+    },
+    {
+      "start": 38.7,
+      "end": 38.79,
+      "mouth": "small"
+    },
+    {
+      "start": 38.79,
+      "end": 38.97,
+      "mouth": "wide"
+    },
+    {
+      "start": 38.97,
+      "end": 39.06,
+      "mouth": "small"
+    },
+    {
+      "start": 39.06,
+      "end": 39.42,
+      "mouth": "closed"
+    },
+    {
+      "start": 39.42,
+      "end": 39.51,
+      "mouth": "wide"
+    },
+    {
+      "start": 39.51,
+      "end": 39.69,
+      "mouth": "small"
+    },
+    {
+      "start": 39.69,
+      "end": 39.78,
+      "mouth": "wide"
+    },
+    {
+      "start": 39.78,
+      "end": 39.87,
+      "mouth": "small"
+    },
+    {
+      "start": 39.87,
+      "end": 39.96,
+      "mouth": "wide"
+    },
+    {
+      "start": 39.96,
+      "end": 40.05,
+      "mouth": "small"
+    },
+    {
+      "start": 40.05,
+      "end": 40.14,
+      "mouth": "wide"
+    },
+    {
+      "start": 40.14,
+      "end": 40.23,
+      "mouth": "small"
+    },
+    {
+      "start": 40.23,
+      "end": 40.32,
+      "mouth": "wide"
+    },
+    {
+      "start": 40.32,
+      "end": 40.59,
+      "mouth": "small"
+    },
+    {
+      "start": 40.59,
+      "end": 41.13,
+      "mouth": "closed"
+    }
+  ],
+  "word_timeline": [
+    {
+      "word": "Two",
+      "start": 0.0,
+      "end": 0.6000000238418579
+    },
+    {
+      "word": "luxury",
+      "start": 0.6000000238418579,
+      "end": 0.9800000190734863
+    },
+    {
+      "word": "vans",
+      "start": 0.9800000190734863,
+      "end": 1.2999999523162842
+    },
+    {
+      "word": "under",
+      "start": 1.2999999523162842,
+      "end": 1.559999942779541
+    },
+    {
+      "word": "25",
+      "start": 1.559999942779541,
+      "end": 2.200000047683716
+    },
+    {
+      "word": "000",
+      "start": 2.200000047683716,
+      "end": 2.200000047683716
+    },
+    {
+      "word": "The",
+      "start": 2.5799999237060547,
+      "end": 2.9000000953674316
+    },
+    {
+      "word": "Ford",
+      "start": 2.9000000953674316,
+      "end": 3.180000066757202
+    },
+    {
+      "word": "Transit",
+      "start": 3.180000066757202,
+      "end": 3.5
+    },
+    {
+      "word": "Explorer",
+      "start": 3.5,
+      "end": 3.9200000762939453
+    },
+    {
+      "word": "Limited",
+      "start": 3.9200000762939453,
+      "end": 4.320000171661377
+    },
+    {
+      "word": "SE",
+      "start": 4.320000171661377,
+      "end": 4.78000020980835
+    },
+    {
+      "word": "looks",
+      "start": 4.78000020980835,
+      "end": 4.980000019073486
+    },
+    {
+      "word": "ready",
+      "start": 4.980000019073486,
+      "end": 5.239999771118164
+    },
+    {
+      "word": "for",
+      "start": 5.239999771118164,
+      "end": 5.420000076293945
+    },
+    {
+      "word": "a",
+      "start": 5.420000076293945,
+      "end": 5.639999866485596
+    },
+    {
+      "word": "road",
+      "start": 5.639999866485596,
+      "end": 5.739999771118164
+    },
+    {
+      "word": "trip",
+      "start": 5.739999771118164,
+      "end": 5.920000076293945
+    },
+    {
+      "word": "The",
+      "start": 6.28000020980835,
+      "end": 6.400000095367432
+    },
+    {
+      "word": "Mercedes",
+      "start": 6.400000095367432,
+      "end": 6.760000228881836
+    },
+    {
+      "word": "Benz",
+      "start": 6.760000228881836,
+      "end": 7.119999885559082
+    },
+    {
+      "word": "Metris",
+      "start": 7.119999885559082,
+      "end": 7.420000076293945
+    },
+    {
+      "word": "MyBox",
+      "start": 7.420000076293945,
+      "end": 7.900000095367432
+    },
+    {
+      "word": "style",
+      "start": 7.900000095367432,
+      "end": 8.220000267028809
+    },
+    {
+      "word": "conversion",
+      "start": 8.220000267028809,
+      "end": 8.579999923706055
+    },
+    {
+      "word": "looks",
+      "start": 8.579999923706055,
+      "end": 8.84000015258789
+    },
+    {
+      "word": "like",
+      "start": 8.84000015258789,
+      "end": 9.020000457763672
+    },
+    {
+      "word": "it's",
+      "start": 9.020000457763672,
+      "end": 9.239999771118164
+    },
+    {
+      "word": "picking",
+      "start": 9.239999771118164,
+      "end": 9.380000114440918
+    },
+    {
+      "word": "up",
+      "start": 9.380000114440918,
+      "end": 9.619999885559082
+    },
+    {
+      "word": "a",
+      "start": 9.619999885559082,
+      "end": 9.859999656677246
+    },
+    {
+      "word": "VIP",
+      "start": 9.859999656677246,
+      "end": 10.119999885559082
+    },
+    {
+      "word": "The",
+      "start": 10.539999961853027,
+      "end": 10.779999732971191
+    },
+    {
+      "word": "Transit's",
+      "start": 10.779999732971191,
+      "end": 11.180000305175781
+    },
+    {
+      "word": "EcoBoost",
+      "start": 11.180000305175781,
+      "end": 11.619999885559082
+    },
+    {
+      "word": "makes",
+      "start": 11.619999885559082,
+      "end": 11.9399995803833
+    },
+    {
+      "word": "310",
+      "start": 11.9399995803833,
+      "end": 12.84000015258789
+    },
+    {
+      "word": "horsepower",
+      "start": 12.84000015258789,
+      "end": 13.359999656677246
+    },
+    {
+      "word": "more",
+      "start": 14.0,
+      "end": 14.119999885559082
+    },
+    {
+      "word": "than",
+      "start": 14.119999885559082,
+      "end": 14.460000038146973
+    },
+    {
+      "word": "the",
+      "start": 14.460000038146973,
+      "end": 14.779999732971191
+    },
+    {
+      "word": "Metris",
+      "start": 14.779999732971191,
+      "end": 14.960000038146973
+    },
+    {
+      "word": "It",
+      "start": 15.100000381469727,
+      "end": 15.4399995803833
+    },
+    {
+      "word": "goes",
+      "start": 15.4399995803833,
+      "end": 15.65999984741211
+    },
+    {
+      "word": "for",
+      "start": 15.65999984741211,
+      "end": 15.859999656677246
+    },
+    {
+      "word": "around",
+      "start": 15.859999656677246,
+      "end": 16.1200008392334
+    },
+    {
+      "word": "24",
+      "start": 16.1200008392334,
+      "end": 16.760000228881836
+    },
+    {
+      "word": "000",
+      "start": 16.760000228881836,
+      "end": 16.760000228881836
+    },
+    {
+      "word": "and",
+      "start": 17.079999923706055,
+      "end": 17.459999084472656
+    },
+    {
+      "word": "that",
+      "start": 17.459999084472656,
+      "end": 17.68000030517578
+    },
+    {
+      "word": "bigger",
+      "start": 17.68000030517578,
+      "end": 17.940000534057617
+    },
+    {
+      "word": "body",
+      "start": 17.940000534057617,
+      "end": 18.280000686645508
+    },
+    {
+      "word": "takes",
+      "start": 18.280000686645508,
+      "end": 18.559999465942383
+    },
+    {
+      "word": "more",
+      "start": 18.559999465942383,
+      "end": 18.8799991607666
+    },
+    {
+      "word": "room",
+      "start": 18.8799991607666,
+      "end": 19.059999465942383
+    },
+    {
+      "word": "to",
+      "start": 19.059999465942383,
+      "end": 19.420000076293945
+    },
+    {
+      "word": "swing",
+      "start": 19.420000076293945,
+      "end": 19.479999542236328
+    },
+    {
+      "word": "into",
+      "start": 19.479999542236328,
+      "end": 19.65999984741211
+    },
+    {
+      "word": "a",
+      "start": 19.65999984741211,
+      "end": 19.860000610351562
+    },
+    {
+      "word": "parking",
+      "start": 19.860000610351562,
+      "end": 20.040000915527344
+    },
+    {
+      "word": "spot",
+      "start": 20.040000915527344,
+      "end": 20.3799991607666
+    },
+    {
+      "word": "The",
+      "start": 20.68000030517578,
+      "end": 20.8799991607666
+    },
+    {
+      "word": "Metris",
+      "start": 20.8799991607666,
+      "end": 21.1200008392334
+    },
+    {
+      "word": "goes",
+      "start": 21.1200008392334,
+      "end": 21.399999618530273
+    },
+    {
+      "word": "for",
+      "start": 21.399999618530273,
+      "end": 21.639999389648438
+    },
+    {
+      "word": "around",
+      "start": 21.639999389648438,
+      "end": 21.920000076293945
+    },
+    {
+      "word": "20",
+      "start": 21.920000076293945,
+      "end": 22.360000610351562
+    },
+    {
+      "word": "000",
+      "start": 22.360000610351562,
+      "end": 22.399999618530273
+    },
+    {
+      "word": "You",
+      "start": 22.760000228881836,
+      "end": 23.059999465942383
+    },
+    {
+      "word": "get",
+      "start": 23.059999465942383,
+      "end": 23.239999771118164
+    },
+    {
+      "word": "less",
+      "start": 23.239999771118164,
+      "end": 23.540000915527344
+    },
+    {
+      "word": "power",
+      "start": 23.540000915527344,
+      "end": 23.860000610351562
+    },
+    {
+      "word": "at",
+      "start": 23.860000610351562,
+      "end": 24.059999465942383
+    },
+    {
+      "word": "208",
+      "start": 24.059999465942383,
+      "end": 24.739999771118164
+    },
+    {
+      "word": "horsepower",
+      "start": 24.739999771118164,
+      "end": 25.219999313354492
+    },
+    {
+      "word": "and",
+      "start": 25.34000015258789,
+      "end": 25.68000030517578
+    },
+    {
+      "word": "it",
+      "start": 25.68000030517578,
+      "end": 25.899999618530273
+    },
+    {
+      "word": "needs",
+      "start": 25.899999618530273,
+      "end": 26.0
+    },
+    {
+      "word": "premium",
+      "start": 26.0,
+      "end": 26.420000076293945
+    },
+    {
+      "word": "gas",
+      "start": 26.420000076293945,
+      "end": 26.760000228881836
+    },
+    {
+      "word": "while",
+      "start": 26.760000228881836,
+      "end": 26.920000076293945
+    },
+    {
+      "word": "the",
+      "start": 26.920000076293945,
+      "end": 27.15999984741211
+    },
+    {
+      "word": "Ford",
+      "start": 27.15999984741211,
+      "end": 27.34000015258789
+    },
+    {
+      "word": "can",
+      "start": 27.34000015258789,
+      "end": 27.559999465942383
+    },
+    {
+      "word": "run",
+      "start": 27.559999465942383,
+      "end": 27.719999313354492
+    },
+    {
+      "word": "on",
+      "start": 27.719999313354492,
+      "end": 27.979999542236328
+    },
+    {
+      "word": "regular",
+      "start": 27.979999542236328,
+      "end": 28.200000762939453
+    },
+    {
+      "word": "Look",
+      "start": 28.200000762939453,
+      "end": 28.84000015258789
+    },
+    {
+      "word": "behind",
+      "start": 28.84000015258789,
+      "end": 29.200000762939453
+    },
+    {
+      "word": "the",
+      "start": 29.200000762939453,
+      "end": 29.440000534057617
+    },
+    {
+      "word": "front",
+      "start": 29.440000534057617,
+      "end": 29.6200008392334
+    },
+    {
+      "word": "seats",
+      "start": 29.6200008392334,
+      "end": 29.8799991607666
+    },
+    {
+      "word": "The",
+      "start": 30.260000228881836,
+      "end": 30.3799991607666
+    },
+    {
+      "word": "Explorer",
+      "start": 30.3799991607666,
+      "end": 30.81999969482422
+    },
+    {
+      "word": "goes",
+      "start": 30.81999969482422,
+      "end": 31.1200008392334
+    },
+    {
+      "word": "for",
+      "start": 31.1200008392334,
+      "end": 31.360000610351562
+    },
+    {
+      "word": "movie",
+      "start": 31.360000610351562,
+      "end": 31.639999389648438
+    },
+    {
+      "word": "night",
+      "start": 31.639999389648438,
+      "end": 31.84000015258789
+    },
+    {
+      "word": "comfort",
+      "start": 31.84000015258789,
+      "end": 32.13999938964844
+    },
+    {
+      "word": "with",
+      "start": 32.13999938964844,
+      "end": 32.36000061035156
+    },
+    {
+      "word": "a",
+      "start": 32.36000061035156,
+      "end": 32.560001373291016
+    },
+    {
+      "word": "rear",
+      "start": 32.560001373291016,
+      "end": 32.779998779296875
+    },
+    {
+      "word": "sofa",
+      "start": 32.779998779296875,
+      "end": 33.099998474121094
+    },
+    {
+      "word": "while",
+      "start": 33.540000915527344,
+      "end": 33.70000076293945
+    },
+    {
+      "word": "MyBox",
+      "start": 33.70000076293945,
+      "end": 34.15999984741211
+    },
+    {
+      "word": "style",
+      "start": 34.15999984741211,
+      "end": 34.439998626708984
+    },
+    {
+      "word": "Metris",
+      "start": 34.439998626708984,
+      "end": 34.7599983215332
+    },
+    {
+      "word": "cabins",
+      "start": 34.7599983215332,
+      "end": 35.20000076293945
+    },
+    {
+      "word": "lean",
+      "start": 35.20000076293945,
+      "end": 35.7400016784668
+    },
+    {
+      "word": "into",
+      "start": 35.7400016784668,
+      "end": 36.099998474121094
+    },
+    {
+      "word": "dressed",
+      "start": 36.099998474121094,
+      "end": 36.41999816894531
+    },
+    {
+      "word": "up",
+      "start": 36.41999816894531,
+      "end": 36.7599983215332
+    },
+    {
+      "word": "limo",
+      "start": 36.7599983215332,
+      "end": 37.099998474121094
+    },
+    {
+      "word": "seating",
+      "start": 37.099998474121094,
+      "end": 37.380001068115234
+    },
+    {
+      "word": "If",
+      "start": 37.63999938964844,
+      "end": 37.91999816894531
+    },
+    {
+      "word": "you",
+      "start": 37.91999816894531,
+      "end": 38.13999938964844
+    },
+    {
+      "word": "had",
+      "start": 38.13999938964844,
+      "end": 38.29999923706055
+    },
+    {
+      "word": "the",
+      "start": 38.29999923706055,
+      "end": 38.619998931884766
+    },
+    {
+      "word": "keys",
+      "start": 38.619998931884766,
+      "end": 38.619998931884766
+    },
+    {
+      "word": "to",
+      "start": 38.619998931884766,
+      "end": 38.86000061035156
+    },
+    {
+      "word": "both",
+      "start": 38.86000061035156,
+      "end": 39.099998474121094
+    },
+    {
+      "word": "which",
+      "start": 39.31999969482422,
+      "end": 39.63999938964844
+    },
+    {
+      "word": "one",
+      "start": 39.63999938964844,
+      "end": 39.86000061035156
+    },
+    {
+      "word": "would",
+      "start": 39.86000061035156,
+      "end": 40.0
+    },
+    {
+      "word": "you",
+      "start": 40.0,
+      "end": 40.20000076293945
+    },
+    {
+      "word": "take",
+      "start": 40.20000076293945,
+      "end": 40.380001068115234
+    },
+    {
+      "word": "home",
+      "start": 40.380001068115234,
+      "end": 40.63999938964844
+    }
+  ],
+  "word_alignment_failed": null,
+  "media": [
+    {
+      "path": "images/_compare/scene-00-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-01-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-02-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-03-interior.png",
+      "type": "interior",
+      "category": "interior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-04-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    }
+  ],
+  "photo_sections": []
+}
