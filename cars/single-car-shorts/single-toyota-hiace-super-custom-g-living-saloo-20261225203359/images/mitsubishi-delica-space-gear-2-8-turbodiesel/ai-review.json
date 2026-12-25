@@ -1,0 +1,355 @@
+{
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "review_count": 14,
+  "reviews": [
+    {
+      "is_target_vehicle": true,
+      "detected_make": "Mitsubishi",
+      "detected_model": "Delica",
+      "detected_generation_or_year": "1997",
+      "detected_variant_or_engine": "Space Gear 2.8 Turbodiesel",
+      "visible_match_evidence": [
+        "body shape",
+        "headlight design",
+        "proportions"
+      ],
+      "generation_match_confidence": 9,
+      "variant_match_confidence": 7,
+      "shot_type": "front_3q",
+      "scene_fit_tags": [
+        "hero",
+        "exterior",
+        "front"
+      ],
+      "quality_score": 8,
+      "composition_score": 7,
+      "target_match_confidence": 8,
+      "reject": false,
+      "reason": "",
+      "path": "exterior-01.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "Mitsubishi",
+      "detected_model": "Delica",
+      "detected_generation_or_year": "1997",
+      "detected_variant_or_engine": "2.8 Turbodiesel",
+      "visible_match_evidence": [
+        "interior layout consistent with Mitsubishi Delica",
+        "characteristic seating arrangement",
+        "materials and colors typical of 1997 model"
+      ],
+      "generation_match_confidence": 9,
+      "variant_match_confidence": 7,
+      "shot_type": "interior",
+      "scene_fit_tags": [
+        "interior",
+        "detail"
+      ],
+      "quality_score": 7,
+      "composition_score": 6,
+      "target_match_confidence": 8,
+      "reject": false,
+      "reason": "",
+      "path": "exterior-03.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": false,
+      "detected_make": null,
+      "detected_model": null,
+      "detected_generation_or_year": null,
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [],
+      "generation_match_confidence": 1,
+      "variant_match_confidence": 1,
+      "shot_type": "engine",
+      "scene_fit_tags": [
+        "engine"
+      ],
+      "quality_score": 4,
+      "composition_score": 3,
+      "target_match_confidence": 1,
+      "reject": true,
+      "reason": "Image does not feature the target vehicle.",
+      "path": "exterior-04.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": false,
+      "detected_make": null,
+      "detected_model": null,
+      "detected_generation_or_year": null,
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [],
+      "generation_match_confidence": 1,
+      "variant_match_confidence": 1,
+      "shot_type": "engine",
+      "scene_fit_tags": [
+        "engine"
+      ],
+      "quality_score": 6,
+      "composition_score": 5,
+      "target_match_confidence": 1,
+      "reject": true,
+      "reason": "Image does not show the target vehicle; it is an engine compartment.",
+      "path": "exterior-05.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "Mitsubishi",
+      "detected_model": "Delica",
+      "detected_generation_or_year": "1997",
+      "detected_variant_or_engine": "2.8 Turbodiesel",
+      "visible_match_evidence": [
+        "front stance",
+        "body proportions",
+        "grille design"
+      ],
+      "generation_match_confidence": 8,
+      "variant_match_confidence": 7,
+      "shot_type": "front",
+      "scene_fit_tags": [
+        "exterior",
+        "front"
+      ],
+      "quality_score": 8,
+      "composition_score": 7,
+      "target_match_confidence": 8,
+      "reject": false,
+      "reason": "",
+      "path": "exterior-08.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "Mitsubishi",
+      "detected_model": "Delica",
+      "detected_generation_or_year": "1997",
+      "detected_variant_or_engine": "Space Gear 2.8 Turbodiesel",
+      "visible_match_evidence": [
+        "bodywork style consistent with Delica",
+        "rear lights shape",
+        "overall proportions"
+      ],
+      "generation_match_confidence": 8,
+      "variant_match_confidence": 7,
+      "shot_type": "rear_3q",
+      "scene_fit_tags": [
+        "exterior",
+        "rear"
+      ],
+      "quality_score": 7,
+      "composition_score": 6,
+      "target_match_confidence": 8,
+      "reject": false,
+      "reason": "",
+      "path": "exterior-09.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "Mitsubishi",
+      "detected_model": "Delica",
+      "detected_generation_or_year": "1997",
+      "detected_variant_or_engine": "Space Gear 2.8 Turbodiesel",
+      "visible_match_evidence": [
+        "Body shape resembles Delica",
+        "Rear light configuration matches",
+        "Presence of ladder on rear"
+      ],
+      "generation_match_confidence": 8,
+      "variant_match_confidence": 6,
+      "shot_type": "rear_3q",
+      "scene_fit_tags": [
+        "exterior",
+        "rear"
+      ],
+      "quality_score": 8,
+      "composition_score": 7,
+      "target_match_confidence": 7,
+      "reject": false,
+      "reason": "",
+      "path": "exterior-10.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "Mitsubishi",
+      "detected_model": "Delica",
+      "detected_generation_or_year": "1997",
+      "detected_variant_or_engine": "2.8 Turbodiesel",
+      "visible_match_evidence": [
+        "Rear design matches Delica",
+        "Proportions aligned with the model year",
+        "Sticker indicating model"
+      ],
+      "generation_match_confidence": 8,
+      "variant_match_confidence": 7,
+      "shot_type": "rear",
+      "scene_fit_tags": [
+        "exterior",
+        "rear"
+      ],
+      "quality_score": 8,
+      "composition_score": 7,
+      "target_match_confidence": 8,
+      "reject": false,
+      "reason": "",
+      "path": "exterior-11.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "Mitsubishi",
+      "detected_model": "Delica",
+      "detected_generation_or_year": "1997",
+      "detected_variant_or_engine": "Space Gear 2.8 Turbodiesel",
+      "visible_match_evidence": [
+        "specific bodywork",
+        "proportions",
+        "front design"
+      ],
+      "generation_match_confidence": 9,
+      "variant_match_confidence": 7,
+      "shot_type": "front",
+      "scene_fit_tags": [
+        "hero",
+        "exterior"
+      ],
+      "quality_score": 8,
+      "composition_score": 7,
+      "target_match_confidence": 9,
+      "reject": false,
+      "reason": "",
+      "path": "exterior-12.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "Mitsubishi",
+      "detected_model": "Delica",
+      "detected_generation_or_year": "1997",
+      "detected_variant_or_engine": "Space Gear 2.8 Turbodiesel",
+      "visible_match_evidence": [
+        "distinctive body shape",
+        "front design features",
+        "lights positioning",
+        "intended use as an off-road vehicle"
+      ],
+      "generation_match_confidence": 8,
+      "variant_match_confidence": 7,
+      "shot_type": "front_3q",
+      "scene_fit_tags": [
+        "exterior",
+        "hero"
+      ],
+      "quality_score": 9,
+      "composition_score": 8,
+      "target_match_confidence": 8,
+      "reject": false,
+      "reason": "",
+      "path": "exterior-13.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "Mitsubishi",
+      "detected_model": "Delica",
+      "detected_generation_or_year": "1997",
+      "detected_variant_or_engine": "2.8 Turbodiesel",
+      "visible_match_evidence": [
+        "body shape and structure characteristic of Delica",
+        "front bumper style matches 1997 Delica",
+        "windows and proportions align with Delica design"
+      ],
+      "generation_match_confidence": 9,
+      "variant_match_confidence": 7,
+      "shot_type": "front_3q",
+      "scene_fit_tags": [
+        "exterior",
+        "front",
+        "hero"
+      ],
+      "quality_score": 8,
+      "composition_score": 9,
+      "target_match_confidence": 8,
+      "reject": false,
+      "reason": "",
+      "path": "exterior-14.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": true,
+      "detected_make": "Mitsubishi",
+      "detected_model": "Delica",
+      "detected_generation_or_year": "1997",
+      "detected_variant_or_engine": "2.8 Turbodiesel",
+      "visible_match_evidence": [
+        "Mitsubishi branding",
+        "interior design consistent with Delica",
+        "1997 model year features"
+      ],
+      "generation_match_confidence": 9,
+      "variant_match_confidence": 8,
+      "shot_type": "interior",
+      "scene_fit_tags": [
+        "interior",
+        "detail"
+      ],
+      "quality_score": 8,
+      "composition_score": 7,
+      "target_match_confidence": 9,
+      "reject": false,
+      "reason": "",
+      "path": "interior-02.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": false,
+      "detected_make": null,
+      "detected_model": null,
+      "detected_generation_or_year": null,
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [],
+      "generation_match_confidence": 1,
+      "variant_match_confidence": 1,
+      "shot_type": "interior",
+      "scene_fit_tags": [
+        "interior"
+      ],
+      "quality_score": 5,
+      "composition_score": 5,
+      "target_match_confidence": 1,
+      "reject": true,
+      "reason": "Image does not show the target vehicle.",
+      "path": "interior-06.jpg",
+      "provider": "openai"
+    },
+    {
+      "is_target_vehicle": false,
+      "detected_make": null,
+      "detected_model": null,
+      "detected_generation_or_year": null,
+      "detected_variant_or_engine": null,
+      "visible_match_evidence": [],
+      "generation_match_confidence": 1,
+      "variant_match_confidence": 1,
+      "shot_type": "interior",
+      "scene_fit_tags": [
+        "interior",
+        "detail"
+      ],
+      "quality_score": 5,
+      "composition_score": 4,
+      "target_match_confidence": 1,
+      "reject": true,
+      "reason": "Image does not show the target vehicle; it's an interior shot.",
+      "path": "interior-07.jpg",
+      "provider": "openai"
+    }
+  ]
+}
