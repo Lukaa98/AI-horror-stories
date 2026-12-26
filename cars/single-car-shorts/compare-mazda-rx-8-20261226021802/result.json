@@ -1,0 +1,1780 @@
+{
+  "compare": {
+    "cars": [
+      {
+        "label": "2004 Mazda RX 8",
+        "url": "https://carsandbids.com/auctions/KVx4GPkY/2004-mazda-rx-8",
+        "worth": "$14,000"
+      },
+      {
+        "label": "2008 Honda Civic SI Sedan",
+        "url": "https://carsandbids.com/auctions/rj0Q7Jnw/2008-honda-civic-si-sedan",
+        "worth": "$13,250"
+      }
+    ],
+    "theme": "Fourteen grand, two high-revving Japanese icons: Civic Si or RX-8?"
+  },
+  "compare_specs": {
+    "cars": [
+      "MAZDA",
+      "HONDA"
+    ],
+    "rows": [
+      {
+        "field": "horsepower",
+        "title": "Power",
+        "values": [
+          "238 hp",
+          "197 hp"
+        ]
+      },
+      {
+        "field": "zero_to_sixty",
+        "title": "0-60",
+        "values": [
+          "6.6s",
+          ""
+        ]
+      },
+      {
+        "field": "price",
+        "title": "Price",
+        "values": [
+          "$14K",
+          "$13K"
+        ]
+      }
+    ]
+  },
+  "build_inputs": {
+    "cars": "{\"theme\": \"Fourteen grand, two high-revving Japanese icons: Civic Si or RX-8?\", \"cars\": [{\"url\": \"https://carsandbids.com/auctions/KVx4GPkY/2004-mazda-rx-8\", \"label\": \"2004 Mazda RX 8\", \"worth\": \"$14,000\", \"notes\": \"\"}, {\"url\": \"https://carsandbids.com/auctions/rj0Q7Jnw/2008-honda-civic-si-sedan\", \"label\": \"2008 Honda Civic SI Sedan\", \"worth\": \"$13,250\", \"notes\": \"\"}]}",
+    "theme": "Fourteen grand, two high-revving Japanese icons: Civic Si or RX-8?",
+    "voice": "onyx"
+  },
+  "title": "Fourteen grand, two high-revving Japanese icons: Civic Si or RX-8?",
+  "youtube_title": "Civic Si vs. RX-8: Which Gets Your $14K?",
+  "theme": "Fourteen grand, two high-revving Japanese icons: Civic Si or RX-8?",
+  "cars": [
+    {
+      "label": "2004 Mazda RX-8 (manual)",
+      "horsepower": 238,
+      "zero_to_sixty_seconds": 6.6,
+      "price_today": "Around $14K",
+      "the_catch": "The rotary consumes oil by design, so check the dipstick regularly."
+    },
+    {
+      "label": "2008 Honda Civic Si Sedan",
+      "horsepower": 197,
+      "zero_to_sixty_seconds": null,
+      "price_today": "Around $13K",
+      "the_catch": "Third gear can grind on shifts or pop out of gear."
+    }
+  ],
+  "scenes": [
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "Both Reward High Revs",
+      "narration": "At around fourteen grand, do you want coupe looks or sedan practicality? Meet the Mazda RX-8 and the Honda Civic Si sedan.",
+      "photo_label": null,
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": 1,
+      "headline": "Mazda Makes More Power",
+      "narration": "The manual RX-8 makes 238 horsepower, more than the Civic, for around fourteen grand. The catch? That rotary burns oil by design, so check the dipstick often.",
+      "photo_label": null,
+      "stat_label": "Horsepower",
+      "stat_value": "238 hp",
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "interior",
+      "focus": 2,
+      "headline": "The Civic Costs Less",
+      "narration": "The Civic Si costs less than the Mazda at around thirteen grand and makes less power at 197 horsepower. On a test drive, check whether third gear grinds.",
+      "photo_label": null,
+      "stat_label": "Horsepower",
+      "stat_value": "197 hp",
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": null,
+      "headline": "The Rotary Peaks Later",
+      "narration": "The Mazda\u2019s rotary makes peak power at eighty-five hundred. Honda\u2019s four-cylinder gets there at seventy-eight hundred. Either way, you\u2019re keeping your foot in it.",
+      "photo_label": null,
+      "stat_label": "RX-8 Peak Power",
+      "stat_value": "8,500 rpm",
+      "stat_label_2": "Civic Si Peak Power",
+      "stat_value_2": "7,800 rpm",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "One Gets Your Garage",
+      "narration": "If these were both in your driveway and you could only keep one, which would you take?",
+      "photo_label": null,
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    }
+  ],
+  "script": "At around fourteen grand, do you want coupe looks or sedan practicality? Meet the Mazda RX-8 and the Honda Civic Si sedan. The manual RX-8 makes 238 horsepower, more than the Civic, for around fourteen grand. The catch? That rotary burns oil by design, so check the dipstick often. The Civic Si costs less than the Mazda at around thirteen grand and makes less power at 197 horsepower. On a test drive, check whether third gear grinds. The Mazda\u2019s rotary makes peak power at eighty-five hundred. Honda\u2019s four-cylinder gets there at seventy-eight hundred. Either way, you\u2019re keeping your foot in it. If these were both in your driveway and you could only keep one, which would you take?",
+  "voice_preset": "onyx",
+  "tts_speed": null,
+  "narration": {
+    "engine": "gpt-audio",
+    "model": "gpt-audio",
+    "voice": "echo",
+    "pitch": {
+      "measured_hz": 133.33333333333334,
+      "result_hz": 133.33333333333334
+    },
+    "tts_speed": null
+  },
+  "target_duration_seconds": 45.0,
+  "normalized_audio_duration_seconds": 42.65,
+  "audio_path": "/home/runner/work/AI-horror-stories/AI-horror-stories/cars/single-car-shorts/compare-mazda-rx-8-20261226021802/narration.mp3",
+  "duration_seconds": 42.66,
+  "mouth_timeline": [
+    {
+      "start": 0.0,
+      "end": 0.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.36,
+      "end": 0.72,
+      "mouth": "small"
+    },
+    {
+      "start": 0.72,
+      "end": 0.81,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.81,
+      "end": 0.99,
+      "mouth": "small"
+    },
+    {
+      "start": 0.99,
+      "end": 1.08,
+      "mouth": "closed"
+    },
+    {
+      "start": 1.08,
+      "end": 1.53,
+      "mouth": "small"
+    },
+    {
+      "start": 1.53,
+      "end": 1.89,
+      "mouth": "closed"
+    },
+    {
+      "start": 1.89,
+      "end": 2.16,
+      "mouth": "small"
+    },
+    {
+      "start": 2.16,
+      "end": 2.34,
+      "mouth": "closed"
+    },
+    {
+      "start": 2.34,
+      "end": 2.79,
+      "mouth": "small"
+    },
+    {
+      "start": 2.79,
+      "end": 2.88,
+      "mouth": "closed"
+    },
+    {
+      "start": 2.88,
+      "end": 3.78,
+      "mouth": "small"
+    },
+    {
+      "start": 3.78,
+      "end": 3.87,
+      "mouth": "closed"
+    },
+    {
+      "start": 3.87,
+      "end": 4.05,
+      "mouth": "small"
+    },
+    {
+      "start": 4.05,
+      "end": 4.5,
+      "mouth": "closed"
+    },
+    {
+      "start": 4.5,
+      "end": 4.95,
+      "mouth": "small"
+    },
+    {
+      "start": 4.95,
+      "end": 5.04,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.04,
+      "end": 5.31,
+      "mouth": "small"
+    },
+    {
+      "start": 5.31,
+      "end": 5.4,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.4,
+      "end": 5.49,
+      "mouth": "small"
+    },
+    {
+      "start": 5.49,
+      "end": 5.58,
+      "mouth": "closed"
+    },
+    {
+      "start": 5.58,
+      "end": 5.76,
+      "mouth": "small"
+    },
+    {
+      "start": 5.76,
+      "end": 5.85,
+      "mouth": "closed"
+    },
+    {
+      "start": 5.85,
+      "end": 6.03,
+      "mouth": "small"
+    },
+    {
+      "start": 6.03,
+      "end": 6.12,
+      "mouth": "closed"
+    },
+    {
+      "start": 6.12,
+      "end": 7.29,
+      "mouth": "small"
+    },
+    {
+      "start": 7.29,
+      "end": 7.65,
+      "mouth": "closed"
+    },
+    {
+      "start": 7.65,
+      "end": 7.83,
+      "mouth": "small"
+    },
+    {
+      "start": 7.83,
+      "end": 8.19,
+      "mouth": "wide"
+    },
+    {
+      "start": 8.19,
+      "end": 8.73,
+      "mouth": "small"
+    },
+    {
+      "start": 8.73,
+      "end": 8.82,
+      "mouth": "closed"
+    },
+    {
+      "start": 8.82,
+      "end": 9.45,
+      "mouth": "small"
+    },
+    {
+      "start": 9.45,
+      "end": 9.54,
+      "mouth": "closed"
+    },
+    {
+      "start": 9.54,
+      "end": 9.81,
+      "mouth": "small"
+    },
+    {
+      "start": 9.81,
+      "end": 9.9,
+      "mouth": "wide"
+    },
+    {
+      "start": 9.9,
+      "end": 10.17,
+      "mouth": "small"
+    },
+    {
+      "start": 10.17,
+      "end": 10.26,
+      "mouth": "closed"
+    },
+    {
+      "start": 10.26,
+      "end": 10.44,
+      "mouth": "small"
+    },
+    {
+      "start": 10.44,
+      "end": 10.71,
+      "mouth": "closed"
+    },
+    {
+      "start": 10.71,
+      "end": 10.8,
+      "mouth": "small"
+    },
+    {
+      "start": 10.8,
+      "end": 10.98,
+      "mouth": "wide"
+    },
+    {
+      "start": 10.98,
+      "end": 11.43,
+      "mouth": "small"
+    },
+    {
+      "start": 11.43,
+      "end": 11.79,
+      "mouth": "closed"
+    },
+    {
+      "start": 11.79,
+      "end": 12.15,
+      "mouth": "small"
+    },
+    {
+      "start": 12.15,
+      "end": 12.24,
+      "mouth": "closed"
+    },
+    {
+      "start": 12.24,
+      "end": 12.87,
+      "mouth": "small"
+    },
+    {
+      "start": 12.87,
+      "end": 13.23,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.23,
+      "end": 13.32,
+      "mouth": "small"
+    },
+    {
+      "start": 13.32,
+      "end": 13.41,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.41,
+      "end": 13.5,
+      "mouth": "small"
+    },
+    {
+      "start": 13.5,
+      "end": 13.59,
+      "mouth": "wide"
+    },
+    {
+      "start": 13.59,
+      "end": 13.68,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.68,
+      "end": 13.77,
+      "mouth": "small"
+    },
+    {
+      "start": 13.77,
+      "end": 13.95,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.95,
+      "end": 14.04,
+      "mouth": "small"
+    },
+    {
+      "start": 14.04,
+      "end": 14.13,
+      "mouth": "wide"
+    },
+    {
+      "start": 14.13,
+      "end": 14.22,
+      "mouth": "closed"
+    },
+    {
+      "start": 14.22,
+      "end": 14.4,
+      "mouth": "wide"
+    },
+    {
+      "start": 14.4,
+      "end": 14.94,
+      "mouth": "small"
+    },
+    {
+      "start": 14.94,
+      "end": 15.03,
+      "mouth": "closed"
+    },
+    {
+      "start": 15.03,
+      "end": 15.12,
+      "mouth": "small"
+    },
+    {
+      "start": 15.12,
+      "end": 15.3,
+      "mouth": "wide"
+    },
+    {
+      "start": 15.3,
+      "end": 15.39,
+      "mouth": "closed"
+    },
+    {
+      "start": 15.39,
+      "end": 15.48,
+      "mouth": "small"
+    },
+    {
+      "start": 15.48,
+      "end": 15.57,
+      "mouth": "wide"
+    },
+    {
+      "start": 15.57,
+      "end": 15.93,
+      "mouth": "small"
+    },
+    {
+      "start": 15.93,
+      "end": 16.29,
+      "mouth": "closed"
+    },
+    {
+      "start": 16.29,
+      "end": 16.92,
+      "mouth": "small"
+    },
+    {
+      "start": 16.92,
+      "end": 17.01,
+      "mouth": "wide"
+    },
+    {
+      "start": 17.01,
+      "end": 17.28,
+      "mouth": "small"
+    },
+    {
+      "start": 17.28,
+      "end": 17.37,
+      "mouth": "closed"
+    },
+    {
+      "start": 17.37,
+      "end": 17.64,
+      "mouth": "small"
+    },
+    {
+      "start": 17.64,
+      "end": 18.0,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.0,
+      "end": 18.18,
+      "mouth": "small"
+    },
+    {
+      "start": 18.18,
+      "end": 18.36,
+      "mouth": "wide"
+    },
+    {
+      "start": 18.36,
+      "end": 18.45,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.45,
+      "end": 18.63,
+      "mouth": "small"
+    },
+    {
+      "start": 18.63,
+      "end": 18.72,
+      "mouth": "wide"
+    },
+    {
+      "start": 18.72,
+      "end": 19.26,
+      "mouth": "small"
+    },
+    {
+      "start": 19.26,
+      "end": 19.35,
+      "mouth": "wide"
+    },
+    {
+      "start": 19.35,
+      "end": 19.62,
+      "mouth": "small"
+    },
+    {
+      "start": 19.62,
+      "end": 19.71,
+      "mouth": "wide"
+    },
+    {
+      "start": 19.71,
+      "end": 20.07,
+      "mouth": "small"
+    },
+    {
+      "start": 20.07,
+      "end": 20.25,
+      "mouth": "closed"
+    },
+    {
+      "start": 20.25,
+      "end": 20.61,
+      "mouth": "small"
+    },
+    {
+      "start": 20.61,
+      "end": 20.7,
+      "mouth": "closed"
+    },
+    {
+      "start": 20.7,
+      "end": 20.79,
+      "mouth": "wide"
+    },
+    {
+      "start": 20.79,
+      "end": 20.88,
+      "mouth": "closed"
+    },
+    {
+      "start": 20.88,
+      "end": 21.33,
+      "mouth": "small"
+    },
+    {
+      "start": 21.33,
+      "end": 21.6,
+      "mouth": "closed"
+    },
+    {
+      "start": 21.6,
+      "end": 22.05,
+      "mouth": "small"
+    },
+    {
+      "start": 22.05,
+      "end": 22.14,
+      "mouth": "wide"
+    },
+    {
+      "start": 22.14,
+      "end": 22.59,
+      "mouth": "small"
+    },
+    {
+      "start": 22.59,
+      "end": 22.86,
+      "mouth": "closed"
+    },
+    {
+      "start": 22.86,
+      "end": 22.95,
+      "mouth": "small"
+    },
+    {
+      "start": 22.95,
+      "end": 23.04,
+      "mouth": "closed"
+    },
+    {
+      "start": 23.04,
+      "end": 23.31,
+      "mouth": "wide"
+    },
+    {
+      "start": 23.31,
+      "end": 23.49,
+      "mouth": "small"
+    },
+    {
+      "start": 23.49,
+      "end": 23.58,
+      "mouth": "wide"
+    },
+    {
+      "start": 23.58,
+      "end": 24.21,
+      "mouth": "small"
+    },
+    {
+      "start": 24.21,
+      "end": 24.3,
+      "mouth": "closed"
+    },
+    {
+      "start": 24.3,
+      "end": 24.39,
+      "mouth": "small"
+    },
+    {
+      "start": 24.39,
+      "end": 24.84,
+      "mouth": "closed"
+    },
+    {
+      "start": 24.84,
+      "end": 24.93,
+      "mouth": "wide"
+    },
+    {
+      "start": 24.93,
+      "end": 25.11,
+      "mouth": "small"
+    },
+    {
+      "start": 25.11,
+      "end": 25.2,
+      "mouth": "wide"
+    },
+    {
+      "start": 25.2,
+      "end": 25.38,
+      "mouth": "small"
+    },
+    {
+      "start": 25.38,
+      "end": 25.47,
+      "mouth": "wide"
+    },
+    {
+      "start": 25.47,
+      "end": 25.56,
+      "mouth": "small"
+    },
+    {
+      "start": 25.56,
+      "end": 25.83,
+      "mouth": "closed"
+    },
+    {
+      "start": 25.83,
+      "end": 25.92,
+      "mouth": "small"
+    },
+    {
+      "start": 25.92,
+      "end": 26.01,
+      "mouth": "wide"
+    },
+    {
+      "start": 26.01,
+      "end": 26.1,
+      "mouth": "small"
+    },
+    {
+      "start": 26.1,
+      "end": 26.37,
+      "mouth": "wide"
+    },
+    {
+      "start": 26.37,
+      "end": 26.46,
+      "mouth": "closed"
+    },
+    {
+      "start": 26.46,
+      "end": 26.64,
+      "mouth": "wide"
+    },
+    {
+      "start": 26.64,
+      "end": 26.82,
+      "mouth": "small"
+    },
+    {
+      "start": 26.82,
+      "end": 26.91,
+      "mouth": "wide"
+    },
+    {
+      "start": 26.91,
+      "end": 27.0,
+      "mouth": "small"
+    },
+    {
+      "start": 27.0,
+      "end": 27.09,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.09,
+      "end": 27.45,
+      "mouth": "small"
+    },
+    {
+      "start": 27.45,
+      "end": 27.63,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.63,
+      "end": 27.81,
+      "mouth": "small"
+    },
+    {
+      "start": 27.81,
+      "end": 27.99,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.99,
+      "end": 28.08,
+      "mouth": "small"
+    },
+    {
+      "start": 28.08,
+      "end": 28.17,
+      "mouth": "wide"
+    },
+    {
+      "start": 28.17,
+      "end": 28.26,
+      "mouth": "small"
+    },
+    {
+      "start": 28.26,
+      "end": 28.44,
+      "mouth": "wide"
+    },
+    {
+      "start": 28.44,
+      "end": 28.89,
+      "mouth": "small"
+    },
+    {
+      "start": 28.89,
+      "end": 28.98,
+      "mouth": "closed"
+    },
+    {
+      "start": 28.98,
+      "end": 29.52,
+      "mouth": "small"
+    },
+    {
+      "start": 29.52,
+      "end": 29.61,
+      "mouth": "closed"
+    },
+    {
+      "start": 29.61,
+      "end": 29.7,
+      "mouth": "small"
+    },
+    {
+      "start": 29.7,
+      "end": 29.79,
+      "mouth": "closed"
+    },
+    {
+      "start": 29.79,
+      "end": 29.88,
+      "mouth": "small"
+    },
+    {
+      "start": 29.88,
+      "end": 29.97,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.97,
+      "end": 30.15,
+      "mouth": "small"
+    },
+    {
+      "start": 30.15,
+      "end": 30.24,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.24,
+      "end": 30.6,
+      "mouth": "small"
+    },
+    {
+      "start": 30.6,
+      "end": 30.96,
+      "mouth": "closed"
+    },
+    {
+      "start": 30.96,
+      "end": 31.05,
+      "mouth": "small"
+    },
+    {
+      "start": 31.05,
+      "end": 31.23,
+      "mouth": "wide"
+    },
+    {
+      "start": 31.23,
+      "end": 31.32,
+      "mouth": "small"
+    },
+    {
+      "start": 31.32,
+      "end": 31.41,
+      "mouth": "closed"
+    },
+    {
+      "start": 31.41,
+      "end": 31.95,
+      "mouth": "small"
+    },
+    {
+      "start": 31.95,
+      "end": 32.04,
+      "mouth": "closed"
+    },
+    {
+      "start": 32.04,
+      "end": 32.22,
+      "mouth": "small"
+    },
+    {
+      "start": 32.22,
+      "end": 32.31,
+      "mouth": "closed"
+    },
+    {
+      "start": 32.31,
+      "end": 32.58,
+      "mouth": "small"
+    },
+    {
+      "start": 32.58,
+      "end": 32.76,
+      "mouth": "closed"
+    },
+    {
+      "start": 32.76,
+      "end": 32.94,
+      "mouth": "small"
+    },
+    {
+      "start": 32.94,
+      "end": 33.12,
+      "mouth": "wide"
+    },
+    {
+      "start": 33.12,
+      "end": 33.3,
+      "mouth": "small"
+    },
+    {
+      "start": 33.3,
+      "end": 33.39,
+      "mouth": "wide"
+    },
+    {
+      "start": 33.39,
+      "end": 33.66,
+      "mouth": "small"
+    },
+    {
+      "start": 33.66,
+      "end": 34.02,
+      "mouth": "closed"
+    },
+    {
+      "start": 34.02,
+      "end": 34.11,
+      "mouth": "small"
+    },
+    {
+      "start": 34.11,
+      "end": 34.47,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.47,
+      "end": 34.65,
+      "mouth": "small"
+    },
+    {
+      "start": 34.65,
+      "end": 34.83,
+      "mouth": "closed"
+    },
+    {
+      "start": 34.83,
+      "end": 34.92,
+      "mouth": "small"
+    },
+    {
+      "start": 34.92,
+      "end": 35.1,
+      "mouth": "closed"
+    },
+    {
+      "start": 35.1,
+      "end": 35.37,
+      "mouth": "small"
+    },
+    {
+      "start": 35.37,
+      "end": 35.46,
+      "mouth": "wide"
+    },
+    {
+      "start": 35.46,
+      "end": 35.55,
+      "mouth": "closed"
+    },
+    {
+      "start": 35.55,
+      "end": 35.64,
+      "mouth": "wide"
+    },
+    {
+      "start": 35.64,
+      "end": 35.82,
+      "mouth": "small"
+    },
+    {
+      "start": 35.82,
+      "end": 36.18,
+      "mouth": "closed"
+    },
+    {
+      "start": 36.18,
+      "end": 36.36,
+      "mouth": "small"
+    },
+    {
+      "start": 36.36,
+      "end": 36.45,
+      "mouth": "closed"
+    },
+    {
+      "start": 36.45,
+      "end": 36.63,
+      "mouth": "wide"
+    },
+    {
+      "start": 36.63,
+      "end": 36.72,
+      "mouth": "small"
+    },
+    {
+      "start": 36.72,
+      "end": 36.81,
+      "mouth": "wide"
+    },
+    {
+      "start": 36.81,
+      "end": 36.9,
+      "mouth": "small"
+    },
+    {
+      "start": 36.9,
+      "end": 37.53,
+      "mouth": "wide"
+    },
+    {
+      "start": 37.53,
+      "end": 37.8,
+      "mouth": "small"
+    },
+    {
+      "start": 37.8,
+      "end": 38.07,
+      "mouth": "closed"
+    },
+    {
+      "start": 38.07,
+      "end": 38.25,
+      "mouth": "wide"
+    },
+    {
+      "start": 38.25,
+      "end": 38.34,
+      "mouth": "small"
+    },
+    {
+      "start": 38.34,
+      "end": 38.43,
+      "mouth": "wide"
+    },
+    {
+      "start": 38.43,
+      "end": 38.52,
+      "mouth": "closed"
+    },
+    {
+      "start": 38.52,
+      "end": 38.79,
+      "mouth": "wide"
+    },
+    {
+      "start": 38.79,
+      "end": 38.88,
+      "mouth": "closed"
+    },
+    {
+      "start": 38.88,
+      "end": 38.97,
+      "mouth": "wide"
+    },
+    {
+      "start": 38.97,
+      "end": 39.24,
+      "mouth": "small"
+    },
+    {
+      "start": 39.24,
+      "end": 39.6,
+      "mouth": "closed"
+    },
+    {
+      "start": 39.6,
+      "end": 39.69,
+      "mouth": "small"
+    },
+    {
+      "start": 39.69,
+      "end": 39.78,
+      "mouth": "wide"
+    },
+    {
+      "start": 39.78,
+      "end": 39.87,
+      "mouth": "small"
+    },
+    {
+      "start": 39.87,
+      "end": 39.96,
+      "mouth": "wide"
+    },
+    {
+      "start": 39.96,
+      "end": 40.05,
+      "mouth": "small"
+    },
+    {
+      "start": 40.05,
+      "end": 40.14,
+      "mouth": "wide"
+    },
+    {
+      "start": 40.14,
+      "end": 40.32,
+      "mouth": "small"
+    },
+    {
+      "start": 40.32,
+      "end": 42.66,
+      "mouth": "closed"
+    }
+  ],
+  "word_timeline": [
+    {
+      "word": "At",
+      "start": 0.0,
+      "end": 0.47999998927116394
+    },
+    {
+      "word": "around",
+      "start": 0.47999998927116394,
+      "end": 0.7799999713897705
+    },
+    {
+      "word": "14",
+      "start": 0.7799999713897705,
+      "end": 1.3600000143051147
+    },
+    {
+      "word": "000",
+      "start": 1.3600000143051147,
+      "end": 1.3600000143051147
+    },
+    {
+      "word": "do",
+      "start": 1.7599999904632568,
+      "end": 1.9600000381469727
+    },
+    {
+      "word": "you",
+      "start": 1.9600000381469727,
+      "end": 2.0799999237060547
+    },
+    {
+      "word": "want",
+      "start": 2.0799999237060547,
+      "end": 2.3399999141693115
+    },
+    {
+      "word": "coupe",
+      "start": 2.3399999141693115,
+      "end": 2.5799999237060547
+    },
+    {
+      "word": "looks",
+      "start": 2.5799999237060547,
+      "end": 2.9200000762939453
+    },
+    {
+      "word": "or",
+      "start": 2.9200000762939453,
+      "end": 3.200000047683716
+    },
+    {
+      "word": "sedan",
+      "start": 3.200000047683716,
+      "end": 3.4800000190734863
+    },
+    {
+      "word": "practicality",
+      "start": 3.4800000190734863,
+      "end": 4.239999771118164
+    },
+    {
+      "word": "Meet",
+      "start": 4.659999847412109,
+      "end": 4.679999828338623
+    },
+    {
+      "word": "the",
+      "start": 4.679999828338623,
+      "end": 5.119999885559082
+    },
+    {
+      "word": "Mazda",
+      "start": 5.119999885559082,
+      "end": 5.239999771118164
+    },
+    {
+      "word": "RX",
+      "start": 5.239999771118164,
+      "end": 5.599999904632568
+    },
+    {
+      "word": "8",
+      "start": 5.599999904632568,
+      "end": 5.800000190734863
+    },
+    {
+      "word": "and",
+      "start": 5.800000190734863,
+      "end": 5.960000038146973
+    },
+    {
+      "word": "the",
+      "start": 5.960000038146973,
+      "end": 6.380000114440918
+    },
+    {
+      "word": "Honda",
+      "start": 6.380000114440918,
+      "end": 6.480000019073486
+    },
+    {
+      "word": "Civic",
+      "start": 6.480000019073486,
+      "end": 6.639999866485596
+    },
+    {
+      "word": "Si",
+      "start": 6.639999866485596,
+      "end": 7.039999961853027
+    },
+    {
+      "word": "sedan",
+      "start": 7.039999961853027,
+      "end": 7.420000076293945
+    },
+    {
+      "word": "The",
+      "start": 7.71999979019165,
+      "end": 7.840000152587891
+    },
+    {
+      "word": "manual",
+      "start": 7.840000152587891,
+      "end": 8.220000267028809
+    },
+    {
+      "word": "RX",
+      "start": 8.220000267028809,
+      "end": 8.5600004196167
+    },
+    {
+      "word": "8",
+      "start": 8.5600004196167,
+      "end": 8.800000190734863
+    },
+    {
+      "word": "makes",
+      "start": 8.800000190734863,
+      "end": 8.979999542236328
+    },
+    {
+      "word": "238hp",
+      "start": 8.979999542236328,
+      "end": 10.4399995803833
+    },
+    {
+      "word": "more",
+      "start": 10.779999732971191,
+      "end": 11.0
+    },
+    {
+      "word": "than",
+      "start": 11.0,
+      "end": 11.140000343322754
+    },
+    {
+      "word": "the",
+      "start": 11.140000343322754,
+      "end": 11.5
+    },
+    {
+      "word": "Civic",
+      "start": 11.5,
+      "end": 11.5
+    },
+    {
+      "word": "for",
+      "start": 11.65999984741211,
+      "end": 11.920000076293945
+    },
+    {
+      "word": "around",
+      "start": 11.920000076293945,
+      "end": 12.180000305175781
+    },
+    {
+      "word": "14",
+      "start": 12.180000305175781,
+      "end": 12.779999732971191
+    },
+    {
+      "word": "000",
+      "start": 12.779999732971191,
+      "end": 12.800000190734863
+    },
+    {
+      "word": "The",
+      "start": 13.119999885559082,
+      "end": 13.4399995803833
+    },
+    {
+      "word": "catch",
+      "start": 13.4399995803833,
+      "end": 13.720000267028809
+    },
+    {
+      "word": "That",
+      "start": 14.0,
+      "end": 14.260000228881836
+    },
+    {
+      "word": "rotary",
+      "start": 14.260000228881836,
+      "end": 14.539999961853027
+    },
+    {
+      "word": "burns",
+      "start": 14.539999961853027,
+      "end": 14.9399995803833
+    },
+    {
+      "word": "oil",
+      "start": 14.9399995803833,
+      "end": 15.319999694824219
+    },
+    {
+      "word": "by",
+      "start": 15.319999694824219,
+      "end": 15.619999885559082
+    },
+    {
+      "word": "design",
+      "start": 15.619999885559082,
+      "end": 16.040000915527344
+    },
+    {
+      "word": "so",
+      "start": 16.31999969482422,
+      "end": 16.579999923706055
+    },
+    {
+      "word": "check",
+      "start": 16.579999923706055,
+      "end": 16.739999771118164
+    },
+    {
+      "word": "the",
+      "start": 16.739999771118164,
+      "end": 16.959999084472656
+    },
+    {
+      "word": "dipstick",
+      "start": 16.959999084472656,
+      "end": 17.280000686645508
+    },
+    {
+      "word": "often",
+      "start": 17.280000686645508,
+      "end": 17.719999313354492
+    },
+    {
+      "word": "The",
+      "start": 17.979999542236328,
+      "end": 18.219999313354492
+    },
+    {
+      "word": "Civic",
+      "start": 18.219999313354492,
+      "end": 18.399999618530273
+    },
+    {
+      "word": "Si",
+      "start": 18.399999618530273,
+      "end": 18.84000015258789
+    },
+    {
+      "word": "costs",
+      "start": 18.84000015258789,
+      "end": 19.15999984741211
+    },
+    {
+      "word": "less",
+      "start": 19.15999984741211,
+      "end": 19.420000076293945
+    },
+    {
+      "word": "than",
+      "start": 19.420000076293945,
+      "end": 19.6200008392334
+    },
+    {
+      "word": "the",
+      "start": 19.6200008392334,
+      "end": 19.920000076293945
+    },
+    {
+      "word": "Mazda",
+      "start": 19.920000076293945,
+      "end": 20.020000457763672
+    },
+    {
+      "word": "at",
+      "start": 20.020000457763672,
+      "end": 20.34000015258789
+    },
+    {
+      "word": "around",
+      "start": 20.34000015258789,
+      "end": 20.639999389648438
+    },
+    {
+      "word": "13",
+      "start": 20.639999389648438,
+      "end": 21.1200008392334
+    },
+    {
+      "word": "000",
+      "start": 21.1200008392334,
+      "end": 21.15999984741211
+    },
+    {
+      "word": "and",
+      "start": 21.15999984741211,
+      "end": 21.760000228881836
+    },
+    {
+      "word": "makes",
+      "start": 21.760000228881836,
+      "end": 21.959999084472656
+    },
+    {
+      "word": "less",
+      "start": 21.959999084472656,
+      "end": 22.31999969482422
+    },
+    {
+      "word": "power",
+      "start": 22.31999969482422,
+      "end": 22.639999389648438
+    },
+    {
+      "word": "at",
+      "start": 22.639999389648438,
+      "end": 23.040000915527344
+    },
+    {
+      "word": "197hp",
+      "start": 23.040000915527344,
+      "end": 24.479999542236328
+    },
+    {
+      "word": "On",
+      "start": 24.600000381469727,
+      "end": 24.959999084472656
+    },
+    {
+      "word": "a",
+      "start": 24.959999084472656,
+      "end": 25.15999984741211
+    },
+    {
+      "word": "test",
+      "start": 25.15999984741211,
+      "end": 25.34000015258789
+    },
+    {
+      "word": "drive",
+      "start": 25.34000015258789,
+      "end": 25.600000381469727
+    },
+    {
+      "word": "check",
+      "start": 25.920000076293945,
+      "end": 26.139999389648438
+    },
+    {
+      "word": "whether",
+      "start": 26.139999389648438,
+      "end": 26.3799991607666
+    },
+    {
+      "word": "third",
+      "start": 26.3799991607666,
+      "end": 26.719999313354492
+    },
+    {
+      "word": "gear",
+      "start": 26.719999313354492,
+      "end": 26.959999084472656
+    },
+    {
+      "word": "grinds",
+      "start": 26.959999084472656,
+      "end": 27.420000076293945
+    },
+    {
+      "word": "The",
+      "start": 27.420000076293945,
+      "end": 27.81999969482422
+    },
+    {
+      "word": "Mazda's",
+      "start": 27.81999969482422,
+      "end": 28.3799991607666
+    },
+    {
+      "word": "rotary",
+      "start": 28.3799991607666,
+      "end": 28.600000381469727
+    },
+    {
+      "word": "makes",
+      "start": 28.600000381469727,
+      "end": 28.899999618530273
+    },
+    {
+      "word": "peak",
+      "start": 28.899999618530273,
+      "end": 29.239999771118164
+    },
+    {
+      "word": "power",
+      "start": 29.239999771118164,
+      "end": 29.5
+    },
+    {
+      "word": "at",
+      "start": 29.5,
+      "end": 29.760000228881836
+    },
+    {
+      "word": "8",
+      "start": 29.760000228881836,
+      "end": 30.059999465942383
+    },
+    {
+      "word": "500",
+      "start": 30.059999465942383,
+      "end": 30.520000457763672
+    },
+    {
+      "word": "Honda's",
+      "start": 31.040000915527344,
+      "end": 31.459999084472656
+    },
+    {
+      "word": "4",
+      "start": 31.459999084472656,
+      "end": 31.700000762939453
+    },
+    {
+      "word": "cylinder",
+      "start": 31.700000762939453,
+      "end": 32.040000915527344
+    },
+    {
+      "word": "gets",
+      "start": 32.040000915527344,
+      "end": 32.279998779296875
+    },
+    {
+      "word": "there",
+      "start": 32.279998779296875,
+      "end": 32.540000915527344
+    },
+    {
+      "word": "at",
+      "start": 32.540000915527344,
+      "end": 32.900001525878906
+    },
+    {
+      "word": "7",
+      "start": 32.900001525878906,
+      "end": 33.2400016784668
+    },
+    {
+      "word": "800",
+      "start": 33.2400016784668,
+      "end": 33.599998474121094
+    },
+    {
+      "word": "Either",
+      "start": 34.18000030517578,
+      "end": 34.29999923706055
+    },
+    {
+      "word": "way",
+      "start": 34.29999923706055,
+      "end": 34.619998931884766
+    },
+    {
+      "word": "you're",
+      "start": 34.86000061035156,
+      "end": 35.060001373291016
+    },
+    {
+      "word": "keeping",
+      "start": 35.060001373291016,
+      "end": 35.279998779296875
+    },
+    {
+      "word": "your",
+      "start": 35.279998779296875,
+      "end": 35.560001373291016
+    },
+    {
+      "word": "foot",
+      "start": 35.560001373291016,
+      "end": 35.70000076293945
+    },
+    {
+      "word": "in",
+      "start": 35.70000076293945,
+      "end": 35.81999969482422
+    },
+    {
+      "word": "it",
+      "start": 35.81999969482422,
+      "end": 35.959999084472656
+    },
+    {
+      "word": "If",
+      "start": 36.29999923706055,
+      "end": 36.400001525878906
+    },
+    {
+      "word": "these",
+      "start": 36.400001525878906,
+      "end": 36.68000030517578
+    },
+    {
+      "word": "were",
+      "start": 36.68000030517578,
+      "end": 36.86000061035156
+    },
+    {
+      "word": "both",
+      "start": 36.86000061035156,
+      "end": 37.13999938964844
+    },
+    {
+      "word": "in",
+      "start": 37.13999938964844,
+      "end": 37.279998779296875
+    },
+    {
+      "word": "your",
+      "start": 37.279998779296875,
+      "end": 37.400001525878906
+    },
+    {
+      "word": "driveway",
+      "start": 37.400001525878906,
+      "end": 37.7400016784668
+    },
+    {
+      "word": "and",
+      "start": 38.08000183105469,
+      "end": 38.20000076293945
+    },
+    {
+      "word": "you",
+      "start": 38.20000076293945,
+      "end": 38.29999923706055
+    },
+    {
+      "word": "could",
+      "start": 38.29999923706055,
+      "end": 38.5
+    },
+    {
+      "word": "only",
+      "start": 38.5,
+      "end": 38.900001525878906
+    },
+    {
+      "word": "keep",
+      "start": 38.900001525878906,
+      "end": 39.060001373291016
+    },
+    {
+      "word": "one",
+      "start": 39.060001373291016,
+      "end": 39.36000061035156
+    },
+    {
+      "word": "which",
+      "start": 39.58000183105469,
+      "end": 39.86000061035156
+    },
+    {
+      "word": "would",
+      "start": 39.86000061035156,
+      "end": 40.040000915527344
+    },
+    {
+      "word": "you",
+      "start": 40.040000915527344,
+      "end": 40.2400016784668
+    },
+    {
+      "word": "take",
+      "start": 40.2400016784668,
+      "end": 40.400001525878906
+    }
+  ],
+  "word_alignment_failed": null,
+  "media": [
+    {
+      "path": "images/_compare/scene-00-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-01-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-02-interior.png",
+      "type": "interior",
+      "category": "interior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-03-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-04-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    }
+  ],
+  "photo_sections": []
+}
