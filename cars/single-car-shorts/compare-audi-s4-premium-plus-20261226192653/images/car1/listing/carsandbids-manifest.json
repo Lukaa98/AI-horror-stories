@@ -1,0 +1,215 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-26T19:31:38.890Z",
+  "query": "2015 BMW 335i Xdrive Sedan",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/3zdW2PeN/2015-bmw-335i-xdrive-sedan",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/3zdW2PeN/2015-bmw-335i-xdrive-sedan",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 173,
+      "sale_price": 20250,
+      "sale_type": "sold",
+      "page_title": "2015 BMW 335i xDrive Sedan"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/3zdW2PeN/2015-bmw-335i-xdrive-sedan",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 20250,
+    "sale_type": "sold",
+    "page_title": "2015 BMW 335i xDrive Sedan",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "detail": 2,
+    "exterior": 165,
+    "interior": 8
+  },
+  "candidate_sections": {
+    "Highlights": 2,
+    "Sold to": 1,
+    "Comments & Bids": 21,
+    "2015 BMW 335i xDrive Sedan": 131,
+    "exterior": 18
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f8a45d69ec2a88afb133b40fd0909db668461eda/photos/BMW335ixDrive2015097.jpg?t=179692086833",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 BMW 335i xDrive Sedan",
+      "width": 2080,
+      "height": 1387,
+      "bytes": 833179
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f8a45d69ec2a88afb133b40fd0909db668461eda/photos/BMW335ixDrive2015054.jpg?t=179692086833",
+      "labels": [
+        "interior"
+      ],
+      "section": "2015 BMW 335i xDrive Sedan",
+      "width": 512,
+      "height": 341,
+      "bytes": 374947
+    },
+    {
+      "path": "detail-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/f8a45d69ec2a88afb133b40fd0909db668461eda/photos/30bYXvBP-1FPrCOi.jpg",
+      "labels": [
+        "detail",
+        "exterior"
+      ],
+      "section": "Highlights",
+      "width": 80,
+      "height": 80,
+      "bytes": 223041
+    },
+    {
+      "path": "exterior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f8a45d69ec2a88afb133b40fd0909db668461eda/photos/BMW335ixDrive2015050.jpg?t=179692086833",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 BMW 335i xDrive Sedan",
+      "width": 2080,
+      "height": 1387,
+      "bytes": 440185
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f8a45d69ec2a88afb133b40fd0909db668461eda/photos/BMW335ixDrive2015051.jpg?t=179692086833",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 BMW 335i xDrive Sedan",
+      "width": 2080,
+      "height": 1387,
+      "bytes": 424121
+    },
+    {
+      "path": "exterior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4615f7df60f9e7da8f33568c1727091ab1eb1c0d/photos/BMW335ixDrive2015008/edit/Vg8zJ.jpg?t=179728335939",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 BMW 335i xDrive Sedan",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 524648
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f8a45d69ec2a88afb133b40fd0909db668461eda/photos/BMW335ixDrive2015065.jpg?t=179692086833",
+      "labels": [
+        "interior"
+      ],
+      "section": "2015 BMW 335i xDrive Sedan",
+      "width": 512,
+      "height": 341,
+      "bytes": 446405
+    },
+    {
+      "path": "interior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f8a45d69ec2a88afb133b40fd0909db668461eda/photos/BMW335ixDrive2015056.jpg?t=179692086833",
+      "labels": [
+        "interior"
+      ],
+      "section": "2015 BMW 335i xDrive Sedan",
+      "width": 512,
+      "height": 341,
+      "bytes": 295163
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f8a45d69ec2a88afb133b40fd0909db668461eda/photos/BMW335ixDrive2015001.jpg?t=179692086833",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 BMW 335i xDrive Sedan",
+      "width": 512,
+      "height": 341,
+      "bytes": 450456
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f8a45d69ec2a88afb133b40fd0909db668461eda/photos/BMW335ixDrive2015003.jpg?t=179692086833",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 BMW 335i xDrive Sedan",
+      "width": 512,
+      "height": 341,
+      "bytes": 602569
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f8a45d69ec2a88afb133b40fd0909db668461eda/photos/BMW335ixDrive2015006.jpg?t=179692086833",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 BMW 335i xDrive Sedan",
+      "width": 512,
+      "height": 341,
+      "bytes": 443467
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f8a45d69ec2a88afb133b40fd0909db668461eda/photos/BMW335ixDrive2015005.jpg?t=179692086833",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 BMW 335i xDrive Sedan",
+      "width": 512,
+      "height": 341,
+      "bytes": 505381
+    },
+    {
+      "path": "exterior-13.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f8a45d69ec2a88afb133b40fd0909db668461eda/photos/BMW335ixDrive2015002.jpg?t=179692086833",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 BMW 335i xDrive Sedan",
+      "width": null,
+      "height": null,
+      "bytes": 429463
+    },
+    {
+      "path": "exterior-14.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/f8a45d69ec2a88afb133b40fd0909db668461eda/photos/BMW335ixDrive2015004.jpg?t=179692086833",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 BMW 335i xDrive Sedan",
+      "width": null,
+      "height": null,
+      "bytes": 539798
+    }
+  ],
+  "videos": []
+}
