@@ -1,0 +1,2287 @@
+{
+  "compare": {
+    "cars": [
+      {
+        "label": "2015 Fiat 500 Abarth",
+        "url": "https://carsandbids.com/auctions/KPv1Mxg7/2015-fiat-500-abarth",
+        "worth": "$6,250"
+      },
+      {
+        "label": "2008 Audi A3 32 Quattro",
+        "url": "https://carsandbids.com/auctions/3qNXbkO1/2008-audi-a3-32-quattro",
+        "worth": "$3,900"
+      },
+      {
+        "label": "2008 Honda Civic SI Sedan",
+        "url": "https://carsandbids.com/auctions/rj0Q7Jnw/2008-honda-civic-si-sedan",
+        "worth": "$13,250"
+      }
+    ],
+    "theme": "Three used sport compacts under $14,000: turbo punch, all-wheel drive, or a high-revving manual."
+  },
+  "compare_specs": {
+    "cars": [
+      "FIAT",
+      "AUDI",
+      "HONDA"
+    ],
+    "rows": [
+      {
+        "field": "horsepower",
+        "title": "Power",
+        "values": [
+          "160 hp",
+          "250 hp",
+          "197 hp"
+        ]
+      },
+      {
+        "field": "zero_to_sixty",
+        "title": "0-60",
+        "values": [
+          "",
+          "5.9s",
+          ""
+        ]
+      },
+      {
+        "field": "price",
+        "title": "Price",
+        "values": [
+          "$6K",
+          "$4K",
+          "$13K"
+        ]
+      }
+    ]
+  },
+  "build_inputs": {
+    "cars": "{\"theme\": \"Three used sport compacts under $14,000: turbo punch, all-wheel drive, or a high-revving manual.\", \"cars\": [{\"url\": \"https://carsandbids.com/auctions/KPv1Mxg7/2015-fiat-500-abarth\", \"label\": \"2015 Fiat 500 Abarth\", \"worth\": \"$6,250\", \"notes\": \"\"}, {\"url\": \"https://carsandbids.com/auctions/3qNXbkO1/2008-audi-a3-32-quattro\", \"label\": \"2008 Audi A3 32 Quattro\", \"worth\": \"$3,900\", \"notes\": \"\"}, {\"url\": \"https://carsandbids.com/auctions/rj0Q7Jnw/2008-honda-civic-si-sedan\", \"label\": \"2008 Honda Civic SI Sedan\", \"worth\": \"$13,250\", \"notes\": \"\"}]}",
+    "theme": "Three used sport compacts under $14,000: turbo punch, all-wheel drive, or a high-revving manual.",
+    "voice": "onyx"
+  },
+  "title": "Three used sport compacts under $14,000: turbo punch, all-wheel drive, or a high-revving manual.",
+  "youtube_title": "Under $14K: Fiat 500 Abarth vs. Audi A3 Quattro vs. Civic Si",
+  "theme": "Three used sport compacts under $14,000: turbo punch, all-wheel drive, or a high-revving manual.",
+  "cars": [
+    {
+      "label": "2015 Fiat 500 Abarth",
+      "horsepower": 160,
+      "zero_to_sixty_seconds": null,
+      "price_today": "$6K",
+      "the_catch": "Only four seats. The manual makes 160 hp."
+    },
+    {
+      "label": "2008 Audi A3 3.2 Quattro",
+      "horsepower": 250,
+      "zero_to_sixty_seconds": 5.9,
+      "price_today": "$4K",
+      "the_catch": "No manual option. The 0\u201360 time is Audi\u2019s factory figure."
+    },
+    {
+      "label": "2008 Honda Civic Si Sedan",
+      "horsepower": 197,
+      "zero_to_sixty_seconds": null,
+      "price_today": "$13K",
+      "the_catch": "Most expensive here and has the lowest peak torque."
+    }
+  ],
+  "scenes": [
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "All Three Are Under $14K",
+      "narration": "Fiat 500 Abarth, Audi A3 Quattro, Honda Civic Si Sedan. Under fourteen grand, are you buying boost, grip, or revs?",
+      "photo_label": null,
+      "stat_label": "Budget",
+      "stat_value": "Under $14K",
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "interior",
+      "focus": 1,
+      "headline": "The Fiat Seats Four",
+      "narration": "The Abarth goes for around six grand. With the manual, you get 160 horsepower, the least here. It's also the only one with just four seats.",
+      "photo_label": null,
+      "stat_label": "Manual horsepower",
+      "stat_value": "160 hp",
+      "stat_label_2": "Seats",
+      "stat_value_2": "4",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "interior",
+      "focus": 2,
+      "headline": "The Audi Costs Least",
+      "narration": "The Audi goes for around four grand, the cheapest here. It's got the most power at 250 horsepower and the only all-wheel drive, but there's no stick.",
+      "photo_label": null,
+      "stat_label": "Horsepower",
+      "stat_value": "250 hp",
+      "stat_label_2": "Factory 0 - 60 mph",
+      "stat_value_2": "5.9 sec",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": null,
+      "headline": "Only Fiat Has Boost",
+      "narration": "Pop the hoods. The Fiat's the only turbo. The Audi gets a narrow-angle six, and the Honda's four does its best work way up the tach.",
+      "photo_label": null,
+      "stat_label": "Displacement",
+      "stat_value": "1.4 L / 3.2 L / 2.0 L",
+      "stat_label_2": "Honda redline",
+      "stat_value_2": "8,000 rpm",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": 3,
+      "headline": "The Honda Costs Most",
+      "narration": "The Civic Si goes for around thirteen grand, the most here. Its 197 horsepower lands in the middle, but it's got less torque than either rival.",
+      "photo_label": null,
+      "stat_label": "Horsepower",
+      "stat_value": "197 hp",
+      "stat_label_2": "Peak torque",
+      "stat_value_2": "139 lb-ft",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "interior",
+      "focus": null,
+      "headline": "Honda Makes You Shift",
+      "narration": "Look at the shifters. The Fiat gives you a choice, the Audi's dual-clutch only, and the Honda won't let you skip the clutch pedal.",
+      "photo_label": null,
+      "stat_label": "Manual gears",
+      "stat_value": "Fiat 5 / Honda 6",
+      "stat_label_2": "Audi dual-clutch gears",
+      "stat_value_2": "6",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "The Choice Is Yours",
+      "narration": "If you had to drive one home tonight, which would you take?",
+      "photo_label": null,
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    }
+  ],
+  "script": "Fiat 500 Abarth, Audi A3 Quattro, Honda Civic Si Sedan. Under fourteen grand, are you buying boost, grip, or revs? The Abarth goes for around six grand. With the manual, you get 160 horsepower, the least here. It's also the only one with just four seats. The Audi goes for around four grand, the cheapest here. It's got the most power at 250 horsepower and the only all-wheel drive, but there's no stick. Pop the hoods. The Fiat's the only turbo. The Audi gets a narrow-angle six, and the Honda's four does its best work way up the tach. The Civic Si goes for around thirteen grand, the most here. Its 197 horsepower lands in the middle, but it's got less torque than either rival. Look at the shifters. The Fiat gives you a choice, the Audi's dual-clutch only, and the Honda won't let you skip the clutch pedal. If you had to drive one home tonight, which would you take?",
+  "voice_preset": "onyx",
+  "tts_speed": null,
+  "narration": {
+    "engine": "gpt-audio",
+    "model": "gpt-audio",
+    "voice": "echo",
+    "pitch": {
+      "measured_hz": 128.0,
+      "result_hz": 128.0
+    },
+    "tts_speed": null
+  },
+  "target_duration_seconds": 58.0,
+  "normalized_audio_duration_seconds": 52.13,
+  "audio_path": "/home/runner/work/AI-horror-stories/AI-horror-stories/cars/single-car-shorts/compare-fiat-500-abarth-20261227194429/narration.mp3",
+  "duration_seconds": 52.2,
+  "mouth_timeline": [
+    {
+      "start": 0.0,
+      "end": 0.45,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.45,
+      "end": 0.63,
+      "mouth": "small"
+    },
+    {
+      "start": 0.63,
+      "end": 0.72,
+      "mouth": "wide"
+    },
+    {
+      "start": 0.72,
+      "end": 0.81,
+      "mouth": "small"
+    },
+    {
+      "start": 0.81,
+      "end": 0.9,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.9,
+      "end": 1.71,
+      "mouth": "small"
+    },
+    {
+      "start": 1.71,
+      "end": 1.98,
+      "mouth": "closed"
+    },
+    {
+      "start": 1.98,
+      "end": 2.07,
+      "mouth": "small"
+    },
+    {
+      "start": 2.07,
+      "end": 2.16,
+      "mouth": "wide"
+    },
+    {
+      "start": 2.16,
+      "end": 2.61,
+      "mouth": "small"
+    },
+    {
+      "start": 2.61,
+      "end": 2.7,
+      "mouth": "closed"
+    },
+    {
+      "start": 2.7,
+      "end": 3.06,
+      "mouth": "small"
+    },
+    {
+      "start": 3.06,
+      "end": 3.6,
+      "mouth": "closed"
+    },
+    {
+      "start": 3.6,
+      "end": 3.69,
+      "mouth": "small"
+    },
+    {
+      "start": 3.69,
+      "end": 3.78,
+      "mouth": "wide"
+    },
+    {
+      "start": 3.78,
+      "end": 3.96,
+      "mouth": "small"
+    },
+    {
+      "start": 3.96,
+      "end": 4.14,
+      "mouth": "wide"
+    },
+    {
+      "start": 4.14,
+      "end": 4.32,
+      "mouth": "small"
+    },
+    {
+      "start": 4.32,
+      "end": 4.41,
+      "mouth": "wide"
+    },
+    {
+      "start": 4.41,
+      "end": 4.5,
+      "mouth": "small"
+    },
+    {
+      "start": 4.5,
+      "end": 4.59,
+      "mouth": "wide"
+    },
+    {
+      "start": 4.59,
+      "end": 4.95,
+      "mouth": "small"
+    },
+    {
+      "start": 4.95,
+      "end": 5.4,
+      "mouth": "closed"
+    },
+    {
+      "start": 5.4,
+      "end": 5.58,
+      "mouth": "small"
+    },
+    {
+      "start": 5.58,
+      "end": 5.67,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.67,
+      "end": 5.76,
+      "mouth": "closed"
+    },
+    {
+      "start": 5.76,
+      "end": 6.48,
+      "mouth": "small"
+    },
+    {
+      "start": 6.48,
+      "end": 6.57,
+      "mouth": "closed"
+    },
+    {
+      "start": 6.57,
+      "end": 7.29,
+      "mouth": "small"
+    },
+    {
+      "start": 7.29,
+      "end": 7.38,
+      "mouth": "wide"
+    },
+    {
+      "start": 7.38,
+      "end": 7.56,
+      "mouth": "small"
+    },
+    {
+      "start": 7.56,
+      "end": 7.74,
+      "mouth": "closed"
+    },
+    {
+      "start": 7.74,
+      "end": 7.83,
+      "mouth": "small"
+    },
+    {
+      "start": 7.83,
+      "end": 7.92,
+      "mouth": "wide"
+    },
+    {
+      "start": 7.92,
+      "end": 8.01,
+      "mouth": "small"
+    },
+    {
+      "start": 8.01,
+      "end": 8.19,
+      "mouth": "closed"
+    },
+    {
+      "start": 8.19,
+      "end": 8.28,
+      "mouth": "wide"
+    },
+    {
+      "start": 8.28,
+      "end": 8.55,
+      "mouth": "small"
+    },
+    {
+      "start": 8.55,
+      "end": 9.18,
+      "mouth": "closed"
+    },
+    {
+      "start": 9.18,
+      "end": 9.36,
+      "mouth": "small"
+    },
+    {
+      "start": 9.36,
+      "end": 9.54,
+      "mouth": "wide"
+    },
+    {
+      "start": 9.54,
+      "end": 9.72,
+      "mouth": "small"
+    },
+    {
+      "start": 9.72,
+      "end": 9.81,
+      "mouth": "wide"
+    },
+    {
+      "start": 9.81,
+      "end": 9.9,
+      "mouth": "small"
+    },
+    {
+      "start": 9.9,
+      "end": 9.99,
+      "mouth": "closed"
+    },
+    {
+      "start": 9.99,
+      "end": 10.62,
+      "mouth": "small"
+    },
+    {
+      "start": 10.62,
+      "end": 10.71,
+      "mouth": "closed"
+    },
+    {
+      "start": 10.71,
+      "end": 10.89,
+      "mouth": "small"
+    },
+    {
+      "start": 10.89,
+      "end": 11.25,
+      "mouth": "closed"
+    },
+    {
+      "start": 11.25,
+      "end": 11.34,
+      "mouth": "small"
+    },
+    {
+      "start": 11.34,
+      "end": 11.43,
+      "mouth": "closed"
+    },
+    {
+      "start": 11.43,
+      "end": 11.88,
+      "mouth": "small"
+    },
+    {
+      "start": 11.88,
+      "end": 11.97,
+      "mouth": "wide"
+    },
+    {
+      "start": 11.97,
+      "end": 12.33,
+      "mouth": "small"
+    },
+    {
+      "start": 12.33,
+      "end": 12.42,
+      "mouth": "closed"
+    },
+    {
+      "start": 12.42,
+      "end": 13.41,
+      "mouth": "small"
+    },
+    {
+      "start": 13.41,
+      "end": 13.5,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.5,
+      "end": 13.68,
+      "mouth": "small"
+    },
+    {
+      "start": 13.68,
+      "end": 13.86,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.86,
+      "end": 14.31,
+      "mouth": "small"
+    },
+    {
+      "start": 14.31,
+      "end": 14.4,
+      "mouth": "closed"
+    },
+    {
+      "start": 14.4,
+      "end": 14.49,
+      "mouth": "small"
+    },
+    {
+      "start": 14.49,
+      "end": 14.94,
+      "mouth": "closed"
+    },
+    {
+      "start": 14.94,
+      "end": 15.03,
+      "mouth": "small"
+    },
+    {
+      "start": 15.03,
+      "end": 15.21,
+      "mouth": "wide"
+    },
+    {
+      "start": 15.21,
+      "end": 15.3,
+      "mouth": "small"
+    },
+    {
+      "start": 15.3,
+      "end": 15.39,
+      "mouth": "wide"
+    },
+    {
+      "start": 15.39,
+      "end": 15.57,
+      "mouth": "small"
+    },
+    {
+      "start": 15.57,
+      "end": 15.84,
+      "mouth": "wide"
+    },
+    {
+      "start": 15.84,
+      "end": 15.93,
+      "mouth": "small"
+    },
+    {
+      "start": 15.93,
+      "end": 16.02,
+      "mouth": "wide"
+    },
+    {
+      "start": 16.02,
+      "end": 16.2,
+      "mouth": "small"
+    },
+    {
+      "start": 16.2,
+      "end": 16.29,
+      "mouth": "closed"
+    },
+    {
+      "start": 16.29,
+      "end": 16.38,
+      "mouth": "wide"
+    },
+    {
+      "start": 16.38,
+      "end": 16.47,
+      "mouth": "small"
+    },
+    {
+      "start": 16.47,
+      "end": 16.65,
+      "mouth": "closed"
+    },
+    {
+      "start": 16.65,
+      "end": 16.83,
+      "mouth": "wide"
+    },
+    {
+      "start": 16.83,
+      "end": 17.1,
+      "mouth": "small"
+    },
+    {
+      "start": 17.1,
+      "end": 17.19,
+      "mouth": "closed"
+    },
+    {
+      "start": 17.19,
+      "end": 17.28,
+      "mouth": "small"
+    },
+    {
+      "start": 17.28,
+      "end": 17.64,
+      "mouth": "closed"
+    },
+    {
+      "start": 17.64,
+      "end": 17.82,
+      "mouth": "small"
+    },
+    {
+      "start": 17.82,
+      "end": 18.0,
+      "mouth": "wide"
+    },
+    {
+      "start": 18.0,
+      "end": 18.09,
+      "mouth": "small"
+    },
+    {
+      "start": 18.09,
+      "end": 18.27,
+      "mouth": "wide"
+    },
+    {
+      "start": 18.27,
+      "end": 18.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.36,
+      "end": 18.72,
+      "mouth": "small"
+    },
+    {
+      "start": 18.72,
+      "end": 18.81,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.81,
+      "end": 18.9,
+      "mouth": "small"
+    },
+    {
+      "start": 18.9,
+      "end": 18.99,
+      "mouth": "wide"
+    },
+    {
+      "start": 18.99,
+      "end": 19.26,
+      "mouth": "small"
+    },
+    {
+      "start": 19.26,
+      "end": 19.62,
+      "mouth": "closed"
+    },
+    {
+      "start": 19.62,
+      "end": 20.07,
+      "mouth": "small"
+    },
+    {
+      "start": 20.07,
+      "end": 20.7,
+      "mouth": "closed"
+    },
+    {
+      "start": 20.7,
+      "end": 20.79,
+      "mouth": "small"
+    },
+    {
+      "start": 20.79,
+      "end": 20.88,
+      "mouth": "closed"
+    },
+    {
+      "start": 20.88,
+      "end": 20.97,
+      "mouth": "wide"
+    },
+    {
+      "start": 20.97,
+      "end": 21.24,
+      "mouth": "small"
+    },
+    {
+      "start": 21.24,
+      "end": 21.33,
+      "mouth": "wide"
+    },
+    {
+      "start": 21.33,
+      "end": 21.51,
+      "mouth": "closed"
+    },
+    {
+      "start": 21.51,
+      "end": 21.87,
+      "mouth": "small"
+    },
+    {
+      "start": 21.87,
+      "end": 21.96,
+      "mouth": "closed"
+    },
+    {
+      "start": 21.96,
+      "end": 22.95,
+      "mouth": "small"
+    },
+    {
+      "start": 22.95,
+      "end": 23.04,
+      "mouth": "closed"
+    },
+    {
+      "start": 23.04,
+      "end": 23.22,
+      "mouth": "small"
+    },
+    {
+      "start": 23.22,
+      "end": 23.49,
+      "mouth": "closed"
+    },
+    {
+      "start": 23.49,
+      "end": 23.85,
+      "mouth": "small"
+    },
+    {
+      "start": 23.85,
+      "end": 23.94,
+      "mouth": "wide"
+    },
+    {
+      "start": 23.94,
+      "end": 24.3,
+      "mouth": "small"
+    },
+    {
+      "start": 24.3,
+      "end": 24.57,
+      "mouth": "wide"
+    },
+    {
+      "start": 24.57,
+      "end": 24.93,
+      "mouth": "small"
+    },
+    {
+      "start": 24.93,
+      "end": 25.29,
+      "mouth": "closed"
+    },
+    {
+      "start": 25.29,
+      "end": 26.01,
+      "mouth": "small"
+    },
+    {
+      "start": 26.01,
+      "end": 26.55,
+      "mouth": "closed"
+    },
+    {
+      "start": 26.55,
+      "end": 26.64,
+      "mouth": "small"
+    },
+    {
+      "start": 26.64,
+      "end": 26.73,
+      "mouth": "wide"
+    },
+    {
+      "start": 26.73,
+      "end": 26.82,
+      "mouth": "closed"
+    },
+    {
+      "start": 26.82,
+      "end": 27.09,
+      "mouth": "small"
+    },
+    {
+      "start": 27.09,
+      "end": 27.45,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.45,
+      "end": 27.54,
+      "mouth": "small"
+    },
+    {
+      "start": 27.54,
+      "end": 27.63,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.63,
+      "end": 27.72,
+      "mouth": "small"
+    },
+    {
+      "start": 27.72,
+      "end": 27.9,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.9,
+      "end": 28.17,
+      "mouth": "small"
+    },
+    {
+      "start": 28.17,
+      "end": 28.26,
+      "mouth": "closed"
+    },
+    {
+      "start": 28.26,
+      "end": 28.98,
+      "mouth": "small"
+    },
+    {
+      "start": 28.98,
+      "end": 29.25,
+      "mouth": "closed"
+    },
+    {
+      "start": 29.25,
+      "end": 29.34,
+      "mouth": "small"
+    },
+    {
+      "start": 29.34,
+      "end": 29.52,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.52,
+      "end": 30.06,
+      "mouth": "small"
+    },
+    {
+      "start": 30.06,
+      "end": 30.24,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.24,
+      "end": 30.96,
+      "mouth": "small"
+    },
+    {
+      "start": 30.96,
+      "end": 31.14,
+      "mouth": "closed"
+    },
+    {
+      "start": 31.14,
+      "end": 31.41,
+      "mouth": "small"
+    },
+    {
+      "start": 31.41,
+      "end": 31.5,
+      "mouth": "wide"
+    },
+    {
+      "start": 31.5,
+      "end": 31.86,
+      "mouth": "small"
+    },
+    {
+      "start": 31.86,
+      "end": 31.95,
+      "mouth": "wide"
+    },
+    {
+      "start": 31.95,
+      "end": 32.04,
+      "mouth": "small"
+    },
+    {
+      "start": 32.04,
+      "end": 32.13,
+      "mouth": "wide"
+    },
+    {
+      "start": 32.13,
+      "end": 32.31,
+      "mouth": "small"
+    },
+    {
+      "start": 32.31,
+      "end": 32.4,
+      "mouth": "closed"
+    },
+    {
+      "start": 32.4,
+      "end": 32.58,
+      "mouth": "wide"
+    },
+    {
+      "start": 32.58,
+      "end": 32.67,
+      "mouth": "closed"
+    },
+    {
+      "start": 32.67,
+      "end": 32.76,
+      "mouth": "small"
+    },
+    {
+      "start": 32.76,
+      "end": 32.85,
+      "mouth": "wide"
+    },
+    {
+      "start": 32.85,
+      "end": 32.94,
+      "mouth": "small"
+    },
+    {
+      "start": 32.94,
+      "end": 33.03,
+      "mouth": "closed"
+    },
+    {
+      "start": 33.03,
+      "end": 33.12,
+      "mouth": "small"
+    },
+    {
+      "start": 33.12,
+      "end": 33.3,
+      "mouth": "wide"
+    },
+    {
+      "start": 33.3,
+      "end": 33.75,
+      "mouth": "small"
+    },
+    {
+      "start": 33.75,
+      "end": 34.2,
+      "mouth": "closed"
+    },
+    {
+      "start": 34.2,
+      "end": 34.56,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.56,
+      "end": 34.74,
+      "mouth": "small"
+    },
+    {
+      "start": 34.74,
+      "end": 35.01,
+      "mouth": "wide"
+    },
+    {
+      "start": 35.01,
+      "end": 35.1,
+      "mouth": "small"
+    },
+    {
+      "start": 35.1,
+      "end": 35.28,
+      "mouth": "wide"
+    },
+    {
+      "start": 35.28,
+      "end": 35.37,
+      "mouth": "closed"
+    },
+    {
+      "start": 35.37,
+      "end": 35.55,
+      "mouth": "small"
+    },
+    {
+      "start": 35.55,
+      "end": 35.64,
+      "mouth": "wide"
+    },
+    {
+      "start": 35.64,
+      "end": 35.73,
+      "mouth": "small"
+    },
+    {
+      "start": 35.73,
+      "end": 35.82,
+      "mouth": "closed"
+    },
+    {
+      "start": 35.82,
+      "end": 35.91,
+      "mouth": "wide"
+    },
+    {
+      "start": 35.91,
+      "end": 36.54,
+      "mouth": "small"
+    },
+    {
+      "start": 36.54,
+      "end": 36.81,
+      "mouth": "closed"
+    },
+    {
+      "start": 36.81,
+      "end": 37.08,
+      "mouth": "small"
+    },
+    {
+      "start": 37.08,
+      "end": 37.17,
+      "mouth": "wide"
+    },
+    {
+      "start": 37.17,
+      "end": 37.26,
+      "mouth": "small"
+    },
+    {
+      "start": 37.26,
+      "end": 37.35,
+      "mouth": "closed"
+    },
+    {
+      "start": 37.35,
+      "end": 37.53,
+      "mouth": "small"
+    },
+    {
+      "start": 37.53,
+      "end": 37.8,
+      "mouth": "closed"
+    },
+    {
+      "start": 37.8,
+      "end": 38.07,
+      "mouth": "small"
+    },
+    {
+      "start": 38.07,
+      "end": 38.43,
+      "mouth": "wide"
+    },
+    {
+      "start": 38.43,
+      "end": 38.52,
+      "mouth": "small"
+    },
+    {
+      "start": 38.52,
+      "end": 38.61,
+      "mouth": "wide"
+    },
+    {
+      "start": 38.61,
+      "end": 38.79,
+      "mouth": "small"
+    },
+    {
+      "start": 38.79,
+      "end": 38.88,
+      "mouth": "wide"
+    },
+    {
+      "start": 38.88,
+      "end": 39.69,
+      "mouth": "small"
+    },
+    {
+      "start": 39.69,
+      "end": 39.78,
+      "mouth": "wide"
+    },
+    {
+      "start": 39.78,
+      "end": 40.32,
+      "mouth": "small"
+    },
+    {
+      "start": 40.32,
+      "end": 40.59,
+      "mouth": "closed"
+    },
+    {
+      "start": 40.59,
+      "end": 40.68,
+      "mouth": "small"
+    },
+    {
+      "start": 40.68,
+      "end": 40.77,
+      "mouth": "wide"
+    },
+    {
+      "start": 40.77,
+      "end": 41.13,
+      "mouth": "small"
+    },
+    {
+      "start": 41.13,
+      "end": 41.22,
+      "mouth": "wide"
+    },
+    {
+      "start": 41.22,
+      "end": 41.31,
+      "mouth": "small"
+    },
+    {
+      "start": 41.31,
+      "end": 41.4,
+      "mouth": "closed"
+    },
+    {
+      "start": 41.4,
+      "end": 41.49,
+      "mouth": "small"
+    },
+    {
+      "start": 41.49,
+      "end": 41.58,
+      "mouth": "wide"
+    },
+    {
+      "start": 41.58,
+      "end": 41.67,
+      "mouth": "closed"
+    },
+    {
+      "start": 41.67,
+      "end": 42.39,
+      "mouth": "small"
+    },
+    {
+      "start": 42.39,
+      "end": 42.84,
+      "mouth": "closed"
+    },
+    {
+      "start": 42.84,
+      "end": 43.38,
+      "mouth": "small"
+    },
+    {
+      "start": 43.38,
+      "end": 43.47,
+      "mouth": "closed"
+    },
+    {
+      "start": 43.47,
+      "end": 43.56,
+      "mouth": "small"
+    },
+    {
+      "start": 43.56,
+      "end": 43.92,
+      "mouth": "closed"
+    },
+    {
+      "start": 43.92,
+      "end": 44.01,
+      "mouth": "small"
+    },
+    {
+      "start": 44.01,
+      "end": 44.1,
+      "mouth": "closed"
+    },
+    {
+      "start": 44.1,
+      "end": 44.19,
+      "mouth": "small"
+    },
+    {
+      "start": 44.19,
+      "end": 44.28,
+      "mouth": "wide"
+    },
+    {
+      "start": 44.28,
+      "end": 44.73,
+      "mouth": "small"
+    },
+    {
+      "start": 44.73,
+      "end": 44.82,
+      "mouth": "closed"
+    },
+    {
+      "start": 44.82,
+      "end": 45.18,
+      "mouth": "small"
+    },
+    {
+      "start": 45.18,
+      "end": 45.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 45.36,
+      "end": 45.54,
+      "mouth": "small"
+    },
+    {
+      "start": 45.54,
+      "end": 45.63,
+      "mouth": "wide"
+    },
+    {
+      "start": 45.63,
+      "end": 46.17,
+      "mouth": "small"
+    },
+    {
+      "start": 46.17,
+      "end": 46.26,
+      "mouth": "closed"
+    },
+    {
+      "start": 46.26,
+      "end": 46.8,
+      "mouth": "small"
+    },
+    {
+      "start": 46.8,
+      "end": 46.98,
+      "mouth": "closed"
+    },
+    {
+      "start": 46.98,
+      "end": 47.25,
+      "mouth": "small"
+    },
+    {
+      "start": 47.25,
+      "end": 47.34,
+      "mouth": "closed"
+    },
+    {
+      "start": 47.34,
+      "end": 47.43,
+      "mouth": "wide"
+    },
+    {
+      "start": 47.43,
+      "end": 47.52,
+      "mouth": "small"
+    },
+    {
+      "start": 47.52,
+      "end": 47.61,
+      "mouth": "wide"
+    },
+    {
+      "start": 47.61,
+      "end": 47.7,
+      "mouth": "small"
+    },
+    {
+      "start": 47.7,
+      "end": 47.79,
+      "mouth": "wide"
+    },
+    {
+      "start": 47.79,
+      "end": 47.88,
+      "mouth": "small"
+    },
+    {
+      "start": 47.88,
+      "end": 47.97,
+      "mouth": "wide"
+    },
+    {
+      "start": 47.97,
+      "end": 48.33,
+      "mouth": "small"
+    },
+    {
+      "start": 48.33,
+      "end": 48.42,
+      "mouth": "closed"
+    },
+    {
+      "start": 48.42,
+      "end": 48.69,
+      "mouth": "small"
+    },
+    {
+      "start": 48.69,
+      "end": 48.78,
+      "mouth": "closed"
+    },
+    {
+      "start": 48.78,
+      "end": 48.96,
+      "mouth": "small"
+    },
+    {
+      "start": 48.96,
+      "end": 49.32,
+      "mouth": "closed"
+    },
+    {
+      "start": 49.32,
+      "end": 49.59,
+      "mouth": "small"
+    },
+    {
+      "start": 49.59,
+      "end": 49.68,
+      "mouth": "wide"
+    },
+    {
+      "start": 49.68,
+      "end": 49.86,
+      "mouth": "small"
+    },
+    {
+      "start": 49.86,
+      "end": 50.04,
+      "mouth": "wide"
+    },
+    {
+      "start": 50.04,
+      "end": 50.13,
+      "mouth": "small"
+    },
+    {
+      "start": 50.13,
+      "end": 50.4,
+      "mouth": "wide"
+    },
+    {
+      "start": 50.4,
+      "end": 50.76,
+      "mouth": "small"
+    },
+    {
+      "start": 50.76,
+      "end": 50.94,
+      "mouth": "closed"
+    },
+    {
+      "start": 50.94,
+      "end": 51.03,
+      "mouth": "small"
+    },
+    {
+      "start": 51.03,
+      "end": 51.12,
+      "mouth": "wide"
+    },
+    {
+      "start": 51.12,
+      "end": 51.39,
+      "mouth": "small"
+    },
+    {
+      "start": 51.39,
+      "end": 51.48,
+      "mouth": "closed"
+    },
+    {
+      "start": 51.48,
+      "end": 51.57,
+      "mouth": "small"
+    },
+    {
+      "start": 51.57,
+      "end": 52.2,
+      "mouth": "closed"
+    }
+  ],
+  "word_timeline": [
+    {
+      "word": "Fiat",
+      "start": 0.0,
+      "end": 0.8199999928474426
+    },
+    {
+      "word": "500",
+      "start": 0.8199999928474426,
+      "end": 1.399999976158142
+    },
+    {
+      "word": "Abarth",
+      "start": 1.399999976158142,
+      "end": 1.7599999904632568
+    },
+    {
+      "word": "Audi",
+      "start": 2.0999999046325684,
+      "end": 2.3399999141693115
+    },
+    {
+      "word": "A3",
+      "start": 2.3399999141693115,
+      "end": 2.880000114440918
+    },
+    {
+      "word": "Quattro",
+      "start": 2.880000114440918,
+      "end": 3.319999933242798
+    },
+    {
+      "word": "Honda",
+      "start": 3.759999990463257,
+      "end": 3.940000057220459
+    },
+    {
+      "word": "Civic",
+      "start": 3.940000057220459,
+      "end": 4.21999979019165
+    },
+    {
+      "word": "Si",
+      "start": 4.21999979019165,
+      "end": 4.699999809265137
+    },
+    {
+      "word": "Sedan",
+      "start": 4.699999809265137,
+      "end": 5.079999923706055
+    },
+    {
+      "word": "Under",
+      "start": 5.579999923706055,
+      "end": 5.679999828338623
+    },
+    {
+      "word": "14",
+      "start": 5.679999828338623,
+      "end": 6.260000228881836
+    },
+    {
+      "word": "000",
+      "start": 6.260000228881836,
+      "end": 6.260000228881836
+    },
+    {
+      "word": "Are",
+      "start": 6.599999904632568,
+      "end": 6.71999979019165
+    },
+    {
+      "word": "you",
+      "start": 6.71999979019165,
+      "end": 6.940000057220459
+    },
+    {
+      "word": "buying",
+      "start": 6.940000057220459,
+      "end": 7.159999847412109
+    },
+    {
+      "word": "boost",
+      "start": 7.159999847412109,
+      "end": 7.539999961853027
+    },
+    {
+      "word": "grip",
+      "start": 8.0,
+      "end": 8.039999961853027
+    },
+    {
+      "word": "or",
+      "start": 8.180000305175781,
+      "end": 8.699999809265137
+    },
+    {
+      "word": "revs",
+      "start": 8.699999809265137,
+      "end": 8.819999694824219
+    },
+    {
+      "word": "The",
+      "start": 8.920000076293945,
+      "end": 9.359999656677246
+    },
+    {
+      "word": "Abarth",
+      "start": 9.359999656677246,
+      "end": 9.600000381469727
+    },
+    {
+      "word": "goes",
+      "start": 9.600000381469727,
+      "end": 9.880000114440918
+    },
+    {
+      "word": "for",
+      "start": 9.880000114440918,
+      "end": 10.079999923706055
+    },
+    {
+      "word": "around",
+      "start": 10.079999923706055,
+      "end": 10.380000114440918
+    },
+    {
+      "word": "6",
+      "start": 10.380000114440918,
+      "end": 10.800000190734863
+    },
+    {
+      "word": "000",
+      "start": 10.800000190734863,
+      "end": 10.800000190734863
+    },
+    {
+      "word": "With",
+      "start": 11.279999732971191,
+      "end": 11.420000076293945
+    },
+    {
+      "word": "the",
+      "start": 11.420000076293945,
+      "end": 11.640000343322754
+    },
+    {
+      "word": "manual",
+      "start": 11.640000343322754,
+      "end": 11.960000038146973
+    },
+    {
+      "word": "you",
+      "start": 11.960000038146973,
+      "end": 12.180000305175781
+    },
+    {
+      "word": "get",
+      "start": 12.180000305175781,
+      "end": 12.319999694824219
+    },
+    {
+      "word": "160",
+      "start": 12.319999694824219,
+      "end": 13.140000343322754
+    },
+    {
+      "word": "horsepower",
+      "start": 13.140000343322754,
+      "end": 13.699999809265137
+    },
+    {
+      "word": "the",
+      "start": 13.920000076293945,
+      "end": 14.100000381469727
+    },
+    {
+      "word": "least",
+      "start": 14.100000381469727,
+      "end": 14.359999656677246
+    },
+    {
+      "word": "here",
+      "start": 14.359999656677246,
+      "end": 14.600000381469727
+    },
+    {
+      "word": "It's",
+      "start": 14.720000267028809,
+      "end": 15.119999885559082
+    },
+    {
+      "word": "also",
+      "start": 15.119999885559082,
+      "end": 15.399999618530273
+    },
+    {
+      "word": "the",
+      "start": 15.399999618530273,
+      "end": 15.579999923706055
+    },
+    {
+      "word": "only",
+      "start": 15.579999923706055,
+      "end": 15.899999618530273
+    },
+    {
+      "word": "one",
+      "start": 15.899999618530273,
+      "end": 16.100000381469727
+    },
+    {
+      "word": "with",
+      "start": 16.100000381469727,
+      "end": 16.299999237060547
+    },
+    {
+      "word": "just",
+      "start": 16.299999237060547,
+      "end": 16.639999389648438
+    },
+    {
+      "word": "4",
+      "start": 16.639999389648438,
+      "end": 16.940000534057617
+    },
+    {
+      "word": "seats",
+      "start": 16.940000534057617,
+      "end": 17.219999313354492
+    },
+    {
+      "word": "The",
+      "start": 17.6200008392334,
+      "end": 17.940000534057617
+    },
+    {
+      "word": "Audi",
+      "start": 17.940000534057617,
+      "end": 18.020000457763672
+    },
+    {
+      "word": "goes",
+      "start": 18.020000457763672,
+      "end": 18.299999237060547
+    },
+    {
+      "word": "for",
+      "start": 18.299999237060547,
+      "end": 18.5
+    },
+    {
+      "word": "around",
+      "start": 18.5,
+      "end": 18.760000228881836
+    },
+    {
+      "word": "4",
+      "start": 18.760000228881836,
+      "end": 19.1200008392334
+    },
+    {
+      "word": "000",
+      "start": 19.1200008392334,
+      "end": 19.18000030517578
+    },
+    {
+      "word": "the",
+      "start": 19.600000381469727,
+      "end": 19.780000686645508
+    },
+    {
+      "word": "cheapest",
+      "start": 19.780000686645508,
+      "end": 20.100000381469727
+    },
+    {
+      "word": "here",
+      "start": 20.100000381469727,
+      "end": 20.420000076293945
+    },
+    {
+      "word": "It's",
+      "start": 20.5,
+      "end": 20.8799991607666
+    },
+    {
+      "word": "got",
+      "start": 20.8799991607666,
+      "end": 21.020000457763672
+    },
+    {
+      "word": "the",
+      "start": 21.020000457763672,
+      "end": 21.18000030517578
+    },
+    {
+      "word": "most",
+      "start": 21.18000030517578,
+      "end": 21.479999542236328
+    },
+    {
+      "word": "power",
+      "start": 21.479999542236328,
+      "end": 21.780000686645508
+    },
+    {
+      "word": "at",
+      "start": 21.780000686645508,
+      "end": 21.959999084472656
+    },
+    {
+      "word": "250",
+      "start": 21.959999084472656,
+      "end": 22.68000030517578
+    },
+    {
+      "word": "horsepower",
+      "start": 22.68000030517578,
+      "end": 23.219999313354492
+    },
+    {
+      "word": "and",
+      "start": 23.360000610351562,
+      "end": 23.65999984741211
+    },
+    {
+      "word": "the",
+      "start": 23.65999984741211,
+      "end": 23.860000610351562
+    },
+    {
+      "word": "only",
+      "start": 23.860000610351562,
+      "end": 24.200000762939453
+    },
+    {
+      "word": "all",
+      "start": 24.200000762939453,
+      "end": 24.559999465942383
+    },
+    {
+      "word": "wheel",
+      "start": 24.559999465942383,
+      "end": 24.6200008392334
+    },
+    {
+      "word": "drive",
+      "start": 24.6200008392334,
+      "end": 25.040000915527344
+    },
+    {
+      "word": "but",
+      "start": 25.18000030517578,
+      "end": 25.440000534057617
+    },
+    {
+      "word": "there's",
+      "start": 25.440000534057617,
+      "end": 25.639999389648438
+    },
+    {
+      "word": "no",
+      "start": 25.639999389648438,
+      "end": 25.899999618530273
+    },
+    {
+      "word": "stick",
+      "start": 25.899999618530273,
+      "end": 26.15999984741211
+    },
+    {
+      "word": "Pop",
+      "start": 26.579999923706055,
+      "end": 26.780000686645508
+    },
+    {
+      "word": "the",
+      "start": 26.780000686645508,
+      "end": 27.15999984741211
+    },
+    {
+      "word": "hoods",
+      "start": 27.15999984741211,
+      "end": 27.459999084472656
+    },
+    {
+      "word": "The",
+      "start": 27.459999084472656,
+      "end": 27.81999969482422
+    },
+    {
+      "word": "Fiat's",
+      "start": 27.81999969482422,
+      "end": 28.040000915527344
+    },
+    {
+      "word": "the",
+      "start": 28.040000915527344,
+      "end": 28.239999771118164
+    },
+    {
+      "word": "only",
+      "start": 28.239999771118164,
+      "end": 28.68000030517578
+    },
+    {
+      "word": "turbo",
+      "start": 28.68000030517578,
+      "end": 28.899999618530273
+    },
+    {
+      "word": "The",
+      "start": 29.15999984741211,
+      "end": 29.579999923706055
+    },
+    {
+      "word": "Audi",
+      "start": 29.579999923706055,
+      "end": 29.579999923706055
+    },
+    {
+      "word": "gets",
+      "start": 29.579999923706055,
+      "end": 29.81999969482422
+    },
+    {
+      "word": "a",
+      "start": 29.81999969482422,
+      "end": 30.040000915527344
+    },
+    {
+      "word": "narrow",
+      "start": 30.040000915527344,
+      "end": 30.260000228881836
+    },
+    {
+      "word": "angle",
+      "start": 30.260000228881836,
+      "end": 30.559999465942383
+    },
+    {
+      "word": "6",
+      "start": 30.559999465942383,
+      "end": 30.920000076293945
+    },
+    {
+      "word": "and",
+      "start": 31.040000915527344,
+      "end": 31.31999969482422
+    },
+    {
+      "word": "the",
+      "start": 31.31999969482422,
+      "end": 31.459999084472656
+    },
+    {
+      "word": "Honda's",
+      "start": 31.459999084472656,
+      "end": 31.780000686645508
+    },
+    {
+      "word": "4",
+      "start": 31.780000686645508,
+      "end": 32.02000045776367
+    },
+    {
+      "word": "does",
+      "start": 32.02000045776367,
+      "end": 32.20000076293945
+    },
+    {
+      "word": "its",
+      "start": 32.20000076293945,
+      "end": 32.400001525878906
+    },
+    {
+      "word": "best",
+      "start": 32.400001525878906,
+      "end": 32.720001220703125
+    },
+    {
+      "word": "work",
+      "start": 32.720001220703125,
+      "end": 33.02000045776367
+    },
+    {
+      "word": "way",
+      "start": 33.02000045776367,
+      "end": 33.31999969482422
+    },
+    {
+      "word": "up",
+      "start": 33.31999969482422,
+      "end": 33.459999084472656
+    },
+    {
+      "word": "the",
+      "start": 33.459999084472656,
+      "end": 33.619998931884766
+    },
+    {
+      "word": "tack",
+      "start": 33.619998931884766,
+      "end": 33.86000061035156
+    },
+    {
+      "word": "The",
+      "start": 34.15999984741211,
+      "end": 34.41999816894531
+    },
+    {
+      "word": "Civic",
+      "start": 34.41999816894531,
+      "end": 34.619998931884766
+    },
+    {
+      "word": "Si",
+      "start": 34.619998931884766,
+      "end": 35.040000915527344
+    },
+    {
+      "word": "goes",
+      "start": 35.040000915527344,
+      "end": 35.29999923706055
+    },
+    {
+      "word": "for",
+      "start": 35.29999923706055,
+      "end": 35.47999954223633
+    },
+    {
+      "word": "around",
+      "start": 35.47999954223633,
+      "end": 35.79999923706055
+    },
+    {
+      "word": "13",
+      "start": 35.79999923706055,
+      "end": 36.2599983215332
+    },
+    {
+      "word": "000",
+      "start": 36.2599983215332,
+      "end": 36.41999816894531
+    },
+    {
+      "word": "the",
+      "start": 36.81999969482422,
+      "end": 37.060001373291016
+    },
+    {
+      "word": "most",
+      "start": 37.060001373291016,
+      "end": 37.29999923706055
+    },
+    {
+      "word": "here",
+      "start": 37.29999923706055,
+      "end": 37.58000183105469
+    },
+    {
+      "word": "It's",
+      "start": 37.7599983215332,
+      "end": 38.099998474121094
+    },
+    {
+      "word": "197",
+      "start": 38.099998474121094,
+      "end": 38.91999816894531
+    },
+    {
+      "word": "horsepower",
+      "start": 38.91999816894531,
+      "end": 39.540000915527344
+    },
+    {
+      "word": "lands",
+      "start": 39.540000915527344,
+      "end": 39.880001068115234
+    },
+    {
+      "word": "in",
+      "start": 39.880001068115234,
+      "end": 40.040000915527344
+    },
+    {
+      "word": "the",
+      "start": 40.040000915527344,
+      "end": 40.34000015258789
+    },
+    {
+      "word": "middle",
+      "start": 40.34000015258789,
+      "end": 40.34000015258789
+    },
+    {
+      "word": "but",
+      "start": 40.47999954223633,
+      "end": 40.7400016784668
+    },
+    {
+      "word": "it's",
+      "start": 40.7400016784668,
+      "end": 40.900001525878906
+    },
+    {
+      "word": "got",
+      "start": 40.900001525878906,
+      "end": 41.119998931884766
+    },
+    {
+      "word": "less",
+      "start": 41.119998931884766,
+      "end": 41.36000061035156
+    },
+    {
+      "word": "torque",
+      "start": 41.36000061035156,
+      "end": 41.63999938964844
+    },
+    {
+      "word": "than",
+      "start": 41.63999938964844,
+      "end": 41.880001068115234
+    },
+    {
+      "word": "either",
+      "start": 41.880001068115234,
+      "end": 42.20000076293945
+    },
+    {
+      "word": "rival",
+      "start": 42.20000076293945,
+      "end": 42.52000045776367
+    },
+    {
+      "word": "Look",
+      "start": 42.880001068115234,
+      "end": 43.040000915527344
+    },
+    {
+      "word": "at",
+      "start": 43.040000915527344,
+      "end": 43.119998931884766
+    },
+    {
+      "word": "the",
+      "start": 43.119998931884766,
+      "end": 43.31999969482422
+    },
+    {
+      "word": "shifters",
+      "start": 43.31999969482422,
+      "end": 43.58000183105469
+    },
+    {
+      "word": "The",
+      "start": 43.86000061035156,
+      "end": 44.220001220703125
+    },
+    {
+      "word": "Fiat",
+      "start": 44.220001220703125,
+      "end": 44.34000015258789
+    },
+    {
+      "word": "gives",
+      "start": 44.34000015258789,
+      "end": 44.58000183105469
+    },
+    {
+      "word": "you",
+      "start": 44.58000183105469,
+      "end": 44.720001220703125
+    },
+    {
+      "word": "a",
+      "start": 44.720001220703125,
+      "end": 44.880001068115234
+    },
+    {
+      "word": "choice",
+      "start": 44.880001068115234,
+      "end": 45.119998931884766
+    },
+    {
+      "word": "the",
+      "start": 45.34000015258789,
+      "end": 45.63999938964844
+    },
+    {
+      "word": "Audi's",
+      "start": 45.63999938964844,
+      "end": 46.02000045776367
+    },
+    {
+      "word": "dual",
+      "start": 46.02000045776367,
+      "end": 46.20000076293945
+    },
+    {
+      "word": "clutch",
+      "start": 46.20000076293945,
+      "end": 46.439998626708984
+    },
+    {
+      "word": "only",
+      "start": 46.439998626708984,
+      "end": 46.79999923706055
+    },
+    {
+      "word": "and",
+      "start": 46.900001525878906,
+      "end": 47.18000030517578
+    },
+    {
+      "word": "the",
+      "start": 47.18000030517578,
+      "end": 47.459999084472656
+    },
+    {
+      "word": "Honda",
+      "start": 47.459999084472656,
+      "end": 47.58000183105469
+    },
+    {
+      "word": "won't",
+      "start": 47.58000183105469,
+      "end": 47.86000061035156
+    },
+    {
+      "word": "let",
+      "start": 47.86000061035156,
+      "end": 48.040000915527344
+    },
+    {
+      "word": "you",
+      "start": 48.040000915527344,
+      "end": 48.279998779296875
+    },
+    {
+      "word": "skip",
+      "start": 48.279998779296875,
+      "end": 48.380001068115234
+    },
+    {
+      "word": "the",
+      "start": 48.380001068115234,
+      "end": 48.58000183105469
+    },
+    {
+      "word": "clutch",
+      "start": 48.58000183105469,
+      "end": 48.7599983215332
+    },
+    {
+      "word": "pedal",
+      "start": 48.7599983215332,
+      "end": 49.02000045776367
+    },
+    {
+      "word": "If",
+      "start": 49.13999938964844,
+      "end": 49.439998626708984
+    },
+    {
+      "word": "you",
+      "start": 49.439998626708984,
+      "end": 49.58000183105469
+    },
+    {
+      "word": "had",
+      "start": 49.58000183105469,
+      "end": 49.7400016784668
+    },
+    {
+      "word": "to",
+      "start": 49.7400016784668,
+      "end": 50.08000183105469
+    },
+    {
+      "word": "drive",
+      "start": 50.08000183105469,
+      "end": 50.08000183105469
+    },
+    {
+      "word": "one",
+      "start": 50.08000183105469,
+      "end": 50.31999969482422
+    },
+    {
+      "word": "home",
+      "start": 50.31999969482422,
+      "end": 50.47999954223633
+    },
+    {
+      "word": "tonight",
+      "start": 50.47999954223633,
+      "end": 50.7599983215332
+    },
+    {
+      "word": "which",
+      "start": 51.02000045776367,
+      "end": 51.18000030517578
+    },
+    {
+      "word": "would",
+      "start": 51.18000030517578,
+      "end": 51.31999969482422
+    },
+    {
+      "word": "you",
+      "start": 51.31999969482422,
+      "end": 51.5
+    },
+    {
+      "word": "take",
+      "start": 51.5,
+      "end": 51.68000030517578
+    }
+  ],
+  "word_alignment_failed": null,
+  "media": [
+    {
+      "path": "images/_compare/scene-00-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-01-interior.png",
+      "type": "interior",
+      "category": "interior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-02-interior.png",
+      "type": "interior",
+      "category": "interior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-03-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-04-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-05-interior.png",
+      "type": "interior",
+      "category": "interior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-06-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    }
+  ],
+  "photo_sections": []
+}
