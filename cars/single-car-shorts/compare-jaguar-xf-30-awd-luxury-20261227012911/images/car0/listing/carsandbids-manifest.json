@@ -1,0 +1,212 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-27T01:30:03.670Z",
+  "query": "2015 Jaguar XF 30 AWD Luxury",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/9XbnAm6o/2015-jaguar-xf-30-awd-luxury",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/9XbnAm6o/2015-jaguar-xf-30-awd-luxury",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 180,
+      "sale_price": 4644,
+      "sale_type": "sold",
+      "page_title": "2015 Jaguar XF 3.0 AWD Luxury"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/9XbnAm6o/2015-jaguar-xf-30-awd-luxury",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 4644,
+    "sale_type": "sold",
+    "page_title": "2015 Jaguar XF 3.0 AWD Luxury",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "exterior": 172,
+    "interior": 8,
+    "wheel": 3
+  },
+  "candidate_sections": {
+    "Comments & Bids": 7,
+    "2015 Jaguar XF 3.0 AWD Luxury": 161,
+    "exterior": 12
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/de8387105798048994d04287425dd288df6afef2/photos/exterior/3vV1np5M-QbWsWRD.jpeg?t=179685494128",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 Jaguar XF 3.0 AWD Luxury",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 680651
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/exterior/3vV1np5M-a7wH-BZ/edit/iN1An.jpg?t=179709969307",
+      "labels": [
+        "interior"
+      ],
+      "section": "2015 Jaguar XF 3.0 AWD Luxury",
+      "width": 512,
+      "height": 341,
+      "bytes": 338798
+    },
+    {
+      "path": "exterior-03.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/de8387105798048994d04287425dd288df6afef2/photos/exterior/3vV1np5M-7wSXsjt.jpeg?t=179685494128",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 Jaguar XF 3.0 AWD Luxury",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 385926
+    },
+    {
+      "path": "exterior-04.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/de8387105798048994d04287425dd288df6afef2/photos/exterior/3vV1np5M-OgJnZA_.jpeg?t=179685494128",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 Jaguar XF 3.0 AWD Luxury",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 460197
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/exterior/3vV1np5M-yWwnWYh/edit/88lxJ.jpg?t=179709937504",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 Jaguar XF 3.0 AWD Luxury",
+      "width": 2080,
+      "height": 1387,
+      "bytes": 342515
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/exterior/3vV1np5M-lqx1p-9/edit/keHc8.jpg?t=179709998169",
+      "labels": [
+        "interior"
+      ],
+      "section": "2015 Jaguar XF 3.0 AWD Luxury",
+      "width": 512,
+      "height": 341,
+      "bytes": 372728
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/exterior/3vV1np5M-SwmVfVp/edit/cI3yC.jpg?t=179710002198",
+      "labels": [
+        "interior"
+      ],
+      "section": "2015 Jaguar XF 3.0 AWD Luxury",
+      "width": 512,
+      "height": 341,
+      "bytes": 256405
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/exterior/3vV1np5M-1XDRyo4/edit/gwcTY.jpg?t=179709941069",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 Jaguar XF 3.0 AWD Luxury",
+      "width": 512,
+      "height": 341,
+      "bytes": 389581
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/exterior/3vV1np5M--XkWInI/edit/TaaJo.jpg?t=179709948771",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 Jaguar XF 3.0 AWD Luxury",
+      "width": 512,
+      "height": 341,
+      "bytes": 382301
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/exterior/3vV1np5M-IDpxEx3/edit/rIvkg.jpg?t=179709954483",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 Jaguar XF 3.0 AWD Luxury",
+      "width": 512,
+      "height": 341,
+      "bytes": 298510
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/da6e8a1d4896127a9d2adf83461993b45339474c/photos/exterior/3vV1np5M-eZ6tRAw/edit/N5vzx.jpg?t=179709958035",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 Jaguar XF 3.0 AWD Luxury",
+      "width": 512,
+      "height": 341,
+      "bytes": 272036
+    },
+    {
+      "path": "exterior-12.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/de8387105798048994d04287425dd288df6afef2/photos/exterior/3vV1np5M-hM6jgkI.jpeg?t=179685494128",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 Jaguar XF 3.0 AWD Luxury",
+      "width": null,
+      "height": null,
+      "bytes": 557917
+    },
+    {
+      "path": "exterior-13.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/de8387105798048994d04287425dd288df6afef2/photos/exterior/3vV1np5M-x2KpjbE.jpeg?t=179685494128",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 Jaguar XF 3.0 AWD Luxury",
+      "width": null,
+      "height": null,
+      "bytes": 471014
+    },
+    {
+      "path": "exterior-14.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/de8387105798048994d04287425dd288df6afef2/photos/exterior/3vV1np5M-m1vJGAn.jpeg?t=179685494128",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 Jaguar XF 3.0 AWD Luxury",
+      "width": null,
+      "height": null,
+      "bytes": 456909
+    }
+  ],
+  "videos": []
+}

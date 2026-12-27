@@ -1,0 +1,1753 @@
+{
+  "compare": {
+    "cars": [
+      {
+        "label": "2015 Jaguar XF 30 AWD Luxury",
+        "url": "https://carsandbids.com/auctions/9XbnAm6o/2015-jaguar-xf-30-awd-luxury",
+        "worth": "$4,644"
+      },
+      {
+        "label": "2007 Infiniti G35X Sedan",
+        "url": "https://carsandbids.com/auctions/3gy7v2be/2007-infiniti-g35x-sedan",
+        "worth": "$6,500"
+      }
+    ],
+    "theme": "Two all-wheel-drive luxury sedans under $7,000, and the Jaguar is the cheaper one. ([edmunds.com](https://www.edmunds.com/jaguar/xf/2015/appraisal-value/))"
+  },
+  "compare_specs": {
+    "cars": [
+      "JAGUAR",
+      "INFINITI"
+    ],
+    "rows": [
+      {
+        "field": "horsepower",
+        "title": "Power",
+        "values": [
+          "340 hp",
+          "306 hp"
+        ]
+      },
+      {
+        "field": "zero_to_sixty",
+        "title": "0-60",
+        "values": [
+          "6.1s",
+          "5.4s"
+        ]
+      },
+      {
+        "field": "price",
+        "title": "Price",
+        "values": [
+          "$5K",
+          "$6K"
+        ]
+      }
+    ]
+  },
+  "build_inputs": {
+    "cars": "{\"theme\": \"Two all-wheel-drive luxury sedans under $7,000 - and the Jaguar is the cheaper one.\", \"cars\": [{\"url\": \"https://carsandbids.com/auctions/9XbnAm6o/2015-jaguar-xf-30-awd-luxury\", \"label\": \"2015 Jaguar XF 30 AWD Luxury\", \"worth\": \"$4,644\", \"notes\": \"\"}, {\"url\": \"https://carsandbids.com/auctions/3gy7v2be/2007-infiniti-g35x-sedan\", \"label\": \"2007 Infiniti G35X Sedan\", \"worth\": \"$6,500\", \"notes\": \"\"}]}",
+    "theme": "Two all-wheel-drive luxury sedans under $7,000 - and the Jaguar is the cheaper one.",
+    "voice": "onyx"
+  },
+  "title": "Two all-wheel-drive luxury sedans under $7,000, and the Jaguar is the cheaper one. ([edmunds.com](https://www.edmunds.com/jaguar/xf/2015/appraisal-value/))",
+  "youtube_title": "Two AWD Luxury Sedans Under $7K. The Jaguar Costs Less.",
+  "theme": "Two all-wheel-drive luxury sedans under $7,000, and the Jaguar is the cheaper one. ([edmunds.com](https://www.edmunds.com/jaguar/xf/2015/appraisal-value/))",
+  "cars": [
+    {
+      "label": "2015 Jaguar XF 3.0 AWD Luxury",
+      "horsepower": 340,
+      "zero_to_sixty_seconds": 6.1,
+      "price_today": "Around $5K",
+      "the_catch": "Check for coolant leaks from the pipes under the supercharger."
+    },
+    {
+      "label": "2007 Infiniti G35x Sedan",
+      "horsepower": 306,
+      "zero_to_sixty_seconds": 5.4,
+      "price_today": "Around $6K",
+      "the_catch": "Have the engine checked for low oil pressure."
+    }
+  ],
+  "scenes": [
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "The Jaguar Costs Less",
+      "narration": "Two all-wheel-drive luxury sedans under seven grand: the 2015 Jaguar XF and the 2007 Infiniti G35x. Put them side by side and you'd think the Jag would be the splurge.",
+      "photo_label": null,
+      "stat_label": "Jaguar XF",
+      "stat_value": "Around $5K",
+      "stat_label_2": "Infiniti G35x",
+      "stat_value_2": "Around $6K",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": 1,
+      "headline": "The Jag Makes More",
+      "narration": "The Jag goes for around five grand. That's less money for more power: 340 horsepower. Just check those coolant pipes under the supercharger for leaks.",
+      "photo_label": "Jaguar XF 3.0 AWD Luxury",
+      "stat_label": "Power",
+      "stat_value": "340 hp",
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": 2,
+      "headline": "Infiniti Costs More",
+      "narration": "The Infiniti goes for around six grand. That's more than the Jag for less power: 306 horsepower. On these, have the oil pressure checked.",
+      "photo_label": "Infiniti G35x Sedan",
+      "stat_label": "Power",
+      "stat_value": "306 hp",
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": null,
+      "headline": "Boost Gives Jaguar More",
+      "narration": "Both are V6s, but only the Jaguar has a supercharger. It's the smaller engine, yet it makes 332 pound-feet of torque against the Infiniti's 268.",
+      "photo_label": null,
+      "stat_label": "Jaguar torque",
+      "stat_value": "332 lb-ft",
+      "stat_label_2": "Infiniti torque",
+      "stat_value_2": "268 lb-ft",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "Only One Comes Home",
+      "narration": "If you had to drive one home tonight, which would you take?",
+      "photo_label": null,
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    }
+  ],
+  "script": "Two all-wheel-drive luxury sedans under seven grand: the 2015 Jaguar XF and the 2007 Infiniti G35x. Put them side by side and you'd think the Jag would be the splurge. The Jag goes for around five grand. That's less money for more power: 340 horsepower. Just check those coolant pipes under the supercharger for leaks. The Infiniti goes for around six grand. That's more than the Jag for less power: 306 horsepower. On these, have the oil pressure checked. Both are V6s, but only the Jaguar has a supercharger. It's the smaller engine, yet it makes 332 pound-feet of torque against the Infiniti's 268. If you had to drive one home tonight, which would you take?",
+  "rule_violations": [
+    "scene 2 is about car 1 and never measures it against the others, so it is a review rather than a comparison"
+  ],
+  "voice_preset": "onyx",
+  "tts_speed": null,
+  "narration": {
+    "engine": "gpt-audio",
+    "model": "gpt-audio",
+    "voice": "echo",
+    "pitch": {
+      "measured_hz": 148.14814814814815,
+      "result_hz": 148.14814814814815
+    },
+    "tts_speed": null
+  },
+  "target_duration_seconds": 45.0,
+  "normalized_audio_duration_seconds": 43.29,
+  "audio_path": "/home/runner/work/AI-horror-stories/AI-horror-stories/cars/single-car-shorts/compare-jaguar-xf-30-awd-luxury-20261227012911/narration.mp3",
+  "duration_seconds": 43.29,
+  "mouth_timeline": [
+    {
+      "start": 0.0,
+      "end": 0.45,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.45,
+      "end": 0.63,
+      "mouth": "small"
+    },
+    {
+      "start": 0.63,
+      "end": 0.81,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.81,
+      "end": 0.99,
+      "mouth": "wide"
+    },
+    {
+      "start": 0.99,
+      "end": 1.35,
+      "mouth": "small"
+    },
+    {
+      "start": 1.35,
+      "end": 1.44,
+      "mouth": "wide"
+    },
+    {
+      "start": 1.44,
+      "end": 2.34,
+      "mouth": "small"
+    },
+    {
+      "start": 2.34,
+      "end": 2.43,
+      "mouth": "closed"
+    },
+    {
+      "start": 2.43,
+      "end": 3.24,
+      "mouth": "small"
+    },
+    {
+      "start": 3.24,
+      "end": 3.51,
+      "mouth": "closed"
+    },
+    {
+      "start": 3.51,
+      "end": 3.6,
+      "mouth": "small"
+    },
+    {
+      "start": 3.6,
+      "end": 3.69,
+      "mouth": "closed"
+    },
+    {
+      "start": 3.69,
+      "end": 4.05,
+      "mouth": "small"
+    },
+    {
+      "start": 4.05,
+      "end": 4.14,
+      "mouth": "wide"
+    },
+    {
+      "start": 4.14,
+      "end": 4.23,
+      "mouth": "closed"
+    },
+    {
+      "start": 4.23,
+      "end": 4.5,
+      "mouth": "small"
+    },
+    {
+      "start": 4.5,
+      "end": 4.68,
+      "mouth": "wide"
+    },
+    {
+      "start": 4.68,
+      "end": 4.86,
+      "mouth": "small"
+    },
+    {
+      "start": 4.86,
+      "end": 5.04,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.04,
+      "end": 5.49,
+      "mouth": "small"
+    },
+    {
+      "start": 5.49,
+      "end": 5.76,
+      "mouth": "closed"
+    },
+    {
+      "start": 5.76,
+      "end": 5.94,
+      "mouth": "small"
+    },
+    {
+      "start": 5.94,
+      "end": 6.03,
+      "mouth": "closed"
+    },
+    {
+      "start": 6.03,
+      "end": 6.21,
+      "mouth": "small"
+    },
+    {
+      "start": 6.21,
+      "end": 6.3,
+      "mouth": "wide"
+    },
+    {
+      "start": 6.3,
+      "end": 6.93,
+      "mouth": "small"
+    },
+    {
+      "start": 6.93,
+      "end": 7.02,
+      "mouth": "closed"
+    },
+    {
+      "start": 7.02,
+      "end": 7.38,
+      "mouth": "small"
+    },
+    {
+      "start": 7.38,
+      "end": 7.47,
+      "mouth": "closed"
+    },
+    {
+      "start": 7.47,
+      "end": 8.28,
+      "mouth": "small"
+    },
+    {
+      "start": 8.28,
+      "end": 8.46,
+      "mouth": "closed"
+    },
+    {
+      "start": 8.46,
+      "end": 8.55,
+      "mouth": "small"
+    },
+    {
+      "start": 8.55,
+      "end": 8.82,
+      "mouth": "closed"
+    },
+    {
+      "start": 8.82,
+      "end": 8.91,
+      "mouth": "small"
+    },
+    {
+      "start": 8.91,
+      "end": 9.0,
+      "mouth": "wide"
+    },
+    {
+      "start": 9.0,
+      "end": 9.27,
+      "mouth": "small"
+    },
+    {
+      "start": 9.27,
+      "end": 9.36,
+      "mouth": "wide"
+    },
+    {
+      "start": 9.36,
+      "end": 9.45,
+      "mouth": "small"
+    },
+    {
+      "start": 9.45,
+      "end": 9.54,
+      "mouth": "wide"
+    },
+    {
+      "start": 9.54,
+      "end": 9.72,
+      "mouth": "small"
+    },
+    {
+      "start": 9.72,
+      "end": 9.81,
+      "mouth": "wide"
+    },
+    {
+      "start": 9.81,
+      "end": 9.9,
+      "mouth": "small"
+    },
+    {
+      "start": 9.9,
+      "end": 9.99,
+      "mouth": "closed"
+    },
+    {
+      "start": 9.99,
+      "end": 10.71,
+      "mouth": "small"
+    },
+    {
+      "start": 10.71,
+      "end": 10.8,
+      "mouth": "wide"
+    },
+    {
+      "start": 10.8,
+      "end": 11.7,
+      "mouth": "small"
+    },
+    {
+      "start": 11.7,
+      "end": 12.06,
+      "mouth": "closed"
+    },
+    {
+      "start": 12.06,
+      "end": 12.33,
+      "mouth": "small"
+    },
+    {
+      "start": 12.33,
+      "end": 12.51,
+      "mouth": "wide"
+    },
+    {
+      "start": 12.51,
+      "end": 12.69,
+      "mouth": "small"
+    },
+    {
+      "start": 12.69,
+      "end": 12.78,
+      "mouth": "wide"
+    },
+    {
+      "start": 12.78,
+      "end": 12.96,
+      "mouth": "small"
+    },
+    {
+      "start": 12.96,
+      "end": 13.05,
+      "mouth": "wide"
+    },
+    {
+      "start": 13.05,
+      "end": 13.14,
+      "mouth": "small"
+    },
+    {
+      "start": 13.14,
+      "end": 13.32,
+      "mouth": "wide"
+    },
+    {
+      "start": 13.32,
+      "end": 13.41,
+      "mouth": "small"
+    },
+    {
+      "start": 13.41,
+      "end": 13.5,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.5,
+      "end": 13.68,
+      "mouth": "wide"
+    },
+    {
+      "start": 13.68,
+      "end": 13.77,
+      "mouth": "small"
+    },
+    {
+      "start": 13.77,
+      "end": 13.86,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.86,
+      "end": 14.04,
+      "mouth": "small"
+    },
+    {
+      "start": 14.04,
+      "end": 14.4,
+      "mouth": "closed"
+    },
+    {
+      "start": 14.4,
+      "end": 14.49,
+      "mouth": "wide"
+    },
+    {
+      "start": 14.49,
+      "end": 14.76,
+      "mouth": "small"
+    },
+    {
+      "start": 14.76,
+      "end": 14.85,
+      "mouth": "wide"
+    },
+    {
+      "start": 14.85,
+      "end": 15.57,
+      "mouth": "small"
+    },
+    {
+      "start": 15.57,
+      "end": 15.66,
+      "mouth": "wide"
+    },
+    {
+      "start": 15.66,
+      "end": 16.02,
+      "mouth": "small"
+    },
+    {
+      "start": 16.02,
+      "end": 16.38,
+      "mouth": "closed"
+    },
+    {
+      "start": 16.38,
+      "end": 16.47,
+      "mouth": "small"
+    },
+    {
+      "start": 16.47,
+      "end": 16.56,
+      "mouth": "wide"
+    },
+    {
+      "start": 16.56,
+      "end": 16.65,
+      "mouth": "small"
+    },
+    {
+      "start": 16.65,
+      "end": 16.74,
+      "mouth": "wide"
+    },
+    {
+      "start": 16.74,
+      "end": 17.01,
+      "mouth": "small"
+    },
+    {
+      "start": 17.01,
+      "end": 17.1,
+      "mouth": "wide"
+    },
+    {
+      "start": 17.1,
+      "end": 17.46,
+      "mouth": "small"
+    },
+    {
+      "start": 17.46,
+      "end": 17.55,
+      "mouth": "closed"
+    },
+    {
+      "start": 17.55,
+      "end": 17.64,
+      "mouth": "small"
+    },
+    {
+      "start": 17.64,
+      "end": 18.09,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.09,
+      "end": 18.27,
+      "mouth": "small"
+    },
+    {
+      "start": 18.27,
+      "end": 18.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.36,
+      "end": 18.54,
+      "mouth": "small"
+    },
+    {
+      "start": 18.54,
+      "end": 18.63,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.63,
+      "end": 18.81,
+      "mouth": "small"
+    },
+    {
+      "start": 18.81,
+      "end": 18.9,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.9,
+      "end": 19.35,
+      "mouth": "small"
+    },
+    {
+      "start": 19.35,
+      "end": 19.53,
+      "mouth": "closed"
+    },
+    {
+      "start": 19.53,
+      "end": 20.52,
+      "mouth": "small"
+    },
+    {
+      "start": 20.52,
+      "end": 20.61,
+      "mouth": "closed"
+    },
+    {
+      "start": 20.61,
+      "end": 20.79,
+      "mouth": "small"
+    },
+    {
+      "start": 20.79,
+      "end": 20.97,
+      "mouth": "closed"
+    },
+    {
+      "start": 20.97,
+      "end": 21.06,
+      "mouth": "small"
+    },
+    {
+      "start": 21.06,
+      "end": 21.33,
+      "mouth": "closed"
+    },
+    {
+      "start": 21.33,
+      "end": 21.6,
+      "mouth": "small"
+    },
+    {
+      "start": 21.6,
+      "end": 21.69,
+      "mouth": "closed"
+    },
+    {
+      "start": 21.69,
+      "end": 22.32,
+      "mouth": "small"
+    },
+    {
+      "start": 22.32,
+      "end": 22.41,
+      "mouth": "closed"
+    },
+    {
+      "start": 22.41,
+      "end": 23.4,
+      "mouth": "small"
+    },
+    {
+      "start": 23.4,
+      "end": 23.76,
+      "mouth": "closed"
+    },
+    {
+      "start": 23.76,
+      "end": 24.12,
+      "mouth": "small"
+    },
+    {
+      "start": 24.12,
+      "end": 24.21,
+      "mouth": "wide"
+    },
+    {
+      "start": 24.21,
+      "end": 24.57,
+      "mouth": "small"
+    },
+    {
+      "start": 24.57,
+      "end": 24.66,
+      "mouth": "wide"
+    },
+    {
+      "start": 24.66,
+      "end": 24.84,
+      "mouth": "small"
+    },
+    {
+      "start": 24.84,
+      "end": 24.93,
+      "mouth": "closed"
+    },
+    {
+      "start": 24.93,
+      "end": 25.56,
+      "mouth": "small"
+    },
+    {
+      "start": 25.56,
+      "end": 26.01,
+      "mouth": "closed"
+    },
+    {
+      "start": 26.01,
+      "end": 26.73,
+      "mouth": "small"
+    },
+    {
+      "start": 26.73,
+      "end": 26.82,
+      "mouth": "closed"
+    },
+    {
+      "start": 26.82,
+      "end": 27.0,
+      "mouth": "small"
+    },
+    {
+      "start": 27.0,
+      "end": 27.09,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.09,
+      "end": 27.27,
+      "mouth": "small"
+    },
+    {
+      "start": 27.27,
+      "end": 27.72,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.72,
+      "end": 27.81,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.81,
+      "end": 28.26,
+      "mouth": "small"
+    },
+    {
+      "start": 28.26,
+      "end": 28.53,
+      "mouth": "closed"
+    },
+    {
+      "start": 28.53,
+      "end": 28.62,
+      "mouth": "wide"
+    },
+    {
+      "start": 28.62,
+      "end": 28.71,
+      "mouth": "closed"
+    },
+    {
+      "start": 28.71,
+      "end": 28.8,
+      "mouth": "small"
+    },
+    {
+      "start": 28.8,
+      "end": 28.89,
+      "mouth": "closed"
+    },
+    {
+      "start": 28.89,
+      "end": 28.98,
+      "mouth": "small"
+    },
+    {
+      "start": 28.98,
+      "end": 29.16,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.16,
+      "end": 29.25,
+      "mouth": "closed"
+    },
+    {
+      "start": 29.25,
+      "end": 29.79,
+      "mouth": "small"
+    },
+    {
+      "start": 29.79,
+      "end": 30.33,
+      "mouth": "closed"
+    },
+    {
+      "start": 30.33,
+      "end": 30.51,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.51,
+      "end": 30.78,
+      "mouth": "small"
+    },
+    {
+      "start": 30.78,
+      "end": 30.87,
+      "mouth": "closed"
+    },
+    {
+      "start": 30.87,
+      "end": 31.41,
+      "mouth": "small"
+    },
+    {
+      "start": 31.41,
+      "end": 31.77,
+      "mouth": "closed"
+    },
+    {
+      "start": 31.77,
+      "end": 31.86,
+      "mouth": "small"
+    },
+    {
+      "start": 31.86,
+      "end": 31.95,
+      "mouth": "closed"
+    },
+    {
+      "start": 31.95,
+      "end": 32.22,
+      "mouth": "wide"
+    },
+    {
+      "start": 32.22,
+      "end": 32.31,
+      "mouth": "small"
+    },
+    {
+      "start": 32.31,
+      "end": 32.58,
+      "mouth": "wide"
+    },
+    {
+      "start": 32.58,
+      "end": 32.67,
+      "mouth": "small"
+    },
+    {
+      "start": 32.67,
+      "end": 32.85,
+      "mouth": "wide"
+    },
+    {
+      "start": 32.85,
+      "end": 33.39,
+      "mouth": "small"
+    },
+    {
+      "start": 33.39,
+      "end": 33.48,
+      "mouth": "closed"
+    },
+    {
+      "start": 33.48,
+      "end": 33.75,
+      "mouth": "small"
+    },
+    {
+      "start": 33.75,
+      "end": 34.02,
+      "mouth": "closed"
+    },
+    {
+      "start": 34.02,
+      "end": 34.56,
+      "mouth": "small"
+    },
+    {
+      "start": 34.56,
+      "end": 34.83,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.83,
+      "end": 35.19,
+      "mouth": "small"
+    },
+    {
+      "start": 35.19,
+      "end": 35.37,
+      "mouth": "closed"
+    },
+    {
+      "start": 35.37,
+      "end": 35.46,
+      "mouth": "small"
+    },
+    {
+      "start": 35.46,
+      "end": 35.55,
+      "mouth": "wide"
+    },
+    {
+      "start": 35.55,
+      "end": 35.91,
+      "mouth": "small"
+    },
+    {
+      "start": 35.91,
+      "end": 36.0,
+      "mouth": "closed"
+    },
+    {
+      "start": 36.0,
+      "end": 36.36,
+      "mouth": "small"
+    },
+    {
+      "start": 36.36,
+      "end": 36.45,
+      "mouth": "closed"
+    },
+    {
+      "start": 36.45,
+      "end": 36.63,
+      "mouth": "wide"
+    },
+    {
+      "start": 36.63,
+      "end": 36.81,
+      "mouth": "small"
+    },
+    {
+      "start": 36.81,
+      "end": 36.9,
+      "mouth": "wide"
+    },
+    {
+      "start": 36.9,
+      "end": 37.17,
+      "mouth": "small"
+    },
+    {
+      "start": 37.17,
+      "end": 37.26,
+      "mouth": "wide"
+    },
+    {
+      "start": 37.26,
+      "end": 37.53,
+      "mouth": "small"
+    },
+    {
+      "start": 37.53,
+      "end": 37.62,
+      "mouth": "closed"
+    },
+    {
+      "start": 37.62,
+      "end": 37.71,
+      "mouth": "small"
+    },
+    {
+      "start": 37.71,
+      "end": 37.8,
+      "mouth": "wide"
+    },
+    {
+      "start": 37.8,
+      "end": 37.89,
+      "mouth": "small"
+    },
+    {
+      "start": 37.89,
+      "end": 38.16,
+      "mouth": "closed"
+    },
+    {
+      "start": 38.16,
+      "end": 38.34,
+      "mouth": "small"
+    },
+    {
+      "start": 38.34,
+      "end": 38.43,
+      "mouth": "wide"
+    },
+    {
+      "start": 38.43,
+      "end": 38.79,
+      "mouth": "small"
+    },
+    {
+      "start": 38.79,
+      "end": 38.88,
+      "mouth": "closed"
+    },
+    {
+      "start": 38.88,
+      "end": 39.06,
+      "mouth": "wide"
+    },
+    {
+      "start": 39.06,
+      "end": 39.24,
+      "mouth": "small"
+    },
+    {
+      "start": 39.24,
+      "end": 39.33,
+      "mouth": "closed"
+    },
+    {
+      "start": 39.33,
+      "end": 39.51,
+      "mouth": "small"
+    },
+    {
+      "start": 39.51,
+      "end": 39.69,
+      "mouth": "wide"
+    },
+    {
+      "start": 39.69,
+      "end": 40.05,
+      "mouth": "small"
+    },
+    {
+      "start": 40.05,
+      "end": 40.14,
+      "mouth": "closed"
+    },
+    {
+      "start": 40.14,
+      "end": 40.32,
+      "mouth": "small"
+    },
+    {
+      "start": 40.32,
+      "end": 40.77,
+      "mouth": "closed"
+    },
+    {
+      "start": 40.77,
+      "end": 41.04,
+      "mouth": "small"
+    },
+    {
+      "start": 41.04,
+      "end": 41.13,
+      "mouth": "wide"
+    },
+    {
+      "start": 41.13,
+      "end": 41.22,
+      "mouth": "small"
+    },
+    {
+      "start": 41.22,
+      "end": 41.31,
+      "mouth": "wide"
+    },
+    {
+      "start": 41.31,
+      "end": 41.58,
+      "mouth": "small"
+    },
+    {
+      "start": 41.58,
+      "end": 41.94,
+      "mouth": "wide"
+    },
+    {
+      "start": 41.94,
+      "end": 42.57,
+      "mouth": "small"
+    },
+    {
+      "start": 42.57,
+      "end": 43.29,
+      "mouth": "closed"
+    }
+  ],
+  "word_timeline": [
+    {
+      "word": "2",
+      "start": 0.0,
+      "end": 0.6800000071525574
+    },
+    {
+      "word": "All",
+      "start": 0.8600000143051147,
+      "end": 1.100000023841858
+    },
+    {
+      "word": "wheel",
+      "start": 1.100000023841858,
+      "end": 1.2599999904632568
+    },
+    {
+      "word": "drive",
+      "start": 1.2599999904632568,
+      "end": 1.6200000047683716
+    },
+    {
+      "word": "luxury",
+      "start": 1.6200000047683716,
+      "end": 2.0399999618530273
+    },
+    {
+      "word": "sedans",
+      "start": 2.0399999618530273,
+      "end": 2.319999933242798
+    },
+    {
+      "word": "under",
+      "start": 2.319999933242798,
+      "end": 2.6600000858306885
+    },
+    {
+      "word": "7",
+      "start": 2.6600000858306885,
+      "end": 3.0799999237060547
+    },
+    {
+      "word": "000",
+      "start": 3.0799999237060547,
+      "end": 3.0799999237060547
+    },
+    {
+      "word": "The",
+      "start": 3.5399999618530273,
+      "end": 3.700000047683716
+    },
+    {
+      "word": "2015",
+      "start": 3.700000047683716,
+      "end": 4.480000019073486
+    },
+    {
+      "word": "Jaguar",
+      "start": 4.480000019073486,
+      "end": 5.019999980926514
+    },
+    {
+      "word": "XF",
+      "start": 5.019999980926514,
+      "end": 5.539999961853027
+    },
+    {
+      "word": "and",
+      "start": 5.539999961853027,
+      "end": 5.880000114440918
+    },
+    {
+      "word": "the",
+      "start": 5.880000114440918,
+      "end": 6.199999809265137
+    },
+    {
+      "word": "2007",
+      "start": 6.199999809265137,
+      "end": 6.78000020980835
+    },
+    {
+      "word": "Infiniti",
+      "start": 6.78000020980835,
+      "end": 7.300000190734863
+    },
+    {
+      "word": "G35X",
+      "start": 7.300000190734863,
+      "end": 8.5600004196167
+    },
+    {
+      "word": "Put",
+      "start": 8.960000038146973,
+      "end": 9.020000457763672
+    },
+    {
+      "word": "them",
+      "start": 9.020000457763672,
+      "end": 9.199999809265137
+    },
+    {
+      "word": "side",
+      "start": 9.199999809265137,
+      "end": 9.460000038146973
+    },
+    {
+      "word": "by",
+      "start": 9.460000038146973,
+      "end": 9.680000305175781
+    },
+    {
+      "word": "side",
+      "start": 9.680000305175781,
+      "end": 9.899999618530273
+    },
+    {
+      "word": "and",
+      "start": 9.899999618530273,
+      "end": 10.119999885559082
+    },
+    {
+      "word": "you'd",
+      "start": 10.119999885559082,
+      "end": 10.300000190734863
+    },
+    {
+      "word": "think",
+      "start": 10.300000190734863,
+      "end": 10.479999542236328
+    },
+    {
+      "word": "the",
+      "start": 10.479999542236328,
+      "end": 10.920000076293945
+    },
+    {
+      "word": "Jag",
+      "start": 10.920000076293945,
+      "end": 10.920000076293945
+    },
+    {
+      "word": "would",
+      "start": 10.920000076293945,
+      "end": 11.100000381469727
+    },
+    {
+      "word": "be",
+      "start": 11.100000381469727,
+      "end": 11.220000267028809
+    },
+    {
+      "word": "the",
+      "start": 11.220000267028809,
+      "end": 11.479999542236328
+    },
+    {
+      "word": "splurge",
+      "start": 11.479999542236328,
+      "end": 11.819999694824219
+    },
+    {
+      "word": "The",
+      "start": 12.100000381469727,
+      "end": 12.34000015258789
+    },
+    {
+      "word": "Jag",
+      "start": 12.34000015258789,
+      "end": 12.5600004196167
+    },
+    {
+      "word": "goes",
+      "start": 12.5600004196167,
+      "end": 12.859999656677246
+    },
+    {
+      "word": "for",
+      "start": 12.859999656677246,
+      "end": 13.0600004196167
+    },
+    {
+      "word": "around",
+      "start": 13.0600004196167,
+      "end": 13.380000114440918
+    },
+    {
+      "word": "5",
+      "start": 13.380000114440918,
+      "end": 13.880000114440918
+    },
+    {
+      "word": "000",
+      "start": 13.880000114440918,
+      "end": 13.880000114440918
+    },
+    {
+      "word": "That's",
+      "start": 14.4399995803833,
+      "end": 14.739999771118164
+    },
+    {
+      "word": "less",
+      "start": 14.739999771118164,
+      "end": 14.979999542236328
+    },
+    {
+      "word": "money",
+      "start": 14.979999542236328,
+      "end": 15.279999732971191
+    },
+    {
+      "word": "for",
+      "start": 15.279999732971191,
+      "end": 15.479999542236328
+    },
+    {
+      "word": "more",
+      "start": 15.479999542236328,
+      "end": 15.800000190734863
+    },
+    {
+      "word": "power",
+      "start": 15.800000190734863,
+      "end": 16.079999923706055
+    },
+    {
+      "word": "340",
+      "start": 16.600000381469727,
+      "end": 17.200000762939453
+    },
+    {
+      "word": "horsepower",
+      "start": 17.200000762939453,
+      "end": 17.65999984741211
+    },
+    {
+      "word": "Just",
+      "start": 18.079999923706055,
+      "end": 18.3799991607666
+    },
+    {
+      "word": "check",
+      "start": 18.3799991607666,
+      "end": 18.579999923706055
+    },
+    {
+      "word": "those",
+      "start": 18.579999923706055,
+      "end": 18.920000076293945
+    },
+    {
+      "word": "coolant",
+      "start": 18.920000076293945,
+      "end": 19.200000762939453
+    },
+    {
+      "word": "pipes",
+      "start": 19.200000762939453,
+      "end": 19.440000534057617
+    },
+    {
+      "word": "under",
+      "start": 19.440000534057617,
+      "end": 19.780000686645508
+    },
+    {
+      "word": "the",
+      "start": 19.780000686645508,
+      "end": 19.959999084472656
+    },
+    {
+      "word": "supercharger",
+      "start": 19.959999084472656,
+      "end": 20.459999084472656
+    },
+    {
+      "word": "for",
+      "start": 20.459999084472656,
+      "end": 21.0
+    },
+    {
+      "word": "leaks",
+      "start": 21.0,
+      "end": 21.0
+    },
+    {
+      "word": "The",
+      "start": 21.15999984741211,
+      "end": 21.719999313354492
+    },
+    {
+      "word": "Infiniti",
+      "start": 21.719999313354492,
+      "end": 22.040000915527344
+    },
+    {
+      "word": "goes",
+      "start": 22.040000915527344,
+      "end": 22.31999969482422
+    },
+    {
+      "word": "for",
+      "start": 22.31999969482422,
+      "end": 22.559999465942383
+    },
+    {
+      "word": "around",
+      "start": 22.559999465942383,
+      "end": 22.899999618530273
+    },
+    {
+      "word": "6",
+      "start": 22.899999618530273,
+      "end": 23.260000228881836
+    },
+    {
+      "word": "000",
+      "start": 23.260000228881836,
+      "end": 23.280000686645508
+    },
+    {
+      "word": "That's",
+      "start": 23.780000686645508,
+      "end": 24.139999389648438
+    },
+    {
+      "word": "more",
+      "start": 24.139999389648438,
+      "end": 24.299999237060547
+    },
+    {
+      "word": "than",
+      "start": 24.299999237060547,
+      "end": 24.479999542236328
+    },
+    {
+      "word": "the",
+      "start": 24.479999542236328,
+      "end": 24.559999465942383
+    },
+    {
+      "word": "Jag",
+      "start": 24.559999465942383,
+      "end": 24.799999237060547
+    },
+    {
+      "word": "for",
+      "start": 24.799999237060547,
+      "end": 25.040000915527344
+    },
+    {
+      "word": "less",
+      "start": 25.040000915527344,
+      "end": 25.34000015258789
+    },
+    {
+      "word": "power",
+      "start": 25.34000015258789,
+      "end": 25.719999313354492
+    },
+    {
+      "word": "306",
+      "start": 26.299999237060547,
+      "end": 26.860000610351562
+    },
+    {
+      "word": "horsepower",
+      "start": 26.860000610351562,
+      "end": 27.280000686645508
+    },
+    {
+      "word": "On",
+      "start": 27.719999313354492,
+      "end": 27.940000534057617
+    },
+    {
+      "word": "these",
+      "start": 27.940000534057617,
+      "end": 28.260000228881836
+    },
+    {
+      "word": "have",
+      "start": 28.3799991607666,
+      "end": 28.719999313354492
+    },
+    {
+      "word": "the",
+      "start": 28.719999313354492,
+      "end": 28.940000534057617
+    },
+    {
+      "word": "oil",
+      "start": 28.940000534057617,
+      "end": 29.219999313354492
+    },
+    {
+      "word": "pressure",
+      "start": 29.219999313354492,
+      "end": 29.600000381469727
+    },
+    {
+      "word": "checked",
+      "start": 29.600000381469727,
+      "end": 29.920000076293945
+    },
+    {
+      "word": "Both",
+      "start": 30.31999969482422,
+      "end": 30.579999923706055
+    },
+    {
+      "word": "are",
+      "start": 30.579999923706055,
+      "end": 30.8799991607666
+    },
+    {
+      "word": "V6s",
+      "start": 30.8799991607666,
+      "end": 31.600000381469727
+    },
+    {
+      "word": "but",
+      "start": 31.600000381469727,
+      "end": 32.0
+    },
+    {
+      "word": "only",
+      "start": 32.0,
+      "end": 32.2599983215332
+    },
+    {
+      "word": "the",
+      "start": 32.2599983215332,
+      "end": 32.5
+    },
+    {
+      "word": "Jaguar",
+      "start": 32.5,
+      "end": 32.86000061035156
+    },
+    {
+      "word": "has",
+      "start": 32.86000061035156,
+      "end": 33.060001373291016
+    },
+    {
+      "word": "a",
+      "start": 33.060001373291016,
+      "end": 33.2599983215332
+    },
+    {
+      "word": "supercharger",
+      "start": 33.2599983215332,
+      "end": 33.720001220703125
+    },
+    {
+      "word": "It's",
+      "start": 33.939998626708984,
+      "end": 34.29999923706055
+    },
+    {
+      "word": "the",
+      "start": 34.29999923706055,
+      "end": 34.52000045776367
+    },
+    {
+      "word": "smaller",
+      "start": 34.52000045776367,
+      "end": 34.84000015258789
+    },
+    {
+      "word": "engine",
+      "start": 34.84000015258789,
+      "end": 35.18000030517578
+    },
+    {
+      "word": "yet",
+      "start": 35.29999923706055,
+      "end": 35.540000915527344
+    },
+    {
+      "word": "it",
+      "start": 35.540000915527344,
+      "end": 35.70000076293945
+    },
+    {
+      "word": "makes",
+      "start": 35.70000076293945,
+      "end": 35.86000061035156
+    },
+    {
+      "word": "332",
+      "start": 35.86000061035156,
+      "end": 36.86000061035156
+    },
+    {
+      "word": "pound",
+      "start": 36.86000061035156,
+      "end": 37.380001068115234
+    },
+    {
+      "word": "feet",
+      "start": 37.380001068115234,
+      "end": 37.5
+    },
+    {
+      "word": "of",
+      "start": 37.5,
+      "end": 37.939998626708984
+    },
+    {
+      "word": "torque",
+      "start": 37.939998626708984,
+      "end": 37.939998626708984
+    },
+    {
+      "word": "against",
+      "start": 37.939998626708984,
+      "end": 38.52000045776367
+    },
+    {
+      "word": "the",
+      "start": 38.52000045776367,
+      "end": 38.81999969482422
+    },
+    {
+      "word": "Infiniti's",
+      "start": 38.81999969482422,
+      "end": 39.439998626708984
+    },
+    {
+      "word": "268",
+      "start": 39.439998626708984,
+      "end": 40.459999084472656
+    },
+    {
+      "word": "If",
+      "start": 40.52000045776367,
+      "end": 41.0
+    },
+    {
+      "word": "you",
+      "start": 41.0,
+      "end": 41.18000030517578
+    },
+    {
+      "word": "had",
+      "start": 41.18000030517578,
+      "end": 41.34000015258789
+    },
+    {
+      "word": "to",
+      "start": 41.34000015258789,
+      "end": 41.720001220703125
+    },
+    {
+      "word": "drive",
+      "start": 41.720001220703125,
+      "end": 41.779998779296875
+    },
+    {
+      "word": "one",
+      "start": 41.779998779296875,
+      "end": 42.060001373291016
+    },
+    {
+      "word": "home",
+      "start": 42.060001373291016,
+      "end": 42.220001220703125
+    },
+    {
+      "word": "tonight",
+      "start": 42.220001220703125,
+      "end": 42.5
+    },
+    {
+      "word": "which",
+      "start": 42.5,
+      "end": 42.540000915527344
+    },
+    {
+      "word": "one",
+      "start": 42.540000915527344,
+      "end": 42.540000915527344
+    },
+    {
+      "word": "would",
+      "start": 42.540000915527344,
+      "end": 42.540000915527344
+    },
+    {
+      "word": "you",
+      "start": 42.540000915527344,
+      "end": 42.540000915527344
+    },
+    {
+      "word": "pick",
+      "start": 42.540000915527344,
+      "end": 42.540000915527344
+    },
+    {
+      "word": "Transcribed",
+      "start": 42.720001220703125,
+      "end": 42.79999923706055
+    },
+    {
+      "word": "by",
+      "start": 42.79999923706055,
+      "end": 42.79999923706055
+    },
+    {
+      "word": "https://otter",
+      "start": 42.79999923706055,
+      "end": 42.84000015258789
+    },
+    {
+      "word": "ai",
+      "start": 42.84000015258789,
+      "end": 42.84000015258789
+    }
+  ],
+  "word_alignment_failed": null,
+  "media": [
+    {
+      "path": "images/_compare/scene-00-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-01-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-02-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-03-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-04-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    }
+  ],
+  "photo_sections": []
+}
