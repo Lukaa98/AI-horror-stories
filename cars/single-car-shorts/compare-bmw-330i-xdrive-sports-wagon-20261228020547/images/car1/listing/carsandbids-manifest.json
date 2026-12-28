@@ -1,0 +1,216 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-28T02:10:22.134Z",
+  "query": "2015 Volvo V60 T6 R Design Platinum",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/rjAQvJO7/2015-volvo-v60-t6-r-design-platinum",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/rjAQvJO7/2015-volvo-v60-t6-r-design-platinum",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 225,
+      "sale_price": 20500,
+      "sale_type": "sold",
+      "page_title": "2015 Volvo V60 T6 R-Design Platinum"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/rjAQvJO7/2015-volvo-v60-t6-r-design-platinum",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 20500,
+    "sale_type": "sold",
+    "page_title": "2015 Volvo V60 T6 R-Design Platinum",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "detail": 2,
+    "exterior": 217,
+    "interior": 8
+  },
+  "candidate_sections": {
+    "Highlights": 2,
+    "Sold after to": 1,
+    "Pinned Comments": 1,
+    "Comments & Bids": 20,
+    "2015 Volvo V60 T6 R-Design Platinum": 188,
+    "exterior": 13
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c34cb0e8ba095615078d513c3481fde9b13560a5/photos/VolvoV60T6RDesignPlatinum2015008.jpg?t=179666692705",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 Volvo V60 T6 R-Design Platinum",
+      "width": 2080,
+      "height": 1387,
+      "bytes": 403119
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c34cb0e8ba095615078d513c3481fde9b13560a5/photos/VolvoV60T6RDesignPlatinum2015055.jpg?t=179666692705",
+      "labels": [
+        "interior"
+      ],
+      "section": "2015 Volvo V60 T6 R-Design Platinum",
+      "width": 512,
+      "height": 341,
+      "bytes": 263787
+    },
+    {
+      "path": "detail-03.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/c34cb0e8ba095615078d513c3481fde9b13560a5/photos/rjBgmkGp-xlaOWHk.jpeg",
+      "labels": [
+        "detail",
+        "exterior"
+      ],
+      "section": "Highlights",
+      "width": 80,
+      "height": 80,
+      "bytes": 532609
+    },
+    {
+      "path": "exterior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c34cb0e8ba095615078d513c3481fde9b13560a5/photos/VolvoV60T6RDesignPlatinum2015013.jpg?t=179666692705",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 Volvo V60 T6 R-Design Platinum",
+      "width": 2080,
+      "height": 1387,
+      "bytes": 282740
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c34cb0e8ba095615078d513c3481fde9b13560a5/photos/VolvoV60T6RDesignPlatinum2015094.jpg?t=179666692705",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 Volvo V60 T6 R-Design Platinum",
+      "width": 2080,
+      "height": 1387,
+      "bytes": 399722
+    },
+    {
+      "path": "exterior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c34cb0e8ba095615078d513c3481fde9b13560a5/photos/VolvoV60T6RDesignPlatinum2015053.jpg?t=179666692705",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 Volvo V60 T6 R-Design Platinum",
+      "width": 2080,
+      "height": 1387,
+      "bytes": 415634
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c34cb0e8ba095615078d513c3481fde9b13560a5/photos/VolvoV60T6RDesignPlatinum2015065.jpg?t=179666692705",
+      "labels": [
+        "interior"
+      ],
+      "section": "2015 Volvo V60 T6 R-Design Platinum",
+      "width": 512,
+      "height": 341,
+      "bytes": 290689
+    },
+    {
+      "path": "interior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c34cb0e8ba095615078d513c3481fde9b13560a5/photos/VolvoV60T6RDesignPlatinum2015068.jpg?t=179666692705",
+      "labels": [
+        "interior"
+      ],
+      "section": "2015 Volvo V60 T6 R-Design Platinum",
+      "width": 512,
+      "height": 341,
+      "bytes": 236882
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c34cb0e8ba095615078d513c3481fde9b13560a5/photos/VolvoV60T6RDesignPlatinum2015001.jpg?t=179666692705",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 Volvo V60 T6 R-Design Platinum",
+      "width": 512,
+      "height": 341,
+      "bytes": 382136
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c34cb0e8ba095615078d513c3481fde9b13560a5/photos/VolvoV60T6RDesignPlatinum2015007.jpg?t=179666692705",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 Volvo V60 T6 R-Design Platinum",
+      "width": 512,
+      "height": 341,
+      "bytes": 429112
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c34cb0e8ba095615078d513c3481fde9b13560a5/photos/VolvoV60T6RDesignPlatinum2015004.jpg?t=179666692705",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 Volvo V60 T6 R-Design Platinum",
+      "width": 512,
+      "height": 341,
+      "bytes": 389235
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c34cb0e8ba095615078d513c3481fde9b13560a5/photos/VolvoV60T6RDesignPlatinum2015023.jpg?t=179666692705",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 Volvo V60 T6 R-Design Platinum",
+      "width": 512,
+      "height": 341,
+      "bytes": 361206
+    },
+    {
+      "path": "exterior-13.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c34cb0e8ba095615078d513c3481fde9b13560a5/photos/VolvoV60T6RDesignPlatinum2015021.jpg?t=179666692705",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 Volvo V60 T6 R-Design Platinum",
+      "width": null,
+      "height": null,
+      "bytes": 319722
+    },
+    {
+      "path": "exterior-14.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c34cb0e8ba095615078d513c3481fde9b13560a5/photos/VolvoV60T6RDesignPlatinum2015006.jpg?t=179666692705",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2015 Volvo V60 T6 R-Design Platinum",
+      "width": null,
+      "height": null,
+      "bytes": 448336
+    }
+  ],
+  "videos": []
+}
