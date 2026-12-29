@@ -1,0 +1,1675 @@
+{
+  "compare": {
+    "cars": [
+      {
+        "label": "2000 Mazda MX 5 Miata LS",
+        "url": "https://carsandbids.com/auctions/rxnLN7V3/2000-mazda-mx-5-miata-ls",
+        "worth": "$5,700"
+      },
+      {
+        "label": "2006 BMW 330CI Convertible",
+        "url": "https://carsandbids.com/auctions/9Xx2zjJz/2006-bmw-330ci-convertible",
+        "worth": "$4,500"
+      }
+    ],
+    "theme": "Two drop-tops under six grand: Miata or BMW?"
+  },
+  "compare_specs": {
+    "cars": [
+      "MAZDA",
+      "BMW"
+    ],
+    "rows": [
+      {
+        "field": "horsepower",
+        "title": "Power",
+        "values": [
+          "140 hp",
+          "225 hp"
+        ]
+      },
+      {
+        "field": "zero_to_sixty",
+        "title": "0-60",
+        "values": [
+          "",
+          "6.9s"
+        ]
+      },
+      {
+        "field": "price",
+        "title": "Price",
+        "values": [
+          "$6K",
+          "$4K"
+        ]
+      }
+    ]
+  },
+  "build_inputs": {
+    "cars": "{\"theme\": \"Two drop-tops under six grand: Miata or BMW?\", \"cars\": [{\"url\": \"https://carsandbids.com/auctions/rxnLN7V3/2000-mazda-mx-5-miata-ls\", \"label\": \"2000 Mazda MX 5 Miata LS\", \"worth\": \"$5,700\", \"notes\": \"\"}, {\"url\": \"https://carsandbids.com/auctions/9Xx2zjJz/2006-bmw-330ci-convertible\", \"label\": \"2006 BMW 330CI Convertible\", \"worth\": \"$4,500\", \"notes\": \"\"}]}",
+    "theme": "Two drop-tops under six grand: Miata or BMW?",
+    "voice": "onyx"
+  },
+  "title": "Two drop-tops under six grand: Miata or BMW?",
+  "youtube_title": "Miata vs. BMW: Which Drop-Top Would You Buy?",
+  "theme": "Two drop-tops under six grand: Miata or BMW?",
+  "cars": [
+    {
+      "label": "2000 Mazda MX-5 Miata LS",
+      "horsepower": 140,
+      "zero_to_sixty_seconds": null,
+      "price_today": "Around $6K",
+      "the_catch": "Check the rocker panels for rust."
+    },
+    {
+      "label": "2006 BMW 330Ci Convertible",
+      "horsepower": 225,
+      "zero_to_sixty_seconds": 6.9,
+      "price_today": "Around $4K",
+      "the_catch": "Check the coolant expansion tank for cracks."
+    }
+  ],
+  "scenes": [
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "Both Tops Go Down",
+      "narration": "The Mazda MX-5 Miata LS and the BMW 330Ci both lose the roof. Look at the proportions. One's a roadster, the other's a cruiser.",
+      "photo_label": null,
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": 1,
+      "headline": "The Miata Weighs Less",
+      "narration": "The Miata makes 140 horsepower, less than the BMW, but it's the lighter car. These go for around six grand. Check the rocker panels for rust.",
+      "photo_label": "2000 Mazda MX-5 Miata LS",
+      "stat_label": "Horsepower",
+      "stat_value": "140 hp",
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": 2,
+      "headline": "BMW Makes More Power",
+      "narration": "The BMW makes 225 horsepower and goes for around four grand. That's more power for less money than the Miata, but check the coolant expansion tank for cracks.",
+      "photo_label": "2006 BMW 330Ci Convertible",
+      "stat_label": "Horsepower",
+      "stat_value": "225 hp",
+      "stat_label_2": "0 - 60 mph (manual)",
+      "stat_value_2": "6.9 sec",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "interior",
+      "focus": null,
+      "headline": "BMW Has Rear Seats",
+      "narration": "Look behind the front seats. The Miata's cabin stops there, but the BMW has a back seat. You can bring more than one friend.",
+      "photo_label": null,
+      "stat_label": "Miata seating",
+      "stat_value": "2 seats",
+      "stat_label_2": "BMW seating",
+      "stat_value_2": "4 seats",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "One Gets the Keys",
+      "narration": "You've got a free Saturday and a full tank. Which one are you taking?",
+      "photo_label": null,
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    }
+  ],
+  "script": "The Mazda MX-5 Miata LS and the BMW 330Ci both lose the roof. Look at the proportions. One's a roadster, the other's a cruiser. The Miata makes 140 horsepower, less than the BMW, but it's the lighter car. These go for around six grand. Check the rocker panels for rust. The BMW makes 225 horsepower and goes for around four grand. That's more power for less money than the Miata, but check the coolant expansion tank for cracks. Look behind the front seats. The Miata's cabin stops there, but the BMW has a back seat. You can bring more than one friend. You've got a free Saturday and a full tank. Which one are you taking?",
+  "voice_preset": "onyx",
+  "tts_speed": null,
+  "narration": {
+    "engine": "gpt-audio",
+    "model": "gpt-audio",
+    "voice": "echo",
+    "pitch": {
+      "measured_hz": 168.42105263157896,
+      "result_hz": 168.42105263157896
+    },
+    "tts_speed": null
+  },
+  "target_duration_seconds": 45.0,
+  "normalized_audio_duration_seconds": 37.73,
+  "audio_path": "/home/runner/work/AI-horror-stories/AI-horror-stories/cars/single-car-shorts/compare-mazda-mx-5-miata-ls-20261229041337/narration.mp3",
+  "duration_seconds": 37.8,
+  "mouth_timeline": [
+    {
+      "start": 0.0,
+      "end": 0.45,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.45,
+      "end": 0.54,
+      "mouth": "wide"
+    },
+    {
+      "start": 0.54,
+      "end": 0.72,
+      "mouth": "small"
+    },
+    {
+      "start": 0.72,
+      "end": 0.99,
+      "mouth": "wide"
+    },
+    {
+      "start": 0.99,
+      "end": 1.17,
+      "mouth": "small"
+    },
+    {
+      "start": 1.17,
+      "end": 1.35,
+      "mouth": "wide"
+    },
+    {
+      "start": 1.35,
+      "end": 1.44,
+      "mouth": "small"
+    },
+    {
+      "start": 1.44,
+      "end": 1.53,
+      "mouth": "closed"
+    },
+    {
+      "start": 1.53,
+      "end": 1.71,
+      "mouth": "wide"
+    },
+    {
+      "start": 1.71,
+      "end": 1.98,
+      "mouth": "small"
+    },
+    {
+      "start": 1.98,
+      "end": 2.25,
+      "mouth": "wide"
+    },
+    {
+      "start": 2.25,
+      "end": 2.34,
+      "mouth": "small"
+    },
+    {
+      "start": 2.34,
+      "end": 2.43,
+      "mouth": "wide"
+    },
+    {
+      "start": 2.43,
+      "end": 2.79,
+      "mouth": "small"
+    },
+    {
+      "start": 2.79,
+      "end": 2.97,
+      "mouth": "closed"
+    },
+    {
+      "start": 2.97,
+      "end": 3.6,
+      "mouth": "small"
+    },
+    {
+      "start": 3.6,
+      "end": 3.69,
+      "mouth": "wide"
+    },
+    {
+      "start": 3.69,
+      "end": 4.23,
+      "mouth": "small"
+    },
+    {
+      "start": 4.23,
+      "end": 4.32,
+      "mouth": "wide"
+    },
+    {
+      "start": 4.32,
+      "end": 4.68,
+      "mouth": "small"
+    },
+    {
+      "start": 4.68,
+      "end": 4.86,
+      "mouth": "wide"
+    },
+    {
+      "start": 4.86,
+      "end": 4.95,
+      "mouth": "small"
+    },
+    {
+      "start": 4.95,
+      "end": 5.04,
+      "mouth": "closed"
+    },
+    {
+      "start": 5.04,
+      "end": 5.13,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.13,
+      "end": 5.22,
+      "mouth": "small"
+    },
+    {
+      "start": 5.22,
+      "end": 5.31,
+      "mouth": "closed"
+    },
+    {
+      "start": 5.31,
+      "end": 5.76,
+      "mouth": "small"
+    },
+    {
+      "start": 5.76,
+      "end": 6.21,
+      "mouth": "closed"
+    },
+    {
+      "start": 6.21,
+      "end": 6.57,
+      "mouth": "small"
+    },
+    {
+      "start": 6.57,
+      "end": 6.66,
+      "mouth": "closed"
+    },
+    {
+      "start": 6.66,
+      "end": 6.75,
+      "mouth": "wide"
+    },
+    {
+      "start": 6.75,
+      "end": 6.93,
+      "mouth": "small"
+    },
+    {
+      "start": 6.93,
+      "end": 7.38,
+      "mouth": "closed"
+    },
+    {
+      "start": 7.38,
+      "end": 7.47,
+      "mouth": "small"
+    },
+    {
+      "start": 7.47,
+      "end": 7.56,
+      "mouth": "wide"
+    },
+    {
+      "start": 7.56,
+      "end": 7.65,
+      "mouth": "small"
+    },
+    {
+      "start": 7.65,
+      "end": 7.74,
+      "mouth": "wide"
+    },
+    {
+      "start": 7.74,
+      "end": 7.83,
+      "mouth": "small"
+    },
+    {
+      "start": 7.83,
+      "end": 7.92,
+      "mouth": "wide"
+    },
+    {
+      "start": 7.92,
+      "end": 8.1,
+      "mouth": "small"
+    },
+    {
+      "start": 8.1,
+      "end": 8.19,
+      "mouth": "wide"
+    },
+    {
+      "start": 8.19,
+      "end": 8.46,
+      "mouth": "closed"
+    },
+    {
+      "start": 8.46,
+      "end": 8.91,
+      "mouth": "small"
+    },
+    {
+      "start": 8.91,
+      "end": 9.0,
+      "mouth": "closed"
+    },
+    {
+      "start": 9.0,
+      "end": 9.27,
+      "mouth": "small"
+    },
+    {
+      "start": 9.27,
+      "end": 9.63,
+      "mouth": "closed"
+    },
+    {
+      "start": 9.63,
+      "end": 9.9,
+      "mouth": "small"
+    },
+    {
+      "start": 9.9,
+      "end": 10.08,
+      "mouth": "wide"
+    },
+    {
+      "start": 10.08,
+      "end": 10.71,
+      "mouth": "small"
+    },
+    {
+      "start": 10.71,
+      "end": 10.8,
+      "mouth": "closed"
+    },
+    {
+      "start": 10.8,
+      "end": 10.89,
+      "mouth": "small"
+    },
+    {
+      "start": 10.89,
+      "end": 10.98,
+      "mouth": "wide"
+    },
+    {
+      "start": 10.98,
+      "end": 11.07,
+      "mouth": "small"
+    },
+    {
+      "start": 11.07,
+      "end": 11.16,
+      "mouth": "wide"
+    },
+    {
+      "start": 11.16,
+      "end": 11.25,
+      "mouth": "small"
+    },
+    {
+      "start": 11.25,
+      "end": 11.34,
+      "mouth": "closed"
+    },
+    {
+      "start": 11.34,
+      "end": 11.52,
+      "mouth": "wide"
+    },
+    {
+      "start": 11.52,
+      "end": 11.61,
+      "mouth": "small"
+    },
+    {
+      "start": 11.61,
+      "end": 11.88,
+      "mouth": "closed"
+    },
+    {
+      "start": 11.88,
+      "end": 11.97,
+      "mouth": "small"
+    },
+    {
+      "start": 11.97,
+      "end": 12.06,
+      "mouth": "wide"
+    },
+    {
+      "start": 12.06,
+      "end": 12.69,
+      "mouth": "small"
+    },
+    {
+      "start": 12.69,
+      "end": 12.78,
+      "mouth": "wide"
+    },
+    {
+      "start": 12.78,
+      "end": 13.05,
+      "mouth": "small"
+    },
+    {
+      "start": 13.05,
+      "end": 13.23,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.23,
+      "end": 13.32,
+      "mouth": "small"
+    },
+    {
+      "start": 13.32,
+      "end": 13.41,
+      "mouth": "wide"
+    },
+    {
+      "start": 13.41,
+      "end": 13.5,
+      "mouth": "small"
+    },
+    {
+      "start": 13.5,
+      "end": 13.59,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.59,
+      "end": 13.68,
+      "mouth": "wide"
+    },
+    {
+      "start": 13.68,
+      "end": 13.86,
+      "mouth": "small"
+    },
+    {
+      "start": 13.86,
+      "end": 13.95,
+      "mouth": "wide"
+    },
+    {
+      "start": 13.95,
+      "end": 14.31,
+      "mouth": "small"
+    },
+    {
+      "start": 14.31,
+      "end": 14.76,
+      "mouth": "closed"
+    },
+    {
+      "start": 14.76,
+      "end": 14.85,
+      "mouth": "wide"
+    },
+    {
+      "start": 14.85,
+      "end": 14.94,
+      "mouth": "small"
+    },
+    {
+      "start": 14.94,
+      "end": 15.12,
+      "mouth": "wide"
+    },
+    {
+      "start": 15.12,
+      "end": 15.21,
+      "mouth": "small"
+    },
+    {
+      "start": 15.21,
+      "end": 15.3,
+      "mouth": "wide"
+    },
+    {
+      "start": 15.3,
+      "end": 15.39,
+      "mouth": "small"
+    },
+    {
+      "start": 15.39,
+      "end": 15.48,
+      "mouth": "wide"
+    },
+    {
+      "start": 15.48,
+      "end": 15.93,
+      "mouth": "small"
+    },
+    {
+      "start": 15.93,
+      "end": 16.02,
+      "mouth": "closed"
+    },
+    {
+      "start": 16.02,
+      "end": 16.29,
+      "mouth": "small"
+    },
+    {
+      "start": 16.29,
+      "end": 16.56,
+      "mouth": "closed"
+    },
+    {
+      "start": 16.56,
+      "end": 16.74,
+      "mouth": "small"
+    },
+    {
+      "start": 16.74,
+      "end": 16.83,
+      "mouth": "closed"
+    },
+    {
+      "start": 16.83,
+      "end": 16.92,
+      "mouth": "small"
+    },
+    {
+      "start": 16.92,
+      "end": 17.1,
+      "mouth": "wide"
+    },
+    {
+      "start": 17.1,
+      "end": 17.55,
+      "mouth": "small"
+    },
+    {
+      "start": 17.55,
+      "end": 17.64,
+      "mouth": "closed"
+    },
+    {
+      "start": 17.64,
+      "end": 18.09,
+      "mouth": "small"
+    },
+    {
+      "start": 18.09,
+      "end": 18.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.36,
+      "end": 18.63,
+      "mouth": "small"
+    },
+    {
+      "start": 18.63,
+      "end": 18.72,
+      "mouth": "wide"
+    },
+    {
+      "start": 18.72,
+      "end": 18.81,
+      "mouth": "small"
+    },
+    {
+      "start": 18.81,
+      "end": 18.9,
+      "mouth": "wide"
+    },
+    {
+      "start": 18.9,
+      "end": 19.35,
+      "mouth": "small"
+    },
+    {
+      "start": 19.35,
+      "end": 19.44,
+      "mouth": "closed"
+    },
+    {
+      "start": 19.44,
+      "end": 20.16,
+      "mouth": "small"
+    },
+    {
+      "start": 20.16,
+      "end": 20.25,
+      "mouth": "wide"
+    },
+    {
+      "start": 20.25,
+      "end": 20.7,
+      "mouth": "small"
+    },
+    {
+      "start": 20.7,
+      "end": 20.79,
+      "mouth": "wide"
+    },
+    {
+      "start": 20.79,
+      "end": 20.88,
+      "mouth": "small"
+    },
+    {
+      "start": 20.88,
+      "end": 21.06,
+      "mouth": "closed"
+    },
+    {
+      "start": 21.06,
+      "end": 21.24,
+      "mouth": "small"
+    },
+    {
+      "start": 21.24,
+      "end": 21.42,
+      "mouth": "wide"
+    },
+    {
+      "start": 21.42,
+      "end": 21.51,
+      "mouth": "closed"
+    },
+    {
+      "start": 21.51,
+      "end": 21.96,
+      "mouth": "small"
+    },
+    {
+      "start": 21.96,
+      "end": 22.05,
+      "mouth": "closed"
+    },
+    {
+      "start": 22.05,
+      "end": 22.14,
+      "mouth": "small"
+    },
+    {
+      "start": 22.14,
+      "end": 22.23,
+      "mouth": "wide"
+    },
+    {
+      "start": 22.23,
+      "end": 22.5,
+      "mouth": "small"
+    },
+    {
+      "start": 22.5,
+      "end": 22.86,
+      "mouth": "closed"
+    },
+    {
+      "start": 22.86,
+      "end": 23.04,
+      "mouth": "small"
+    },
+    {
+      "start": 23.04,
+      "end": 23.13,
+      "mouth": "closed"
+    },
+    {
+      "start": 23.13,
+      "end": 23.31,
+      "mouth": "small"
+    },
+    {
+      "start": 23.31,
+      "end": 23.4,
+      "mouth": "wide"
+    },
+    {
+      "start": 23.4,
+      "end": 23.58,
+      "mouth": "small"
+    },
+    {
+      "start": 23.58,
+      "end": 23.76,
+      "mouth": "wide"
+    },
+    {
+      "start": 23.76,
+      "end": 24.12,
+      "mouth": "small"
+    },
+    {
+      "start": 24.12,
+      "end": 24.21,
+      "mouth": "wide"
+    },
+    {
+      "start": 24.21,
+      "end": 25.2,
+      "mouth": "small"
+    },
+    {
+      "start": 25.2,
+      "end": 25.47,
+      "mouth": "closed"
+    },
+    {
+      "start": 25.47,
+      "end": 25.56,
+      "mouth": "small"
+    },
+    {
+      "start": 25.56,
+      "end": 25.65,
+      "mouth": "closed"
+    },
+    {
+      "start": 25.65,
+      "end": 25.83,
+      "mouth": "small"
+    },
+    {
+      "start": 25.83,
+      "end": 25.92,
+      "mouth": "closed"
+    },
+    {
+      "start": 25.92,
+      "end": 26.01,
+      "mouth": "small"
+    },
+    {
+      "start": 26.01,
+      "end": 26.1,
+      "mouth": "closed"
+    },
+    {
+      "start": 26.1,
+      "end": 27.18,
+      "mouth": "small"
+    },
+    {
+      "start": 27.18,
+      "end": 27.27,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.27,
+      "end": 27.36,
+      "mouth": "small"
+    },
+    {
+      "start": 27.36,
+      "end": 27.45,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.45,
+      "end": 27.63,
+      "mouth": "small"
+    },
+    {
+      "start": 27.63,
+      "end": 27.72,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.72,
+      "end": 27.81,
+      "mouth": "small"
+    },
+    {
+      "start": 27.81,
+      "end": 28.08,
+      "mouth": "closed"
+    },
+    {
+      "start": 28.08,
+      "end": 28.17,
+      "mouth": "small"
+    },
+    {
+      "start": 28.17,
+      "end": 28.26,
+      "mouth": "wide"
+    },
+    {
+      "start": 28.26,
+      "end": 28.8,
+      "mouth": "small"
+    },
+    {
+      "start": 28.8,
+      "end": 28.89,
+      "mouth": "closed"
+    },
+    {
+      "start": 28.89,
+      "end": 29.25,
+      "mouth": "small"
+    },
+    {
+      "start": 29.25,
+      "end": 29.34,
+      "mouth": "closed"
+    },
+    {
+      "start": 29.34,
+      "end": 29.43,
+      "mouth": "small"
+    },
+    {
+      "start": 29.43,
+      "end": 29.61,
+      "mouth": "closed"
+    },
+    {
+      "start": 29.61,
+      "end": 29.88,
+      "mouth": "small"
+    },
+    {
+      "start": 29.88,
+      "end": 30.06,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.06,
+      "end": 30.69,
+      "mouth": "small"
+    },
+    {
+      "start": 30.69,
+      "end": 30.78,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.78,
+      "end": 30.87,
+      "mouth": "small"
+    },
+    {
+      "start": 30.87,
+      "end": 30.96,
+      "mouth": "closed"
+    },
+    {
+      "start": 30.96,
+      "end": 31.23,
+      "mouth": "small"
+    },
+    {
+      "start": 31.23,
+      "end": 31.41,
+      "mouth": "closed"
+    },
+    {
+      "start": 31.41,
+      "end": 32.04,
+      "mouth": "small"
+    },
+    {
+      "start": 32.04,
+      "end": 32.13,
+      "mouth": "wide"
+    },
+    {
+      "start": 32.13,
+      "end": 32.22,
+      "mouth": "small"
+    },
+    {
+      "start": 32.22,
+      "end": 32.31,
+      "mouth": "wide"
+    },
+    {
+      "start": 32.31,
+      "end": 33.03,
+      "mouth": "small"
+    },
+    {
+      "start": 33.03,
+      "end": 33.39,
+      "mouth": "closed"
+    },
+    {
+      "start": 33.39,
+      "end": 33.75,
+      "mouth": "small"
+    },
+    {
+      "start": 33.75,
+      "end": 33.84,
+      "mouth": "wide"
+    },
+    {
+      "start": 33.84,
+      "end": 34.02,
+      "mouth": "small"
+    },
+    {
+      "start": 34.02,
+      "end": 34.29,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.29,
+      "end": 34.47,
+      "mouth": "small"
+    },
+    {
+      "start": 34.47,
+      "end": 34.56,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.56,
+      "end": 34.92,
+      "mouth": "small"
+    },
+    {
+      "start": 34.92,
+      "end": 35.19,
+      "mouth": "closed"
+    },
+    {
+      "start": 35.19,
+      "end": 35.37,
+      "mouth": "small"
+    },
+    {
+      "start": 35.37,
+      "end": 35.55,
+      "mouth": "wide"
+    },
+    {
+      "start": 35.55,
+      "end": 35.64,
+      "mouth": "small"
+    },
+    {
+      "start": 35.64,
+      "end": 35.73,
+      "mouth": "closed"
+    },
+    {
+      "start": 35.73,
+      "end": 35.82,
+      "mouth": "wide"
+    },
+    {
+      "start": 35.82,
+      "end": 36.0,
+      "mouth": "small"
+    },
+    {
+      "start": 36.0,
+      "end": 36.36,
+      "mouth": "wide"
+    },
+    {
+      "start": 36.36,
+      "end": 36.72,
+      "mouth": "small"
+    },
+    {
+      "start": 36.72,
+      "end": 36.81,
+      "mouth": "closed"
+    },
+    {
+      "start": 36.81,
+      "end": 36.9,
+      "mouth": "wide"
+    },
+    {
+      "start": 36.9,
+      "end": 37.17,
+      "mouth": "small"
+    },
+    {
+      "start": 37.17,
+      "end": 37.8,
+      "mouth": "closed"
+    }
+  ],
+  "word_timeline": [
+    {
+      "word": "The",
+      "start": 0.0,
+      "end": 0.6399999856948853
+    },
+    {
+      "word": "Mazda",
+      "start": 0.6399999856948853,
+      "end": 1.059999942779541
+    },
+    {
+      "word": "MX",
+      "start": 1.059999942779541,
+      "end": 1.4800000190734863
+    },
+    {
+      "word": "5",
+      "start": 1.4800000190734863,
+      "end": 1.8600000143051147
+    },
+    {
+      "word": "Miata",
+      "start": 1.8600000143051147,
+      "end": 2.2200000286102295
+    },
+    {
+      "word": "LS",
+      "start": 2.2200000286102295,
+      "end": 2.759999990463257
+    },
+    {
+      "word": "and",
+      "start": 2.759999990463257,
+      "end": 3.140000104904175
+    },
+    {
+      "word": "the",
+      "start": 3.140000104904175,
+      "end": 3.440000057220459
+    },
+    {
+      "word": "BMW",
+      "start": 3.440000057220459,
+      "end": 3.7799999713897705
+    },
+    {
+      "word": "330ci",
+      "start": 3.7799999713897705,
+      "end": 4.860000133514404
+    },
+    {
+      "word": "both",
+      "start": 4.860000133514404,
+      "end": 5.320000171661377
+    },
+    {
+      "word": "lose",
+      "start": 5.320000171661377,
+      "end": 5.5
+    },
+    {
+      "word": "the",
+      "start": 5.5,
+      "end": 5.920000076293945
+    },
+    {
+      "word": "roof",
+      "start": 5.920000076293945,
+      "end": 5.920000076293945
+    },
+    {
+      "word": "Look",
+      "start": 6.320000171661377,
+      "end": 6.340000152587891
+    },
+    {
+      "word": "at",
+      "start": 6.340000152587891,
+      "end": 6.460000038146973
+    },
+    {
+      "word": "the",
+      "start": 6.460000038146973,
+      "end": 6.599999904632568
+    },
+    {
+      "word": "proportions",
+      "start": 6.599999904632568,
+      "end": 6.940000057220459
+    },
+    {
+      "word": "One's",
+      "start": 7.619999885559082,
+      "end": 7.699999809265137
+    },
+    {
+      "word": "a",
+      "start": 7.699999809265137,
+      "end": 7.880000114440918
+    },
+    {
+      "word": "roadster",
+      "start": 7.880000114440918,
+      "end": 8.15999984741211
+    },
+    {
+      "word": "the",
+      "start": 8.399999618530273,
+      "end": 8.760000228881836
+    },
+    {
+      "word": "other's",
+      "start": 8.760000228881836,
+      "end": 8.899999618530273
+    },
+    {
+      "word": "a",
+      "start": 8.899999618530273,
+      "end": 9.300000190734863
+    },
+    {
+      "word": "cruiser",
+      "start": 9.300000190734863,
+      "end": 9.300000190734863
+    },
+    {
+      "word": "The",
+      "start": 9.680000305175781,
+      "end": 9.84000015258789
+    },
+    {
+      "word": "Miata",
+      "start": 9.84000015258789,
+      "end": 10.039999961853027
+    },
+    {
+      "word": "makes",
+      "start": 10.039999961853027,
+      "end": 10.300000190734863
+    },
+    {
+      "word": "140",
+      "start": 10.300000190734863,
+      "end": 11.020000457763672
+    },
+    {
+      "word": "horsepower",
+      "start": 11.020000457763672,
+      "end": 11.520000457763672
+    },
+    {
+      "word": "less",
+      "start": 11.960000038146973,
+      "end": 12.180000305175781
+    },
+    {
+      "word": "than",
+      "start": 12.180000305175781,
+      "end": 12.319999694824219
+    },
+    {
+      "word": "the",
+      "start": 12.319999694824219,
+      "end": 12.5600004196167
+    },
+    {
+      "word": "BMW",
+      "start": 12.5600004196167,
+      "end": 12.920000076293945
+    },
+    {
+      "word": "but",
+      "start": 13.100000381469727,
+      "end": 13.399999618530273
+    },
+    {
+      "word": "it's",
+      "start": 13.399999618530273,
+      "end": 13.5600004196167
+    },
+    {
+      "word": "the",
+      "start": 13.5600004196167,
+      "end": 13.819999694824219
+    },
+    {
+      "word": "lighter",
+      "start": 13.819999694824219,
+      "end": 14.100000381469727
+    },
+    {
+      "word": "car",
+      "start": 14.100000381469727,
+      "end": 14.420000076293945
+    },
+    {
+      "word": "These",
+      "start": 14.760000228881836,
+      "end": 14.960000038146973
+    },
+    {
+      "word": "go",
+      "start": 14.960000038146973,
+      "end": 15.180000305175781
+    },
+    {
+      "word": "for",
+      "start": 15.180000305175781,
+      "end": 15.319999694824219
+    },
+    {
+      "word": "around",
+      "start": 15.319999694824219,
+      "end": 15.699999809265137
+    },
+    {
+      "word": "6",
+      "start": 15.699999809265137,
+      "end": 16.040000915527344
+    },
+    {
+      "word": "000",
+      "start": 16.040000915527344,
+      "end": 16.040000915527344
+    },
+    {
+      "word": "Check",
+      "start": 16.559999465942383,
+      "end": 16.799999237060547
+    },
+    {
+      "word": "the",
+      "start": 16.799999237060547,
+      "end": 17.139999389648438
+    },
+    {
+      "word": "rocker",
+      "start": 17.139999389648438,
+      "end": 17.34000015258789
+    },
+    {
+      "word": "panels",
+      "start": 17.34000015258789,
+      "end": 17.520000457763672
+    },
+    {
+      "word": "for",
+      "start": 17.520000457763672,
+      "end": 18.1200008392334
+    },
+    {
+      "word": "rust",
+      "start": 18.1200008392334,
+      "end": 18.1200008392334
+    },
+    {
+      "word": "The",
+      "start": 18.3799991607666,
+      "end": 18.68000030517578
+    },
+    {
+      "word": "BMW",
+      "start": 18.68000030517578,
+      "end": 18.959999084472656
+    },
+    {
+      "word": "makes",
+      "start": 18.959999084472656,
+      "end": 19.31999969482422
+    },
+    {
+      "word": "225",
+      "start": 19.31999969482422,
+      "end": 20.360000610351562
+    },
+    {
+      "word": "horsepower",
+      "start": 20.360000610351562,
+      "end": 20.760000228881836
+    },
+    {
+      "word": "and",
+      "start": 20.760000228881836,
+      "end": 21.239999771118164
+    },
+    {
+      "word": "goes",
+      "start": 21.239999771118164,
+      "end": 21.459999084472656
+    },
+    {
+      "word": "for",
+      "start": 21.459999084472656,
+      "end": 21.6200008392334
+    },
+    {
+      "word": "around",
+      "start": 21.6200008392334,
+      "end": 22.059999465942383
+    },
+    {
+      "word": "4",
+      "start": 22.059999465942383,
+      "end": 22.420000076293945
+    },
+    {
+      "word": "000",
+      "start": 22.420000076293945,
+      "end": 22.420000076293945
+    },
+    {
+      "word": "That's",
+      "start": 22.760000228881836,
+      "end": 23.239999771118164
+    },
+    {
+      "word": "more",
+      "start": 23.239999771118164,
+      "end": 23.5
+    },
+    {
+      "word": "power",
+      "start": 23.5,
+      "end": 23.81999969482422
+    },
+    {
+      "word": "for",
+      "start": 23.81999969482422,
+      "end": 24.059999465942383
+    },
+    {
+      "word": "less",
+      "start": 24.059999465942383,
+      "end": 24.34000015258789
+    },
+    {
+      "word": "money",
+      "start": 24.34000015258789,
+      "end": 24.559999465942383
+    },
+    {
+      "word": "than",
+      "start": 24.559999465942383,
+      "end": 24.719999313354492
+    },
+    {
+      "word": "the",
+      "start": 24.719999313354492,
+      "end": 25.1200008392334
+    },
+    {
+      "word": "Miata",
+      "start": 25.1200008392334,
+      "end": 25.139999389648438
+    },
+    {
+      "word": "but",
+      "start": 25.239999771118164,
+      "end": 25.65999984741211
+    },
+    {
+      "word": "check",
+      "start": 25.65999984741211,
+      "end": 25.920000076293945
+    },
+    {
+      "word": "the",
+      "start": 25.920000076293945,
+      "end": 26.239999771118164
+    },
+    {
+      "word": "coolant",
+      "start": 26.239999771118164,
+      "end": 26.440000534057617
+    },
+    {
+      "word": "expansion",
+      "start": 26.440000534057617,
+      "end": 26.979999542236328
+    },
+    {
+      "word": "tank",
+      "start": 26.979999542236328,
+      "end": 27.200000762939453
+    },
+    {
+      "word": "for",
+      "start": 27.200000762939453,
+      "end": 27.780000686645508
+    },
+    {
+      "word": "cracks",
+      "start": 27.780000686645508,
+      "end": 27.780000686645508
+    },
+    {
+      "word": "Look",
+      "start": 28.100000381469727,
+      "end": 28.3799991607666
+    },
+    {
+      "word": "behind",
+      "start": 28.3799991607666,
+      "end": 28.719999313354492
+    },
+    {
+      "word": "the",
+      "start": 28.719999313354492,
+      "end": 28.940000534057617
+    },
+    {
+      "word": "front",
+      "start": 28.940000534057617,
+      "end": 29.139999389648438
+    },
+    {
+      "word": "seats",
+      "start": 29.139999389648438,
+      "end": 29.399999618530273
+    },
+    {
+      "word": "The",
+      "start": 29.399999618530273,
+      "end": 29.799999237060547
+    },
+    {
+      "word": "Miata's",
+      "start": 29.799999237060547,
+      "end": 30.260000228881836
+    },
+    {
+      "word": "cabin",
+      "start": 30.260000228881836,
+      "end": 30.520000457763672
+    },
+    {
+      "word": "stops",
+      "start": 30.520000457763672,
+      "end": 30.899999618530273
+    },
+    {
+      "word": "there",
+      "start": 30.899999618530273,
+      "end": 31.200000762939453
+    },
+    {
+      "word": "but",
+      "start": 31.479999542236328,
+      "end": 31.559999465942383
+    },
+    {
+      "word": "the",
+      "start": 31.559999465942383,
+      "end": 31.760000228881836
+    },
+    {
+      "word": "BMW",
+      "start": 31.760000228881836,
+      "end": 32.18000030517578
+    },
+    {
+      "word": "has",
+      "start": 32.18000030517578,
+      "end": 32.47999954223633
+    },
+    {
+      "word": "a",
+      "start": 32.47999954223633,
+      "end": 32.619998931884766
+    },
+    {
+      "word": "back",
+      "start": 32.619998931884766,
+      "end": 32.939998626708984
+    },
+    {
+      "word": "seat",
+      "start": 32.939998626708984,
+      "end": 33.13999938964844
+    },
+    {
+      "word": "You",
+      "start": 33.5,
+      "end": 33.560001373291016
+    },
+    {
+      "word": "can",
+      "start": 33.560001373291016,
+      "end": 33.7400016784668
+    },
+    {
+      "word": "bring",
+      "start": 33.7400016784668,
+      "end": 33.939998626708984
+    },
+    {
+      "word": "more",
+      "start": 33.939998626708984,
+      "end": 34.2400016784668
+    },
+    {
+      "word": "than",
+      "start": 34.2400016784668,
+      "end": 34.41999816894531
+    },
+    {
+      "word": "one",
+      "start": 34.41999816894531,
+      "end": 34.7400016784668
+    },
+    {
+      "word": "friend",
+      "start": 34.7400016784668,
+      "end": 34.939998626708984
+    },
+    {
+      "word": "You've",
+      "start": 35.29999923706055,
+      "end": 35.47999954223633
+    },
+    {
+      "word": "got",
+      "start": 35.47999954223633,
+      "end": 35.58000183105469
+    },
+    {
+      "word": "a",
+      "start": 35.58000183105469,
+      "end": 35.7599983215332
+    },
+    {
+      "word": "free",
+      "start": 35.7599983215332,
+      "end": 35.959999084472656
+    },
+    {
+      "word": "Saturday",
+      "start": 35.959999084472656,
+      "end": 36.29999923706055
+    },
+    {
+      "word": "and",
+      "start": 36.29999923706055,
+      "end": 36.63999938964844
+    },
+    {
+      "word": "a",
+      "start": 36.63999938964844,
+      "end": 36.86000061035156
+    },
+    {
+      "word": "full",
+      "start": 36.86000061035156,
+      "end": 37.0
+    },
+    {
+      "word": "tank",
+      "start": 37.0,
+      "end": 37.279998779296875
+    }
+  ],
+  "word_alignment_failed": null,
+  "media": [
+    {
+      "path": "images/_compare/scene-00-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-01-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-02-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-03-interior.png",
+      "type": "interior",
+      "category": "interior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-04-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    }
+  ],
+  "photo_sections": []
+}

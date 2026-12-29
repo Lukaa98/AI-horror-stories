@@ -1,0 +1,212 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-29T04:17:08.359Z",
+  "query": "2006 BMW 330CI Convertible",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/9Xx2zjJz/2006-bmw-330ci-convertible",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/9Xx2zjJz/2006-bmw-330ci-convertible",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 129,
+      "sale_price": 4500,
+      "sale_type": "sold",
+      "page_title": "2006 BMW 330Ci Convertible"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/9Xx2zjJz/2006-bmw-330ci-convertible",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 4500,
+    "sale_type": "sold",
+    "page_title": "2006 BMW 330Ci Convertible",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "exterior": 84,
+    "interior": 27,
+    "engine": 18
+  },
+  "candidate_sections": {
+    "Comments & Bids": 8,
+    "2006 BMW 330Ci Convertible": 112,
+    "exterior": 9
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/96e5ecbfc05c2b4bcd750b61718dbb6eb0a5c45c/photos/other/KPv1JGLo-czRnFic.jpeg?t=179703028572",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2006 BMW 330Ci Convertible",
+      "width": 2080,
+      "height": 2773,
+      "bytes": 783421
+    },
+    {
+      "path": "engine-02.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/96e5ecbfc05c2b4bcd750b61718dbb6eb0a5c45c/photos/mechanical/KPv1JGLo-m9Np0zj.jpeg?t=179703028572",
+      "labels": [
+        "engine"
+      ],
+      "section": "2006 BMW 330Ci Convertible",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 607983
+    },
+    {
+      "path": "interior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/KPv1JGLo-aQVEh3e/edit/xrlUc.jpg?t=179735563160",
+      "labels": [
+        "interior"
+      ],
+      "section": "2006 BMW 330Ci Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 333572
+    },
+    {
+      "path": "exterior-04.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/96e5ecbfc05c2b4bcd750b61718dbb6eb0a5c45c/photos/other/KPv1JGLo-6gEJ6xX.jpeg?t=179703028572",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2006 BMW 330Ci Convertible",
+      "width": 2080,
+      "height": 2773,
+      "bytes": 826893
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/KPv1JGLo-NBiecft/edit/urJnP.jpg?t=179735622045",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2006 BMW 330Ci Convertible",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 446867
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/KPv1JGLo-_3BS85R/edit/bzk9T.jpg?t=179735556577",
+      "labels": [
+        "interior"
+      ],
+      "section": "2006 BMW 330Ci Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 334323
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/KPv1JGLo--Zo1F2F/edit/tdFp1.jpg?t=179735558359",
+      "labels": [
+        "interior"
+      ],
+      "section": "2006 BMW 330Ci Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 226338
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/KPv1JGLo-vSDl5tm/edit/zIs9C.jpg?t=179735625116",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2006 BMW 330Ci Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 355325
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/KPv1JGLo-CA4HMfx/edit/FwvRL.jpg?t=179735627979",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2006 BMW 330Ci Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 572777
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/KPv1JGLo-xkg5dbC/edit/X9IvW.jpg?t=179735629733",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2006 BMW 330Ci Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 519376
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4822e9034b0b6b357b3f73fabdfc10e586c36f68/photos/KPv1JGLo-oMtPqAM/edit/kaHff.jpg?t=179735632205",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2006 BMW 330Ci Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 465528
+    },
+    {
+      "path": "engine-12.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/96e5ecbfc05c2b4bcd750b61718dbb6eb0a5c45c/photos/mechanical/KPv1JGLo-IwlIj5p.jpeg?t=179703028572",
+      "labels": [
+        "engine"
+      ],
+      "section": "2006 BMW 330Ci Convertible",
+      "width": null,
+      "height": null,
+      "bytes": 456949
+    },
+    {
+      "path": "engine-13.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/96e5ecbfc05c2b4bcd750b61718dbb6eb0a5c45c/photos/mechanical/KPv1JGLo-sc0yszK.jpeg?t=179703028572",
+      "labels": [
+        "engine"
+      ],
+      "section": "2006 BMW 330Ci Convertible",
+      "width": null,
+      "height": null,
+      "bytes": 486123
+    },
+    {
+      "path": "exterior-14.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/96e5ecbfc05c2b4bcd750b61718dbb6eb0a5c45c/photos/KPv1JGLo-2peJQnO.jpeg?t=179729008248",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2006 BMW 330Ci Convertible",
+      "width": null,
+      "height": null,
+      "bytes": 519676
+    }
+  ],
+  "videos": []
+}
