@@ -1,0 +1,211 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-29T21:55:10.639Z",
+  "query": "2022 Toyota 4RUNNER TRD PRO",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/30BQwWPV/2022-toyota-4runner-trd-pro",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/30BQwWPV/2022-toyota-4runner-trd-pro",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 114,
+      "sale_price": 35650,
+      "sale_type": "sold",
+      "page_title": "2022 Toyota 4Runner TRD Pro"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/30BQwWPV/2022-toyota-4runner-trd-pro",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 35650,
+    "sale_type": "sold",
+    "page_title": "2022 Toyota 4Runner TRD Pro",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "exterior": 106,
+    "interior": 8
+  },
+  "candidate_sections": {
+    "Comments & Bids": 15,
+    "2022 Toyota 4Runner TRD Pro": 86,
+    "exterior": 13
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/58eac579cd83246103cfe562bfd2004f4cb031a8/photos/application/s-3EmgLZ0.JPG?t=179527513347",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2022 Toyota 4Runner TRD Pro",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 383577
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c51905b0000b639a185eeb080dd879bf007f5604/photos/application/s-kaWvwlx/edit/QA-Zg.jpg?t=179724446679",
+      "labels": [
+        "interior"
+      ],
+      "section": "2022 Toyota 4Runner TRD Pro",
+      "width": 512,
+      "height": 341,
+      "bytes": 356351
+    },
+    {
+      "path": "exterior-03.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/58eac579cd83246103cfe562bfd2004f4cb031a8/photos/3OgxM7Jg-8O_GntN.jpeg?t=179703415862",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2022 Toyota 4Runner TRD Pro",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 522907
+    },
+    {
+      "path": "exterior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/58eac579cd83246103cfe562bfd2004f4cb031a8/photos/application/s-cP3FZdR.JPG?t=179527511660",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2022 Toyota 4Runner TRD Pro",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 495166
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c51905b0000b639a185eeb080dd879bf007f5604/photos/application/s-PrxbNPs/edit/uNqEr.jpg?t=179724377559",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2022 Toyota 4Runner TRD Pro",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 324652
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c51905b0000b639a185eeb080dd879bf007f5604/photos/application/s-cR4hlmX/edit/yYHde.jpg?t=179724386495",
+      "labels": [
+        "interior"
+      ],
+      "section": "2022 Toyota 4Runner TRD Pro",
+      "width": 512,
+      "height": 341,
+      "bytes": 261863
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c51905b0000b639a185eeb080dd879bf007f5604/photos/application/s-E4L-UIt/edit/eKYYe.jpg?t=179724388742",
+      "labels": [
+        "interior"
+      ],
+      "section": "2022 Toyota 4Runner TRD Pro",
+      "width": 512,
+      "height": 341,
+      "bytes": 242350
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c51905b0000b639a185eeb080dd879bf007f5604/photos/3OgxM7Jg-0pnuYGA/edit/sY8xD.jpg?t=179724410492",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2022 Toyota 4Runner TRD Pro",
+      "width": 512,
+      "height": 341,
+      "bytes": 424096
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c51905b0000b639a185eeb080dd879bf007f5604/photos/3OgxM7Jg-ZuTJndk/edit/b4eN7.jpg?t=179724547417",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2022 Toyota 4Runner TRD Pro",
+      "width": 512,
+      "height": 341,
+      "bytes": 418686
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c51905b0000b639a185eeb080dd879bf007f5604/photos/application/s-4kdL4MT/edit/BmdTF.jpg?t=179724397380",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2022 Toyota 4Runner TRD Pro",
+      "width": 512,
+      "height": 341,
+      "bytes": 430350
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/c51905b0000b639a185eeb080dd879bf007f5604/photos/application/s-G6dQprh/edit/BNo4j.jpg?t=179724407251",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2022 Toyota 4Runner TRD Pro",
+      "width": 512,
+      "height": 341,
+      "bytes": 391438
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/58eac579cd83246103cfe562bfd2004f4cb031a8/photos/application/s-2UMjUES.JPG?t=179527509075",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2022 Toyota 4Runner TRD Pro",
+      "width": null,
+      "height": null,
+      "bytes": 580412
+    },
+    {
+      "path": "exterior-13.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/58eac579cd83246103cfe562bfd2004f4cb031a8/photos/application/s-s5SL6eC.JPG?t=179527509142",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2022 Toyota 4Runner TRD Pro",
+      "width": null,
+      "height": null,
+      "bytes": 349690
+    },
+    {
+      "path": "exterior-14.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/58eac579cd83246103cfe562bfd2004f4cb031a8/photos/3OgxM7Jg-R4tqLxi.jpeg?t=179703415862",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2022 Toyota 4Runner TRD Pro",
+      "width": null,
+      "height": null,
+      "bytes": 495069
+    }
+  ],
+  "videos": []
+}

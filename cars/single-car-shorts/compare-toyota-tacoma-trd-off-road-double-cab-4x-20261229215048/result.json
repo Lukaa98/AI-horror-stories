@@ -1,0 +1,1575 @@
+{
+  "compare": {
+    "cars": [
+      {
+        "label": "2024 Toyota Tacoma TRD OFF Road Double CAB 4X4",
+        "url": "https://carsandbids.com/auctions/rNQkxo8k/2024-toyota-tacoma-trd-off-road-double-cab-4x4",
+        "worth": "$37,500"
+      },
+      {
+        "label": "2022 Toyota 4RUNNER TRD PRO",
+        "url": "https://carsandbids.com/auctions/30BQwWPV/2022-toyota-4runner-trd-pro",
+        "worth": "$35,650"
+      }
+    ],
+    "theme": "Is the Tacoma TRD Off-Road hybrid worth paying a little more for than the 4Runner TRD Pro?"
+  },
+  "compare_specs": {
+    "cars": [
+      "TACOMA",
+      "4RUNNER"
+    ],
+    "rows": [
+      {
+        "field": "horsepower",
+        "title": "Power",
+        "values": [
+          "326 hp",
+          "270 hp"
+        ]
+      },
+      {
+        "field": "zero_to_sixty",
+        "title": "0-60",
+        "values": [
+          "7.6s",
+          "7.7s"
+        ]
+      },
+      {
+        "field": "price",
+        "title": "Price",
+        "values": [
+          "$38K",
+          "$36K"
+        ]
+      }
+    ]
+  },
+  "build_inputs": {
+    "cars": "{\"theme\": \"Would you spend $36K on a 4Runner TRD Pro or stretch another $1,850 for a Tacoma TRD Off-Road?\", \"cars\": [{\"url\": \"https://carsandbids.com/auctions/rNQkxo8k/2024-toyota-tacoma-trd-off-road-double-cab-4x4\", \"label\": \"2024 Toyota Tacoma TRD OFF Road Double CAB 4X4\", \"worth\": \"$37,500\", \"notes\": \"\"}, {\"url\": \"https://carsandbids.com/auctions/30BQwWPV/2022-toyota-4runner-trd-pro\", \"label\": \"2022 Toyota 4RUNNER TRD PRO\", \"worth\": \"$35,650\", \"notes\": \"\"}]}",
+    "theme": "Would you spend $36K on a 4Runner TRD Pro or stretch another $1,850 for a Tacoma TRD Off-Road?",
+    "voice": "onyx"
+  },
+  "title": "Is the Tacoma TRD Off-Road hybrid worth paying a little more for than the 4Runner TRD Pro?",
+  "youtube_title": "$36K 4Runner TRD Pro vs. $38K Tacoma TRD Off-Road",
+  "theme": "Is the Tacoma TRD Off-Road hybrid worth paying a little more for than the 4Runner TRD Pro?",
+  "cars": [
+    {
+      "label": "2024 Toyota Tacoma TRD Off-Road Double Cab 4x4 i-FORCE MAX",
+      "horsepower": 326,
+      "zero_to_sixty_seconds": 7.6,
+      "price_today": "$38K",
+      "the_catch": "The hybrid battery takes up space under the rear seat."
+    },
+    {
+      "label": "2022 Toyota 4Runner TRD Pro",
+      "horsepower": 270,
+      "zero_to_sixty_seconds": 7.7,
+      "price_today": "$36K",
+      "the_catch": "It costs less up front but gets 17 mpg combined to the Tacoma hybrid's 23."
+    }
+  ],
+  "scenes": [
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "The Truck Costs More",
+      "narration": "The Tacoma TRD Off-Road gives you a pickup bed. The 4Runner TRD Pro keeps your gear inside. Same trail, but is the truck worth paying more for?",
+      "photo_label": "Exterior comparison",
+      "stat_label": "Tacoma",
+      "stat_value": "~$38K",
+      "stat_label_2": "4Runner",
+      "stat_value_2": "~$36K",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "interior",
+      "focus": 1,
+      "headline": "The Battery Takes Space",
+      "narration": "At around thirty-eight grand, the hybrid Tacoma makes 326 horsepower, more than the 4Runner. The catch? Its battery takes up the space under the rear seat.",
+      "photo_label": "Tacoma rear cabin",
+      "stat_label": "Combined power",
+      "stat_value": "326 hp",
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": 2,
+      "headline": "It Burns More Gas",
+      "narration": "The 4Runner makes 270 horsepower and goes for around thirty-six grand. It's cheaper up front, but it'll burn more gas than the Tacoma.",
+      "photo_label": "4Runner exterior",
+      "stat_label": "Power",
+      "stat_value": "270 hp",
+      "stat_label_2": "EPA combined",
+      "stat_value_2": "17 mpg",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": null,
+      "headline": "The Hybrid Barely Leads",
+      "narration": "Stock, that's a turbo four with electric assist against a naturally aspirated V6. All that extra Tacoma power barely gives it an edge to sixty.",
+      "photo_label": "Stock powertrain comparison",
+      "stat_label": "Tacoma tested 0 - 60",
+      "stat_value": "7.6 sec",
+      "stat_label_2": "4Runner tested 0 - 60",
+      "stat_value_2": "7.7 sec",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "Only One Gets Packed",
+      "narration": "You're leaving for a week in the mountains. Which one are you taking?",
+      "photo_label": null,
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    }
+  ],
+  "script": "The Tacoma TRD Off-Road gives you a pickup bed. The 4Runner TRD Pro keeps your gear inside. Same trail, but is the truck worth paying more for? At around thirty-eight grand, the hybrid Tacoma makes 326 horsepower, more than the 4Runner. The catch? Its battery takes up the space under the rear seat. The 4Runner makes 270 horsepower and goes for around thirty-six grand. It's cheaper up front, but it'll burn more gas than the Tacoma. Stock, that's a turbo four with electric assist against a naturally aspirated V6. All that extra Tacoma power barely gives it an edge to sixty. You're leaving for a week in the mountains. Which one are you taking?",
+  "voice_preset": "onyx",
+  "tts_speed": null,
+  "narration": {
+    "engine": "gpt-audio",
+    "model": "gpt-audio",
+    "voice": "echo",
+    "pitch": {
+      "measured_hz": 137.93103448275863,
+      "result_hz": 137.93103448275863
+    },
+    "tts_speed": null
+  },
+  "target_duration_seconds": 45.0,
+  "normalized_audio_duration_seconds": 38.248,
+  "audio_path": "/home/runner/work/AI-horror-stories/AI-horror-stories/cars/single-car-shorts/compare-toyota-tacoma-trd-off-road-double-cab-4x-20261229215048/narration.mp3",
+  "duration_seconds": 38.25,
+  "mouth_timeline": [
+    {
+      "start": 0.0,
+      "end": 0.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.36,
+      "end": 0.72,
+      "mouth": "small"
+    },
+    {
+      "start": 0.72,
+      "end": 0.99,
+      "mouth": "wide"
+    },
+    {
+      "start": 0.99,
+      "end": 1.26,
+      "mouth": "small"
+    },
+    {
+      "start": 1.26,
+      "end": 1.35,
+      "mouth": "wide"
+    },
+    {
+      "start": 1.35,
+      "end": 1.71,
+      "mouth": "small"
+    },
+    {
+      "start": 1.71,
+      "end": 1.8,
+      "mouth": "closed"
+    },
+    {
+      "start": 1.8,
+      "end": 1.98,
+      "mouth": "small"
+    },
+    {
+      "start": 1.98,
+      "end": 2.07,
+      "mouth": "closed"
+    },
+    {
+      "start": 2.07,
+      "end": 2.16,
+      "mouth": "small"
+    },
+    {
+      "start": 2.16,
+      "end": 2.25,
+      "mouth": "wide"
+    },
+    {
+      "start": 2.25,
+      "end": 2.61,
+      "mouth": "small"
+    },
+    {
+      "start": 2.61,
+      "end": 3.33,
+      "mouth": "closed"
+    },
+    {
+      "start": 3.33,
+      "end": 3.42,
+      "mouth": "small"
+    },
+    {
+      "start": 3.42,
+      "end": 3.51,
+      "mouth": "closed"
+    },
+    {
+      "start": 3.51,
+      "end": 3.87,
+      "mouth": "wide"
+    },
+    {
+      "start": 3.87,
+      "end": 4.05,
+      "mouth": "small"
+    },
+    {
+      "start": 4.05,
+      "end": 4.14,
+      "mouth": "closed"
+    },
+    {
+      "start": 4.14,
+      "end": 4.32,
+      "mouth": "small"
+    },
+    {
+      "start": 4.32,
+      "end": 4.41,
+      "mouth": "wide"
+    },
+    {
+      "start": 4.41,
+      "end": 4.59,
+      "mouth": "small"
+    },
+    {
+      "start": 4.59,
+      "end": 4.68,
+      "mouth": "closed"
+    },
+    {
+      "start": 4.68,
+      "end": 4.86,
+      "mouth": "small"
+    },
+    {
+      "start": 4.86,
+      "end": 5.04,
+      "mouth": "closed"
+    },
+    {
+      "start": 5.04,
+      "end": 5.94,
+      "mouth": "small"
+    },
+    {
+      "start": 5.94,
+      "end": 6.39,
+      "mouth": "closed"
+    },
+    {
+      "start": 6.39,
+      "end": 6.48,
+      "mouth": "small"
+    },
+    {
+      "start": 6.48,
+      "end": 6.66,
+      "mouth": "wide"
+    },
+    {
+      "start": 6.66,
+      "end": 6.93,
+      "mouth": "small"
+    },
+    {
+      "start": 6.93,
+      "end": 7.2,
+      "mouth": "closed"
+    },
+    {
+      "start": 7.2,
+      "end": 7.47,
+      "mouth": "small"
+    },
+    {
+      "start": 7.47,
+      "end": 7.56,
+      "mouth": "wide"
+    },
+    {
+      "start": 7.56,
+      "end": 7.83,
+      "mouth": "small"
+    },
+    {
+      "start": 7.83,
+      "end": 7.92,
+      "mouth": "wide"
+    },
+    {
+      "start": 7.92,
+      "end": 8.01,
+      "mouth": "small"
+    },
+    {
+      "start": 8.01,
+      "end": 8.1,
+      "mouth": "closed"
+    },
+    {
+      "start": 8.1,
+      "end": 8.19,
+      "mouth": "wide"
+    },
+    {
+      "start": 8.19,
+      "end": 8.28,
+      "mouth": "small"
+    },
+    {
+      "start": 8.28,
+      "end": 8.37,
+      "mouth": "closed"
+    },
+    {
+      "start": 8.37,
+      "end": 8.91,
+      "mouth": "small"
+    },
+    {
+      "start": 8.91,
+      "end": 9.0,
+      "mouth": "wide"
+    },
+    {
+      "start": 9.0,
+      "end": 9.09,
+      "mouth": "small"
+    },
+    {
+      "start": 9.09,
+      "end": 9.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 9.36,
+      "end": 9.45,
+      "mouth": "small"
+    },
+    {
+      "start": 9.45,
+      "end": 9.54,
+      "mouth": "wide"
+    },
+    {
+      "start": 9.54,
+      "end": 9.72,
+      "mouth": "small"
+    },
+    {
+      "start": 9.72,
+      "end": 9.81,
+      "mouth": "closed"
+    },
+    {
+      "start": 9.81,
+      "end": 9.9,
+      "mouth": "wide"
+    },
+    {
+      "start": 9.9,
+      "end": 9.99,
+      "mouth": "small"
+    },
+    {
+      "start": 9.99,
+      "end": 10.08,
+      "mouth": "wide"
+    },
+    {
+      "start": 10.08,
+      "end": 10.17,
+      "mouth": "small"
+    },
+    {
+      "start": 10.17,
+      "end": 10.26,
+      "mouth": "closed"
+    },
+    {
+      "start": 10.26,
+      "end": 10.44,
+      "mouth": "small"
+    },
+    {
+      "start": 10.44,
+      "end": 10.8,
+      "mouth": "closed"
+    },
+    {
+      "start": 10.8,
+      "end": 10.98,
+      "mouth": "small"
+    },
+    {
+      "start": 10.98,
+      "end": 11.07,
+      "mouth": "wide"
+    },
+    {
+      "start": 11.07,
+      "end": 11.7,
+      "mouth": "small"
+    },
+    {
+      "start": 11.7,
+      "end": 11.88,
+      "mouth": "closed"
+    },
+    {
+      "start": 11.88,
+      "end": 12.24,
+      "mouth": "small"
+    },
+    {
+      "start": 12.24,
+      "end": 12.33,
+      "mouth": "closed"
+    },
+    {
+      "start": 12.33,
+      "end": 12.96,
+      "mouth": "small"
+    },
+    {
+      "start": 12.96,
+      "end": 13.05,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.05,
+      "end": 13.23,
+      "mouth": "small"
+    },
+    {
+      "start": 13.23,
+      "end": 13.5,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.5,
+      "end": 13.68,
+      "mouth": "small"
+    },
+    {
+      "start": 13.68,
+      "end": 13.86,
+      "mouth": "wide"
+    },
+    {
+      "start": 13.86,
+      "end": 14.4,
+      "mouth": "small"
+    },
+    {
+      "start": 14.4,
+      "end": 14.94,
+      "mouth": "closed"
+    },
+    {
+      "start": 14.94,
+      "end": 15.39,
+      "mouth": "small"
+    },
+    {
+      "start": 15.39,
+      "end": 15.66,
+      "mouth": "closed"
+    },
+    {
+      "start": 15.66,
+      "end": 15.75,
+      "mouth": "small"
+    },
+    {
+      "start": 15.75,
+      "end": 15.84,
+      "mouth": "closed"
+    },
+    {
+      "start": 15.84,
+      "end": 16.74,
+      "mouth": "small"
+    },
+    {
+      "start": 16.74,
+      "end": 16.83,
+      "mouth": "closed"
+    },
+    {
+      "start": 16.83,
+      "end": 17.82,
+      "mouth": "small"
+    },
+    {
+      "start": 17.82,
+      "end": 18.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.36,
+      "end": 18.45,
+      "mouth": "small"
+    },
+    {
+      "start": 18.45,
+      "end": 18.54,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.54,
+      "end": 18.81,
+      "mouth": "wide"
+    },
+    {
+      "start": 18.81,
+      "end": 20.16,
+      "mouth": "small"
+    },
+    {
+      "start": 20.16,
+      "end": 20.25,
+      "mouth": "closed"
+    },
+    {
+      "start": 20.25,
+      "end": 20.52,
+      "mouth": "small"
+    },
+    {
+      "start": 20.52,
+      "end": 20.7,
+      "mouth": "closed"
+    },
+    {
+      "start": 20.7,
+      "end": 20.88,
+      "mouth": "small"
+    },
+    {
+      "start": 20.88,
+      "end": 21.06,
+      "mouth": "wide"
+    },
+    {
+      "start": 21.06,
+      "end": 21.51,
+      "mouth": "small"
+    },
+    {
+      "start": 21.51,
+      "end": 21.6,
+      "mouth": "closed"
+    },
+    {
+      "start": 21.6,
+      "end": 22.32,
+      "mouth": "small"
+    },
+    {
+      "start": 22.32,
+      "end": 22.68,
+      "mouth": "closed"
+    },
+    {
+      "start": 22.68,
+      "end": 22.86,
+      "mouth": "small"
+    },
+    {
+      "start": 22.86,
+      "end": 22.95,
+      "mouth": "closed"
+    },
+    {
+      "start": 22.95,
+      "end": 23.22,
+      "mouth": "small"
+    },
+    {
+      "start": 23.22,
+      "end": 23.31,
+      "mouth": "wide"
+    },
+    {
+      "start": 23.31,
+      "end": 23.4,
+      "mouth": "closed"
+    },
+    {
+      "start": 23.4,
+      "end": 23.58,
+      "mouth": "small"
+    },
+    {
+      "start": 23.58,
+      "end": 23.76,
+      "mouth": "closed"
+    },
+    {
+      "start": 23.76,
+      "end": 24.12,
+      "mouth": "small"
+    },
+    {
+      "start": 24.12,
+      "end": 24.21,
+      "mouth": "closed"
+    },
+    {
+      "start": 24.21,
+      "end": 24.3,
+      "mouth": "wide"
+    },
+    {
+      "start": 24.3,
+      "end": 24.75,
+      "mouth": "small"
+    },
+    {
+      "start": 24.75,
+      "end": 24.84,
+      "mouth": "wide"
+    },
+    {
+      "start": 24.84,
+      "end": 24.93,
+      "mouth": "small"
+    },
+    {
+      "start": 24.93,
+      "end": 25.02,
+      "mouth": "closed"
+    },
+    {
+      "start": 25.02,
+      "end": 25.2,
+      "mouth": "small"
+    },
+    {
+      "start": 25.2,
+      "end": 25.29,
+      "mouth": "closed"
+    },
+    {
+      "start": 25.29,
+      "end": 25.65,
+      "mouth": "small"
+    },
+    {
+      "start": 25.65,
+      "end": 25.92,
+      "mouth": "closed"
+    },
+    {
+      "start": 25.92,
+      "end": 26.1,
+      "mouth": "small"
+    },
+    {
+      "start": 26.1,
+      "end": 26.19,
+      "mouth": "wide"
+    },
+    {
+      "start": 26.19,
+      "end": 26.28,
+      "mouth": "small"
+    },
+    {
+      "start": 26.28,
+      "end": 26.55,
+      "mouth": "closed"
+    },
+    {
+      "start": 26.55,
+      "end": 27.0,
+      "mouth": "small"
+    },
+    {
+      "start": 27.0,
+      "end": 27.18,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.18,
+      "end": 27.36,
+      "mouth": "small"
+    },
+    {
+      "start": 27.36,
+      "end": 27.54,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.54,
+      "end": 27.9,
+      "mouth": "small"
+    },
+    {
+      "start": 27.9,
+      "end": 27.99,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.99,
+      "end": 28.35,
+      "mouth": "small"
+    },
+    {
+      "start": 28.35,
+      "end": 28.44,
+      "mouth": "wide"
+    },
+    {
+      "start": 28.44,
+      "end": 28.53,
+      "mouth": "small"
+    },
+    {
+      "start": 28.53,
+      "end": 28.71,
+      "mouth": "closed"
+    },
+    {
+      "start": 28.71,
+      "end": 29.25,
+      "mouth": "small"
+    },
+    {
+      "start": 29.25,
+      "end": 29.34,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.34,
+      "end": 29.52,
+      "mouth": "small"
+    },
+    {
+      "start": 29.52,
+      "end": 29.61,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.61,
+      "end": 30.24,
+      "mouth": "small"
+    },
+    {
+      "start": 30.24,
+      "end": 30.33,
+      "mouth": "closed"
+    },
+    {
+      "start": 30.33,
+      "end": 30.6,
+      "mouth": "small"
+    },
+    {
+      "start": 30.6,
+      "end": 30.69,
+      "mouth": "closed"
+    },
+    {
+      "start": 30.69,
+      "end": 30.87,
+      "mouth": "small"
+    },
+    {
+      "start": 30.87,
+      "end": 31.14,
+      "mouth": "closed"
+    },
+    {
+      "start": 31.14,
+      "end": 31.23,
+      "mouth": "small"
+    },
+    {
+      "start": 31.23,
+      "end": 31.59,
+      "mouth": "wide"
+    },
+    {
+      "start": 31.59,
+      "end": 32.13,
+      "mouth": "small"
+    },
+    {
+      "start": 32.13,
+      "end": 32.22,
+      "mouth": "closed"
+    },
+    {
+      "start": 32.22,
+      "end": 32.85,
+      "mouth": "small"
+    },
+    {
+      "start": 32.85,
+      "end": 33.12,
+      "mouth": "closed"
+    },
+    {
+      "start": 33.12,
+      "end": 33.3,
+      "mouth": "wide"
+    },
+    {
+      "start": 33.3,
+      "end": 34.47,
+      "mouth": "small"
+    },
+    {
+      "start": 34.47,
+      "end": 35.01,
+      "mouth": "closed"
+    },
+    {
+      "start": 35.01,
+      "end": 35.1,
+      "mouth": "small"
+    },
+    {
+      "start": 35.1,
+      "end": 35.19,
+      "mouth": "wide"
+    },
+    {
+      "start": 35.19,
+      "end": 35.28,
+      "mouth": "small"
+    },
+    {
+      "start": 35.28,
+      "end": 35.37,
+      "mouth": "wide"
+    },
+    {
+      "start": 35.37,
+      "end": 35.64,
+      "mouth": "small"
+    },
+    {
+      "start": 35.64,
+      "end": 35.73,
+      "mouth": "wide"
+    },
+    {
+      "start": 35.73,
+      "end": 35.82,
+      "mouth": "small"
+    },
+    {
+      "start": 35.82,
+      "end": 35.91,
+      "mouth": "wide"
+    },
+    {
+      "start": 35.91,
+      "end": 36.0,
+      "mouth": "small"
+    },
+    {
+      "start": 36.0,
+      "end": 36.09,
+      "mouth": "wide"
+    },
+    {
+      "start": 36.09,
+      "end": 36.27,
+      "mouth": "small"
+    },
+    {
+      "start": 36.27,
+      "end": 36.9,
+      "mouth": "closed"
+    },
+    {
+      "start": 36.9,
+      "end": 36.99,
+      "mouth": "wide"
+    },
+    {
+      "start": 36.99,
+      "end": 37.17,
+      "mouth": "small"
+    },
+    {
+      "start": 37.17,
+      "end": 37.35,
+      "mouth": "wide"
+    },
+    {
+      "start": 37.35,
+      "end": 37.62,
+      "mouth": "small"
+    },
+    {
+      "start": 37.62,
+      "end": 38.25,
+      "mouth": "closed"
+    }
+  ],
+  "word_timeline": [
+    {
+      "word": "The",
+      "start": 0.0,
+      "end": 0.5199999809265137
+    },
+    {
+      "word": "Tacoma",
+      "start": 0.5199999809265137,
+      "end": 0.9800000190734863
+    },
+    {
+      "word": "TRD",
+      "start": 0.9800000190734863,
+      "end": 1.5800000429153442
+    },
+    {
+      "word": "Off",
+      "start": 1.5800000429153442,
+      "end": 1.899999976158142
+    },
+    {
+      "word": "Road",
+      "start": 1.899999976158142,
+      "end": 2.0399999618530273
+    },
+    {
+      "word": "gives",
+      "start": 2.0399999618530273,
+      "end": 2.2799999713897705
+    },
+    {
+      "word": "you",
+      "start": 2.2799999713897705,
+      "end": 2.440000057220459
+    },
+    {
+      "word": "a",
+      "start": 2.440000057220459,
+      "end": 2.5799999237060547
+    },
+    {
+      "word": "pickup",
+      "start": 2.5799999237060547,
+      "end": 2.740000009536743
+    },
+    {
+      "word": "bed",
+      "start": 2.740000009536743,
+      "end": 3.059999942779541
+    },
+    {
+      "word": "The",
+      "start": 3.4600000381469727,
+      "end": 3.740000009536743
+    },
+    {
+      "word": "4Runner",
+      "start": 3.740000009536743,
+      "end": 4.0
+    },
+    {
+      "word": "TRD",
+      "start": 4.0,
+      "end": 4.659999847412109
+    },
+    {
+      "word": "Pro",
+      "start": 4.659999847412109,
+      "end": 4.900000095367432
+    },
+    {
+      "word": "keeps",
+      "start": 4.900000095367432,
+      "end": 5.239999771118164
+    },
+    {
+      "word": "your",
+      "start": 5.239999771118164,
+      "end": 5.5
+    },
+    {
+      "word": "gear",
+      "start": 5.5,
+      "end": 5.619999885559082
+    },
+    {
+      "word": "inside",
+      "start": 5.619999885559082,
+      "end": 6.059999942779541
+    },
+    {
+      "word": "Same",
+      "start": 6.539999961853027,
+      "end": 6.679999828338623
+    },
+    {
+      "word": "trail",
+      "start": 6.679999828338623,
+      "end": 7.019999980926514
+    },
+    {
+      "word": "but",
+      "start": 7.139999866485596,
+      "end": 7.420000076293945
+    },
+    {
+      "word": "is",
+      "start": 7.420000076293945,
+      "end": 7.619999885559082
+    },
+    {
+      "word": "the",
+      "start": 7.619999885559082,
+      "end": 8.020000457763672
+    },
+    {
+      "word": "truck",
+      "start": 8.020000457763672,
+      "end": 8.020000457763672
+    },
+    {
+      "word": "worth",
+      "start": 8.020000457763672,
+      "end": 8.300000190734863
+    },
+    {
+      "word": "paying",
+      "start": 8.300000190734863,
+      "end": 8.579999923706055
+    },
+    {
+      "word": "more",
+      "start": 8.579999923706055,
+      "end": 8.819999694824219
+    },
+    {
+      "word": "for",
+      "start": 8.819999694824219,
+      "end": 9.039999961853027
+    },
+    {
+      "word": "At",
+      "start": 9.4399995803833,
+      "end": 9.5
+    },
+    {
+      "word": "around",
+      "start": 9.5,
+      "end": 9.779999732971191
+    },
+    {
+      "word": "38",
+      "start": 9.779999732971191,
+      "end": 10.279999732971191
+    },
+    {
+      "word": "000",
+      "start": 10.279999732971191,
+      "end": 10.279999732971191
+    },
+    {
+      "word": "the",
+      "start": 10.619999885559082,
+      "end": 10.960000038146973
+    },
+    {
+      "word": "hybrid",
+      "start": 10.960000038146973,
+      "end": 11.220000267028809
+    },
+    {
+      "word": "Tacoma",
+      "start": 11.220000267028809,
+      "end": 11.600000381469727
+    },
+    {
+      "word": "makes",
+      "start": 11.600000381469727,
+      "end": 11.819999694824219
+    },
+    {
+      "word": "326",
+      "start": 11.819999694824219,
+      "end": 12.800000190734863
+    },
+    {
+      "word": "horsepower",
+      "start": 12.800000190734863,
+      "end": 13.239999771118164
+    },
+    {
+      "word": "more",
+      "start": 13.800000190734863,
+      "end": 13.880000114440918
+    },
+    {
+      "word": "than",
+      "start": 13.880000114440918,
+      "end": 14.020000457763672
+    },
+    {
+      "word": "the",
+      "start": 14.020000457763672,
+      "end": 14.220000267028809
+    },
+    {
+      "word": "4Runner",
+      "start": 14.220000267028809,
+      "end": 14.600000381469727
+    },
+    {
+      "word": "The",
+      "start": 14.779999732971191,
+      "end": 15.100000381469727
+    },
+    {
+      "word": "catch",
+      "start": 15.100000381469727,
+      "end": 15.359999656677246
+    },
+    {
+      "word": "Its",
+      "start": 15.65999984741211,
+      "end": 15.859999656677246
+    },
+    {
+      "word": "battery",
+      "start": 15.859999656677246,
+      "end": 16.18000030517578
+    },
+    {
+      "word": "takes",
+      "start": 16.18000030517578,
+      "end": 16.459999084472656
+    },
+    {
+      "word": "up",
+      "start": 16.459999084472656,
+      "end": 16.639999389648438
+    },
+    {
+      "word": "the",
+      "start": 16.639999389648438,
+      "end": 16.81999969482422
+    },
+    {
+      "word": "space",
+      "start": 16.81999969482422,
+      "end": 17.059999465942383
+    },
+    {
+      "word": "under",
+      "start": 17.059999465942383,
+      "end": 17.34000015258789
+    },
+    {
+      "word": "the",
+      "start": 17.34000015258789,
+      "end": 17.520000457763672
+    },
+    {
+      "word": "rear",
+      "start": 17.520000457763672,
+      "end": 17.760000228881836
+    },
+    {
+      "word": "seat",
+      "start": 17.760000228881836,
+      "end": 18.0
+    },
+    {
+      "word": "The",
+      "start": 18.31999969482422,
+      "end": 18.520000457763672
+    },
+    {
+      "word": "4Runner",
+      "start": 18.520000457763672,
+      "end": 18.920000076293945
+    },
+    {
+      "word": "makes",
+      "start": 18.920000076293945,
+      "end": 19.15999984741211
+    },
+    {
+      "word": "270",
+      "start": 19.15999984741211,
+      "end": 19.940000534057617
+    },
+    {
+      "word": "horsepower",
+      "start": 19.940000534057617,
+      "end": 20.420000076293945
+    },
+    {
+      "word": "and",
+      "start": 20.420000076293945,
+      "end": 20.8799991607666
+    },
+    {
+      "word": "goes",
+      "start": 20.8799991607666,
+      "end": 21.1200008392334
+    },
+    {
+      "word": "for",
+      "start": 21.1200008392334,
+      "end": 21.299999237060547
+    },
+    {
+      "word": "around",
+      "start": 21.299999237060547,
+      "end": 21.639999389648438
+    },
+    {
+      "word": "36",
+      "start": 21.639999389648438,
+      "end": 22.18000030517578
+    },
+    {
+      "word": "000",
+      "start": 22.18000030517578,
+      "end": 22.219999313354492
+    },
+    {
+      "word": "It's",
+      "start": 22.559999465942383,
+      "end": 23.0
+    },
+    {
+      "word": "cheaper",
+      "start": 23.0,
+      "end": 23.219999313354492
+    },
+    {
+      "word": "up",
+      "start": 23.219999313354492,
+      "end": 23.6200008392334
+    },
+    {
+      "word": "front",
+      "start": 23.6200008392334,
+      "end": 23.6200008392334
+    },
+    {
+      "word": "but",
+      "start": 23.700000762939453,
+      "end": 23.940000534057617
+    },
+    {
+      "word": "it'll",
+      "start": 23.940000534057617,
+      "end": 24.219999313354492
+    },
+    {
+      "word": "burn",
+      "start": 24.219999313354492,
+      "end": 24.399999618530273
+    },
+    {
+      "word": "more",
+      "start": 24.399999618530273,
+      "end": 24.739999771118164
+    },
+    {
+      "word": "gas",
+      "start": 24.739999771118164,
+      "end": 25.0
+    },
+    {
+      "word": "than",
+      "start": 25.0,
+      "end": 25.139999389648438
+    },
+    {
+      "word": "the",
+      "start": 25.139999389648438,
+      "end": 25.3799991607666
+    },
+    {
+      "word": "Tacoma",
+      "start": 25.3799991607666,
+      "end": 25.6200008392334
+    },
+    {
+      "word": "Stock",
+      "start": 25.6200008392334,
+      "end": 26.31999969482422
+    },
+    {
+      "word": "that's",
+      "start": 26.440000534057617,
+      "end": 26.799999237060547
+    },
+    {
+      "word": "a",
+      "start": 26.799999237060547,
+      "end": 27.020000457763672
+    },
+    {
+      "word": "Turbo",
+      "start": 27.020000457763672,
+      "end": 27.200000762939453
+    },
+    {
+      "word": "4",
+      "start": 27.200000762939453,
+      "end": 27.5
+    },
+    {
+      "word": "with",
+      "start": 27.5,
+      "end": 27.739999771118164
+    },
+    {
+      "word": "electric",
+      "start": 27.739999771118164,
+      "end": 28.139999389648438
+    },
+    {
+      "word": "assist",
+      "start": 28.139999389648438,
+      "end": 28.520000457763672
+    },
+    {
+      "word": "against",
+      "start": 28.520000457763672,
+      "end": 29.0
+    },
+    {
+      "word": "a",
+      "start": 29.0,
+      "end": 29.280000686645508
+    },
+    {
+      "word": "naturally",
+      "start": 29.280000686645508,
+      "end": 29.700000762939453
+    },
+    {
+      "word": "aspirated",
+      "start": 29.700000762939453,
+      "end": 30.239999771118164
+    },
+    {
+      "word": "V6",
+      "start": 30.239999771118164,
+      "end": 30.799999237060547
+    },
+    {
+      "word": "All",
+      "start": 31.239999771118164,
+      "end": 31.479999542236328
+    },
+    {
+      "word": "that",
+      "start": 31.479999542236328,
+      "end": 31.719999313354492
+    },
+    {
+      "word": "extra",
+      "start": 31.719999313354492,
+      "end": 32.119998931884766
+    },
+    {
+      "word": "Tacoma",
+      "start": 32.119998931884766,
+      "end": 32.439998626708984
+    },
+    {
+      "word": "power",
+      "start": 32.439998626708984,
+      "end": 32.900001525878906
+    },
+    {
+      "word": "barely",
+      "start": 32.900001525878906,
+      "end": 33.439998626708984
+    },
+    {
+      "word": "gives",
+      "start": 33.439998626708984,
+      "end": 33.70000076293945
+    },
+    {
+      "word": "it",
+      "start": 33.70000076293945,
+      "end": 33.81999969482422
+    },
+    {
+      "word": "an",
+      "start": 33.81999969482422,
+      "end": 33.959999084472656
+    },
+    {
+      "word": "edge",
+      "start": 33.959999084472656,
+      "end": 34.18000030517578
+    },
+    {
+      "word": "to",
+      "start": 34.18000030517578,
+      "end": 34.380001068115234
+    },
+    {
+      "word": "60",
+      "start": 34.380001068115234,
+      "end": 34.65999984741211
+    },
+    {
+      "word": "You're",
+      "start": 35.0,
+      "end": 35.2599983215332
+    },
+    {
+      "word": "leaving",
+      "start": 35.2599983215332,
+      "end": 35.47999954223633
+    },
+    {
+      "word": "for",
+      "start": 35.47999954223633,
+      "end": 35.720001220703125
+    },
+    {
+      "word": "a",
+      "start": 35.720001220703125,
+      "end": 35.959999084472656
+    },
+    {
+      "word": "week",
+      "start": 35.959999084472656,
+      "end": 35.959999084472656
+    },
+    {
+      "word": "in",
+      "start": 35.959999084472656,
+      "end": 36.060001373291016
+    },
+    {
+      "word": "the",
+      "start": 36.060001373291016,
+      "end": 36.560001373291016
+    },
+    {
+      "word": "mountains",
+      "start": 36.560001373291016,
+      "end": 36.560001373291016
+    },
+    {
+      "word": "Which",
+      "start": 36.900001525878906,
+      "end": 37.15999984741211
+    },
+    {
+      "word": "one",
+      "start": 37.15999984741211,
+      "end": 37.29999923706055
+    },
+    {
+      "word": "are",
+      "start": 37.29999923706055,
+      "end": 37.400001525878906
+    },
+    {
+      "word": "you",
+      "start": 37.400001525878906,
+      "end": 37.7599983215332
+    },
+    {
+      "word": "taking",
+      "start": 37.7599983215332,
+      "end": 37.7599983215332
+    }
+  ],
+  "word_alignment_failed": null,
+  "media": [
+    {
+      "path": "images/_compare/scene-00-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-01-interior.png",
+      "type": "interior",
+      "category": "interior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-02-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-03-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-04-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    }
+  ],
+  "photo_sections": []
+}
