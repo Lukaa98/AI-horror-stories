@@ -438,6 +438,60 @@ def choose_auctions(listings, covered, count=1, min_price=0, max_price=0):
 # near each other once the list is sorted by price.
 PLAN_CANDIDATES = 24
 
+# The bands the candidate list is spread across, cheapest first.
+#
+# A used-car auction page is mostly cheap cars, and the planner was shown
+# the first two dozen it could use in page order. After a hundred-odd
+# builds the cars still uncovered are the long tail, which is cheaper
+# still: across a fortnight the channel chose nothing between $4,500 and
+# $17,500 but one pair at $50,000, while the same pages carried an RS7,
+# an M5 Competition and a Range Rover nobody ever saw.
+#
+# Each band gets its turn before any band gets a second car, so an
+# expensive car reaches the planner whenever the page has one.
+PRICE_BANDS = ((0, 15_000), (15_000, 30_000), (30_000, 60_000),
+               (60_000, 120_000), (120_000, None))
+
+
+def price_band(price, bands=PRICE_BANDS):
+    """Which band a price falls in, or None when there is no price."""
+    if not price:
+        return None
+    for index, (low, high) in enumerate(bands):
+        if price >= low and (high is None or price < high):
+            return index
+    return None
+
+
+def spread_by_price(entries, count, bands=PRICE_BANDS):
+    """`count` of `entries`, taken a band at a time, order kept within each.
+
+    Round robin rather than a quota, because no page has five cars over
+    $120,000 and a quota would leave those places empty. A band that
+    runs out simply stops being asked, so a thin top end costs nothing
+    and a page with one Ferrari on it puts that Ferrari in front of the
+    planner.
+    """
+    if count <= 0:
+        return []
+    queues = {}
+    for entry in entries:
+        queues.setdefault(price_band(entry.get("price"), bands), []).append(entry)
+    # Priced bands in order, then the cars whose price the page did not
+    # state: those are worth showing, but not ahead of a known figure.
+    order = [band for band in range(len(bands)) if band in queues]
+    if None in queues:
+        order.append(None)
+    picked = []
+    while len(picked) < count and any(queues[band] for band in order):
+        for band in order:
+            if not queues[band]:
+                continue
+            picked.append(queues[band].pop(0))
+            if len(picked) >= count:
+                break
+    return picked
+
 PLAN_SCHEMA = {
     "type": "object", "additionalProperties": False,
     "required": ["mode", "cars", "theme", "why"],
@@ -457,8 +511,8 @@ PLAN_SCHEMA = {
 AUTO_BRIEF = """Choose ONE of:
 
   - mode "single": one car that carries a whole video on its own. The odd,
-    the cheap-and-surprising and the genuinely famous all work; a dull
-    car in the middle of the market does not.
+    the cheap-and-surprising, the genuinely famous and the seriously
+    expensive all work; a dull car in the middle of the market does not.
 
   - mode "compare": two or three cars that genuinely belong in the same
     video. Rivals people actually cross-shop -- a C63 against an M3 against
@@ -468,7 +522,13 @@ AUTO_BRIEF = """Choose ONE of:
 
 Pick a comparison ONLY when the cars truly belong together. Three unrelated
 cars in one video is worse than one good car on its own, because the viewer
-is given nothing to decide. If nothing on this list pairs up, choose single."""
+is given nothing to decide. If nothing on this list pairs up, choose single.
+
+Do not default to the cheapest cars on the list. The list is deliberately
+spread across the whole range, from a few thousand to a few hundred
+thousand, and the expensive end is as worth building as the bargain end:
+the money itself is a reason to watch. Choose on whether the car or the
+comparison is interesting, not on what it cost."""
 
 COMPARE_BRIEF = """Today is a comparison: answer with mode "compare" and three cars, or two
 if the list genuinely only supports two.
@@ -479,7 +539,11 @@ ways into a V8 -- or the same money buying very different things. They
 must be close enough that choosing between them is a real question.
 
 If nothing on this list pairs up well, still choose the closest three and
-say so in "why". The shape of today's video is already decided."""
+say so in "why". The shape of today's video is already decided.
+
+Do not default to the cheapest cars on the list. It is deliberately spread
+across the whole range, and two supercars against each other is as good a
+video as two hot hatches."""
 
 
 def plan_prompt(candidates, want="auto"):
@@ -633,8 +697,16 @@ def pick_from_auctions(listings_path, covered, count, min_price, max_price):
             + (f" ({payload['error']})" if payload.get("error") else "")
             + ". Nothing to build today.")
     print(f"[pick] {len(listings)} listing(s) on {payload.get('page')}.")
-    picked = choose_auctions(listings, covered, count=count,
+    # The whole page's worth of usable cars, then a spread across the
+    # price bands rather than the first `count` in page order.
+    usable = choose_auctions(listings, covered, count=len(listings),
                              min_price=min_price, max_price=max_price)
+    picked = spread_by_price(usable, count)
+    if picked:
+        shown = sorted(
+            {price_band(entry.get("price")) for entry in picked} - {None})
+        print(f"[pick] {len(usable)} usable, showing {len(picked)} across "
+              f"{len(shown)} price band(s).")
     if not picked:
         raise SystemExit(
             "[pick] Every car on that page is already built, or none is inside the price "

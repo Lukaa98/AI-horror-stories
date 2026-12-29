@@ -986,3 +986,71 @@ def test_the_planners_theme_never_carries_a_wide_dash():
     assert "–" not in plan["theme"] and "—" not in plan["theme"], plan["theme"]
     assert "–" not in plan["why"], plan["why"]
     assert "-" in plan["theme"]
+
+
+# ------------------------------------------- the whole range, not just cheap
+
+def test_the_candidate_list_spreads_across_the_price_range():
+    """A used-car auction page is mostly cheap cars, and the planner was
+    shown the first two dozen it could use in page order. Across a
+    fortnight the channel chose nothing between $4,500 and $17,500 but
+    one pair at $50,000, while the same pages carried an RS7, an M5
+    Competition and a Range Rover nobody ever saw."""
+    cheap = [{"price": 3000 + n * 100} for n in range(40)]
+    dear = [{"price": 45000}, {"price": 95000}, {"price": 250000}]
+    picked = daily_pick.spread_by_price(cheap + dear, 8)
+    bands = {daily_pick.price_band(entry["price"]) for entry in picked}
+    assert {2, 3, 4} <= bands, [entry["price"] for entry in picked]
+    # The expensive cars are reached early, not after thirty cheap ones.
+    assert picked[0]["price"] < 15000
+    assert any(entry["price"] >= 45000 for entry in picked[:4]), picked[:4]
+
+
+def test_a_thin_top_end_costs_nothing():
+    """No page has five cars over $120,000, and a quota per band would
+    leave those places empty instead of filling them with cars."""
+    entries = [{"price": 4000 + n * 10} for n in range(30)] + [{"price": 300000}]
+    picked = daily_pick.spread_by_price(entries, 10)
+    assert len(picked) == 10
+    assert any(entry["price"] == 300000 for entry in picked)
+
+
+def test_order_within_a_band_is_the_page_order():
+    """The page is ranked already; spreading reorders across bands, not
+    within one."""
+    entries = [{"price": 5000}, {"price": 6000}, {"price": 7000}]
+    picked = daily_pick.spread_by_price(entries, 3)
+    assert [entry["price"] for entry in picked] == [5000, 6000, 7000]
+
+
+def test_cars_with_no_stated_price_come_after_the_priced_ones():
+    """Worth showing, but not ahead of a known figure."""
+    entries = [{"price": None}, {"price": None}, {"price": 9000}, {"price": 40000}]
+    picked = daily_pick.spread_by_price(entries, 4)
+    assert [entry["price"] for entry in picked][:2] == [9000, 40000]
+
+
+def test_spreading_never_invents_or_drops_a_car():
+    entries = [{"price": p} for p in (1000, 20000, 70000, None)]
+    picked = daily_pick.spread_by_price(entries, 99)
+    assert sorted((e["price"] or 0) for e in picked) == [0, 1000, 20000, 70000]
+    assert daily_pick.spread_by_price(entries, 0) == []
+    assert daily_pick.spread_by_price([], 5) == []
+
+
+@pytest.mark.parametrize("price,band", [
+    (5_000, 0), (14_999, 0), (15_000, 1), (29_999, 1), (30_000, 2),
+    (59_999, 2), (60_000, 3), (119_999, 3), (120_000, 4), (2_000_000, 4),
+    (None, None), (0, None),
+])
+def test_the_bands_cover_the_money_without_a_gap(price, band):
+    assert daily_pick.price_band(price) == band
+
+
+def test_the_planner_is_told_not_to_default_to_the_cheapest():
+    """The list is spread on purpose; the model has to know that, or it
+    reads a cheap car at the top as the recommendation."""
+    candidates = _candidates()
+    for brief in (daily_pick.plan_prompt(candidates),
+                  daily_pick.plan_prompt(candidates, want="compare")):
+        assert "Do not default to the cheapest" in brief
