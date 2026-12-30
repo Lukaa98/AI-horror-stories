@@ -1,0 +1,212 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-30T21:24:43.668Z",
+  "query": "1990 Porsche 911 Carrera Targa",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/KP7Yxq8k/1990-porsche-911-carrera-targa",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/KP7Yxq8k/1990-porsche-911-carrera-targa",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 221,
+      "sale_price": 80000,
+      "sale_type": "sold",
+      "page_title": "1990 Porsche 911 Carrera Targa"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/KP7Yxq8k/1990-porsche-911-carrera-targa",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 80000,
+    "sale_type": "sold",
+    "page_title": "1990 Porsche 911 Carrera Targa",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "exterior": 177,
+    "interior": 29,
+    "engine": 15
+  },
+  "candidate_sections": {
+    "Comments & Bids": 57,
+    "1990 Porsche 911 Carrera Targa": 151,
+    "exterior": 13
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/d84378c99725379d040ee28d6e4a323f90f8b68b/photos/exterior/KPLQ2ne7-WSrTdq7.jpg?t=179694525398",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1990 Porsche 911 Carrera Targa",
+      "width": 2080,
+      "height": 1448,
+      "bytes": 178505
+    },
+    {
+      "path": "engine-02.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/d84378c99725379d040ee28d6e4a323f90f8b68b/photos/mechanical/KPLQ2ne7-6_dtg6o.jpeg?t=179694582782",
+      "labels": [
+        "engine"
+      ],
+      "section": "1990 Porsche 911 Carrera Targa",
+      "width": null,
+      "height": null,
+      "bytes": 313874
+    },
+    {
+      "path": "interior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/interior/KPLQ2ne7-pL3Gjmk/edit/yA6Qt.jpg?t=179736487519",
+      "labels": [
+        "interior"
+      ],
+      "section": "1990 Porsche 911 Carrera Targa",
+      "width": 512,
+      "height": 341,
+      "bytes": 147308
+    },
+    {
+      "path": "exterior-04.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/d84378c99725379d040ee28d6e4a323f90f8b68b/photos/other/KPLQ2ne7-yWIRfGB.JPEG?t=179726520833",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1990 Porsche 911 Carrera Targa",
+      "width": 2080,
+      "height": 1387,
+      "bytes": 272880
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/other/KPLQ2ne7-wbmZEf_/edit/seCFn.jpg?t=179736436183",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1990 Porsche 911 Carrera Targa",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 252937
+    },
+    {
+      "path": "exterior-06.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/4615f7df60f9e7da8f33568c1727091ab1eb1c0d/photos/KPLQ2ne7-EStzhjwL5B.jpeg?t=179796569915",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1990 Porsche 911 Carrera Targa",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 280819
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/other/KPLQ2ne7-yGlWnTY/edit/HsQAZ.jpg?t=179737041187",
+      "labels": [
+        "interior"
+      ],
+      "section": "1990 Porsche 911 Carrera Targa",
+      "width": 512,
+      "height": 341,
+      "bytes": 169176
+    },
+    {
+      "path": "interior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/interior/KPLQ2ne7-qGGSCdu/edit/28Rf5.jpg?t=179736450798",
+      "labels": [
+        "interior"
+      ],
+      "section": "1990 Porsche 911 Carrera Targa",
+      "width": 512,
+      "height": 341,
+      "bytes": 80520
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/exterior/KPLQ2ne7-e__aA8f/edit/5KozA.jpg?t=179737074724",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1990 Porsche 911 Carrera Targa",
+      "width": 512,
+      "height": 341,
+      "bytes": 160672
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/other/KPLQ2ne7-PM61GnS/edit/Jvamk.jpg?t=179737083185",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1990 Porsche 911 Carrera Targa",
+      "width": 512,
+      "height": 341,
+      "bytes": 353998
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/other/KPLQ2ne7-e9UtJNn/edit/id3y4.jpg?t=179737086941",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1990 Porsche 911 Carrera Targa",
+      "width": 512,
+      "height": 341,
+      "bytes": 262397
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/exterior/KPLQ2ne7-o2KOzWZ/edit/FJS7Z.jpg?t=179737078438",
+      "labels": [
+        "exterior"
+      ],
+      "section": "1990 Porsche 911 Carrera Targa",
+      "width": 512,
+      "height": 341,
+      "bytes": 161184
+    },
+    {
+      "path": "engine-13.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/d84378c99725379d040ee28d6e4a323f90f8b68b/photos/mechanical/KPLQ2ne7-ZIYqgLY.jpeg?t=179694582782",
+      "labels": [
+        "engine"
+      ],
+      "section": "1990 Porsche 911 Carrera Targa",
+      "width": null,
+      "height": null,
+      "bytes": 385778
+    },
+    {
+      "path": "engine-14.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/d84378c99725379d040ee28d6e4a323f90f8b68b/photos/mechanical/KPLQ2ne7-6y_GhXq.jpeg?t=179694582782",
+      "labels": [
+        "engine"
+      ],
+      "section": "1990 Porsche 911 Carrera Targa",
+      "width": null,
+      "height": null,
+      "bytes": 671451
+    }
+  ],
+  "videos": []
+}
