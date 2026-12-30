@@ -1,0 +1,216 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-30T02:41:51.858Z",
+  "query": "2026 Porsche 911 Carrera 4S Coupe",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/9WbxzajB/2026-porsche-911-carrera-4s-coupe",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/9WbxzajB/2026-porsche-911-carrera-4s-coupe",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 106,
+      "sale_price": 138000,
+      "sale_type": "sold",
+      "page_title": "2026 Porsche 911 Carrera 4S Coupe"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/9WbxzajB/2026-porsche-911-carrera-4s-coupe",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 138000,
+    "sale_type": "sold",
+    "page_title": "2026 Porsche 911 Carrera 4S Coupe",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "detail": 2,
+    "exterior": 68,
+    "interior": 38
+  },
+  "candidate_sections": {
+    "Highlights": 2,
+    "Reserve not met, bid to": 1,
+    "Pinned Comments": 1,
+    "Comments & Bids": 14,
+    "2026 Porsche 911 Carrera 4S Coupe": 74,
+    "exterior": 14
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/7d5a6159af065bf98bd1be9090328a677e72ff31/photos/exterior/KdZJpDaj-EsiHAnM.jpeg?t=179726519546",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2026 Porsche 911 Carrera 4S Coupe",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 172325
+    },
+    {
+      "path": "interior-02.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/7d5a6159af065bf98bd1be9090328a677e72ff31/photos/interior/KdZJpDaj-g_5IkX2.jpeg?t=179726519546",
+      "labels": [
+        "interior"
+      ],
+      "section": "2026 Porsche 911 Carrera 4S Coupe",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 726152
+    },
+    {
+      "path": "detail-03.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/7d5a6159af065bf98bd1be9090328a677e72ff31/photos/37XxPLxD-93JBsOV.jpeg",
+      "labels": [
+        "detail",
+        "exterior"
+      ],
+      "section": "Highlights",
+      "width": 80,
+      "height": 80,
+      "bytes": 528013
+    },
+    {
+      "path": "interior-04.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/7d5a6159af065bf98bd1be9090328a677e72ff31/photos/interior/KdZJpDaj-995GWiu.jpeg?t=179726519546",
+      "labels": [
+        "interior"
+      ],
+      "section": "2026 Porsche 911 Carrera 4S Coupe",
+      "width": 2080,
+      "height": 1560,
+      "bytes": 436609
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/exterior/KdZJpDaj-8gAI-dM/edit/6BvUK.jpg?t=179737884637",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2026 Porsche 911 Carrera 4S Coupe",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 514840
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/application/s-dEdo-7U/edit/lD652.jpg?t=179737560000",
+      "labels": [
+        "interior"
+      ],
+      "section": "2026 Porsche 911 Carrera 4S Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 323299
+    },
+    {
+      "path": "exterior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/exterior/KdZJpDaj-zjSTgKT/edit/bIB10.jpg?t=179737886544",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2026 Porsche 911 Carrera 4S Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 379592
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/exterior/KdZJpDaj-UG750W3/edit/Sapgk.jpg?t=179737889075",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2026 Porsche 911 Carrera 4S Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 451199
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/exterior/KdZJpDaj-qpHvfWJ/edit/Ta3aT.jpg?t=179737892042",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2026 Porsche 911 Carrera 4S Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 493227
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/exterior/KdZJpDaj-JCEJPt9/edit/vdYud.jpg?t=179737894947",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2026 Porsche 911 Carrera 4S Coupe",
+      "width": 512,
+      "height": 341,
+      "bytes": 373172
+    },
+    {
+      "path": "exterior-11.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/7d5a6159af065bf98bd1be9090328a677e72ff31/photos/application/s-NsuR_3E.jpeg?t=179702190275",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2026 Porsche 911 Carrera 4S Coupe",
+      "width": null,
+      "height": null,
+      "bytes": 610506
+    },
+    {
+      "path": "exterior-12.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/7d5a6159af065bf98bd1be9090328a677e72ff31/photos/application/s-BxZlpMY.jpeg?t=179702190418",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2026 Porsche 911 Carrera 4S Coupe",
+      "width": null,
+      "height": null,
+      "bytes": 563296
+    },
+    {
+      "path": "exterior-13.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/7d5a6159af065bf98bd1be9090328a677e72ff31/photos/exterior/KdZJpDaj-T9tgKY3.jpeg?t=179726519546",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2026 Porsche 911 Carrera 4S Coupe",
+      "width": null,
+      "height": null,
+      "bytes": 685666
+    },
+    {
+      "path": "exterior-14.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/7d5a6159af065bf98bd1be9090328a677e72ff31/photos/exterior/KdZJpDaj-_BAbwjP.jpeg?t=179726519546",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2026 Porsche 911 Carrera 4S Coupe",
+      "width": null,
+      "height": null,
+      "bytes": 777091
+    }
+  ],
+  "videos": []
+}

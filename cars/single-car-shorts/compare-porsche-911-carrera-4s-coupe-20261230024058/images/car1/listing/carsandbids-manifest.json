@@ -1,0 +1,211 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-30T02:45:27.566Z",
+  "query": "2023 Porsche 911 Carrera Cabriolet",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/3BAxNLNz/2023-porsche-911-carrera-cabriolet",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/3BAxNLNz/2023-porsche-911-carrera-cabriolet",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 111,
+      "sale_price": 109000,
+      "sale_type": "sold",
+      "page_title": "2023 Porsche 911 Carrera Cabriolet"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/3BAxNLNz/2023-porsche-911-carrera-cabriolet",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 109000,
+    "sale_type": "sold",
+    "page_title": "2023 Porsche 911 Carrera Cabriolet",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "exterior": 102,
+    "interior": 9
+  },
+  "candidate_sections": {
+    "Comments & Bids": 10,
+    "2023 Porsche 911 Carrera Cabriolet": 87,
+    "exterior": 14
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/58813718c7cec81ec764b3214bef367c217c55a0/photos/Porsche911CarreraCabriolet2023008.jpg?t=179701457996",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2023 Porsche 911 Carrera Cabriolet",
+      "width": 2080,
+      "height": 1387,
+      "bytes": 462330
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/58813718c7cec81ec764b3214bef367c217c55a0/photos/Porsche911CarreraCabriolet2023042.jpg?t=179701457996",
+      "labels": [
+        "interior"
+      ],
+      "section": "2023 Porsche 911 Carrera Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 313084
+    },
+    {
+      "path": "exterior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/58813718c7cec81ec764b3214bef367c217c55a0/photos/Porsche911CarreraCabriolet2023021.jpg?t=179701457996",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2023 Porsche 911 Carrera Cabriolet",
+      "width": 2080,
+      "height": 1387,
+      "bytes": 263374
+    },
+    {
+      "path": "exterior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/58813718c7cec81ec764b3214bef367c217c55a0/photos/Porsche911CarreraCabriolet2023040.jpg?t=179701457996",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2023 Porsche 911 Carrera Cabriolet",
+      "width": 2080,
+      "height": 1387,
+      "bytes": 210693
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/58813718c7cec81ec764b3214bef367c217c55a0/photos/Porsche911CarreraCabriolet2023039.jpg?t=179701457996",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2023 Porsche 911 Carrera Cabriolet",
+      "width": 2080,
+      "height": 1387,
+      "bytes": 311254
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/58813718c7cec81ec764b3214bef367c217c55a0/photos/Porsche911CarreraCabriolet2023054.jpg?t=179701457996",
+      "labels": [
+        "interior"
+      ],
+      "section": "2023 Porsche 911 Carrera Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 294901
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/58813718c7cec81ec764b3214bef367c217c55a0/photos/Porsche911CarreraCabriolet2023056.jpg?t=179701457996",
+      "labels": [
+        "interior"
+      ],
+      "section": "2023 Porsche 911 Carrera Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 169478
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/58813718c7cec81ec764b3214bef367c217c55a0/photos/Porsche911CarreraCabriolet2023001.jpg?t=179701457996",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2023 Porsche 911 Carrera Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 343061
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/58813718c7cec81ec764b3214bef367c217c55a0/photos/Porsche911CarreraCabriolet2023003.jpg?t=179701457996",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2023 Porsche 911 Carrera Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 579399
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/58813718c7cec81ec764b3214bef367c217c55a0/photos/Porsche911CarreraCabriolet2023004.jpg?t=179701457996",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2023 Porsche 911 Carrera Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 481056
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/58813718c7cec81ec764b3214bef367c217c55a0/photos/Porsche911CarreraCabriolet2023005.jpg?t=179701457996",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2023 Porsche 911 Carrera Cabriolet",
+      "width": 512,
+      "height": 341,
+      "bytes": 305543
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/58813718c7cec81ec764b3214bef367c217c55a0/photos/Porsche911CarreraCabriolet2023009.jpg?t=179701457996",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2023 Porsche 911 Carrera Cabriolet",
+      "width": null,
+      "height": null,
+      "bytes": 276280
+    },
+    {
+      "path": "exterior-13.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/58813718c7cec81ec764b3214bef367c217c55a0/photos/Porsche911CarreraCabriolet2023030.jpg?t=179701457996",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2023 Porsche 911 Carrera Cabriolet",
+      "width": null,
+      "height": null,
+      "bytes": 339490
+    },
+    {
+      "path": "exterior-14.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/58813718c7cec81ec764b3214bef367c217c55a0/photos/Porsche911CarreraCabriolet2023029.jpg?t=179701457996",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2023 Porsche 911 Carrera Cabriolet",
+      "width": null,
+      "height": null,
+      "bytes": 427091
+    }
+  ],
+  "videos": []
+}
