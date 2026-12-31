@@ -1,0 +1,1690 @@
+{
+  "compare": {
+    "cars": [
+      {
+        "label": "1998 Mitsubishi Lancer Evolution V GSR",
+        "url": "https://carsandbids.com/auctions/9Al1QnJr/1998-mitsubishi-lancer-evolution-v-gsr",
+        "worth": "$25,750"
+      },
+      {
+        "label": "2011 BMW M3 Coupe Competition Package",
+        "url": "https://carsandbids.com/auctions/rwg064Ma/2011-bmw-m3-coupe-competition-package",
+        "worth": "$26,000"
+      }
+    ],
+    "theme": "Around $26K for an Evo V or a V8 M3. Which keys are you taking? ([carsandbids.com](https://carsandbids.com/auctions/r4WxAJGn/1998-mitsubishi-lancer-evolution-v-gsr?utm_source=openai))"
+  },
+  "compare_specs": {
+    "cars": [
+      "MITSUBISHI",
+      "BMW"
+    ],
+    "rows": [
+      {
+        "field": "horsepower",
+        "title": "Power",
+        "values": [
+          "276 hp",
+          "414 hp"
+        ]
+      },
+      {
+        "field": "zero_to_sixty",
+        "title": "0-60",
+        "values": [
+          "",
+          "4.5s"
+        ]
+      },
+      {
+        "field": "price",
+        "title": "Price",
+        "values": [
+          "$26K",
+          "$26K"
+        ]
+      }
+    ]
+  },
+  "build_inputs": {
+    "cars": "{\"theme\": \"$26,000 buys an Evo V or a V8 M3. Which keys are you taking?\", \"cars\": [{\"url\": \"https://carsandbids.com/auctions/9Al1QnJr/1998-mitsubishi-lancer-evolution-v-gsr\", \"label\": \"1998 Mitsubishi Lancer Evolution V GSR\", \"worth\": \"$25,750\", \"notes\": \"\"}, {\"url\": \"https://carsandbids.com/auctions/rwg064Ma/2011-bmw-m3-coupe-competition-package\", \"label\": \"2011 BMW M3 Coupe Competition Package\", \"worth\": \"$26,000\", \"notes\": \"\"}]}",
+    "theme": "$26,000 buys an Evo V or a V8 M3. Which keys are you taking?",
+    "voice": "onyx"
+  },
+  "title": "Around $26K for an Evo V or a V8 M3. Which keys are you taking? ([carsandbids.com](https://carsandbids.com/auctions/r4WxAJGn/1998-mitsubishi-lancer-evolution-v-gsr?utm_source=openai))",
+  "youtube_title": "Evo V vs. V8 M3: Same Budget, Which Keys?",
+  "theme": "Around $26K for an Evo V or a V8 M3. Which keys are you taking? ([carsandbids.com](https://carsandbids.com/auctions/r4WxAJGn/1998-mitsubishi-lancer-evolution-v-gsr?utm_source=openai))",
+  "cars": [
+    {
+      "label": "1998 Mitsubishi Lancer Evolution V GSR",
+      "horsepower": 276,
+      "zero_to_sixty_seconds": null,
+      "price_today": "Around $26K",
+      "the_catch": "Check that the Active Yaw Control pump works."
+    },
+    {
+      "label": "2011 BMW M3 Coupe Competition Package",
+      "horsepower": 414,
+      "zero_to_sixty_seconds": 4.5,
+      "price_today": "Around $26K",
+      "the_catch": "Rod bearing wear is a known concern. The 0\u201360 time is BMW\u2019s figure for the dual-clutch version."
+    }
+  ],
+  "scenes": [
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "RALLY ROOTS SHOW",
+      "narration": "You've got around twenty-six grand. Mitsubishi Lancer Evo V GSR or BMW M3 Competition coupe? One wears a rally wing. The other keeps its lines clean.",
+      "photo_label": null,
+      "stat_label": "Shopping budget",
+      "stat_value": "Around $26K",
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": 1,
+      "headline": "THE EVO TRADES POWER",
+      "narration": "The Evo makes 276 horsepower. Around twenty-six grand gets you less power than the BMW, but all-wheel drive. On these, check the Active Yaw Control pump.",
+      "photo_label": null,
+      "stat_label": "Factory power",
+      "stat_value": "276 hp",
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": 2,
+      "headline": "THE M3 MAKES MORE",
+      "narration": "The M3 makes 414 horsepower and sends it all to the rear. It's around twenty-six grand too, but here you're checking for rod bearing wear.",
+      "photo_label": null,
+      "stat_label": "Factory power",
+      "stat_value": "414 hp",
+      "stat_label_2": "0 - 60 mph (DCT)",
+      "stat_value_2": "4.5 sec",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": null,
+      "headline": "ONLY THE EVO BOOSTS",
+      "narration": "Under the hoods, the Evo's two-liter four leans on boost. The BMW's four-liter V8 makes its power without a turbo.",
+      "photo_label": null,
+      "stat_label": "Evo engine",
+      "stat_value": "2.0L turbo four",
+      "stat_label_2": "M3 engine",
+      "stat_value_2": "4.0L naturally aspirated V8",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "ONLY ONE GOES HOME",
+      "narration": "Say both keys are on the counter and you've got the whole weekend free. Which one are you taking home?",
+      "photo_label": null,
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    }
+  ],
+  "script": "You've got around twenty-six grand. Mitsubishi Lancer Evo V GSR or BMW M3 Competition coupe? One wears a rally wing. The other keeps its lines clean. The Evo makes 276 horsepower. Around twenty-six grand gets you less power than the BMW, but all-wheel drive. On these, check the Active Yaw Control pump. The M3 makes 414 horsepower and sends it all to the rear. It's around twenty-six grand too, but here you're checking for rod bearing wear. Under the hoods, the Evo's two-liter four leans on boost. The BMW's four-liter V8 makes its power without a turbo. Say both keys are on the counter and you've got the whole weekend free. Which one are you taking home?",
+  "voice_preset": "onyx",
+  "tts_speed": null,
+  "narration": {
+    "engine": "gpt-audio",
+    "model": "gpt-audio",
+    "voice": "echo",
+    "pitch": {
+      "measured_hz": 137.93103448275863,
+      "result_hz": 137.93103448275863
+    },
+    "tts_speed": null
+  },
+  "target_duration_seconds": 45.0,
+  "normalized_audio_duration_seconds": 40.21,
+  "audio_path": "/home/runner/work/AI-horror-stories/AI-horror-stories/cars/single-car-shorts/compare-mitsubishi-lancer-evolution-v-gsr-20261231023533/narration.mp3",
+  "duration_seconds": 40.23,
+  "mouth_timeline": [
+    {
+      "start": 0.0,
+      "end": 0.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.36,
+      "end": 0.54,
+      "mouth": "small"
+    },
+    {
+      "start": 0.54,
+      "end": 0.63,
+      "mouth": "wide"
+    },
+    {
+      "start": 0.63,
+      "end": 0.99,
+      "mouth": "small"
+    },
+    {
+      "start": 0.99,
+      "end": 1.17,
+      "mouth": "closed"
+    },
+    {
+      "start": 1.17,
+      "end": 1.53,
+      "mouth": "small"
+    },
+    {
+      "start": 1.53,
+      "end": 1.71,
+      "mouth": "closed"
+    },
+    {
+      "start": 1.71,
+      "end": 1.89,
+      "mouth": "small"
+    },
+    {
+      "start": 1.89,
+      "end": 2.34,
+      "mouth": "closed"
+    },
+    {
+      "start": 2.34,
+      "end": 2.43,
+      "mouth": "small"
+    },
+    {
+      "start": 2.43,
+      "end": 2.52,
+      "mouth": "wide"
+    },
+    {
+      "start": 2.52,
+      "end": 2.61,
+      "mouth": "small"
+    },
+    {
+      "start": 2.61,
+      "end": 2.7,
+      "mouth": "wide"
+    },
+    {
+      "start": 2.7,
+      "end": 3.51,
+      "mouth": "small"
+    },
+    {
+      "start": 3.51,
+      "end": 3.6,
+      "mouth": "wide"
+    },
+    {
+      "start": 3.6,
+      "end": 3.78,
+      "mouth": "small"
+    },
+    {
+      "start": 3.78,
+      "end": 3.87,
+      "mouth": "wide"
+    },
+    {
+      "start": 3.87,
+      "end": 4.05,
+      "mouth": "small"
+    },
+    {
+      "start": 4.05,
+      "end": 4.23,
+      "mouth": "wide"
+    },
+    {
+      "start": 4.23,
+      "end": 4.41,
+      "mouth": "small"
+    },
+    {
+      "start": 4.41,
+      "end": 4.5,
+      "mouth": "wide"
+    },
+    {
+      "start": 4.5,
+      "end": 4.59,
+      "mouth": "small"
+    },
+    {
+      "start": 4.59,
+      "end": 4.86,
+      "mouth": "closed"
+    },
+    {
+      "start": 4.86,
+      "end": 5.04,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.04,
+      "end": 5.13,
+      "mouth": "small"
+    },
+    {
+      "start": 5.13,
+      "end": 5.31,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.31,
+      "end": 5.4,
+      "mouth": "small"
+    },
+    {
+      "start": 5.4,
+      "end": 5.49,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.49,
+      "end": 6.03,
+      "mouth": "small"
+    },
+    {
+      "start": 6.03,
+      "end": 6.12,
+      "mouth": "wide"
+    },
+    {
+      "start": 6.12,
+      "end": 6.21,
+      "mouth": "small"
+    },
+    {
+      "start": 6.21,
+      "end": 6.3,
+      "mouth": "wide"
+    },
+    {
+      "start": 6.3,
+      "end": 6.93,
+      "mouth": "small"
+    },
+    {
+      "start": 6.93,
+      "end": 7.29,
+      "mouth": "closed"
+    },
+    {
+      "start": 7.29,
+      "end": 7.38,
+      "mouth": "small"
+    },
+    {
+      "start": 7.38,
+      "end": 7.74,
+      "mouth": "wide"
+    },
+    {
+      "start": 7.74,
+      "end": 7.92,
+      "mouth": "small"
+    },
+    {
+      "start": 7.92,
+      "end": 8.01,
+      "mouth": "wide"
+    },
+    {
+      "start": 8.01,
+      "end": 8.46,
+      "mouth": "small"
+    },
+    {
+      "start": 8.46,
+      "end": 8.64,
+      "mouth": "closed"
+    },
+    {
+      "start": 8.64,
+      "end": 9.27,
+      "mouth": "small"
+    },
+    {
+      "start": 9.27,
+      "end": 9.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 9.36,
+      "end": 9.72,
+      "mouth": "small"
+    },
+    {
+      "start": 9.72,
+      "end": 9.81,
+      "mouth": "closed"
+    },
+    {
+      "start": 9.81,
+      "end": 9.99,
+      "mouth": "small"
+    },
+    {
+      "start": 9.99,
+      "end": 10.35,
+      "mouth": "closed"
+    },
+    {
+      "start": 10.35,
+      "end": 10.53,
+      "mouth": "small"
+    },
+    {
+      "start": 10.53,
+      "end": 10.62,
+      "mouth": "closed"
+    },
+    {
+      "start": 10.62,
+      "end": 10.89,
+      "mouth": "small"
+    },
+    {
+      "start": 10.89,
+      "end": 10.98,
+      "mouth": "wide"
+    },
+    {
+      "start": 10.98,
+      "end": 11.25,
+      "mouth": "small"
+    },
+    {
+      "start": 11.25,
+      "end": 11.34,
+      "mouth": "closed"
+    },
+    {
+      "start": 11.34,
+      "end": 12.6,
+      "mouth": "small"
+    },
+    {
+      "start": 12.6,
+      "end": 12.69,
+      "mouth": "closed"
+    },
+    {
+      "start": 12.69,
+      "end": 12.87,
+      "mouth": "small"
+    },
+    {
+      "start": 12.87,
+      "end": 12.96,
+      "mouth": "closed"
+    },
+    {
+      "start": 12.96,
+      "end": 13.05,
+      "mouth": "small"
+    },
+    {
+      "start": 13.05,
+      "end": 13.5,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.5,
+      "end": 13.77,
+      "mouth": "small"
+    },
+    {
+      "start": 13.77,
+      "end": 13.95,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.95,
+      "end": 14.4,
+      "mouth": "small"
+    },
+    {
+      "start": 14.4,
+      "end": 14.49,
+      "mouth": "closed"
+    },
+    {
+      "start": 14.49,
+      "end": 15.21,
+      "mouth": "small"
+    },
+    {
+      "start": 15.21,
+      "end": 15.3,
+      "mouth": "wide"
+    },
+    {
+      "start": 15.3,
+      "end": 15.48,
+      "mouth": "small"
+    },
+    {
+      "start": 15.48,
+      "end": 15.66,
+      "mouth": "wide"
+    },
+    {
+      "start": 15.66,
+      "end": 16.56,
+      "mouth": "small"
+    },
+    {
+      "start": 16.56,
+      "end": 16.74,
+      "mouth": "closed"
+    },
+    {
+      "start": 16.74,
+      "end": 17.01,
+      "mouth": "small"
+    },
+    {
+      "start": 17.01,
+      "end": 17.19,
+      "mouth": "wide"
+    },
+    {
+      "start": 17.19,
+      "end": 17.28,
+      "mouth": "small"
+    },
+    {
+      "start": 17.28,
+      "end": 17.37,
+      "mouth": "wide"
+    },
+    {
+      "start": 17.37,
+      "end": 17.73,
+      "mouth": "small"
+    },
+    {
+      "start": 17.73,
+      "end": 18.09,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.09,
+      "end": 18.18,
+      "mouth": "small"
+    },
+    {
+      "start": 18.18,
+      "end": 18.27,
+      "mouth": "wide"
+    },
+    {
+      "start": 18.27,
+      "end": 18.63,
+      "mouth": "small"
+    },
+    {
+      "start": 18.63,
+      "end": 18.9,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.9,
+      "end": 19.17,
+      "mouth": "small"
+    },
+    {
+      "start": 19.17,
+      "end": 19.26,
+      "mouth": "closed"
+    },
+    {
+      "start": 19.26,
+      "end": 19.71,
+      "mouth": "small"
+    },
+    {
+      "start": 19.71,
+      "end": 19.8,
+      "mouth": "wide"
+    },
+    {
+      "start": 19.8,
+      "end": 20.25,
+      "mouth": "small"
+    },
+    {
+      "start": 20.25,
+      "end": 20.34,
+      "mouth": "closed"
+    },
+    {
+      "start": 20.34,
+      "end": 20.43,
+      "mouth": "small"
+    },
+    {
+      "start": 20.43,
+      "end": 20.88,
+      "mouth": "closed"
+    },
+    {
+      "start": 20.88,
+      "end": 20.97,
+      "mouth": "small"
+    },
+    {
+      "start": 20.97,
+      "end": 21.06,
+      "mouth": "closed"
+    },
+    {
+      "start": 21.06,
+      "end": 21.87,
+      "mouth": "small"
+    },
+    {
+      "start": 21.87,
+      "end": 21.96,
+      "mouth": "closed"
+    },
+    {
+      "start": 21.96,
+      "end": 22.05,
+      "mouth": "small"
+    },
+    {
+      "start": 22.05,
+      "end": 22.23,
+      "mouth": "wide"
+    },
+    {
+      "start": 22.23,
+      "end": 22.68,
+      "mouth": "small"
+    },
+    {
+      "start": 22.68,
+      "end": 22.77,
+      "mouth": "wide"
+    },
+    {
+      "start": 22.77,
+      "end": 22.86,
+      "mouth": "closed"
+    },
+    {
+      "start": 22.86,
+      "end": 23.22,
+      "mouth": "small"
+    },
+    {
+      "start": 23.22,
+      "end": 23.31,
+      "mouth": "closed"
+    },
+    {
+      "start": 23.31,
+      "end": 23.58,
+      "mouth": "small"
+    },
+    {
+      "start": 23.58,
+      "end": 23.76,
+      "mouth": "closed"
+    },
+    {
+      "start": 23.76,
+      "end": 24.03,
+      "mouth": "small"
+    },
+    {
+      "start": 24.03,
+      "end": 24.12,
+      "mouth": "wide"
+    },
+    {
+      "start": 24.12,
+      "end": 24.3,
+      "mouth": "small"
+    },
+    {
+      "start": 24.3,
+      "end": 24.39,
+      "mouth": "closed"
+    },
+    {
+      "start": 24.39,
+      "end": 24.57,
+      "mouth": "wide"
+    },
+    {
+      "start": 24.57,
+      "end": 25.02,
+      "mouth": "small"
+    },
+    {
+      "start": 25.02,
+      "end": 25.38,
+      "mouth": "closed"
+    },
+    {
+      "start": 25.38,
+      "end": 25.56,
+      "mouth": "small"
+    },
+    {
+      "start": 25.56,
+      "end": 25.74,
+      "mouth": "wide"
+    },
+    {
+      "start": 25.74,
+      "end": 25.83,
+      "mouth": "small"
+    },
+    {
+      "start": 25.83,
+      "end": 25.92,
+      "mouth": "closed"
+    },
+    {
+      "start": 25.92,
+      "end": 26.01,
+      "mouth": "wide"
+    },
+    {
+      "start": 26.01,
+      "end": 27.0,
+      "mouth": "small"
+    },
+    {
+      "start": 27.0,
+      "end": 27.18,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.18,
+      "end": 27.27,
+      "mouth": "small"
+    },
+    {
+      "start": 27.27,
+      "end": 27.36,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.36,
+      "end": 27.45,
+      "mouth": "small"
+    },
+    {
+      "start": 27.45,
+      "end": 27.72,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.72,
+      "end": 28.35,
+      "mouth": "small"
+    },
+    {
+      "start": 28.35,
+      "end": 28.53,
+      "mouth": "wide"
+    },
+    {
+      "start": 28.53,
+      "end": 28.62,
+      "mouth": "closed"
+    },
+    {
+      "start": 28.62,
+      "end": 28.8,
+      "mouth": "small"
+    },
+    {
+      "start": 28.8,
+      "end": 29.43,
+      "mouth": "closed"
+    },
+    {
+      "start": 29.43,
+      "end": 29.52,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.52,
+      "end": 29.61,
+      "mouth": "small"
+    },
+    {
+      "start": 29.61,
+      "end": 29.7,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.7,
+      "end": 29.88,
+      "mouth": "small"
+    },
+    {
+      "start": 29.88,
+      "end": 29.97,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.97,
+      "end": 30.06,
+      "mouth": "small"
+    },
+    {
+      "start": 30.06,
+      "end": 30.24,
+      "mouth": "closed"
+    },
+    {
+      "start": 30.24,
+      "end": 30.6,
+      "mouth": "small"
+    },
+    {
+      "start": 30.6,
+      "end": 30.78,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.78,
+      "end": 30.87,
+      "mouth": "small"
+    },
+    {
+      "start": 30.87,
+      "end": 30.96,
+      "mouth": "closed"
+    },
+    {
+      "start": 30.96,
+      "end": 31.05,
+      "mouth": "small"
+    },
+    {
+      "start": 31.05,
+      "end": 31.41,
+      "mouth": "wide"
+    },
+    {
+      "start": 31.41,
+      "end": 31.5,
+      "mouth": "closed"
+    },
+    {
+      "start": 31.5,
+      "end": 31.68,
+      "mouth": "wide"
+    },
+    {
+      "start": 31.68,
+      "end": 31.86,
+      "mouth": "small"
+    },
+    {
+      "start": 31.86,
+      "end": 31.95,
+      "mouth": "wide"
+    },
+    {
+      "start": 31.95,
+      "end": 32.4,
+      "mouth": "small"
+    },
+    {
+      "start": 32.4,
+      "end": 32.76,
+      "mouth": "closed"
+    },
+    {
+      "start": 32.76,
+      "end": 32.94,
+      "mouth": "small"
+    },
+    {
+      "start": 32.94,
+      "end": 33.12,
+      "mouth": "wide"
+    },
+    {
+      "start": 33.12,
+      "end": 33.21,
+      "mouth": "small"
+    },
+    {
+      "start": 33.21,
+      "end": 33.3,
+      "mouth": "wide"
+    },
+    {
+      "start": 33.3,
+      "end": 33.57,
+      "mouth": "small"
+    },
+    {
+      "start": 33.57,
+      "end": 33.66,
+      "mouth": "closed"
+    },
+    {
+      "start": 33.66,
+      "end": 33.75,
+      "mouth": "small"
+    },
+    {
+      "start": 33.75,
+      "end": 33.84,
+      "mouth": "wide"
+    },
+    {
+      "start": 33.84,
+      "end": 34.47,
+      "mouth": "small"
+    },
+    {
+      "start": 34.47,
+      "end": 34.56,
+      "mouth": "closed"
+    },
+    {
+      "start": 34.56,
+      "end": 34.83,
+      "mouth": "small"
+    },
+    {
+      "start": 34.83,
+      "end": 34.92,
+      "mouth": "closed"
+    },
+    {
+      "start": 34.92,
+      "end": 35.1,
+      "mouth": "small"
+    },
+    {
+      "start": 35.1,
+      "end": 35.28,
+      "mouth": "wide"
+    },
+    {
+      "start": 35.28,
+      "end": 36.0,
+      "mouth": "small"
+    },
+    {
+      "start": 36.0,
+      "end": 36.45,
+      "mouth": "closed"
+    },
+    {
+      "start": 36.45,
+      "end": 36.54,
+      "mouth": "small"
+    },
+    {
+      "start": 36.54,
+      "end": 36.63,
+      "mouth": "wide"
+    },
+    {
+      "start": 36.63,
+      "end": 36.72,
+      "mouth": "small"
+    },
+    {
+      "start": 36.72,
+      "end": 36.81,
+      "mouth": "closed"
+    },
+    {
+      "start": 36.81,
+      "end": 36.99,
+      "mouth": "wide"
+    },
+    {
+      "start": 36.99,
+      "end": 37.17,
+      "mouth": "closed"
+    },
+    {
+      "start": 37.17,
+      "end": 37.44,
+      "mouth": "small"
+    },
+    {
+      "start": 37.44,
+      "end": 37.53,
+      "mouth": "wide"
+    },
+    {
+      "start": 37.53,
+      "end": 37.62,
+      "mouth": "small"
+    },
+    {
+      "start": 37.62,
+      "end": 37.71,
+      "mouth": "closed"
+    },
+    {
+      "start": 37.71,
+      "end": 38.07,
+      "mouth": "small"
+    },
+    {
+      "start": 38.07,
+      "end": 38.25,
+      "mouth": "closed"
+    },
+    {
+      "start": 38.25,
+      "end": 38.61,
+      "mouth": "small"
+    },
+    {
+      "start": 38.61,
+      "end": 38.7,
+      "mouth": "closed"
+    },
+    {
+      "start": 38.7,
+      "end": 38.79,
+      "mouth": "wide"
+    },
+    {
+      "start": 38.79,
+      "end": 38.88,
+      "mouth": "closed"
+    },
+    {
+      "start": 38.88,
+      "end": 39.06,
+      "mouth": "small"
+    },
+    {
+      "start": 39.06,
+      "end": 39.24,
+      "mouth": "wide"
+    },
+    {
+      "start": 39.24,
+      "end": 39.51,
+      "mouth": "small"
+    },
+    {
+      "start": 39.51,
+      "end": 39.6,
+      "mouth": "closed"
+    },
+    {
+      "start": 39.6,
+      "end": 39.78,
+      "mouth": "small"
+    },
+    {
+      "start": 39.78,
+      "end": 40.23,
+      "mouth": "closed"
+    }
+  ],
+  "word_timeline": [
+    {
+      "word": "You've",
+      "start": 0.0,
+      "end": 0.5799999833106995
+    },
+    {
+      "word": "got",
+      "start": 0.5799999833106995,
+      "end": 0.7400000095367432
+    },
+    {
+      "word": "around",
+      "start": 0.7400000095367432,
+      "end": 1.059999942779541
+    },
+    {
+      "word": "26",
+      "start": 1.059999942779541,
+      "end": 1.7400000095367432
+    },
+    {
+      "word": "grand",
+      "start": 1.7400000095367432,
+      "end": 2.0799999237060547
+    },
+    {
+      "word": "Mitsubishi",
+      "start": 2.700000047683716,
+      "end": 2.8399999141693115
+    },
+    {
+      "word": "Lancer",
+      "start": 2.8399999141693115,
+      "end": 3.3399999141693115
+    },
+    {
+      "word": "Evo",
+      "start": 3.3399999141693115,
+      "end": 3.559999942779541
+    },
+    {
+      "word": "5",
+      "start": 3.559999942779541,
+      "end": 3.9800000190734863
+    },
+    {
+      "word": "GSR",
+      "start": 3.9800000190734863,
+      "end": 4.639999866485596
+    },
+    {
+      "word": "or",
+      "start": 4.639999866485596,
+      "end": 5.079999923706055
+    },
+    {
+      "word": "BMW",
+      "start": 5.079999923706055,
+      "end": 5.639999866485596
+    },
+    {
+      "word": "M3",
+      "start": 5.639999866485596,
+      "end": 6.079999923706055
+    },
+    {
+      "word": "Competition",
+      "start": 6.079999923706055,
+      "end": 6.760000228881836
+    },
+    {
+      "word": "Coupe",
+      "start": 6.760000228881836,
+      "end": 7.019999980926514
+    },
+    {
+      "word": "One",
+      "start": 7.440000057220459,
+      "end": 7.599999904632568
+    },
+    {
+      "word": "wears",
+      "start": 7.599999904632568,
+      "end": 7.78000020980835
+    },
+    {
+      "word": "a",
+      "start": 7.78000020980835,
+      "end": 7.980000019073486
+    },
+    {
+      "word": "rally",
+      "start": 7.980000019073486,
+      "end": 8.180000305175781
+    },
+    {
+      "word": "wing",
+      "start": 8.180000305175781,
+      "end": 8.420000076293945
+    },
+    {
+      "word": "the",
+      "start": 8.65999984741211,
+      "end": 8.819999694824219
+    },
+    {
+      "word": "other",
+      "start": 8.819999694824219,
+      "end": 8.979999542236328
+    },
+    {
+      "word": "keeps",
+      "start": 8.979999542236328,
+      "end": 9.239999771118164
+    },
+    {
+      "word": "its",
+      "start": 9.239999771118164,
+      "end": 9.460000038146973
+    },
+    {
+      "word": "lines",
+      "start": 9.460000038146973,
+      "end": 9.699999809265137
+    },
+    {
+      "word": "clean",
+      "start": 9.699999809265137,
+      "end": 10.079999923706055
+    },
+    {
+      "word": "The",
+      "start": 10.399999618530273,
+      "end": 10.680000305175781
+    },
+    {
+      "word": "Evo",
+      "start": 10.680000305175781,
+      "end": 11.0
+    },
+    {
+      "word": "makes",
+      "start": 11.0,
+      "end": 11.279999732971191
+    },
+    {
+      "word": "276",
+      "start": 11.279999732971191,
+      "end": 12.680000305175781
+    },
+    {
+      "word": "horsepower",
+      "start": 12.680000305175781,
+      "end": 13.15999984741211
+    },
+    {
+      "word": "Around",
+      "start": 13.640000343322754,
+      "end": 13.800000190734863
+    },
+    {
+      "word": "26",
+      "start": 13.800000190734863,
+      "end": 14.479999542236328
+    },
+    {
+      "word": "grand",
+      "start": 14.479999542236328,
+      "end": 14.720000267028809
+    },
+    {
+      "word": "gets",
+      "start": 14.720000267028809,
+      "end": 14.899999618530273
+    },
+    {
+      "word": "you",
+      "start": 14.899999618530273,
+      "end": 15.300000190734863
+    },
+    {
+      "word": "less",
+      "start": 15.300000190734863,
+      "end": 15.399999618530273
+    },
+    {
+      "word": "power",
+      "start": 15.399999618530273,
+      "end": 15.699999809265137
+    },
+    {
+      "word": "than",
+      "start": 15.699999809265137,
+      "end": 15.84000015258789
+    },
+    {
+      "word": "the",
+      "start": 15.84000015258789,
+      "end": 16.020000457763672
+    },
+    {
+      "word": "BMW",
+      "start": 16.020000457763672,
+      "end": 16.3799991607666
+    },
+    {
+      "word": "but",
+      "start": 16.639999389648438,
+      "end": 16.979999542236328
+    },
+    {
+      "word": "all",
+      "start": 16.979999542236328,
+      "end": 17.299999237060547
+    },
+    {
+      "word": "wheel",
+      "start": 17.299999237060547,
+      "end": 17.440000534057617
+    },
+    {
+      "word": "drive",
+      "start": 17.440000534057617,
+      "end": 17.799999237060547
+    },
+    {
+      "word": "On",
+      "start": 18.079999923706055,
+      "end": 18.360000610351562
+    },
+    {
+      "word": "these",
+      "start": 18.360000610351562,
+      "end": 18.639999389648438
+    },
+    {
+      "word": "check",
+      "start": 18.899999618530273,
+      "end": 19.079999923706055
+    },
+    {
+      "word": "the",
+      "start": 19.079999923706055,
+      "end": 19.68000030517578
+    },
+    {
+      "word": "active",
+      "start": 19.68000030517578,
+      "end": 19.68000030517578
+    },
+    {
+      "word": "yaw",
+      "start": 19.68000030517578,
+      "end": 19.920000076293945
+    },
+    {
+      "word": "control",
+      "start": 19.920000076293945,
+      "end": 20.280000686645508
+    },
+    {
+      "word": "pump",
+      "start": 20.280000686645508,
+      "end": 20.520000457763672
+    },
+    {
+      "word": "The",
+      "start": 20.899999618530273,
+      "end": 21.1200008392334
+    },
+    {
+      "word": "M3",
+      "start": 21.1200008392334,
+      "end": 21.540000915527344
+    },
+    {
+      "word": "makes",
+      "start": 21.540000915527344,
+      "end": 21.84000015258789
+    },
+    {
+      "word": "414",
+      "start": 21.84000015258789,
+      "end": 23.040000915527344
+    },
+    {
+      "word": "horsepower",
+      "start": 23.040000915527344,
+      "end": 23.520000457763672
+    },
+    {
+      "word": "and",
+      "start": 23.520000457763672,
+      "end": 24.020000457763672
+    },
+    {
+      "word": "sends",
+      "start": 24.020000457763672,
+      "end": 24.200000762939453
+    },
+    {
+      "word": "it",
+      "start": 24.200000762939453,
+      "end": 24.399999618530273
+    },
+    {
+      "word": "all",
+      "start": 24.399999618530273,
+      "end": 24.639999389648438
+    },
+    {
+      "word": "to",
+      "start": 24.639999389648438,
+      "end": 24.760000228881836
+    },
+    {
+      "word": "the",
+      "start": 24.760000228881836,
+      "end": 25.059999465942383
+    },
+    {
+      "word": "rear",
+      "start": 25.059999465942383,
+      "end": 25.059999465942383
+    },
+    {
+      "word": "It's",
+      "start": 25.31999969482422,
+      "end": 25.579999923706055
+    },
+    {
+      "word": "around",
+      "start": 25.579999923706055,
+      "end": 25.81999969482422
+    },
+    {
+      "word": "26",
+      "start": 25.81999969482422,
+      "end": 26.3799991607666
+    },
+    {
+      "word": "grand",
+      "start": 26.3799991607666,
+      "end": 26.639999389648438
+    },
+    {
+      "word": "too",
+      "start": 26.639999389648438,
+      "end": 26.899999618530273
+    },
+    {
+      "word": "but",
+      "start": 26.920000076293945,
+      "end": 27.100000381469727
+    },
+    {
+      "word": "here",
+      "start": 27.100000381469727,
+      "end": 27.459999084472656
+    },
+    {
+      "word": "you're",
+      "start": 27.459999084472656,
+      "end": 28.079999923706055
+    },
+    {
+      "word": "checking",
+      "start": 28.079999923706055,
+      "end": 28.079999923706055
+    },
+    {
+      "word": "for",
+      "start": 28.079999923706055,
+      "end": 28.600000381469727
+    },
+    {
+      "word": "rod",
+      "start": 28.600000381469727,
+      "end": 28.600000381469727
+    },
+    {
+      "word": "bearing",
+      "start": 28.600000381469727,
+      "end": 28.84000015258789
+    },
+    {
+      "word": "wear",
+      "start": 28.84000015258789,
+      "end": 29.079999923706055
+    },
+    {
+      "word": "Under",
+      "start": 29.079999923706055,
+      "end": 29.65999984741211
+    },
+    {
+      "word": "the",
+      "start": 29.65999984741211,
+      "end": 29.84000015258789
+    },
+    {
+      "word": "hoods",
+      "start": 29.84000015258789,
+      "end": 30.31999969482422
+    },
+    {
+      "word": "the",
+      "start": 30.420000076293945,
+      "end": 30.479999542236328
+    },
+    {
+      "word": "Evo's",
+      "start": 30.479999542236328,
+      "end": 30.959999084472656
+    },
+    {
+      "word": "2",
+      "start": 30.959999084472656,
+      "end": 31.18000030517578
+    },
+    {
+      "word": "0",
+      "start": 31.18000030517578,
+      "end": 31.420000076293945
+    },
+    {
+      "word": "liter",
+      "start": 31.420000076293945,
+      "end": 31.420000076293945
+    },
+    {
+      "word": "4",
+      "start": 31.420000076293945,
+      "end": 31.739999771118164
+    },
+    {
+      "word": "leans",
+      "start": 31.739999771118164,
+      "end": 32.0
+    },
+    {
+      "word": "on",
+      "start": 32.0,
+      "end": 32.2400016784668
+    },
+    {
+      "word": "boost",
+      "start": 32.2400016784668,
+      "end": 32.5
+    },
+    {
+      "word": "The",
+      "start": 32.900001525878906,
+      "end": 32.939998626708984
+    },
+    {
+      "word": "BMW's",
+      "start": 32.939998626708984,
+      "end": 33.65999984741211
+    },
+    {
+      "word": "4",
+      "start": 33.65999984741211,
+      "end": 33.91999816894531
+    },
+    {
+      "word": "0",
+      "start": 33.91999816894531,
+      "end": 34.15999984741211
+    },
+    {
+      "word": "liter",
+      "start": 34.15999984741211,
+      "end": 34.18000030517578
+    },
+    {
+      "word": "V8",
+      "start": 34.18000030517578,
+      "end": 34.58000183105469
+    },
+    {
+      "word": "makes",
+      "start": 34.58000183105469,
+      "end": 34.779998779296875
+    },
+    {
+      "word": "its",
+      "start": 34.779998779296875,
+      "end": 35.0
+    },
+    {
+      "word": "power",
+      "start": 35.0,
+      "end": 35.29999923706055
+    },
+    {
+      "word": "without",
+      "start": 35.29999923706055,
+      "end": 35.58000183105469
+    },
+    {
+      "word": "a",
+      "start": 35.58000183105469,
+      "end": 35.779998779296875
+    },
+    {
+      "word": "turbo",
+      "start": 35.779998779296875,
+      "end": 36.0
+    },
+    {
+      "word": "Say",
+      "start": 36.560001373291016,
+      "end": 36.7599983215332
+    },
+    {
+      "word": "both",
+      "start": 36.7599983215332,
+      "end": 37.099998474121094
+    },
+    {
+      "word": "keys",
+      "start": 37.099998474121094,
+      "end": 37.34000015258789
+    },
+    {
+      "word": "are",
+      "start": 37.34000015258789,
+      "end": 37.52000045776367
+    },
+    {
+      "word": "on",
+      "start": 37.52000045776367,
+      "end": 37.58000183105469
+    },
+    {
+      "word": "the",
+      "start": 37.58000183105469,
+      "end": 37.70000076293945
+    },
+    {
+      "word": "counter",
+      "start": 37.70000076293945,
+      "end": 37.959999084472656
+    },
+    {
+      "word": "and",
+      "start": 37.959999084472656,
+      "end": 38.459999084472656
+    },
+    {
+      "word": "you've",
+      "start": 38.459999084472656,
+      "end": 38.720001220703125
+    },
+    {
+      "word": "got",
+      "start": 38.720001220703125,
+      "end": 38.86000061035156
+    },
+    {
+      "word": "the",
+      "start": 38.86000061035156,
+      "end": 39.02000045776367
+    },
+    {
+      "word": "whole",
+      "start": 39.02000045776367,
+      "end": 39.220001220703125
+    },
+    {
+      "word": "weekend",
+      "start": 39.220001220703125,
+      "end": 39.5
+    },
+    {
+      "word": "free",
+      "start": 39.5,
+      "end": 39.7599983215332
+    }
+  ],
+  "word_alignment_failed": null,
+  "media": [
+    {
+      "path": "images/_compare/scene-00-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-01-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-02-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-03-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-04-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    }
+  ],
+  "photo_sections": []
+}

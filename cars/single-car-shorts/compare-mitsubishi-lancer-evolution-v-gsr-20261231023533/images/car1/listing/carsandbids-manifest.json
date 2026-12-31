@@ -1,0 +1,212 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2026-12-31T02:40:20.828Z",
+  "query": "2011 BMW M3 Coupe Competition Package",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/rwg064Ma/2011-bmw-m3-coupe-competition-package",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/rwg064Ma/2011-bmw-m3-coupe-competition-package",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 137,
+      "sale_price": 26000,
+      "sale_type": "bid_to",
+      "page_title": "2011 BMW M3 Coupe Competition Package"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/rwg064Ma/2011-bmw-m3-coupe-competition-package",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 26000,
+    "sale_type": "bid_to",
+    "page_title": "2011 BMW M3 Coupe Competition Package",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "exterior": 109,
+    "interior": 24,
+    "engine": 4
+  },
+  "candidate_sections": {
+    "Comments & Bids": 33,
+    "2011 BMW M3 Coupe Competition Package": 89,
+    "exterior": 15
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/9l4LJ1yN-MIl0BCC/edit/tclT3.jpg?t=179728897020",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2011 BMW M3 Coupe Competition Package",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 259746
+    },
+    {
+      "path": "engine-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/aa279105da318e526981fc7e9e32973e58226e07/photos/mechanical/9l4LJ1yN-Ph7CTwI.jpg?t=179432763101",
+      "labels": [
+        "engine"
+      ],
+      "section": "2011 BMW M3 Coupe Competition Package",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 325782
+    },
+    {
+      "path": "interior-03.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/aa279105da318e526981fc7e9e32973e58226e07/photos/interior/9l4LJ1yN-q5GlP-Q.jpg?t=179432763101",
+      "labels": [
+        "interior"
+      ],
+      "section": "2011 BMW M3 Coupe Competition Package",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 309980
+    },
+    {
+      "path": "engine-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/aa279105da318e526981fc7e9e32973e58226e07/photos/mechanical/9l4LJ1yN-XzXih9q.jpg?t=179432763101",
+      "labels": [
+        "engine"
+      ],
+      "section": "2011 BMW M3 Coupe Competition Package",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 300197
+    },
+    {
+      "path": "interior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/9l4LJ1yN-GC8YB0f/edit/jQGe8.jpg?t=179728058834",
+      "labels": [
+        "interior"
+      ],
+      "section": "2011 BMW M3 Coupe Competition Package",
+      "width": 512,
+      "height": 341,
+      "bytes": 317756
+    },
+    {
+      "path": "interior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/9l4LJ1yN-Pl6JxKY/edit/9D-IV.jpg?t=179728065933",
+      "labels": [
+        "interior"
+      ],
+      "section": "2011 BMW M3 Coupe Competition Package",
+      "width": 512,
+      "height": 341,
+      "bytes": 386920
+    },
+    {
+      "path": "exterior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/9l4LJ1yN-TPJIVfN/edit/04GKA.jpg?t=179728899540",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2011 BMW M3 Coupe Competition Package",
+      "width": 512,
+      "height": 341,
+      "bytes": 188232
+    },
+    {
+      "path": "exterior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/9l4LJ1yN-t1mnjk5/edit/DzWL3.jpg?t=179729139445",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2011 BMW M3 Coupe Competition Package",
+      "width": 512,
+      "height": 341,
+      "bytes": 164648
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/9l4LJ1yN-B6INepM/edit/Bv8Qk.jpg?t=179729004553",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2011 BMW M3 Coupe Competition Package",
+      "width": 512,
+      "height": 341,
+      "bytes": 254427
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/9l4LJ1yN-dBEYXUF/edit/vFp-9.jpg?t=179728993984",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2011 BMW M3 Coupe Competition Package",
+      "width": 512,
+      "height": 341,
+      "bytes": 194547
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/aa279105da318e526981fc7e9e32973e58226e07/photos/exterior/9l4LJ1yN-AVu_uip.jpg?t=179432763101",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2011 BMW M3 Coupe Competition Package",
+      "width": null,
+      "height": null,
+      "bytes": 243466
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/aa279105da318e526981fc7e9e32973e58226e07/photos/9l4LJ1yN-ju0iI-c.jpg?t=179502011310",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2011 BMW M3 Coupe Competition Package",
+      "width": null,
+      "height": null,
+      "bytes": 274592
+    },
+    {
+      "path": "exterior-13.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/aa279105da318e526981fc7e9e32973e58226e07/photos/exterior/9l4LJ1yN-mQcaup7.jpg?t=179432763101",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2011 BMW M3 Coupe Competition Package",
+      "width": null,
+      "height": null,
+      "bytes": 365882
+    },
+    {
+      "path": "exterior-14.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/aa279105da318e526981fc7e9e32973e58226e07/photos/9l4LJ1yN-ywTFfnZ.jpg?t=179502011310",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2011 BMW M3 Coupe Competition Package",
+      "width": null,
+      "height": null,
+      "bytes": 310689
+    }
+  ],
+  "videos": []
+}
