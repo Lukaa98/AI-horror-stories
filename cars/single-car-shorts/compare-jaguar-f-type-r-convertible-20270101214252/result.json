@@ -1,0 +1,1680 @@
+{
+  "compare": {
+    "cars": [
+      {
+        "label": "2018 Jaguar F Type R Convertible",
+        "url": "https://carsandbids.com/auctions/rkp2LJ7O/2018-jaguar-f-type-r-convertible",
+        "worth": "$29,500"
+      },
+      {
+        "label": "2003 BMW M3 Convertible",
+        "url": "https://carsandbids.com/auctions/9AdmklVe/2003-bmw-m3-convertible",
+        "worth": "$29,750"
+      }
+    ],
+    "theme": "Same budget, two very different convertibles: Jaguar F-Type R or BMW M3? ([carsandbids.com](https://carsandbids.com/auctions/rkp2LJ7O/2018-jaguar-f-type-r-convertible))"
+  },
+  "compare_specs": {
+    "cars": [
+      "JAGUAR",
+      "BMW"
+    ],
+    "rows": [
+      {
+        "field": "horsepower",
+        "title": "Power",
+        "values": [
+          "550 hp",
+          "333 hp"
+        ]
+      },
+      {
+        "field": "zero_to_sixty",
+        "title": "0-60",
+        "values": [
+          "3.9s",
+          "5.4s"
+        ]
+      },
+      {
+        "field": "price",
+        "title": "Price",
+        "values": [
+          "$30K",
+          "$30K"
+        ]
+      }
+    ]
+  },
+  "build_inputs": {
+    "cars": "{\"theme\": \"Same $30,000, two very different convertibles: Jaguar F-Type R or BMW M3?\", \"cars\": [{\"url\": \"https://carsandbids.com/auctions/rkp2LJ7O/2018-jaguar-f-type-r-convertible\", \"label\": \"2018 Jaguar F Type R Convertible\", \"worth\": \"$29,500\", \"notes\": \"\"}, {\"url\": \"https://carsandbids.com/auctions/9AdmklVe/2003-bmw-m3-convertible\", \"label\": \"2003 BMW M3 Convertible\", \"worth\": \"$29,750\", \"notes\": \"\"}]}",
+    "theme": "Same $30,000, two very different convertibles: Jaguar F-Type R or BMW M3?",
+    "voice": "onyx"
+  },
+  "title": "Same budget, two very different convertibles: Jaguar F-Type R or BMW M3? ([carsandbids.com](https://carsandbids.com/auctions/rkp2LJ7O/2018-jaguar-f-type-r-convertible))",
+  "youtube_title": "Around $30K: Jaguar F-Type R vs. BMW M3 Convertible",
+  "theme": "Same budget, two very different convertibles: Jaguar F-Type R or BMW M3? ([carsandbids.com](https://carsandbids.com/auctions/rkp2LJ7O/2018-jaguar-f-type-r-convertible))",
+  "cars": [
+    {
+      "label": "2018 Jaguar F-Type R Convertible",
+      "horsepower": 550,
+      "zero_to_sixty_seconds": 3.9,
+      "price_today": "Around $30K",
+      "the_catch": "Automatic only; no manual option like the BMW offers."
+    },
+    {
+      "label": "2003 BMW M3 Convertible",
+      "horsepower": 333,
+      "zero_to_sixty_seconds": 5.4,
+      "price_today": "Around $30K",
+      "the_catch": "Check for cracks where the rear subframe mounts to the body."
+    }
+  ],
+  "scenes": [
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "One Budget Buys Either",
+      "narration": "For around thirty grand, would you rather have a Jaguar F-Type R or a BMW M3? Same budget, but do you want outright speed or a stick shift?",
+      "photo_label": "Jaguar F-Type R / BMW M3 ([carsandbids.com](https://carsandbids.com/auctions/rkp2LJ7O/2018-jaguar-f-type-r-convertible))",
+      "stat_label": "Budget",
+      "stat_value": "Around $30K",
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": 1,
+      "headline": "The Jag Launches Quicker",
+      "narration": "The Jag makes 550 horsepower for around thirty grand. It's the quicker car, but unlike the BMW, it never came with a stick.",
+      "photo_label": "Jaguar F-Type R ([auto-brochures.com](https://www.auto-brochures.com/makes/Jaguar/F-Type/Jaguar_US%20F-Type_2018.pdf#page=109))",
+      "stat_label": "Horsepower",
+      "stat_value": "550 hp",
+      "stat_label_2": "0 - 60 mph",
+      "stat_value_2": "3.9 sec",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": 2,
+      "headline": "The BMW Offers Manual",
+      "narration": "The M3 makes 333 horsepower for around thirty grand. It's slower than the Jag, but you can get a manual. Before you buy, check the rear subframe mounts for cracks.",
+      "photo_label": "BMW M3 ([press.bmwgroup.com](https://www.press.bmwgroup.com/usa/article/detail/T0022150EN_US/press-kit-my-2003%3A-m3-extensive-detail-refinements-for-two-spectacular-sports-cars?language=en_US&utm_source=openai))",
+      "stat_label": "Horsepower",
+      "stat_value": "333 hp",
+      "stat_label_2": "0 - 60 mph",
+      "stat_value_2": "5.4 sec",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": null,
+      "headline": "Only Jaguar Uses Boost",
+      "narration": "Look under the hoods. The Jag uses a supercharged V8. The BMW skips the blower and uses a high-revving straight six instead.",
+      "photo_label": "Jaguar engine / BMW engine ([media.jlr.com](https://media.jlr.com/archive-jaguar/en-us/news/2017/04/jaguar-unveils-2018-f-type-line-all-new-four-cylinder-engine-option?utm_source=openai))",
+      "stat_label": "Jaguar cylinders",
+      "stat_value": "8",
+      "stat_label_2": "BMW cylinders",
+      "stat_value_2": "6",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "Only One Gets In",
+      "narration": "If you could park just one of these in your garage tonight, which one would you take?",
+      "photo_label": "Jaguar F-Type R / BMW M3",
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    }
+  ],
+  "script": "For around thirty grand, would you rather have a Jaguar F-Type R or a BMW M3? Same budget, but do you want outright speed or a stick shift? The Jag makes 550 horsepower for around thirty grand. It's the quicker car, but unlike the BMW, it never came with a stick. The M3 makes 333 horsepower for around thirty grand. It's slower than the Jag, but you can get a manual. Before you buy, check the rear subframe mounts for cracks. Look under the hoods. The Jag uses a supercharged V8. The BMW skips the blower and uses a high-revving straight six instead. If you could park just one of these in your garage tonight, which one would you take?",
+  "voice_preset": "onyx",
+  "tts_speed": null,
+  "narration": {
+    "engine": "gpt-audio",
+    "model": "gpt-audio",
+    "voice": "echo",
+    "pitch": {
+      "measured_hz": 139.1304347826087,
+      "result_hz": 139.1304347826087
+    },
+    "tts_speed": null
+  },
+  "target_duration_seconds": 45.0,
+  "normalized_audio_duration_seconds": 36.15,
+  "audio_path": "/home/runner/work/AI-horror-stories/AI-horror-stories/cars/single-car-shorts/compare-jaguar-f-type-r-convertible-20270101214252/narration.mp3",
+  "duration_seconds": 36.18,
+  "mouth_timeline": [
+    {
+      "start": 0.0,
+      "end": 0.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.36,
+      "end": 0.63,
+      "mouth": "small"
+    },
+    {
+      "start": 0.63,
+      "end": 0.72,
+      "mouth": "wide"
+    },
+    {
+      "start": 0.72,
+      "end": 0.81,
+      "mouth": "small"
+    },
+    {
+      "start": 0.81,
+      "end": 0.9,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.9,
+      "end": 1.53,
+      "mouth": "small"
+    },
+    {
+      "start": 1.53,
+      "end": 1.71,
+      "mouth": "closed"
+    },
+    {
+      "start": 1.71,
+      "end": 1.98,
+      "mouth": "small"
+    },
+    {
+      "start": 1.98,
+      "end": 2.07,
+      "mouth": "wide"
+    },
+    {
+      "start": 2.07,
+      "end": 2.52,
+      "mouth": "small"
+    },
+    {
+      "start": 2.52,
+      "end": 2.61,
+      "mouth": "wide"
+    },
+    {
+      "start": 2.61,
+      "end": 3.06,
+      "mouth": "small"
+    },
+    {
+      "start": 3.06,
+      "end": 3.15,
+      "mouth": "closed"
+    },
+    {
+      "start": 3.15,
+      "end": 3.24,
+      "mouth": "small"
+    },
+    {
+      "start": 3.24,
+      "end": 3.33,
+      "mouth": "closed"
+    },
+    {
+      "start": 3.33,
+      "end": 3.42,
+      "mouth": "small"
+    },
+    {
+      "start": 3.42,
+      "end": 3.51,
+      "mouth": "wide"
+    },
+    {
+      "start": 3.51,
+      "end": 3.96,
+      "mouth": "small"
+    },
+    {
+      "start": 3.96,
+      "end": 4.05,
+      "mouth": "wide"
+    },
+    {
+      "start": 4.05,
+      "end": 4.14,
+      "mouth": "small"
+    },
+    {
+      "start": 4.14,
+      "end": 4.23,
+      "mouth": "wide"
+    },
+    {
+      "start": 4.23,
+      "end": 4.86,
+      "mouth": "small"
+    },
+    {
+      "start": 4.86,
+      "end": 5.04,
+      "mouth": "closed"
+    },
+    {
+      "start": 5.04,
+      "end": 5.13,
+      "mouth": "small"
+    },
+    {
+      "start": 5.13,
+      "end": 5.22,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.22,
+      "end": 5.31,
+      "mouth": "small"
+    },
+    {
+      "start": 5.31,
+      "end": 5.58,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.58,
+      "end": 5.67,
+      "mouth": "closed"
+    },
+    {
+      "start": 5.67,
+      "end": 6.39,
+      "mouth": "small"
+    },
+    {
+      "start": 6.39,
+      "end": 6.48,
+      "mouth": "wide"
+    },
+    {
+      "start": 6.48,
+      "end": 6.57,
+      "mouth": "small"
+    },
+    {
+      "start": 6.57,
+      "end": 6.66,
+      "mouth": "closed"
+    },
+    {
+      "start": 6.66,
+      "end": 7.47,
+      "mouth": "small"
+    },
+    {
+      "start": 7.47,
+      "end": 7.74,
+      "mouth": "closed"
+    },
+    {
+      "start": 7.74,
+      "end": 7.92,
+      "mouth": "small"
+    },
+    {
+      "start": 7.92,
+      "end": 8.1,
+      "mouth": "wide"
+    },
+    {
+      "start": 8.1,
+      "end": 8.37,
+      "mouth": "small"
+    },
+    {
+      "start": 8.37,
+      "end": 8.46,
+      "mouth": "closed"
+    },
+    {
+      "start": 8.46,
+      "end": 8.64,
+      "mouth": "wide"
+    },
+    {
+      "start": 8.64,
+      "end": 9.36,
+      "mouth": "small"
+    },
+    {
+      "start": 9.36,
+      "end": 9.45,
+      "mouth": "wide"
+    },
+    {
+      "start": 9.45,
+      "end": 9.63,
+      "mouth": "small"
+    },
+    {
+      "start": 9.63,
+      "end": 9.81,
+      "mouth": "wide"
+    },
+    {
+      "start": 9.81,
+      "end": 10.26,
+      "mouth": "small"
+    },
+    {
+      "start": 10.26,
+      "end": 10.44,
+      "mouth": "wide"
+    },
+    {
+      "start": 10.44,
+      "end": 10.8,
+      "mouth": "small"
+    },
+    {
+      "start": 10.8,
+      "end": 11.07,
+      "mouth": "closed"
+    },
+    {
+      "start": 11.07,
+      "end": 11.43,
+      "mouth": "small"
+    },
+    {
+      "start": 11.43,
+      "end": 11.52,
+      "mouth": "closed"
+    },
+    {
+      "start": 11.52,
+      "end": 11.61,
+      "mouth": "wide"
+    },
+    {
+      "start": 11.61,
+      "end": 11.88,
+      "mouth": "small"
+    },
+    {
+      "start": 11.88,
+      "end": 12.06,
+      "mouth": "wide"
+    },
+    {
+      "start": 12.06,
+      "end": 12.15,
+      "mouth": "small"
+    },
+    {
+      "start": 12.15,
+      "end": 12.33,
+      "mouth": "closed"
+    },
+    {
+      "start": 12.33,
+      "end": 13.5,
+      "mouth": "small"
+    },
+    {
+      "start": 13.5,
+      "end": 13.59,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.59,
+      "end": 13.68,
+      "mouth": "small"
+    },
+    {
+      "start": 13.68,
+      "end": 13.77,
+      "mouth": "closed"
+    },
+    {
+      "start": 13.77,
+      "end": 13.95,
+      "mouth": "small"
+    },
+    {
+      "start": 13.95,
+      "end": 14.04,
+      "mouth": "wide"
+    },
+    {
+      "start": 14.04,
+      "end": 14.13,
+      "mouth": "small"
+    },
+    {
+      "start": 14.13,
+      "end": 14.22,
+      "mouth": "closed"
+    },
+    {
+      "start": 14.22,
+      "end": 14.76,
+      "mouth": "small"
+    },
+    {
+      "start": 14.76,
+      "end": 15.12,
+      "mouth": "closed"
+    },
+    {
+      "start": 15.12,
+      "end": 15.3,
+      "mouth": "small"
+    },
+    {
+      "start": 15.3,
+      "end": 15.39,
+      "mouth": "wide"
+    },
+    {
+      "start": 15.39,
+      "end": 15.93,
+      "mouth": "small"
+    },
+    {
+      "start": 15.93,
+      "end": 16.02,
+      "mouth": "closed"
+    },
+    {
+      "start": 16.02,
+      "end": 17.19,
+      "mouth": "small"
+    },
+    {
+      "start": 17.19,
+      "end": 17.28,
+      "mouth": "wide"
+    },
+    {
+      "start": 17.28,
+      "end": 17.37,
+      "mouth": "small"
+    },
+    {
+      "start": 17.37,
+      "end": 17.46,
+      "mouth": "closed"
+    },
+    {
+      "start": 17.46,
+      "end": 17.82,
+      "mouth": "small"
+    },
+    {
+      "start": 17.82,
+      "end": 17.91,
+      "mouth": "closed"
+    },
+    {
+      "start": 17.91,
+      "end": 18.0,
+      "mouth": "wide"
+    },
+    {
+      "start": 18.0,
+      "end": 18.45,
+      "mouth": "small"
+    },
+    {
+      "start": 18.45,
+      "end": 18.63,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.63,
+      "end": 19.08,
+      "mouth": "small"
+    },
+    {
+      "start": 19.08,
+      "end": 19.26,
+      "mouth": "wide"
+    },
+    {
+      "start": 19.26,
+      "end": 19.62,
+      "mouth": "small"
+    },
+    {
+      "start": 19.62,
+      "end": 19.8,
+      "mouth": "wide"
+    },
+    {
+      "start": 19.8,
+      "end": 19.89,
+      "mouth": "small"
+    },
+    {
+      "start": 19.89,
+      "end": 20.07,
+      "mouth": "closed"
+    },
+    {
+      "start": 20.07,
+      "end": 20.34,
+      "mouth": "small"
+    },
+    {
+      "start": 20.34,
+      "end": 20.43,
+      "mouth": "wide"
+    },
+    {
+      "start": 20.43,
+      "end": 20.61,
+      "mouth": "small"
+    },
+    {
+      "start": 20.61,
+      "end": 20.7,
+      "mouth": "wide"
+    },
+    {
+      "start": 20.7,
+      "end": 21.15,
+      "mouth": "small"
+    },
+    {
+      "start": 21.15,
+      "end": 21.42,
+      "mouth": "closed"
+    },
+    {
+      "start": 21.42,
+      "end": 21.51,
+      "mouth": "small"
+    },
+    {
+      "start": 21.51,
+      "end": 21.6,
+      "mouth": "closed"
+    },
+    {
+      "start": 21.6,
+      "end": 21.87,
+      "mouth": "small"
+    },
+    {
+      "start": 21.87,
+      "end": 22.05,
+      "mouth": "wide"
+    },
+    {
+      "start": 22.05,
+      "end": 22.14,
+      "mouth": "small"
+    },
+    {
+      "start": 22.14,
+      "end": 22.32,
+      "mouth": "closed"
+    },
+    {
+      "start": 22.32,
+      "end": 22.41,
+      "mouth": "small"
+    },
+    {
+      "start": 22.41,
+      "end": 22.5,
+      "mouth": "wide"
+    },
+    {
+      "start": 22.5,
+      "end": 22.59,
+      "mouth": "closed"
+    },
+    {
+      "start": 22.59,
+      "end": 22.77,
+      "mouth": "small"
+    },
+    {
+      "start": 22.77,
+      "end": 22.95,
+      "mouth": "wide"
+    },
+    {
+      "start": 22.95,
+      "end": 23.13,
+      "mouth": "small"
+    },
+    {
+      "start": 23.13,
+      "end": 23.22,
+      "mouth": "wide"
+    },
+    {
+      "start": 23.22,
+      "end": 23.94,
+      "mouth": "small"
+    },
+    {
+      "start": 23.94,
+      "end": 24.03,
+      "mouth": "closed"
+    },
+    {
+      "start": 24.03,
+      "end": 24.21,
+      "mouth": "small"
+    },
+    {
+      "start": 24.21,
+      "end": 24.3,
+      "mouth": "closed"
+    },
+    {
+      "start": 24.3,
+      "end": 24.39,
+      "mouth": "small"
+    },
+    {
+      "start": 24.39,
+      "end": 24.66,
+      "mouth": "closed"
+    },
+    {
+      "start": 24.66,
+      "end": 24.75,
+      "mouth": "small"
+    },
+    {
+      "start": 24.75,
+      "end": 24.84,
+      "mouth": "wide"
+    },
+    {
+      "start": 24.84,
+      "end": 24.93,
+      "mouth": "small"
+    },
+    {
+      "start": 24.93,
+      "end": 25.2,
+      "mouth": "wide"
+    },
+    {
+      "start": 25.2,
+      "end": 25.29,
+      "mouth": "small"
+    },
+    {
+      "start": 25.29,
+      "end": 25.38,
+      "mouth": "wide"
+    },
+    {
+      "start": 25.38,
+      "end": 25.47,
+      "mouth": "small"
+    },
+    {
+      "start": 25.47,
+      "end": 25.74,
+      "mouth": "closed"
+    },
+    {
+      "start": 25.74,
+      "end": 26.01,
+      "mouth": "small"
+    },
+    {
+      "start": 26.01,
+      "end": 26.28,
+      "mouth": "wide"
+    },
+    {
+      "start": 26.28,
+      "end": 26.37,
+      "mouth": "small"
+    },
+    {
+      "start": 26.37,
+      "end": 26.46,
+      "mouth": "wide"
+    },
+    {
+      "start": 26.46,
+      "end": 27.18,
+      "mouth": "small"
+    },
+    {
+      "start": 27.18,
+      "end": 27.36,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.36,
+      "end": 27.45,
+      "mouth": "small"
+    },
+    {
+      "start": 27.45,
+      "end": 27.54,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.54,
+      "end": 27.63,
+      "mouth": "small"
+    },
+    {
+      "start": 27.63,
+      "end": 27.81,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.81,
+      "end": 27.9,
+      "mouth": "small"
+    },
+    {
+      "start": 27.9,
+      "end": 28.08,
+      "mouth": "closed"
+    },
+    {
+      "start": 28.08,
+      "end": 28.17,
+      "mouth": "small"
+    },
+    {
+      "start": 28.17,
+      "end": 28.26,
+      "mouth": "closed"
+    },
+    {
+      "start": 28.26,
+      "end": 28.35,
+      "mouth": "small"
+    },
+    {
+      "start": 28.35,
+      "end": 28.44,
+      "mouth": "wide"
+    },
+    {
+      "start": 28.44,
+      "end": 28.53,
+      "mouth": "small"
+    },
+    {
+      "start": 28.53,
+      "end": 28.71,
+      "mouth": "wide"
+    },
+    {
+      "start": 28.71,
+      "end": 29.07,
+      "mouth": "small"
+    },
+    {
+      "start": 29.07,
+      "end": 29.16,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.16,
+      "end": 29.52,
+      "mouth": "small"
+    },
+    {
+      "start": 29.52,
+      "end": 29.7,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.7,
+      "end": 30.33,
+      "mouth": "small"
+    },
+    {
+      "start": 30.33,
+      "end": 30.42,
+      "mouth": "closed"
+    },
+    {
+      "start": 30.42,
+      "end": 30.51,
+      "mouth": "small"
+    },
+    {
+      "start": 30.51,
+      "end": 30.6,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.6,
+      "end": 30.69,
+      "mouth": "small"
+    },
+    {
+      "start": 30.69,
+      "end": 30.78,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.78,
+      "end": 31.05,
+      "mouth": "small"
+    },
+    {
+      "start": 31.05,
+      "end": 31.14,
+      "mouth": "wide"
+    },
+    {
+      "start": 31.14,
+      "end": 31.32,
+      "mouth": "small"
+    },
+    {
+      "start": 31.32,
+      "end": 31.41,
+      "mouth": "wide"
+    },
+    {
+      "start": 31.41,
+      "end": 31.77,
+      "mouth": "small"
+    },
+    {
+      "start": 31.77,
+      "end": 31.86,
+      "mouth": "wide"
+    },
+    {
+      "start": 31.86,
+      "end": 31.95,
+      "mouth": "small"
+    },
+    {
+      "start": 31.95,
+      "end": 32.22,
+      "mouth": "closed"
+    },
+    {
+      "start": 32.22,
+      "end": 32.76,
+      "mouth": "small"
+    },
+    {
+      "start": 32.76,
+      "end": 32.85,
+      "mouth": "wide"
+    },
+    {
+      "start": 32.85,
+      "end": 32.94,
+      "mouth": "closed"
+    },
+    {
+      "start": 32.94,
+      "end": 33.3,
+      "mouth": "small"
+    },
+    {
+      "start": 33.3,
+      "end": 33.39,
+      "mouth": "wide"
+    },
+    {
+      "start": 33.39,
+      "end": 33.48,
+      "mouth": "small"
+    },
+    {
+      "start": 33.48,
+      "end": 33.57,
+      "mouth": "wide"
+    },
+    {
+      "start": 33.57,
+      "end": 33.75,
+      "mouth": "small"
+    },
+    {
+      "start": 33.75,
+      "end": 33.84,
+      "mouth": "wide"
+    },
+    {
+      "start": 33.84,
+      "end": 33.93,
+      "mouth": "small"
+    },
+    {
+      "start": 33.93,
+      "end": 34.11,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.11,
+      "end": 34.38,
+      "mouth": "small"
+    },
+    {
+      "start": 34.38,
+      "end": 34.56,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.56,
+      "end": 34.83,
+      "mouth": "closed"
+    },
+    {
+      "start": 34.83,
+      "end": 34.92,
+      "mouth": "wide"
+    },
+    {
+      "start": 34.92,
+      "end": 35.1,
+      "mouth": "small"
+    },
+    {
+      "start": 35.1,
+      "end": 35.19,
+      "mouth": "wide"
+    },
+    {
+      "start": 35.19,
+      "end": 35.64,
+      "mouth": "small"
+    },
+    {
+      "start": 35.64,
+      "end": 36.18,
+      "mouth": "closed"
+    }
+  ],
+  "word_timeline": [
+    {
+      "word": "For",
+      "start": 0.0,
+      "end": 0.47999998927116394
+    },
+    {
+      "word": "around",
+      "start": 0.47999998927116394,
+      "end": 0.8799999952316284
+    },
+    {
+      "word": "30",
+      "start": 0.8799999952316284,
+      "end": 1.2400000095367432
+    },
+    {
+      "word": "000",
+      "start": 1.2400000095367432,
+      "end": 1.2400000095367432
+    },
+    {
+      "word": "would",
+      "start": 1.600000023841858,
+      "end": 1.8600000143051147
+    },
+    {
+      "word": "you",
+      "start": 1.8600000143051147,
+      "end": 2.0
+    },
+    {
+      "word": "rather",
+      "start": 2.0,
+      "end": 2.240000009536743
+    },
+    {
+      "word": "have",
+      "start": 2.240000009536743,
+      "end": 2.4000000953674316
+    },
+    {
+      "word": "a",
+      "start": 2.4000000953674316,
+      "end": 2.700000047683716
+    },
+    {
+      "word": "Jaguar",
+      "start": 2.700000047683716,
+      "end": 2.9000000953674316
+    },
+    {
+      "word": "F",
+      "start": 2.9000000953674316,
+      "end": 3.140000104904175
+    },
+    {
+      "word": "Type",
+      "start": 3.140000104904175,
+      "end": 3.3399999141693115
+    },
+    {
+      "word": "R",
+      "start": 3.3399999141693115,
+      "end": 3.5799999237060547
+    },
+    {
+      "word": "or",
+      "start": 3.5799999237060547,
+      "end": 3.7799999713897705
+    },
+    {
+      "word": "a",
+      "start": 3.7799999713897705,
+      "end": 4.0
+    },
+    {
+      "word": "BMW",
+      "start": 4.0,
+      "end": 4.340000152587891
+    },
+    {
+      "word": "M3",
+      "start": 4.340000152587891,
+      "end": 4.800000190734863
+    },
+    {
+      "word": "Same",
+      "start": 5.079999923706055,
+      "end": 5.320000171661377
+    },
+    {
+      "word": "budget",
+      "start": 5.320000171661377,
+      "end": 5.599999904632568
+    },
+    {
+      "word": "but",
+      "start": 5.679999828338623,
+      "end": 5.800000190734863
+    },
+    {
+      "word": "do",
+      "start": 5.800000190734863,
+      "end": 5.940000057220459
+    },
+    {
+      "word": "you",
+      "start": 5.940000057220459,
+      "end": 5.980000019073486
+    },
+    {
+      "word": "want",
+      "start": 5.980000019073486,
+      "end": 6.179999828338623
+    },
+    {
+      "word": "outright",
+      "start": 6.179999828338623,
+      "end": 6.539999961853027
+    },
+    {
+      "word": "speed",
+      "start": 6.539999961853027,
+      "end": 6.840000152587891
+    },
+    {
+      "word": "or",
+      "start": 6.840000152587891,
+      "end": 7.0
+    },
+    {
+      "word": "a",
+      "start": 7.0,
+      "end": 7.21999979019165
+    },
+    {
+      "word": "stick",
+      "start": 7.21999979019165,
+      "end": 7.320000171661377
+    },
+    {
+      "word": "shift",
+      "start": 7.320000171661377,
+      "end": 7.559999942779541
+    },
+    {
+      "word": "The",
+      "start": 7.78000020980835,
+      "end": 8.119999885559082
+    },
+    {
+      "word": "Jag",
+      "start": 8.119999885559082,
+      "end": 8.119999885559082
+    },
+    {
+      "word": "makes",
+      "start": 8.119999885559082,
+      "end": 8.359999656677246
+    },
+    {
+      "word": "550",
+      "start": 8.359999656677246,
+      "end": 9.260000228881836
+    },
+    {
+      "word": "horsepower",
+      "start": 9.260000228881836,
+      "end": 9.739999771118164
+    },
+    {
+      "word": "for",
+      "start": 9.739999771118164,
+      "end": 9.979999542236328
+    },
+    {
+      "word": "around",
+      "start": 9.979999542236328,
+      "end": 10.239999771118164
+    },
+    {
+      "word": "30",
+      "start": 10.239999771118164,
+      "end": 10.579999923706055
+    },
+    {
+      "word": "000",
+      "start": 10.579999923706055,
+      "end": 10.65999984741211
+    },
+    {
+      "word": "It's",
+      "start": 11.039999961853027,
+      "end": 11.279999732971191
+    },
+    {
+      "word": "the",
+      "start": 11.279999732971191,
+      "end": 11.619999885559082
+    },
+    {
+      "word": "quicker",
+      "start": 11.619999885559082,
+      "end": 11.779999732971191
+    },
+    {
+      "word": "car",
+      "start": 11.779999732971191,
+      "end": 12.119999885559082
+    },
+    {
+      "word": "but",
+      "start": 12.220000267028809,
+      "end": 12.520000457763672
+    },
+    {
+      "word": "unlike",
+      "start": 12.520000457763672,
+      "end": 12.779999732971191
+    },
+    {
+      "word": "the",
+      "start": 12.779999732971191,
+      "end": 13.319999694824219
+    },
+    {
+      "word": "BMW",
+      "start": 13.319999694824219,
+      "end": 13.319999694824219
+    },
+    {
+      "word": "it",
+      "start": 13.5,
+      "end": 13.760000228881836
+    },
+    {
+      "word": "never",
+      "start": 13.760000228881836,
+      "end": 14.180000305175781
+    },
+    {
+      "word": "came",
+      "start": 14.180000305175781,
+      "end": 14.380000114440918
+    },
+    {
+      "word": "with",
+      "start": 14.380000114440918,
+      "end": 14.5600004196167
+    },
+    {
+      "word": "a",
+      "start": 14.5600004196167,
+      "end": 14.859999656677246
+    },
+    {
+      "word": "stick",
+      "start": 14.859999656677246,
+      "end": 14.859999656677246
+    },
+    {
+      "word": "The",
+      "start": 14.960000038146973,
+      "end": 15.300000190734863
+    },
+    {
+      "word": "M3",
+      "start": 15.300000190734863,
+      "end": 15.65999984741211
+    },
+    {
+      "word": "makes",
+      "start": 15.65999984741211,
+      "end": 15.920000076293945
+    },
+    {
+      "word": "333",
+      "start": 15.920000076293945,
+      "end": 16.8799991607666
+    },
+    {
+      "word": "horsepower",
+      "start": 16.8799991607666,
+      "end": 17.260000228881836
+    },
+    {
+      "word": "for",
+      "start": 17.260000228881836,
+      "end": 17.600000381469727
+    },
+    {
+      "word": "around",
+      "start": 17.600000381469727,
+      "end": 17.84000015258789
+    },
+    {
+      "word": "30",
+      "start": 17.84000015258789,
+      "end": 18.260000228881836
+    },
+    {
+      "word": "000",
+      "start": 18.260000228881836,
+      "end": 18.280000686645508
+    },
+    {
+      "word": "It's",
+      "start": 18.520000457763672,
+      "end": 19.0
+    },
+    {
+      "word": "slower",
+      "start": 19.0,
+      "end": 19.280000686645508
+    },
+    {
+      "word": "than",
+      "start": 19.280000686645508,
+      "end": 19.459999084472656
+    },
+    {
+      "word": "the",
+      "start": 19.459999084472656,
+      "end": 19.8799991607666
+    },
+    {
+      "word": "Jag",
+      "start": 19.8799991607666,
+      "end": 19.8799991607666
+    },
+    {
+      "word": "but",
+      "start": 19.959999084472656,
+      "end": 20.239999771118164
+    },
+    {
+      "word": "you",
+      "start": 20.239999771118164,
+      "end": 20.459999084472656
+    },
+    {
+      "word": "can",
+      "start": 20.459999084472656,
+      "end": 20.6200008392334
+    },
+    {
+      "word": "get",
+      "start": 20.6200008392334,
+      "end": 20.739999771118164
+    },
+    {
+      "word": "a",
+      "start": 20.739999771118164,
+      "end": 21.0
+    },
+    {
+      "word": "manual",
+      "start": 21.0,
+      "end": 21.15999984741211
+    },
+    {
+      "word": "Before",
+      "start": 21.440000534057617,
+      "end": 21.700000762939453
+    },
+    {
+      "word": "you",
+      "start": 21.700000762939453,
+      "end": 21.940000534057617
+    },
+    {
+      "word": "buy",
+      "start": 21.940000534057617,
+      "end": 22.100000381469727
+    },
+    {
+      "word": "check",
+      "start": 22.440000534057617,
+      "end": 22.540000915527344
+    },
+    {
+      "word": "the",
+      "start": 22.540000915527344,
+      "end": 22.860000610351562
+    },
+    {
+      "word": "rear",
+      "start": 22.860000610351562,
+      "end": 23.079999923706055
+    },
+    {
+      "word": "subframe",
+      "start": 23.079999923706055,
+      "end": 23.520000457763672
+    },
+    {
+      "word": "mounts",
+      "start": 23.520000457763672,
+      "end": 23.760000228881836
+    },
+    {
+      "word": "for",
+      "start": 23.760000228881836,
+      "end": 24.399999618530273
+    },
+    {
+      "word": "cracks",
+      "start": 24.399999618530273,
+      "end": 24.399999618530273
+    },
+    {
+      "word": "Look",
+      "start": 24.739999771118164,
+      "end": 24.940000534057617
+    },
+    {
+      "word": "under",
+      "start": 24.940000534057617,
+      "end": 25.100000381469727
+    },
+    {
+      "word": "the",
+      "start": 25.100000381469727,
+      "end": 25.459999084472656
+    },
+    {
+      "word": "hoods",
+      "start": 25.459999084472656,
+      "end": 25.600000381469727
+    },
+    {
+      "word": "The",
+      "start": 25.600000381469727,
+      "end": 26.020000457763672
+    },
+    {
+      "word": "Jag",
+      "start": 26.020000457763672,
+      "end": 26.280000686645508
+    },
+    {
+      "word": "uses",
+      "start": 26.280000686645508,
+      "end": 26.600000381469727
+    },
+    {
+      "word": "a",
+      "start": 26.600000381469727,
+      "end": 26.8799991607666
+    },
+    {
+      "word": "supercharged",
+      "start": 26.8799991607666,
+      "end": 27.459999084472656
+    },
+    {
+      "word": "V8",
+      "start": 27.459999084472656,
+      "end": 27.8799991607666
+    },
+    {
+      "word": "The",
+      "start": 27.8799991607666,
+      "end": 28.200000762939453
+    },
+    {
+      "word": "BMW",
+      "start": 28.200000762939453,
+      "end": 28.739999771118164
+    },
+    {
+      "word": "skips",
+      "start": 28.739999771118164,
+      "end": 29.260000228881836
+    },
+    {
+      "word": "the",
+      "start": 29.260000228881836,
+      "end": 29.459999084472656
+    },
+    {
+      "word": "blower",
+      "start": 29.459999084472656,
+      "end": 29.739999771118164
+    },
+    {
+      "word": "and",
+      "start": 29.739999771118164,
+      "end": 29.979999542236328
+    },
+    {
+      "word": "uses",
+      "start": 29.979999542236328,
+      "end": 30.200000762939453
+    },
+    {
+      "word": "a",
+      "start": 30.200000762939453,
+      "end": 30.3799991607666
+    },
+    {
+      "word": "high",
+      "start": 30.3799991607666,
+      "end": 30.700000762939453
+    },
+    {
+      "word": "revving",
+      "start": 30.700000762939453,
+      "end": 31.020000457763672
+    },
+    {
+      "word": "straight",
+      "start": 31.020000457763672,
+      "end": 31.260000228881836
+    },
+    {
+      "word": "six",
+      "start": 31.260000228881836,
+      "end": 31.6200008392334
+    },
+    {
+      "word": "instead",
+      "start": 31.6200008392334,
+      "end": 31.979999542236328
+    },
+    {
+      "word": "If",
+      "start": 32.36000061035156,
+      "end": 32.41999816894531
+    },
+    {
+      "word": "you",
+      "start": 32.41999816894531,
+      "end": 32.599998474121094
+    },
+    {
+      "word": "could",
+      "start": 32.599998474121094,
+      "end": 32.7599983215332
+    },
+    {
+      "word": "park",
+      "start": 32.7599983215332,
+      "end": 32.939998626708984
+    },
+    {
+      "word": "just",
+      "start": 32.939998626708984,
+      "end": 33.220001220703125
+    },
+    {
+      "word": "one",
+      "start": 33.220001220703125,
+      "end": 33.439998626708984
+    },
+    {
+      "word": "of",
+      "start": 33.439998626708984,
+      "end": 33.47999954223633
+    },
+    {
+      "word": "these",
+      "start": 33.47999954223633,
+      "end": 33.68000030517578
+    },
+    {
+      "word": "in",
+      "start": 33.68000030517578,
+      "end": 33.7599983215332
+    },
+    {
+      "word": "your",
+      "start": 33.7599983215332,
+      "end": 33.900001525878906
+    },
+    {
+      "word": "garage",
+      "start": 33.900001525878906,
+      "end": 34.2400016784668
+    },
+    {
+      "word": "tonight",
+      "start": 34.2400016784668,
+      "end": 34.58000183105469
+    },
+    {
+      "word": "which",
+      "start": 34.86000061035156,
+      "end": 35.060001373291016
+    },
+    {
+      "word": "one",
+      "start": 35.060001373291016,
+      "end": 35.220001220703125
+    },
+    {
+      "word": "would",
+      "start": 35.220001220703125,
+      "end": 35.34000015258789
+    },
+    {
+      "word": "you",
+      "start": 35.34000015258789,
+      "end": 35.52000045776367
+    },
+    {
+      "word": "take",
+      "start": 35.52000045776367,
+      "end": 35.70000076293945
+    }
+  ],
+  "word_alignment_failed": null,
+  "media": [
+    {
+      "path": "images/_compare/scene-00-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-01-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-02-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-03-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-04-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    }
+  ],
+  "photo_sections": []
+}

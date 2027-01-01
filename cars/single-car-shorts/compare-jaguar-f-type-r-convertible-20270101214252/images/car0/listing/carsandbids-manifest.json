@@ -1,0 +1,215 @@
+{
+  "provider": "cars_and_bids",
+  "created_at": "2027-01-01T21:43:45.377Z",
+  "query": "2018 Jaguar F Type R Convertible",
+  "visual_highlight": null,
+  "search_url": null,
+  "search_result_count": 1,
+  "auctions_considered": [
+    {
+      "url": "https://carsandbids.com/auctions/rkp2LJ7O/2018-jaguar-f-type-r-convertible",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100
+    }
+  ],
+  "auctions_used": [
+    {
+      "url": "https://carsandbids.com/auctions/rkp2LJ7O/2018-jaguar-f-type-r-convertible",
+      "title": "",
+      "text": "",
+      "titleYear": null,
+      "score": 100,
+      "usable_image_count": 195,
+      "sale_price": 29500,
+      "sale_type": "sold",
+      "page_title": "2018 Jaguar F-Type R Convertible"
+    }
+  ],
+  "selected_auction": {
+    "url": "https://carsandbids.com/auctions/rkp2LJ7O/2018-jaguar-f-type-r-convertible",
+    "title": "",
+    "text": "",
+    "titleYear": null,
+    "score": 100,
+    "sale_price": 29500,
+    "sale_type": "sold",
+    "page_title": "2018 Jaguar F-Type R Convertible",
+    "year": null,
+    "make": null,
+    "model": null,
+    "location": null
+  },
+  "gallery_opened": true,
+  "candidate_labels": {
+    "detail": 2,
+    "exterior": 187,
+    "interior": 8
+  },
+  "candidate_sections": {
+    "Highlights": 2,
+    "Sold to": 3,
+    "Comments & Bids": 45,
+    "2018 Jaguar F-Type R Convertible": 132,
+    "exterior": 13
+  },
+  "downloaded_images": [
+    {
+      "path": "exterior-01.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/exterior/9naNo2wn-8WAvUu7/edit/ZIIPH.jpg?t=179801248691",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2018 Jaguar F-Type R Convertible",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 434414
+    },
+    {
+      "path": "interior-02.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/exterior/9naNo2wn-SPKu6WP/edit/UJt7o.jpg?t=179800915778",
+      "labels": [
+        "interior"
+      ],
+      "section": "2018 Jaguar F-Type R Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 303167
+    },
+    {
+      "path": "detail-03.jpeg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,height=80,quality=70,fit=cover/5cafb3aa5d465eb089e0a9045aa01aa2bcb18dad/photos/9allYb7m-v3cG23S.jpeg",
+      "labels": [
+        "detail",
+        "exterior"
+      ],
+      "section": "Highlights",
+      "width": 80,
+      "height": 80,
+      "bytes": 632642
+    },
+    {
+      "path": "exterior-04.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/5cafb3aa5d465eb089e0a9045aa01aa2bcb18dad/photos/exterior/9naNo2wn-A1WzEhn.jpg?t=179745068522",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2018 Jaguar F-Type R Convertible",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 323642
+    },
+    {
+      "path": "exterior-05.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/5cafb3aa5d465eb089e0a9045aa01aa2bcb18dad/photos/exterior/9naNo2wn-yreowqx.jpg?t=179745068522",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2018 Jaguar F-Type R Convertible",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 330495
+    },
+    {
+      "path": "exterior-06.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/5cafb3aa5d465eb089e0a9045aa01aa2bcb18dad/photos/exterior/9naNo2wn-f6ui5aW.jpg?t=179745068522",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2018 Jaguar F-Type R Convertible",
+      "width": 2080,
+      "height": 1386,
+      "bytes": 340798
+    },
+    {
+      "path": "interior-07.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/exterior/9naNo2wn-8IFwz1x/edit/mGIOi.jpg?t=179800924603",
+      "labels": [
+        "interior"
+      ],
+      "section": "2018 Jaguar F-Type R Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 315740
+    },
+    {
+      "path": "interior-08.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/exterior/9naNo2wn-UVOQ3Yr/edit/yfYO3.jpg?t=179800927234",
+      "labels": [
+        "interior"
+      ],
+      "section": "2018 Jaguar F-Type R Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 300708
+    },
+    {
+      "path": "exterior-09.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/exterior/9naNo2wn-71H98Hd/edit/7vA0V.jpg?t=179801252422",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2018 Jaguar F-Type R Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 363222
+    },
+    {
+      "path": "exterior-10.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/exterior/9naNo2wn-Th8a9LC/edit/pGM8a.jpg?t=179801256248",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2018 Jaguar F-Type R Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 246127
+    },
+    {
+      "path": "exterior-11.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/exterior/9naNo2wn-tcQip9i/edit/n9kp7.jpg?t=179801261784",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2018 Jaguar F-Type R Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 454808
+    },
+    {
+      "path": "exterior-12.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/ee7f173e46ec801a48d1673c50f9cebaa1bf2854/photos/exterior/9naNo2wn-toYnLe0/edit/GP55-.jpg?t=179801266136",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2018 Jaguar F-Type R Convertible",
+      "width": 512,
+      "height": 341,
+      "bytes": 375696
+    },
+    {
+      "path": "exterior-13.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/5cafb3aa5d465eb089e0a9045aa01aa2bcb18dad/photos/exterior/9naNo2wn-7OJX66s.jpg?t=179745068522",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2018 Jaguar F-Type R Convertible",
+      "width": null,
+      "height": null,
+      "bytes": 383088
+    },
+    {
+      "path": "exterior-14.jpg",
+      "url": "https://media.carsandbids.com/cdn-cgi/image/width=1800,quality=70/5cafb3aa5d465eb089e0a9045aa01aa2bcb18dad/photos/exterior/9naNo2wn-CL-QNT4.jpg?t=179745068522",
+      "labels": [
+        "exterior"
+      ],
+      "section": "2018 Jaguar F-Type R Convertible",
+      "width": null,
+      "height": null,
+      "bytes": 243289
+    }
+  ],
+  "videos": []
+}
