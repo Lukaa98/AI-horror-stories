@@ -1,0 +1,1640 @@
+{
+  "compare": {
+    "cars": [
+      {
+        "label": "2011 Mercedes-Benz G550",
+        "url": "https://carsandbids.com/auctions/37BEgw8p/2011-mercedes-benz-g550",
+        "worth": "$26,750"
+      },
+      {
+        "label": "2014 Mercedes-Benz G63 AMG",
+        "url": "https://carsandbids.com/auctions/98doA7yQ/2014-mercedes-benz-g63-amg",
+        "worth": "$38,750"
+      }
+    ],
+    "theme": "Two G-Wagens, $12,000 apart: is the AMG worth it?"
+  },
+  "compare_specs": {
+    "cars": [
+      "G550",
+      "G63"
+    ],
+    "rows": [
+      {
+        "field": "horsepower",
+        "title": "Power",
+        "values": [
+          "382 hp",
+          "536 hp"
+        ]
+      },
+      {
+        "field": "zero_to_sixty",
+        "title": "0-60",
+        "values": [
+          "6.0s",
+          "5.3s"
+        ]
+      },
+      {
+        "field": "price",
+        "title": "Price",
+        "values": [
+          "$27K",
+          "$39K"
+        ]
+      }
+    ]
+  },
+  "build_inputs": {
+    "cars": "{\"theme\": \"Two G-Wagens, $12,000 apart: is the AMG worth it?\", \"cars\": [{\"url\": \"https://carsandbids.com/auctions/37BEgw8p/2011-mercedes-benz-g550\", \"label\": \"2011 Mercedes-Benz G550\", \"worth\": \"$26,750\", \"notes\": \"\"}, {\"url\": \"https://carsandbids.com/auctions/98doA7yQ/2014-mercedes-benz-g63-amg\", \"label\": \"2014 Mercedes-Benz G63 AMG\", \"worth\": \"$38,750\", \"notes\": \"\"}]}",
+    "theme": "Two G-Wagens, $12,000 apart: is the AMG worth it?",
+    "voice": "onyx"
+  },
+  "title": "Two G-Wagens, $12,000 apart: is the AMG worth it?",
+  "youtube_title": "G550 vs. G63 AMG: Is the AMG Worth $12K More?",
+  "theme": "Two G-Wagens, $12,000 apart: is the AMG worth it?",
+  "cars": [
+    {
+      "label": "2011 Mercedes-Benz G550",
+      "horsepower": 382,
+      "zero_to_sixty_seconds": 6.0,
+      "price_today": "$27K",
+      "the_catch": "It's the cheaper G, but it's slower to 60."
+    },
+    {
+      "label": "2014 Mercedes-Benz G63 AMG",
+      "horsepower": 536,
+      "zero_to_sixty_seconds": 5.3,
+      "price_today": "$39K",
+      "the_catch": "It's quicker, but the twin turbos add hardware the G550 doesn't have."
+    }
+  ],
+  "scenes": [
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "The AMG Costs More",
+      "narration": "Same upright shape, same flat windshield. That's the 2011 Mercedes-Benz G550 up top and the 2014 G63 AMG below. What does twelve grand more buy you?",
+      "photo_label": null,
+      "stat_label": "Price gap",
+      "stat_value": "$12K",
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": 1,
+      "headline": "The G550 Costs Less",
+      "narration": "The G550 goes for around twenty-seven grand. Its 382 horsepower gets it to sixty in six seconds, but it can't keep up with the AMG.",
+      "photo_label": null,
+      "stat_label": "Power",
+      "stat_value": "382 hp",
+      "stat_label_2": "0 - 60 mph",
+      "stat_value_2": "6.0 sec",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": 2,
+      "headline": "The AMG Gets Boost",
+      "narration": "The G63 AMG goes for around thirty-nine grand. Its 536 horsepower cuts that sprint to 5.3 seconds. The catch? Those turbos add hardware you won't find on the G550.",
+      "photo_label": null,
+      "stat_label": "Power",
+      "stat_value": "536 hp",
+      "stat_label_2": "0 - 60 mph",
+      "stat_value_2": "5.3 sec",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": null,
+      "headline": "Only AMG Has Turbos",
+      "narration": "Under the hoods, both are 5.5-liter V8s. The G550 breathes on its own. The AMG runs twin turbos, which is where that extra shove comes from.",
+      "photo_label": null,
+      "stat_label": "Displacement",
+      "stat_value": "5.5 L each",
+      "stat_label_2": "Turbochargers",
+      "stat_value_2": "0 vs. 2",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "Your Money Decides",
+      "narration": "If the keys were on the table and the money was yours, which G-Wagen would you take?",
+      "photo_label": null,
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    }
+  ],
+  "script": "Same upright shape, same flat windshield. That's the 2011 Mercedes-Benz G550 up top and the 2014 G63 AMG below. What does twelve grand more buy you? The G550 goes for around twenty-seven grand. Its 382 horsepower gets it to sixty in six seconds, but it can't keep up with the AMG. The G63 AMG goes for around thirty-nine grand. Its 536 horsepower cuts that sprint to 5.3 seconds. The catch? Those turbos add hardware you won't find on the G550. Under the hoods, both are 5.5-liter V8s. The G550 breathes on its own. The AMG runs twin turbos, which is where that extra shove comes from. If the keys were on the table and the money was yours, which G-Wagen would you take?",
+  "voice_preset": "onyx",
+  "tts_speed": null,
+  "narration": {
+    "engine": "gpt-audio",
+    "model": "gpt-audio",
+    "voice": "echo",
+    "pitch": {
+      "measured_hz": 145.45454545454547,
+      "result_hz": 145.45454545454547
+    },
+    "tts_speed": null
+  },
+  "target_duration_seconds": 45.0,
+  "normalized_audio_duration_seconds": 42.63,
+  "audio_path": "/home/runner/work/AI-horror-stories/AI-horror-stories/cars/single-car-shorts/compare-mercedes-benz-g550-20270101024246/narration.mp3",
+  "duration_seconds": 42.66,
+  "mouth_timeline": [
+    {
+      "start": 0.0,
+      "end": 0.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.36,
+      "end": 1.26,
+      "mouth": "small"
+    },
+    {
+      "start": 1.26,
+      "end": 1.53,
+      "mouth": "closed"
+    },
+    {
+      "start": 1.53,
+      "end": 1.89,
+      "mouth": "small"
+    },
+    {
+      "start": 1.89,
+      "end": 1.98,
+      "mouth": "wide"
+    },
+    {
+      "start": 1.98,
+      "end": 2.34,
+      "mouth": "small"
+    },
+    {
+      "start": 2.34,
+      "end": 2.7,
+      "mouth": "closed"
+    },
+    {
+      "start": 2.7,
+      "end": 2.79,
+      "mouth": "small"
+    },
+    {
+      "start": 2.79,
+      "end": 2.88,
+      "mouth": "closed"
+    },
+    {
+      "start": 2.88,
+      "end": 2.97,
+      "mouth": "small"
+    },
+    {
+      "start": 2.97,
+      "end": 3.06,
+      "mouth": "closed"
+    },
+    {
+      "start": 3.06,
+      "end": 4.59,
+      "mouth": "small"
+    },
+    {
+      "start": 4.59,
+      "end": 4.68,
+      "mouth": "wide"
+    },
+    {
+      "start": 4.68,
+      "end": 4.77,
+      "mouth": "closed"
+    },
+    {
+      "start": 4.77,
+      "end": 4.86,
+      "mouth": "small"
+    },
+    {
+      "start": 4.86,
+      "end": 4.95,
+      "mouth": "closed"
+    },
+    {
+      "start": 4.95,
+      "end": 5.31,
+      "mouth": "small"
+    },
+    {
+      "start": 5.31,
+      "end": 5.58,
+      "mouth": "closed"
+    },
+    {
+      "start": 5.58,
+      "end": 5.76,
+      "mouth": "small"
+    },
+    {
+      "start": 5.76,
+      "end": 5.85,
+      "mouth": "closed"
+    },
+    {
+      "start": 5.85,
+      "end": 6.03,
+      "mouth": "small"
+    },
+    {
+      "start": 6.03,
+      "end": 6.12,
+      "mouth": "closed"
+    },
+    {
+      "start": 6.12,
+      "end": 6.93,
+      "mouth": "small"
+    },
+    {
+      "start": 6.93,
+      "end": 7.02,
+      "mouth": "closed"
+    },
+    {
+      "start": 7.02,
+      "end": 7.11,
+      "mouth": "small"
+    },
+    {
+      "start": 7.11,
+      "end": 7.2,
+      "mouth": "closed"
+    },
+    {
+      "start": 7.2,
+      "end": 7.56,
+      "mouth": "small"
+    },
+    {
+      "start": 7.56,
+      "end": 7.65,
+      "mouth": "closed"
+    },
+    {
+      "start": 7.65,
+      "end": 8.01,
+      "mouth": "small"
+    },
+    {
+      "start": 8.01,
+      "end": 8.37,
+      "mouth": "closed"
+    },
+    {
+      "start": 8.37,
+      "end": 8.64,
+      "mouth": "small"
+    },
+    {
+      "start": 8.64,
+      "end": 8.73,
+      "mouth": "closed"
+    },
+    {
+      "start": 8.73,
+      "end": 9.72,
+      "mouth": "small"
+    },
+    {
+      "start": 9.72,
+      "end": 9.99,
+      "mouth": "closed"
+    },
+    {
+      "start": 9.99,
+      "end": 10.08,
+      "mouth": "small"
+    },
+    {
+      "start": 10.08,
+      "end": 10.17,
+      "mouth": "closed"
+    },
+    {
+      "start": 10.17,
+      "end": 10.53,
+      "mouth": "small"
+    },
+    {
+      "start": 10.53,
+      "end": 10.62,
+      "mouth": "closed"
+    },
+    {
+      "start": 10.62,
+      "end": 10.71,
+      "mouth": "small"
+    },
+    {
+      "start": 10.71,
+      "end": 10.8,
+      "mouth": "closed"
+    },
+    {
+      "start": 10.8,
+      "end": 10.98,
+      "mouth": "small"
+    },
+    {
+      "start": 10.98,
+      "end": 11.07,
+      "mouth": "wide"
+    },
+    {
+      "start": 11.07,
+      "end": 11.16,
+      "mouth": "closed"
+    },
+    {
+      "start": 11.16,
+      "end": 11.52,
+      "mouth": "small"
+    },
+    {
+      "start": 11.52,
+      "end": 11.61,
+      "mouth": "closed"
+    },
+    {
+      "start": 11.61,
+      "end": 12.33,
+      "mouth": "small"
+    },
+    {
+      "start": 12.33,
+      "end": 12.6,
+      "mouth": "closed"
+    },
+    {
+      "start": 12.6,
+      "end": 12.69,
+      "mouth": "small"
+    },
+    {
+      "start": 12.69,
+      "end": 12.87,
+      "mouth": "closed"
+    },
+    {
+      "start": 12.87,
+      "end": 13.95,
+      "mouth": "small"
+    },
+    {
+      "start": 13.95,
+      "end": 14.04,
+      "mouth": "wide"
+    },
+    {
+      "start": 14.04,
+      "end": 15.39,
+      "mouth": "small"
+    },
+    {
+      "start": 15.39,
+      "end": 15.84,
+      "mouth": "closed"
+    },
+    {
+      "start": 15.84,
+      "end": 16.02,
+      "mouth": "small"
+    },
+    {
+      "start": 16.02,
+      "end": 16.11,
+      "mouth": "closed"
+    },
+    {
+      "start": 16.11,
+      "end": 16.65,
+      "mouth": "small"
+    },
+    {
+      "start": 16.65,
+      "end": 16.74,
+      "mouth": "closed"
+    },
+    {
+      "start": 16.74,
+      "end": 17.01,
+      "mouth": "small"
+    },
+    {
+      "start": 17.01,
+      "end": 17.1,
+      "mouth": "closed"
+    },
+    {
+      "start": 17.1,
+      "end": 17.19,
+      "mouth": "small"
+    },
+    {
+      "start": 17.19,
+      "end": 17.55,
+      "mouth": "closed"
+    },
+    {
+      "start": 17.55,
+      "end": 17.64,
+      "mouth": "small"
+    },
+    {
+      "start": 17.64,
+      "end": 17.73,
+      "mouth": "closed"
+    },
+    {
+      "start": 17.73,
+      "end": 18.18,
+      "mouth": "small"
+    },
+    {
+      "start": 18.18,
+      "end": 18.27,
+      "mouth": "closed"
+    },
+    {
+      "start": 18.27,
+      "end": 19.08,
+      "mouth": "small"
+    },
+    {
+      "start": 19.08,
+      "end": 19.17,
+      "mouth": "closed"
+    },
+    {
+      "start": 19.17,
+      "end": 19.53,
+      "mouth": "small"
+    },
+    {
+      "start": 19.53,
+      "end": 19.62,
+      "mouth": "closed"
+    },
+    {
+      "start": 19.62,
+      "end": 19.71,
+      "mouth": "small"
+    },
+    {
+      "start": 19.71,
+      "end": 19.8,
+      "mouth": "wide"
+    },
+    {
+      "start": 19.8,
+      "end": 20.34,
+      "mouth": "small"
+    },
+    {
+      "start": 20.34,
+      "end": 20.7,
+      "mouth": "closed"
+    },
+    {
+      "start": 20.7,
+      "end": 20.88,
+      "mouth": "small"
+    },
+    {
+      "start": 20.88,
+      "end": 20.97,
+      "mouth": "closed"
+    },
+    {
+      "start": 20.97,
+      "end": 21.15,
+      "mouth": "wide"
+    },
+    {
+      "start": 21.15,
+      "end": 21.51,
+      "mouth": "small"
+    },
+    {
+      "start": 21.51,
+      "end": 21.6,
+      "mouth": "closed"
+    },
+    {
+      "start": 21.6,
+      "end": 21.69,
+      "mouth": "wide"
+    },
+    {
+      "start": 21.69,
+      "end": 21.96,
+      "mouth": "small"
+    },
+    {
+      "start": 21.96,
+      "end": 22.05,
+      "mouth": "closed"
+    },
+    {
+      "start": 22.05,
+      "end": 22.5,
+      "mouth": "small"
+    },
+    {
+      "start": 22.5,
+      "end": 22.59,
+      "mouth": "closed"
+    },
+    {
+      "start": 22.59,
+      "end": 22.95,
+      "mouth": "small"
+    },
+    {
+      "start": 22.95,
+      "end": 23.13,
+      "mouth": "closed"
+    },
+    {
+      "start": 23.13,
+      "end": 23.31,
+      "mouth": "small"
+    },
+    {
+      "start": 23.31,
+      "end": 23.58,
+      "mouth": "closed"
+    },
+    {
+      "start": 23.58,
+      "end": 23.67,
+      "mouth": "small"
+    },
+    {
+      "start": 23.67,
+      "end": 23.76,
+      "mouth": "closed"
+    },
+    {
+      "start": 23.76,
+      "end": 23.85,
+      "mouth": "wide"
+    },
+    {
+      "start": 23.85,
+      "end": 23.94,
+      "mouth": "small"
+    },
+    {
+      "start": 23.94,
+      "end": 24.03,
+      "mouth": "closed"
+    },
+    {
+      "start": 24.03,
+      "end": 24.57,
+      "mouth": "small"
+    },
+    {
+      "start": 24.57,
+      "end": 25.11,
+      "mouth": "closed"
+    },
+    {
+      "start": 25.11,
+      "end": 25.2,
+      "mouth": "small"
+    },
+    {
+      "start": 25.2,
+      "end": 25.29,
+      "mouth": "closed"
+    },
+    {
+      "start": 25.29,
+      "end": 25.56,
+      "mouth": "small"
+    },
+    {
+      "start": 25.56,
+      "end": 25.92,
+      "mouth": "closed"
+    },
+    {
+      "start": 25.92,
+      "end": 26.1,
+      "mouth": "wide"
+    },
+    {
+      "start": 26.1,
+      "end": 26.37,
+      "mouth": "small"
+    },
+    {
+      "start": 26.37,
+      "end": 26.55,
+      "mouth": "wide"
+    },
+    {
+      "start": 26.55,
+      "end": 26.91,
+      "mouth": "small"
+    },
+    {
+      "start": 26.91,
+      "end": 27.0,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.0,
+      "end": 27.63,
+      "mouth": "small"
+    },
+    {
+      "start": 27.63,
+      "end": 27.72,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.72,
+      "end": 27.81,
+      "mouth": "small"
+    },
+    {
+      "start": 27.81,
+      "end": 27.9,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.9,
+      "end": 28.44,
+      "mouth": "small"
+    },
+    {
+      "start": 28.44,
+      "end": 28.53,
+      "mouth": "closed"
+    },
+    {
+      "start": 28.53,
+      "end": 28.8,
+      "mouth": "small"
+    },
+    {
+      "start": 28.8,
+      "end": 29.34,
+      "mouth": "closed"
+    },
+    {
+      "start": 29.34,
+      "end": 29.43,
+      "mouth": "small"
+    },
+    {
+      "start": 29.43,
+      "end": 29.7,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.7,
+      "end": 29.79,
+      "mouth": "small"
+    },
+    {
+      "start": 29.79,
+      "end": 29.88,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.88,
+      "end": 29.97,
+      "mouth": "small"
+    },
+    {
+      "start": 29.97,
+      "end": 30.24,
+      "mouth": "closed"
+    },
+    {
+      "start": 30.24,
+      "end": 30.33,
+      "mouth": "small"
+    },
+    {
+      "start": 30.33,
+      "end": 30.42,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.42,
+      "end": 30.78,
+      "mouth": "small"
+    },
+    {
+      "start": 30.78,
+      "end": 30.87,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.87,
+      "end": 31.14,
+      "mouth": "small"
+    },
+    {
+      "start": 31.14,
+      "end": 31.23,
+      "mouth": "closed"
+    },
+    {
+      "start": 31.23,
+      "end": 31.32,
+      "mouth": "wide"
+    },
+    {
+      "start": 31.32,
+      "end": 31.95,
+      "mouth": "small"
+    },
+    {
+      "start": 31.95,
+      "end": 32.4,
+      "mouth": "closed"
+    },
+    {
+      "start": 32.4,
+      "end": 33.3,
+      "mouth": "small"
+    },
+    {
+      "start": 33.3,
+      "end": 33.39,
+      "mouth": "closed"
+    },
+    {
+      "start": 33.39,
+      "end": 34.11,
+      "mouth": "small"
+    },
+    {
+      "start": 34.11,
+      "end": 34.47,
+      "mouth": "closed"
+    },
+    {
+      "start": 34.47,
+      "end": 36.0,
+      "mouth": "small"
+    },
+    {
+      "start": 36.0,
+      "end": 36.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 36.36,
+      "end": 36.9,
+      "mouth": "small"
+    },
+    {
+      "start": 36.9,
+      "end": 36.99,
+      "mouth": "closed"
+    },
+    {
+      "start": 36.99,
+      "end": 37.53,
+      "mouth": "small"
+    },
+    {
+      "start": 37.53,
+      "end": 37.62,
+      "mouth": "closed"
+    },
+    {
+      "start": 37.62,
+      "end": 37.8,
+      "mouth": "small"
+    },
+    {
+      "start": 37.8,
+      "end": 37.89,
+      "mouth": "closed"
+    },
+    {
+      "start": 37.89,
+      "end": 37.98,
+      "mouth": "small"
+    },
+    {
+      "start": 37.98,
+      "end": 38.43,
+      "mouth": "closed"
+    },
+    {
+      "start": 38.43,
+      "end": 38.61,
+      "mouth": "small"
+    },
+    {
+      "start": 38.61,
+      "end": 38.7,
+      "mouth": "closed"
+    },
+    {
+      "start": 38.7,
+      "end": 38.79,
+      "mouth": "small"
+    },
+    {
+      "start": 38.79,
+      "end": 38.88,
+      "mouth": "wide"
+    },
+    {
+      "start": 38.88,
+      "end": 38.97,
+      "mouth": "small"
+    },
+    {
+      "start": 38.97,
+      "end": 39.15,
+      "mouth": "wide"
+    },
+    {
+      "start": 39.15,
+      "end": 39.33,
+      "mouth": "small"
+    },
+    {
+      "start": 39.33,
+      "end": 39.6,
+      "mouth": "wide"
+    },
+    {
+      "start": 39.6,
+      "end": 39.87,
+      "mouth": "small"
+    },
+    {
+      "start": 39.87,
+      "end": 40.05,
+      "mouth": "wide"
+    },
+    {
+      "start": 40.05,
+      "end": 40.41,
+      "mouth": "small"
+    },
+    {
+      "start": 40.41,
+      "end": 40.86,
+      "mouth": "closed"
+    },
+    {
+      "start": 40.86,
+      "end": 41.04,
+      "mouth": "wide"
+    },
+    {
+      "start": 41.04,
+      "end": 41.22,
+      "mouth": "small"
+    },
+    {
+      "start": 41.22,
+      "end": 41.49,
+      "mouth": "wide"
+    },
+    {
+      "start": 41.49,
+      "end": 42.12,
+      "mouth": "small"
+    },
+    {
+      "start": 42.12,
+      "end": 42.66,
+      "mouth": "closed"
+    }
+  ],
+  "word_timeline": [
+    {
+      "word": "Same",
+      "start": 0.0,
+      "end": 0.699999988079071
+    },
+    {
+      "word": "upright",
+      "start": 0.699999988079071,
+      "end": 1.0399999618530273
+    },
+    {
+      "word": "shape",
+      "start": 1.0399999618530273,
+      "end": 1.440000057220459
+    },
+    {
+      "word": "same",
+      "start": 1.600000023841858,
+      "end": 1.8600000143051147
+    },
+    {
+      "word": "flat",
+      "start": 1.8600000143051147,
+      "end": 2.0999999046325684
+    },
+    {
+      "word": "windshield",
+      "start": 2.0999999046325684,
+      "end": 2.4800000190734863
+    },
+    {
+      "word": "That's",
+      "start": 2.8399999141693115,
+      "end": 2.9000000953674316
+    },
+    {
+      "word": "the",
+      "start": 2.9000000953674316,
+      "end": 3.0799999237060547
+    },
+    {
+      "word": "2011",
+      "start": 3.0799999237060547,
+      "end": 3.619999885559082
+    },
+    {
+      "word": "Mercedes",
+      "start": 3.619999885559082,
+      "end": 4.039999961853027
+    },
+    {
+      "word": "Benz",
+      "start": 4.039999961853027,
+      "end": 4.360000133514404
+    },
+    {
+      "word": "G550",
+      "start": 4.360000133514404,
+      "end": 4.960000038146973
+    },
+    {
+      "word": "up",
+      "start": 4.960000038146973,
+      "end": 5.179999828338623
+    },
+    {
+      "word": "top",
+      "start": 5.179999828338623,
+      "end": 5.380000114440918
+    },
+    {
+      "word": "and",
+      "start": 5.380000114440918,
+      "end": 5.679999828338623
+    },
+    {
+      "word": "the",
+      "start": 5.679999828338623,
+      "end": 5.920000076293945
+    },
+    {
+      "word": "2014",
+      "start": 5.920000076293945,
+      "end": 6.5
+    },
+    {
+      "word": "G63",
+      "start": 6.5,
+      "end": 7.239999771118164
+    },
+    {
+      "word": "AMG",
+      "start": 7.239999771118164,
+      "end": 7.679999828338623
+    },
+    {
+      "word": "below",
+      "start": 7.679999828338623,
+      "end": 8.020000457763672
+    },
+    {
+      "word": "What",
+      "start": 8.5,
+      "end": 8.539999961853027
+    },
+    {
+      "word": "does",
+      "start": 8.539999961853027,
+      "end": 8.65999984741211
+    },
+    {
+      "word": "12",
+      "start": 8.65999984741211,
+      "end": 9.119999885559082
+    },
+    {
+      "word": "grand",
+      "start": 9.119999885559082,
+      "end": 9.140000343322754
+    },
+    {
+      "word": "war",
+      "start": 9.140000343322754,
+      "end": 9.380000114440918
+    },
+    {
+      "word": "buy",
+      "start": 9.380000114440918,
+      "end": 9.600000381469727
+    },
+    {
+      "word": "you",
+      "start": 9.600000381469727,
+      "end": 9.760000228881836
+    },
+    {
+      "word": "The",
+      "start": 10.020000457763672,
+      "end": 10.199999809265137
+    },
+    {
+      "word": "G550",
+      "start": 10.199999809265137,
+      "end": 10.859999656677246
+    },
+    {
+      "word": "goes",
+      "start": 10.859999656677246,
+      "end": 11.100000381469727
+    },
+    {
+      "word": "for",
+      "start": 11.100000381469727,
+      "end": 11.279999732971191
+    },
+    {
+      "word": "around",
+      "start": 11.279999732971191,
+      "end": 11.579999923706055
+    },
+    {
+      "word": "27",
+      "start": 11.579999923706055,
+      "end": 12.15999984741211
+    },
+    {
+      "word": "grand",
+      "start": 12.15999984741211,
+      "end": 12.380000114440918
+    },
+    {
+      "word": "It's",
+      "start": 12.720000267028809,
+      "end": 12.880000114440918
+    },
+    {
+      "word": "382",
+      "start": 12.880000114440918,
+      "end": 13.680000305175781
+    },
+    {
+      "word": "horsepower",
+      "start": 13.680000305175781,
+      "end": 14.079999923706055
+    },
+    {
+      "word": "gets",
+      "start": 14.079999923706055,
+      "end": 14.319999694824219
+    },
+    {
+      "word": "it",
+      "start": 14.319999694824219,
+      "end": 14.4399995803833
+    },
+    {
+      "word": "to",
+      "start": 14.4399995803833,
+      "end": 14.65999984741211
+    },
+    {
+      "word": "60",
+      "start": 14.65999984741211,
+      "end": 14.880000114440918
+    },
+    {
+      "word": "in",
+      "start": 14.880000114440918,
+      "end": 15.020000457763672
+    },
+    {
+      "word": "six",
+      "start": 15.020000457763672,
+      "end": 15.279999732971191
+    },
+    {
+      "word": "seconds",
+      "start": 15.279999732971191,
+      "end": 15.5600004196167
+    },
+    {
+      "word": "but",
+      "start": 15.5600004196167,
+      "end": 15.9399995803833
+    },
+    {
+      "word": "it",
+      "start": 15.9399995803833,
+      "end": 16.15999984741211
+    },
+    {
+      "word": "can't",
+      "start": 16.15999984741211,
+      "end": 16.3799991607666
+    },
+    {
+      "word": "keep",
+      "start": 16.3799991607666,
+      "end": 16.479999542236328
+    },
+    {
+      "word": "up",
+      "start": 16.479999542236328,
+      "end": 16.639999389648438
+    },
+    {
+      "word": "with",
+      "start": 16.639999389648438,
+      "end": 16.739999771118164
+    },
+    {
+      "word": "the",
+      "start": 16.739999771118164,
+      "end": 16.940000534057617
+    },
+    {
+      "word": "AMG",
+      "start": 16.940000534057617,
+      "end": 17.239999771118164
+    },
+    {
+      "word": "The",
+      "start": 17.559999465942383,
+      "end": 17.760000228881836
+    },
+    {
+      "word": "G63",
+      "start": 17.760000228881836,
+      "end": 18.440000534057617
+    },
+    {
+      "word": "AMG",
+      "start": 18.440000534057617,
+      "end": 18.8799991607666
+    },
+    {
+      "word": "goes",
+      "start": 18.8799991607666,
+      "end": 19.100000381469727
+    },
+    {
+      "word": "for",
+      "start": 19.100000381469727,
+      "end": 19.34000015258789
+    },
+    {
+      "word": "around",
+      "start": 19.34000015258789,
+      "end": 19.639999389648438
+    },
+    {
+      "word": "39",
+      "start": 19.639999389648438,
+      "end": 20.15999984741211
+    },
+    {
+      "word": "grand",
+      "start": 20.15999984741211,
+      "end": 20.420000076293945
+    },
+    {
+      "word": "It's",
+      "start": 20.84000015258789,
+      "end": 21.420000076293945
+    },
+    {
+      "word": "536",
+      "start": 21.420000076293945,
+      "end": 22.0
+    },
+    {
+      "word": "horsepower",
+      "start": 22.0,
+      "end": 22.440000534057617
+    },
+    {
+      "word": "cuts",
+      "start": 22.440000534057617,
+      "end": 22.780000686645508
+    },
+    {
+      "word": "that",
+      "start": 22.780000686645508,
+      "end": 23.1200008392334
+    },
+    {
+      "word": "sprint",
+      "start": 23.1200008392334,
+      "end": 23.299999237060547
+    },
+    {
+      "word": "to",
+      "start": 23.299999237060547,
+      "end": 23.739999771118164
+    },
+    {
+      "word": "5",
+      "start": 23.739999771118164,
+      "end": 24.059999465942383
+    },
+    {
+      "word": "3",
+      "start": 24.059999465942383,
+      "end": 24.5
+    },
+    {
+      "word": "seconds",
+      "start": 24.5,
+      "end": 24.799999237060547
+    },
+    {
+      "word": "The",
+      "start": 24.899999618530273,
+      "end": 25.299999237060547
+    },
+    {
+      "word": "catch",
+      "start": 25.299999237060547,
+      "end": 25.520000457763672
+    },
+    {
+      "word": "Those",
+      "start": 25.959999084472656,
+      "end": 26.15999984741211
+    },
+    {
+      "word": "turbos",
+      "start": 26.15999984741211,
+      "end": 26.540000915527344
+    },
+    {
+      "word": "add",
+      "start": 26.540000915527344,
+      "end": 26.8799991607666
+    },
+    {
+      "word": "hardware",
+      "start": 26.8799991607666,
+      "end": 27.18000030517578
+    },
+    {
+      "word": "you",
+      "start": 27.18000030517578,
+      "end": 27.5
+    },
+    {
+      "word": "won't",
+      "start": 27.5,
+      "end": 27.700000762939453
+    },
+    {
+      "word": "find",
+      "start": 27.700000762939453,
+      "end": 28.040000915527344
+    },
+    {
+      "word": "on",
+      "start": 28.040000915527344,
+      "end": 28.18000030517578
+    },
+    {
+      "word": "the",
+      "start": 28.18000030517578,
+      "end": 28.31999969482422
+    },
+    {
+      "word": "G550",
+      "start": 28.31999969482422,
+      "end": 28.979999542236328
+    },
+    {
+      "word": "Under",
+      "start": 28.979999542236328,
+      "end": 29.579999923706055
+    },
+    {
+      "word": "the",
+      "start": 29.579999923706055,
+      "end": 29.81999969482422
+    },
+    {
+      "word": "hoods",
+      "start": 29.81999969482422,
+      "end": 30.299999237060547
+    },
+    {
+      "word": "both",
+      "start": 30.299999237060547,
+      "end": 30.520000457763672
+    },
+    {
+      "word": "are",
+      "start": 30.520000457763672,
+      "end": 30.719999313354492
+    },
+    {
+      "word": "5",
+      "start": 30.719999313354492,
+      "end": 30.979999542236328
+    },
+    {
+      "word": "5",
+      "start": 30.979999542236328,
+      "end": 31.479999542236328
+    },
+    {
+      "word": "liter",
+      "start": 31.479999542236328,
+      "end": 31.65999984741211
+    },
+    {
+      "word": "V8s",
+      "start": 31.65999984741211,
+      "end": 32.36000061035156
+    },
+    {
+      "word": "The",
+      "start": 32.47999954223633,
+      "end": 32.560001373291016
+    },
+    {
+      "word": "G550",
+      "start": 32.560001373291016,
+      "end": 33.2400016784668
+    },
+    {
+      "word": "breathes",
+      "start": 33.2400016784668,
+      "end": 33.70000076293945
+    },
+    {
+      "word": "on",
+      "start": 33.70000076293945,
+      "end": 33.81999969482422
+    },
+    {
+      "word": "its",
+      "start": 33.81999969482422,
+      "end": 34.0
+    },
+    {
+      "word": "own",
+      "start": 34.0,
+      "end": 34.220001220703125
+    },
+    {
+      "word": "The",
+      "start": 34.540000915527344,
+      "end": 34.68000030517578
+    },
+    {
+      "word": "AMG",
+      "start": 34.68000030517578,
+      "end": 35.099998474121094
+    },
+    {
+      "word": "runs",
+      "start": 35.099998474121094,
+      "end": 35.34000015258789
+    },
+    {
+      "word": "twin",
+      "start": 35.34000015258789,
+      "end": 35.70000076293945
+    },
+    {
+      "word": "turbos",
+      "start": 35.70000076293945,
+      "end": 36.119998931884766
+    },
+    {
+      "word": "which",
+      "start": 36.119998931884766,
+      "end": 36.47999954223633
+    },
+    {
+      "word": "is",
+      "start": 36.47999954223633,
+      "end": 36.65999984741211
+    },
+    {
+      "word": "where",
+      "start": 36.65999984741211,
+      "end": 36.779998779296875
+    },
+    {
+      "word": "that",
+      "start": 36.779998779296875,
+      "end": 37.02000045776367
+    },
+    {
+      "word": "extra",
+      "start": 37.02000045776367,
+      "end": 37.34000015258789
+    },
+    {
+      "word": "shove",
+      "start": 37.34000015258789,
+      "end": 37.560001373291016
+    },
+    {
+      "word": "comes",
+      "start": 37.560001373291016,
+      "end": 37.880001068115234
+    },
+    {
+      "word": "from",
+      "start": 37.880001068115234,
+      "end": 38.099998474121094
+    },
+    {
+      "word": "If",
+      "start": 38.439998626708984,
+      "end": 38.540000915527344
+    },
+    {
+      "word": "the",
+      "start": 38.540000915527344,
+      "end": 38.900001525878906
+    },
+    {
+      "word": "keys",
+      "start": 38.900001525878906,
+      "end": 38.900001525878906
+    },
+    {
+      "word": "were",
+      "start": 38.900001525878906,
+      "end": 39.08000183105469
+    },
+    {
+      "word": "on",
+      "start": 39.08000183105469,
+      "end": 39.20000076293945
+    },
+    {
+      "word": "the",
+      "start": 39.20000076293945,
+      "end": 39.52000045776367
+    },
+    {
+      "word": "table",
+      "start": 39.52000045776367,
+      "end": 39.52000045776367
+    },
+    {
+      "word": "and",
+      "start": 39.52000045776367,
+      "end": 39.7400016784668
+    },
+    {
+      "word": "the",
+      "start": 39.7400016784668,
+      "end": 39.959999084472656
+    },
+    {
+      "word": "money",
+      "start": 39.959999084472656,
+      "end": 40.040000915527344
+    },
+    {
+      "word": "was",
+      "start": 40.040000915527344,
+      "end": 40.279998779296875
+    },
+    {
+      "word": "yours",
+      "start": 40.279998779296875,
+      "end": 40.540000915527344
+    },
+    {
+      "word": "which",
+      "start": 40.619998931884766,
+      "end": 41.099998474121094
+    },
+    {
+      "word": "G",
+      "start": 41.099998474121094,
+      "end": 41.41999816894531
+    },
+    {
+      "word": "Wagon",
+      "start": 41.41999816894531,
+      "end": 41.560001373291016
+    },
+    {
+      "word": "would",
+      "start": 41.560001373291016,
+      "end": 41.79999923706055
+    },
+    {
+      "word": "you",
+      "start": 41.79999923706055,
+      "end": 42.0
+    },
+    {
+      "word": "take",
+      "start": 42.0,
+      "end": 42.18000030517578
+    }
+  ],
+  "word_alignment_failed": null,
+  "media": [
+    {
+      "path": "images/_compare/scene-00-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-01-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-02-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-03-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-04-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    }
+  ],
+  "photo_sections": []
+}
