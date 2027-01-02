@@ -1,0 +1,1590 @@
+{
+  "compare": {
+    "cars": [
+      {
+        "label": "2023 Lexus LX 600 Luxury",
+        "url": "https://carsandbids.com/auctions/r4YzylJg/2023-lexus-lx-600-luxury",
+        "worth": "$75,000"
+      },
+      {
+        "label": "2024 Mercedes AMG GLS 63",
+        "url": "https://carsandbids.com/auctions/3owyORQ2/2024-mercedes-amg-gls-63",
+        "worth": "$75,000"
+      }
+    ],
+    "theme": "Around $75K either way: would you take the Lexus LX 600 Luxury or the Mercedes-AMG GLS 63? Dashboard references: ([pressroom.lexus.com](https://pressroom.lexus.com/whats-new-2023-lexus-lx-600/))"
+  },
+  "compare_specs": {
+    "cars": [
+      "LEXUS",
+      "MERCEDES"
+    ],
+    "rows": [
+      {
+        "field": "horsepower",
+        "title": "Power",
+        "values": [
+          "409 hp",
+          "603 hp"
+        ]
+      },
+      {
+        "field": "zero_to_sixty",
+        "title": "0-60",
+        "values": [
+          "6.9s",
+          "4.1s"
+        ]
+      },
+      {
+        "field": "price",
+        "title": "Price",
+        "values": [
+          "$75K",
+          "$75K"
+        ]
+      }
+    ]
+  },
+  "build_inputs": {
+    "cars": "{\"theme\": \"Both sold for $75,000: would you take the Lexus LX 600 or the AMG GLS 63?\", \"cars\": [{\"url\": \"https://carsandbids.com/auctions/r4YzylJg/2023-lexus-lx-600-luxury\", \"label\": \"2023 Lexus LX 600 Luxury\", \"worth\": \"$75,000\", \"notes\": \"\"}, {\"url\": \"https://carsandbids.com/auctions/3owyORQ2/2024-mercedes-amg-gls-63\", \"label\": \"2024 Mercedes AMG GLS 63\", \"worth\": \"$75,000\", \"notes\": \"\"}]}",
+    "theme": "Both sold for $75,000: would you take the Lexus LX 600 or the AMG GLS 63?",
+    "voice": "onyx"
+  },
+  "title": "Around $75K either way: would you take the Lexus LX 600 Luxury or the Mercedes-AMG GLS 63? Dashboard references: ([pressroom.lexus.com](https://pressroom.lexus.com/whats-new-2023-lexus-lx-600/))",
+  "youtube_title": "Lexus LX 600 vs. AMG GLS 63: Same Budget, Which SUV?",
+  "theme": "Around $75K either way: would you take the Lexus LX 600 Luxury or the Mercedes-AMG GLS 63? Dashboard references: ([pressroom.lexus.com](https://pressroom.lexus.com/whats-new-2023-lexus-lx-600/))",
+  "cars": [
+    {
+      "label": "2023 Lexus LX 600 Luxury",
+      "horsepower": 409,
+      "zero_to_sixty_seconds": 6.9,
+      "price_today": "$75K",
+      "the_catch": "It has low range for trails, but it takes longer to reach 60 mph than the AMG."
+    },
+    {
+      "label": "2024 Mercedes-AMG GLS 63",
+      "horsepower": 603,
+      "zero_to_sixty_seconds": 4.1,
+      "price_today": "$75K",
+      "the_catch": "It's quicker, but it gets 16 mpg combined to the Lexus's 19."
+    }
+  ],
+  "scenes": [
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "THE BUDGET IS SHARED",
+      "narration": "The Lexus LX 600 Luxury wears a giant spindle grille. The Mercedes-AMG GLS 63 goes with vertical slats. Around seventy-five grand buys trail gear or speed.",
+      "photo_label": "Front exterior",
+      "stat_label": "Used budget",
+      "stat_value": "~$75K each",
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": 1,
+      "headline": "THE LEXUS ACCELERATES SLOWER",
+      "narration": "The Lexus makes 409 horsepower for around seventy-five grand. It's got low range for crawling, but it takes noticeably longer to hit sixty than the AMG.",
+      "photo_label": "Lexus engine bay",
+      "stat_label": "Horsepower",
+      "stat_value": "409 hp",
+      "stat_label_2": "0 - 60 mph (est.)",
+      "stat_value_2": "6.9 sec",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "engine",
+      "focus": 2,
+      "headline": "THE AMG DRINKS MORE",
+      "narration": "The AMG makes 603 horsepower for around seventy-five grand. It'll leave the Lexus behind, but it'll burn more gas on the same commute.",
+      "photo_label": "AMG engine bay",
+      "stat_label": "Horsepower",
+      "stat_value": "603 hp",
+      "stat_label_2": "EPA combined",
+      "stat_value_2": "16 mpg",
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "interior",
+      "focus": null,
+      "headline": "LEXUS STACKS ITS SCREENS",
+      "narration": "Look at the dashboards. The Lexus stacks its center screens so climate and terrain settings have their own display. The AMG puts its gauges and infotainment side by side.",
+      "photo_label": "Dashboard view",
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    },
+    {
+      "media_type": "exterior",
+      "focus": null,
+      "headline": "YOU GET ONE",
+      "narration": "You're picking the keys for your next road trip. Which one are you taking?",
+      "photo_label": "Front exterior",
+      "stat_label": null,
+      "stat_value": null,
+      "stat_label_2": null,
+      "stat_value_2": null,
+      "rival_make": null,
+      "rival_model": null,
+      "main_horsepower": null,
+      "rival_horsepower": null,
+      "main_quarter_mile_seconds": null,
+      "rival_quarter_mile_seconds": null
+    }
+  ],
+  "script": "The Lexus LX 600 Luxury wears a giant spindle grille. The Mercedes-AMG GLS 63 goes with vertical slats. Around seventy-five grand buys trail gear or speed. The Lexus makes 409 horsepower for around seventy-five grand. It's got low range for crawling, but it takes noticeably longer to hit sixty than the AMG. The AMG makes 603 horsepower for around seventy-five grand. It'll leave the Lexus behind, but it'll burn more gas on the same commute. Look at the dashboards. The Lexus stacks its center screens so climate and terrain settings have their own display. The AMG puts its gauges and infotainment side by side. You're picking the keys for your next road trip. Which one are you taking?",
+  "voice_preset": "onyx",
+  "tts_speed": null,
+  "narration": {
+    "engine": "gpt-audio",
+    "model": "gpt-audio",
+    "voice": "echo",
+    "pitch": {
+      "measured_hz": 128.0,
+      "result_hz": 128.0
+    },
+    "tts_speed": null
+  },
+  "target_duration_seconds": 45.0,
+  "normalized_audio_duration_seconds": 40.55,
+  "audio_path": "/home/runner/work/AI-horror-stories/AI-horror-stories/cars/single-car-shorts/compare-lexus-lx-600-luxury-20270102024124/narration.mp3",
+  "duration_seconds": 40.59,
+  "mouth_timeline": [
+    {
+      "start": 0.0,
+      "end": 0.36,
+      "mouth": "closed"
+    },
+    {
+      "start": 0.36,
+      "end": 0.45,
+      "mouth": "small"
+    },
+    {
+      "start": 0.45,
+      "end": 0.54,
+      "mouth": "wide"
+    },
+    {
+      "start": 0.54,
+      "end": 0.63,
+      "mouth": "small"
+    },
+    {
+      "start": 0.63,
+      "end": 0.72,
+      "mouth": "wide"
+    },
+    {
+      "start": 0.72,
+      "end": 1.08,
+      "mouth": "small"
+    },
+    {
+      "start": 1.08,
+      "end": 1.17,
+      "mouth": "wide"
+    },
+    {
+      "start": 1.17,
+      "end": 1.71,
+      "mouth": "small"
+    },
+    {
+      "start": 1.71,
+      "end": 1.8,
+      "mouth": "wide"
+    },
+    {
+      "start": 1.8,
+      "end": 2.88,
+      "mouth": "small"
+    },
+    {
+      "start": 2.88,
+      "end": 2.97,
+      "mouth": "wide"
+    },
+    {
+      "start": 2.97,
+      "end": 3.6,
+      "mouth": "small"
+    },
+    {
+      "start": 3.6,
+      "end": 3.69,
+      "mouth": "closed"
+    },
+    {
+      "start": 3.69,
+      "end": 3.87,
+      "mouth": "small"
+    },
+    {
+      "start": 3.87,
+      "end": 4.14,
+      "mouth": "closed"
+    },
+    {
+      "start": 4.14,
+      "end": 4.5,
+      "mouth": "small"
+    },
+    {
+      "start": 4.5,
+      "end": 4.59,
+      "mouth": "wide"
+    },
+    {
+      "start": 4.59,
+      "end": 4.86,
+      "mouth": "small"
+    },
+    {
+      "start": 4.86,
+      "end": 5.13,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.13,
+      "end": 5.49,
+      "mouth": "small"
+    },
+    {
+      "start": 5.49,
+      "end": 5.58,
+      "mouth": "wide"
+    },
+    {
+      "start": 5.58,
+      "end": 6.57,
+      "mouth": "small"
+    },
+    {
+      "start": 6.57,
+      "end": 6.66,
+      "mouth": "wide"
+    },
+    {
+      "start": 6.66,
+      "end": 7.02,
+      "mouth": "small"
+    },
+    {
+      "start": 7.02,
+      "end": 7.11,
+      "mouth": "wide"
+    },
+    {
+      "start": 7.11,
+      "end": 7.65,
+      "mouth": "small"
+    },
+    {
+      "start": 7.65,
+      "end": 7.74,
+      "mouth": "closed"
+    },
+    {
+      "start": 7.74,
+      "end": 7.83,
+      "mouth": "small"
+    },
+    {
+      "start": 7.83,
+      "end": 8.1,
+      "mouth": "closed"
+    },
+    {
+      "start": 8.1,
+      "end": 8.28,
+      "mouth": "wide"
+    },
+    {
+      "start": 8.28,
+      "end": 8.55,
+      "mouth": "small"
+    },
+    {
+      "start": 8.55,
+      "end": 8.64,
+      "mouth": "wide"
+    },
+    {
+      "start": 8.64,
+      "end": 8.91,
+      "mouth": "small"
+    },
+    {
+      "start": 8.91,
+      "end": 9.0,
+      "mouth": "wide"
+    },
+    {
+      "start": 9.0,
+      "end": 9.09,
+      "mouth": "small"
+    },
+    {
+      "start": 9.09,
+      "end": 9.18,
+      "mouth": "closed"
+    },
+    {
+      "start": 9.18,
+      "end": 9.27,
+      "mouth": "wide"
+    },
+    {
+      "start": 9.27,
+      "end": 9.45,
+      "mouth": "small"
+    },
+    {
+      "start": 9.45,
+      "end": 9.54,
+      "mouth": "wide"
+    },
+    {
+      "start": 9.54,
+      "end": 9.72,
+      "mouth": "small"
+    },
+    {
+      "start": 9.72,
+      "end": 9.81,
+      "mouth": "closed"
+    },
+    {
+      "start": 9.81,
+      "end": 9.9,
+      "mouth": "small"
+    },
+    {
+      "start": 9.9,
+      "end": 9.99,
+      "mouth": "wide"
+    },
+    {
+      "start": 9.99,
+      "end": 10.62,
+      "mouth": "small"
+    },
+    {
+      "start": 10.62,
+      "end": 10.71,
+      "mouth": "closed"
+    },
+    {
+      "start": 10.71,
+      "end": 10.89,
+      "mouth": "small"
+    },
+    {
+      "start": 10.89,
+      "end": 11.25,
+      "mouth": "closed"
+    },
+    {
+      "start": 11.25,
+      "end": 12.15,
+      "mouth": "small"
+    },
+    {
+      "start": 12.15,
+      "end": 12.33,
+      "mouth": "wide"
+    },
+    {
+      "start": 12.33,
+      "end": 14.58,
+      "mouth": "small"
+    },
+    {
+      "start": 14.58,
+      "end": 14.67,
+      "mouth": "closed"
+    },
+    {
+      "start": 14.67,
+      "end": 14.94,
+      "mouth": "small"
+    },
+    {
+      "start": 14.94,
+      "end": 15.3,
+      "mouth": "closed"
+    },
+    {
+      "start": 15.3,
+      "end": 15.48,
+      "mouth": "small"
+    },
+    {
+      "start": 15.48,
+      "end": 15.57,
+      "mouth": "wide"
+    },
+    {
+      "start": 15.57,
+      "end": 15.75,
+      "mouth": "small"
+    },
+    {
+      "start": 15.75,
+      "end": 16.11,
+      "mouth": "wide"
+    },
+    {
+      "start": 16.11,
+      "end": 16.38,
+      "mouth": "small"
+    },
+    {
+      "start": 16.38,
+      "end": 16.47,
+      "mouth": "closed"
+    },
+    {
+      "start": 16.47,
+      "end": 16.65,
+      "mouth": "wide"
+    },
+    {
+      "start": 16.65,
+      "end": 16.83,
+      "mouth": "small"
+    },
+    {
+      "start": 16.83,
+      "end": 17.01,
+      "mouth": "closed"
+    },
+    {
+      "start": 17.01,
+      "end": 17.19,
+      "mouth": "small"
+    },
+    {
+      "start": 17.19,
+      "end": 17.28,
+      "mouth": "closed"
+    },
+    {
+      "start": 17.28,
+      "end": 17.73,
+      "mouth": "small"
+    },
+    {
+      "start": 17.73,
+      "end": 17.91,
+      "mouth": "wide"
+    },
+    {
+      "start": 17.91,
+      "end": 18.27,
+      "mouth": "small"
+    },
+    {
+      "start": 18.27,
+      "end": 18.36,
+      "mouth": "wide"
+    },
+    {
+      "start": 18.36,
+      "end": 19.08,
+      "mouth": "small"
+    },
+    {
+      "start": 19.08,
+      "end": 19.17,
+      "mouth": "closed"
+    },
+    {
+      "start": 19.17,
+      "end": 19.98,
+      "mouth": "small"
+    },
+    {
+      "start": 19.98,
+      "end": 20.43,
+      "mouth": "closed"
+    },
+    {
+      "start": 20.43,
+      "end": 20.61,
+      "mouth": "small"
+    },
+    {
+      "start": 20.61,
+      "end": 20.79,
+      "mouth": "wide"
+    },
+    {
+      "start": 20.79,
+      "end": 21.87,
+      "mouth": "small"
+    },
+    {
+      "start": 21.87,
+      "end": 21.96,
+      "mouth": "closed"
+    },
+    {
+      "start": 21.96,
+      "end": 22.23,
+      "mouth": "small"
+    },
+    {
+      "start": 22.23,
+      "end": 22.32,
+      "mouth": "wide"
+    },
+    {
+      "start": 22.32,
+      "end": 22.5,
+      "mouth": "small"
+    },
+    {
+      "start": 22.5,
+      "end": 22.68,
+      "mouth": "wide"
+    },
+    {
+      "start": 22.68,
+      "end": 22.95,
+      "mouth": "small"
+    },
+    {
+      "start": 22.95,
+      "end": 23.04,
+      "mouth": "wide"
+    },
+    {
+      "start": 23.04,
+      "end": 23.31,
+      "mouth": "small"
+    },
+    {
+      "start": 23.31,
+      "end": 23.4,
+      "mouth": "wide"
+    },
+    {
+      "start": 23.4,
+      "end": 23.58,
+      "mouth": "small"
+    },
+    {
+      "start": 23.58,
+      "end": 23.67,
+      "mouth": "wide"
+    },
+    {
+      "start": 23.67,
+      "end": 23.76,
+      "mouth": "small"
+    },
+    {
+      "start": 23.76,
+      "end": 23.85,
+      "mouth": "closed"
+    },
+    {
+      "start": 23.85,
+      "end": 24.12,
+      "mouth": "small"
+    },
+    {
+      "start": 24.12,
+      "end": 24.39,
+      "mouth": "closed"
+    },
+    {
+      "start": 24.39,
+      "end": 24.48,
+      "mouth": "small"
+    },
+    {
+      "start": 24.48,
+      "end": 24.66,
+      "mouth": "wide"
+    },
+    {
+      "start": 24.66,
+      "end": 24.84,
+      "mouth": "small"
+    },
+    {
+      "start": 24.84,
+      "end": 25.02,
+      "mouth": "wide"
+    },
+    {
+      "start": 25.02,
+      "end": 25.11,
+      "mouth": "small"
+    },
+    {
+      "start": 25.11,
+      "end": 25.29,
+      "mouth": "wide"
+    },
+    {
+      "start": 25.29,
+      "end": 25.56,
+      "mouth": "small"
+    },
+    {
+      "start": 25.56,
+      "end": 25.65,
+      "mouth": "wide"
+    },
+    {
+      "start": 25.65,
+      "end": 25.74,
+      "mouth": "small"
+    },
+    {
+      "start": 25.74,
+      "end": 25.92,
+      "mouth": "wide"
+    },
+    {
+      "start": 25.92,
+      "end": 26.01,
+      "mouth": "small"
+    },
+    {
+      "start": 26.01,
+      "end": 26.19,
+      "mouth": "closed"
+    },
+    {
+      "start": 26.19,
+      "end": 26.37,
+      "mouth": "wide"
+    },
+    {
+      "start": 26.37,
+      "end": 26.64,
+      "mouth": "small"
+    },
+    {
+      "start": 26.64,
+      "end": 27.0,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.0,
+      "end": 27.09,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.09,
+      "end": 27.27,
+      "mouth": "wide"
+    },
+    {
+      "start": 27.27,
+      "end": 27.81,
+      "mouth": "small"
+    },
+    {
+      "start": 27.81,
+      "end": 27.9,
+      "mouth": "closed"
+    },
+    {
+      "start": 27.9,
+      "end": 28.08,
+      "mouth": "small"
+    },
+    {
+      "start": 28.08,
+      "end": 28.53,
+      "mouth": "closed"
+    },
+    {
+      "start": 28.53,
+      "end": 28.62,
+      "mouth": "wide"
+    },
+    {
+      "start": 28.62,
+      "end": 28.89,
+      "mouth": "small"
+    },
+    {
+      "start": 28.89,
+      "end": 29.07,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.07,
+      "end": 29.52,
+      "mouth": "small"
+    },
+    {
+      "start": 29.52,
+      "end": 29.7,
+      "mouth": "closed"
+    },
+    {
+      "start": 29.7,
+      "end": 29.79,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.79,
+      "end": 29.88,
+      "mouth": "small"
+    },
+    {
+      "start": 29.88,
+      "end": 29.97,
+      "mouth": "wide"
+    },
+    {
+      "start": 29.97,
+      "end": 30.42,
+      "mouth": "small"
+    },
+    {
+      "start": 30.42,
+      "end": 30.6,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.6,
+      "end": 30.87,
+      "mouth": "small"
+    },
+    {
+      "start": 30.87,
+      "end": 30.96,
+      "mouth": "wide"
+    },
+    {
+      "start": 30.96,
+      "end": 31.59,
+      "mouth": "small"
+    },
+    {
+      "start": 31.59,
+      "end": 31.77,
+      "mouth": "closed"
+    },
+    {
+      "start": 31.77,
+      "end": 31.95,
+      "mouth": "small"
+    },
+    {
+      "start": 31.95,
+      "end": 32.04,
+      "mouth": "closed"
+    },
+    {
+      "start": 32.04,
+      "end": 32.13,
+      "mouth": "small"
+    },
+    {
+      "start": 32.13,
+      "end": 32.31,
+      "mouth": "wide"
+    },
+    {
+      "start": 32.31,
+      "end": 32.76,
+      "mouth": "small"
+    },
+    {
+      "start": 32.76,
+      "end": 32.85,
+      "mouth": "wide"
+    },
+    {
+      "start": 32.85,
+      "end": 33.03,
+      "mouth": "small"
+    },
+    {
+      "start": 33.03,
+      "end": 33.12,
+      "mouth": "wide"
+    },
+    {
+      "start": 33.12,
+      "end": 33.66,
+      "mouth": "small"
+    },
+    {
+      "start": 33.66,
+      "end": 33.75,
+      "mouth": "wide"
+    },
+    {
+      "start": 33.75,
+      "end": 34.29,
+      "mouth": "small"
+    },
+    {
+      "start": 34.29,
+      "end": 34.56,
+      "mouth": "closed"
+    },
+    {
+      "start": 34.56,
+      "end": 34.83,
+      "mouth": "small"
+    },
+    {
+      "start": 34.83,
+      "end": 35.01,
+      "mouth": "wide"
+    },
+    {
+      "start": 35.01,
+      "end": 35.19,
+      "mouth": "small"
+    },
+    {
+      "start": 35.19,
+      "end": 35.28,
+      "mouth": "wide"
+    },
+    {
+      "start": 35.28,
+      "end": 35.37,
+      "mouth": "closed"
+    },
+    {
+      "start": 35.37,
+      "end": 35.73,
+      "mouth": "small"
+    },
+    {
+      "start": 35.73,
+      "end": 35.82,
+      "mouth": "closed"
+    },
+    {
+      "start": 35.82,
+      "end": 36.0,
+      "mouth": "wide"
+    },
+    {
+      "start": 36.0,
+      "end": 37.17,
+      "mouth": "small"
+    },
+    {
+      "start": 37.17,
+      "end": 37.53,
+      "mouth": "wide"
+    },
+    {
+      "start": 37.53,
+      "end": 37.89,
+      "mouth": "small"
+    },
+    {
+      "start": 37.89,
+      "end": 38.16,
+      "mouth": "closed"
+    },
+    {
+      "start": 38.16,
+      "end": 38.43,
+      "mouth": "small"
+    },
+    {
+      "start": 38.43,
+      "end": 38.52,
+      "mouth": "wide"
+    },
+    {
+      "start": 38.52,
+      "end": 38.61,
+      "mouth": "small"
+    },
+    {
+      "start": 38.61,
+      "end": 38.7,
+      "mouth": "wide"
+    },
+    {
+      "start": 38.7,
+      "end": 38.79,
+      "mouth": "small"
+    },
+    {
+      "start": 38.79,
+      "end": 38.88,
+      "mouth": "closed"
+    },
+    {
+      "start": 38.88,
+      "end": 39.06,
+      "mouth": "wide"
+    },
+    {
+      "start": 39.06,
+      "end": 39.33,
+      "mouth": "small"
+    },
+    {
+      "start": 39.33,
+      "end": 39.51,
+      "mouth": "wide"
+    },
+    {
+      "start": 39.51,
+      "end": 39.69,
+      "mouth": "small"
+    },
+    {
+      "start": 39.69,
+      "end": 39.78,
+      "mouth": "wide"
+    },
+    {
+      "start": 39.78,
+      "end": 40.05,
+      "mouth": "small"
+    },
+    {
+      "start": 40.05,
+      "end": 40.59,
+      "mouth": "closed"
+    }
+  ],
+  "word_timeline": [
+    {
+      "word": "The",
+      "start": 0.0,
+      "end": 0.5600000023841858
+    },
+    {
+      "word": "Lexus",
+      "start": 0.5600000023841858,
+      "end": 0.9800000190734863
+    },
+    {
+      "word": "LX600",
+      "start": 0.9800000190734863,
+      "end": 1.899999976158142
+    },
+    {
+      "word": "Luxury",
+      "start": 1.899999976158142,
+      "end": 2.4000000953674316
+    },
+    {
+      "word": "wears",
+      "start": 2.4000000953674316,
+      "end": 2.5999999046325684
+    },
+    {
+      "word": "a",
+      "start": 2.5999999046325684,
+      "end": 2.9600000381469727
+    },
+    {
+      "word": "giant",
+      "start": 2.9600000381469727,
+      "end": 3.2799999713897705
+    },
+    {
+      "word": "spindle",
+      "start": 3.2799999713897705,
+      "end": 3.680000066757202
+    },
+    {
+      "word": "grille",
+      "start": 3.680000066757202,
+      "end": 3.9200000762939453
+    },
+    {
+      "word": "The",
+      "start": 4.260000228881836,
+      "end": 4.340000152587891
+    },
+    {
+      "word": "Mercedes",
+      "start": 4.340000152587891,
+      "end": 4.71999979019165
+    },
+    {
+      "word": "AMG",
+      "start": 4.71999979019165,
+      "end": 5.260000228881836
+    },
+    {
+      "word": "GLS",
+      "start": 5.260000228881836,
+      "end": 5.880000114440918
+    },
+    {
+      "word": "63",
+      "start": 5.880000114440918,
+      "end": 6.400000095367432
+    },
+    {
+      "word": "goes",
+      "start": 6.400000095367432,
+      "end": 6.679999828338623
+    },
+    {
+      "word": "with",
+      "start": 6.679999828338623,
+      "end": 7.019999980926514
+    },
+    {
+      "word": "vertical",
+      "start": 7.019999980926514,
+      "end": 7.340000152587891
+    },
+    {
+      "word": "slats",
+      "start": 7.340000152587891,
+      "end": 7.820000171661377
+    },
+    {
+      "word": "Around",
+      "start": 8.180000305175781,
+      "end": 8.479999542236328
+    },
+    {
+      "word": "75",
+      "start": 8.479999542236328,
+      "end": 9.140000343322754
+    },
+    {
+      "word": "000",
+      "start": 9.140000343322754,
+      "end": 9.220000267028809
+    },
+    {
+      "word": "buys",
+      "start": 9.220000267028809,
+      "end": 9.720000267028809
+    },
+    {
+      "word": "trail",
+      "start": 9.720000267028809,
+      "end": 10.100000381469727
+    },
+    {
+      "word": "gear",
+      "start": 10.100000381469727,
+      "end": 10.319999694824219
+    },
+    {
+      "word": "or",
+      "start": 10.319999694824219,
+      "end": 10.619999885559082
+    },
+    {
+      "word": "speed",
+      "start": 10.619999885559082,
+      "end": 10.979999542236328
+    },
+    {
+      "word": "The",
+      "start": 11.319999694824219,
+      "end": 11.539999961853027
+    },
+    {
+      "word": "Lexus",
+      "start": 11.539999961853027,
+      "end": 11.800000190734863
+    },
+    {
+      "word": "makes",
+      "start": 11.800000190734863,
+      "end": 12.020000457763672
+    },
+    {
+      "word": "409",
+      "start": 12.020000457763672,
+      "end": 12.9399995803833
+    },
+    {
+      "word": "horsepower",
+      "start": 12.9399995803833,
+      "end": 13.380000114440918
+    },
+    {
+      "word": "for",
+      "start": 13.380000114440918,
+      "end": 13.699999809265137
+    },
+    {
+      "word": "around",
+      "start": 13.699999809265137,
+      "end": 14.0
+    },
+    {
+      "word": "75",
+      "start": 14.0,
+      "end": 14.699999809265137
+    },
+    {
+      "word": "000",
+      "start": 14.699999809265137,
+      "end": 14.760000228881836
+    },
+    {
+      "word": "It's",
+      "start": 15.100000381469727,
+      "end": 15.479999542236328
+    },
+    {
+      "word": "got",
+      "start": 15.479999542236328,
+      "end": 15.699999809265137
+    },
+    {
+      "word": "low",
+      "start": 15.699999809265137,
+      "end": 15.960000038146973
+    },
+    {
+      "word": "range",
+      "start": 15.960000038146973,
+      "end": 16.239999771118164
+    },
+    {
+      "word": "for",
+      "start": 16.239999771118164,
+      "end": 16.84000015258789
+    },
+    {
+      "word": "crawling",
+      "start": 16.84000015258789,
+      "end": 16.84000015258789
+    },
+    {
+      "word": "but",
+      "start": 16.940000534057617,
+      "end": 17.15999984741211
+    },
+    {
+      "word": "it",
+      "start": 17.15999984741211,
+      "end": 17.440000534057617
+    },
+    {
+      "word": "takes",
+      "start": 17.440000534057617,
+      "end": 17.540000915527344
+    },
+    {
+      "word": "noticeably",
+      "start": 17.540000915527344,
+      "end": 18.200000762939453
+    },
+    {
+      "word": "longer",
+      "start": 18.200000762939453,
+      "end": 18.5
+    },
+    {
+      "word": "to",
+      "start": 18.5,
+      "end": 18.719999313354492
+    },
+    {
+      "word": "hit",
+      "start": 18.719999313354492,
+      "end": 18.84000015258789
+    },
+    {
+      "word": "60",
+      "start": 18.84000015258789,
+      "end": 19.200000762939453
+    },
+    {
+      "word": "than",
+      "start": 19.200000762939453,
+      "end": 19.399999618530273
+    },
+    {
+      "word": "the",
+      "start": 19.399999618530273,
+      "end": 19.81999969482422
+    },
+    {
+      "word": "AMG",
+      "start": 19.81999969482422,
+      "end": 20.059999465942383
+    },
+    {
+      "word": "The",
+      "start": 20.360000610351562,
+      "end": 20.600000381469727
+    },
+    {
+      "word": "AMG",
+      "start": 20.600000381469727,
+      "end": 21.020000457763672
+    },
+    {
+      "word": "makes",
+      "start": 21.020000457763672,
+      "end": 21.299999237060547
+    },
+    {
+      "word": "603",
+      "start": 21.299999237060547,
+      "end": 22.18000030517578
+    },
+    {
+      "word": "horsepower",
+      "start": 22.18000030517578,
+      "end": 22.6200008392334
+    },
+    {
+      "word": "for",
+      "start": 22.6200008392334,
+      "end": 22.920000076293945
+    },
+    {
+      "word": "around",
+      "start": 22.920000076293945,
+      "end": 23.200000762939453
+    },
+    {
+      "word": "75",
+      "start": 23.200000762939453,
+      "end": 23.899999618530273
+    },
+    {
+      "word": "000",
+      "start": 23.899999618530273,
+      "end": 24.0
+    },
+    {
+      "word": "It'll",
+      "start": 24.420000076293945,
+      "end": 24.81999969482422
+    },
+    {
+      "word": "leave",
+      "start": 24.81999969482422,
+      "end": 25.059999465942383
+    },
+    {
+      "word": "the",
+      "start": 25.059999465942383,
+      "end": 25.260000228881836
+    },
+    {
+      "word": "Lexus",
+      "start": 25.260000228881836,
+      "end": 25.520000457763672
+    },
+    {
+      "word": "behind",
+      "start": 25.520000457763672,
+      "end": 25.959999084472656
+    },
+    {
+      "word": "but",
+      "start": 26.040000915527344,
+      "end": 26.31999969482422
+    },
+    {
+      "word": "it'll",
+      "start": 26.31999969482422,
+      "end": 26.6200008392334
+    },
+    {
+      "word": "burn",
+      "start": 26.6200008392334,
+      "end": 26.799999237060547
+    },
+    {
+      "word": "more",
+      "start": 26.799999237060547,
+      "end": 27.100000381469727
+    },
+    {
+      "word": "gas",
+      "start": 27.100000381469727,
+      "end": 27.34000015258789
+    },
+    {
+      "word": "on",
+      "start": 27.34000015258789,
+      "end": 27.540000915527344
+    },
+    {
+      "word": "the",
+      "start": 27.540000915527344,
+      "end": 27.600000381469727
+    },
+    {
+      "word": "same",
+      "start": 27.600000381469727,
+      "end": 27.940000534057617
+    },
+    {
+      "word": "commute",
+      "start": 27.940000534057617,
+      "end": 28.15999984741211
+    },
+    {
+      "word": "Look",
+      "start": 28.15999984741211,
+      "end": 28.68000030517578
+    },
+    {
+      "word": "at",
+      "start": 28.68000030517578,
+      "end": 28.799999237060547
+    },
+    {
+      "word": "the",
+      "start": 28.799999237060547,
+      "end": 28.959999084472656
+    },
+    {
+      "word": "dashboards",
+      "start": 28.959999084472656,
+      "end": 29.459999084472656
+    },
+    {
+      "word": "The",
+      "start": 29.860000610351562,
+      "end": 29.940000534057617
+    },
+    {
+      "word": "Lexus",
+      "start": 29.940000534057617,
+      "end": 30.280000686645508
+    },
+    {
+      "word": "stacks",
+      "start": 30.280000686645508,
+      "end": 30.65999984741211
+    },
+    {
+      "word": "its",
+      "start": 30.65999984741211,
+      "end": 30.920000076293945
+    },
+    {
+      "word": "center",
+      "start": 30.920000076293945,
+      "end": 31.15999984741211
+    },
+    {
+      "word": "screens",
+      "start": 31.15999984741211,
+      "end": 31.540000915527344
+    },
+    {
+      "word": "so",
+      "start": 31.84000015258789,
+      "end": 32.060001373291016
+    },
+    {
+      "word": "climate",
+      "start": 32.060001373291016,
+      "end": 32.380001068115234
+    },
+    {
+      "word": "and",
+      "start": 32.380001068115234,
+      "end": 32.599998474121094
+    },
+    {
+      "word": "terrain",
+      "start": 32.599998474121094,
+      "end": 32.959999084472656
+    },
+    {
+      "word": "settings",
+      "start": 32.959999084472656,
+      "end": 33.2599983215332
+    },
+    {
+      "word": "have",
+      "start": 33.2599983215332,
+      "end": 33.459999084472656
+    },
+    {
+      "word": "their",
+      "start": 33.459999084472656,
+      "end": 33.599998474121094
+    },
+    {
+      "word": "own",
+      "start": 33.599998474121094,
+      "end": 33.939998626708984
+    },
+    {
+      "word": "display",
+      "start": 33.939998626708984,
+      "end": 34.279998779296875
+    },
+    {
+      "word": "The",
+      "start": 34.68000030517578,
+      "end": 34.79999923706055
+    },
+    {
+      "word": "AMG",
+      "start": 34.79999923706055,
+      "end": 35.2599983215332
+    },
+    {
+      "word": "puts",
+      "start": 35.2599983215332,
+      "end": 35.560001373291016
+    },
+    {
+      "word": "its",
+      "start": 35.560001373291016,
+      "end": 36.040000915527344
+    },
+    {
+      "word": "gauges",
+      "start": 36.040000915527344,
+      "end": 36.15999984741211
+    },
+    {
+      "word": "and",
+      "start": 36.15999984741211,
+      "end": 36.380001068115234
+    },
+    {
+      "word": "infotainment",
+      "start": 36.380001068115234,
+      "end": 37.099998474121094
+    },
+    {
+      "word": "side",
+      "start": 37.099998474121094,
+      "end": 37.400001525878906
+    },
+    {
+      "word": "by",
+      "start": 37.400001525878906,
+      "end": 37.58000183105469
+    },
+    {
+      "word": "side",
+      "start": 37.58000183105469,
+      "end": 37.91999816894531
+    },
+    {
+      "word": "You're",
+      "start": 38.2400016784668,
+      "end": 38.63999938964844
+    },
+    {
+      "word": "picking",
+      "start": 38.63999938964844,
+      "end": 38.63999938964844
+    },
+    {
+      "word": "the",
+      "start": 38.63999938964844,
+      "end": 38.91999816894531
+    },
+    {
+      "word": "keys",
+      "start": 38.91999816894531,
+      "end": 39.040000915527344
+    },
+    {
+      "word": "for",
+      "start": 39.040000915527344,
+      "end": 39.2599983215332
+    },
+    {
+      "word": "your",
+      "start": 39.2599983215332,
+      "end": 39.439998626708984
+    },
+    {
+      "word": "next",
+      "start": 39.439998626708984,
+      "end": 39.65999984741211
+    },
+    {
+      "word": "road",
+      "start": 39.65999984741211,
+      "end": 39.900001525878906
+    },
+    {
+      "word": "trip",
+      "start": 39.900001525878906,
+      "end": 40.099998474121094
+    }
+  ],
+  "word_alignment_failed": null,
+  "media": [
+    {
+      "path": "images/_compare/scene-00-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-01-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-02-engine.png",
+      "type": "engine",
+      "category": "engine",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-03-interior.png",
+      "type": "interior",
+      "category": "interior",
+      "facing_direction": "unclear"
+    },
+    {
+      "path": "images/_compare/scene-04-exterior.png",
+      "type": "exterior",
+      "category": "exterior",
+      "facing_direction": "unclear"
+    }
+  ],
+  "photo_sections": []
+}
